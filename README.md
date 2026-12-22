@@ -34,6 +34,7 @@ I also had it update and write docs on a copy of my own project, [Oko](https://g
 - It gives me the file and line in the code for what it finds, so I can go check it.
 - I like the commands. I used `doctor` to see if I was set up right, `plan` to see the steps before spending money, and `why` when a run failed.
 - I renamed a setting in my copy of Oko and asked it to fix the docs. It found all 3 pages and only changed those lines.[^7]
+- I like that the style guide is its own piece, so DocsFab isn't tied to just one. I only ran it with NVIDIA's.
 
 ## What I didn't like
 
