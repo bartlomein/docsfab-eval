@@ -1,0 +1,144 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 1a32f379-b8da-4749-b7ca-825be809b235: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 1a32f379-b8da-4749-b7ca-825be809b235: succeeded
+
+VERDICT
+  review-documentation 1a32f379
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 1a32f379-b8da-4749-b7ca-825be809b235 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/1a32f379-b8da-4749-b7ca-825be809b235.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 1a32f379-b8da-4749-b7ca-825be809b235
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 5c15cbe3cb3d184e6651e768e41a481e59f345f5
+  Exit code: 0
+  Duration: 6m 28s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  repository-inventory-invalid-text-input: 1 tracked file was left out of the repository text index because it is not UTF-8 text, for example "tests/vendor/sigs.k8s.io/kustomize/kyaml/openapi/kubernetesapi/v1_21_2/swagger.pb"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.
+  content-index-incomplete: Broken internal anchor from README.md at line 37. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 13 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 1a32f379-b8da-4749-b7ca-825be809b235` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (52)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:0cf25ae0ee36be1181cfe940664390276db8db6572cd794666a166b981f9799f
+  [warning] F-2 at README.md:229: TECH-002 FACT-1: config file deviceListStrategy accepts string or list. Qualification: api/config/v1/flags.go:84-104 was inspected; parsing was not executed. FACT-3: replicated resource requires name and at least two replicas; devices supports all, positive count or recognized references, default all. Qualification: Parsing was not executed; configured resource selection is subsequently constrained by plugin startup. FACT-5: omitted version defaults v1. Qualification: api/config/v1/config.go:48-54,97-136...
+  Identity: F-2; origin: agent
+  Evidence: README.md:229-247; api/config/v1/flags.go:74-104; api/config/v1/config.go:33-136; api/config/v1/replicas.go:231-323; cmd/nvidia-device-plugin/main.go:330-337: TECH-002 FACT-1 FACT-3 FACT-5 FACT-6 FACT-13 FACT-8 bounded source comparison.; api/config/v1/strategy.go:28-44: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; cmd/nvidia-device-plugin/main.go:92-96: Source locator of admitted technical fact FACT-1, carried by the host from th...
+  Recommendation: Explain these source-supported forms, validation, overrides, and startup limits; retain execution qualifications.
+  [warning] F-4 at README.md:813: TECH-004 TECH-005 FACT-10: unknown explicit config returns error rather than skipping reconfiguration. Qualification: cmd/config-manager/main.go:351-356 was inspected; the resulting deployment behavior was not observed. FACT-11: no selection/default tries ordered named, single, empty fallbacks, else errors. Qualification: cmd/config-manager/main.go:368-392 was inspected; configured files and fallback execution were not observed. TECH-004 FACT-15: chart enables devicePlugin and disables gfd. Qualification...
+  Identity: F-4; origin: agent
+  Evidence: README.md:813-844; cmd/config-manager/main.go:257-293; cmd/config-manager/main.go:335-392; cmd/config-manager/main.go:395-443; deployments/helm/nvidia-device-plugin/values.yaml:101-112: TECH-004 TECH-005 FACT-10 FACT-11 FACT-15 FACT-20 FACT-23 FACT-25 FACT-30 FACT-51.; deployments/helm/nvidia-device-plugin/values.yaml:20-39: Source locator of admitted technical fact FACT-15, carried by the host from the admitted technical verification result.; cmd/config-manager/main.go:308-332: Source locator of admitte...
+  Recommendation: Correct unknown-selection behavior and document fallbacks, defaults, state changes, and operational prerequisites with qualifications.
+  [warning] TASK-002 at README.md:96: The setup section says to restart each runtime and discusses a `RuntimeClass`, but does not give a complete restart instruction for the linked runtime alternatives or explain when and how the `RuntimeClass` applies to the later GPU Pod example. A first-time reader cannot reliably tell which setup actions remain before deployment.
+  Identity: finding:review-documentation:TASK-002:2; origin: agent
+  Evidence: README.md: README.md:96-113; evaluate-document-quality F-10: README.md:96-113; review-documentation:TASK-002: Independent editorial review of setup flow.
+  Recommendation: State the required restart and runtime-selection steps for each applicable alternative, and connect any required `RuntimeClass` selection to the Pod example.
+  [warning] FACT-43 at README.md:650: Repository build and chart declarations identify v0.19.0 and chart/appVersion 0.19.0, whereas the README calls v0.17.1 the latest release and uses 0.17.1 in its installation examples.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-43; technical-issue=TECH-001; source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1-15; normalized-source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1; source-locator=versions.mk:15-20; normalized-source-locator=versions.mk:15; uncertainty=versions.mk:20 and deployments/helm/nvidia-device-plugin/Chart.yaml:5-6 were inspected; published releases and artifacts were not inspected.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-43 (conflicting): Repository build and chart declarations identify v0.19.0 and chart/appVersion 0.19.0, whereas the README calls v0.17.1 the latest release and uses 0.17.1 in its installation examples.
+Qualification: versions.mk:20 and deployments/helm/nvidia-device-plugin/Chart.yaml:5-6 were inspected; published releases and artifacts were not inspected.
+
+Document this source-supported behavior and pre...
+  [warning] FACT-44 at README.md:650: The chart declares a conditional node-feature-discovery dependency at version 0.17.3.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:2; origin: agent
+  Evidence: source-fact=FACT-44; technical-issue=TECH-001; source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1-15; normalized-source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1; source-locator=versions.mk:15-20; normalized-source-locator=versions.mk:15; uncertainty=deployments/helm/nvidia-device-plugin/Chart.yaml:10-15 was inspected; dependency resolution was not observed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-43 (conflicting): Repository build and chart declarations identify v0.19.0 and chart/appVersion 0.19.0, whereas the README calls v0.17.1 the latest release and uses 0.17.1 in its installation examples.
+Qualification: versions.mk:20 and deployments/helm/nvidia-device-plugin/Chart.yaml:5-6 were inspected; published releases and artifacts were not inspected.
+
+Document this source-supported behavior and pre...
+  Findings shown: 5 of 52 (severity, then id); 47 more: docsfab runs show 1a32f379-b8da-4749-b7ca-825be809b235 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation and chart declarations; incomplete repository discovery prevents a completeness claim.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation and chart declarations; incomplete repository discovery prevents a completeness claim.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No command execution, Kubernetes deployment, GPU node, container runtime, or published artifact was inspected.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No command execution, Kubernetes deployment, GPU node, container runtime, or published artifact was inspected.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:No documentation candidate was inspected in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:No documentation candidate was inspected in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:README.md
+  Limitation: review-finding-fact-source-partial: 123
+  Limitation: review-finding-location-partial: 24
+  Limitation: review-findings-duplicate: 28
+  Limitation: per-item codes counted above are listed by docsfab runs show 1a32f379-b8da-4749-b7ca-825be809b235 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/1a32f379-b8da-4749-b7ca-825be809b235/
+  Limitation: Repository discovery is incomplete (structure, text, navigation; 20 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 56 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No representative human or agent understanding/task attempts, deployment execution, or rendered delivery checks.
+  Limitation: No approved product model or external published-release oracle; security, legal, accessibility, and representation-parity checks absent.
+  Limitation: Inventory is bounded to the inspected repository implementation and chart declarations; incomplete repository discovery prevents a completeness claim.
+  Limitation: No command execution, Kubernetes deployment, GPU node, container runtime, or published artifact was inspected.
+  Limitation: No documentation candidate was inspected in this inventory-only phase.
+  Limitation: This run reviewed 1 of 302 tracked Markdown pages in the repository, not the whole documentation set; this limitation of the upstream fact-inventory phase is distinct from the later README reviews.
+  Limitation: Repository discovery is incomplete (20 recorded gaps); rendered navigation and native checks are unavailable.
+  Limitation: No approved versioned product model, audience profile, or representative human or agent attempts supplied.
+  Limitation: No rendered accessibility, localization, legal/policy/support, security/privacy, or representation-parity evidence supplied.
+  Limitation: No single rubric fits a mixed project README: task-guide sections do not describe its whole content, concept-guide misses reference and steps, and API-reference requires HTTP endpoints, authentication, and responses rather than the CLI contract; quality-score.json unavailable.
+  Review findings: partial (52)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:0cf25ae0ee36be1181cfe940664390276db8db6572cd794666a166b981f9799f
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/1a32f379-b8da-4749-b7ca-825be809b235/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/1a32f379-b8da-4749-b7ca-825be809b235/quality-report.md
+
+SCAN
+  Repository scan: 14 finding(s); effective advisory.
+exit=0

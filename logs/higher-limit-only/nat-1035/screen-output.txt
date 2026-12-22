@@ -1,0 +1,155 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 085d1443-0e69-4a6b-bcd2-e6fc52c096cf: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 085d1443-0e69-4a6b-bcd2-e6fc52c096cf: succeeded
+
+VERDICT
+  review-documentation 085d1443
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 085d1443-0e69-4a6b-bcd2-e6fc52c096cf --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/085d1443-0e69-4a6b-bcd2-e6fc52c096cf.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 085d1443-0e69-4a6b-bcd2-e6fc52c096cf
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 191af04f5a881e6d508619773c0b5f0932493354
+  Exit code: 0
+  Duration: 4m 42s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from README.md at line 104. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 29 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 085d1443-0e69-4a6b-bcd2-e6fc52c096cf` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (37)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:b8aef70d5d8bac897213ed72dace3eae5dab09d2de5378b7b1de7cbc0f7415da
+  [error] F-4 at docs/source/extend/memory.md:160: Mutable state: TECH-005 FACT-15 Mem0Editor pops run_id from item metadata before add. Uncertainty: The add path and external service were not executed. TECH-006 FACT-16 Redis remove_items deletes all matched prefix keys without user_id filter. Uncertainty: Redis deletion was not executed; the external store's contents are unknown. TECH-002 FACT-17 add tool changes supplied item's conversation when deriving it from memory text. Uncertainty: Object mutation was not executed. TECH-009 FACT-19 duplicate memo...
+  Identity: F-4; origin: agent
+  Evidence: docs/source/extend/memory.md:160-173,218-243; packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:214-228; packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:98-105; src/nat/tool/memory_tools/delete_memory_tool.py:51-64: Bounded mutable-state comparison; product defect not claimed fixed.; packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50-69: Source locator of admitted technical fact FACT-15, carried by the host from the admitted technical verification resu...
+  Recommendation: Disclose prefix-wide deletion and state mutation, duplicate-name failure and Zep limitation; obtain product-owner decision; verify affected paths independently.
+  [error] FACT-13 at docs/source/extend/memory.md:237: Redis memory configuration defaults to localhost, database 0, port 6379, and key prefix `nat`, while requiring an embedder reference; the builder passes the configured connection and prefix values to the Redis client, index setup, and editor.
+  Identity: finding:verify-technical-accuracy:TECH-006:6:fact:1; origin: agent
+  Evidence: source-fact=FACT-13; technical-issue=TECH-006; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:24-30; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:24; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43-56; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43; uncertainty=Redis connectivity and index setup were not executed.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-13 (omitted): Redis memory configuration defaults to localhost, database 0, port 6379, and key prefix `nat`, while requiring an embedder reference; the builder passes the configured connection and prefix values to the Redis client, index setup, and editor.
+Qualification: Redis connectivity and index setup were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-16 (omitted): Re...
+  [error] FACT-16 at docs/source/extend/memory.md:237: RedisEditor.remove_items lists keys matching its configured memory prefix and, if any exist, deletes all matched keys without filtering on the supplied user_id.
+  Identity: finding:verify-technical-accuracy:TECH-006:6:fact:2; origin: agent
+  Evidence: source-fact=FACT-16; technical-issue=TECH-006; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:214-228; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:214; uncertainty=Redis deletion was not executed; the external store's contents are unknown.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-13 (omitted): Redis memory configuration defaults to localhost, database 0, port 6379, and key prefix `nat`, while requiring an embedder reference; the builder passes the configured connection and prefix values to the Redis client, index setup, and editor.
+Qualification: Redis connectivity and index setup were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-16 (omitted): Re...
+  [error] FACT-23 at docs/source/extend/memory.md:237: When Redis memory is configured, the editor sends conversation, user_id, tags, metadata, memory text, and any generated embedding to the configured Redis server; the deployment must approve storing those fields there.
+  Identity: finding:verify-technical-accuracy:TECH-006:6:fact:3; origin: agent
+  Evidence: source-fact=FACT-23; technical-issue=TECH-006; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43-48; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:59-95; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:59
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-13 (omitted): Redis memory configuration defaults to localhost, database 0, port 6379, and key prefix `nat`, while requiring an embedder reference; the builder passes the configured connection and prefix values to the Redis client, index setup, and editor.
+Qualification: Redis connectivity and index setup were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-16 (omitted): Re...
+  [error] FACT-31 at docs/source/extend/memory.md:237: If using Redis memory, setup obtains a LangChain-wrapped configured embedder, embeds a test query to determine dimensions, and checks or creates a Redis search index; the selected embedder and Redis service must permit those operations.
+  Identity: finding:verify-technical-accuracy:TECH-006:6:fact:4; origin: agent
+  Evidence: source-fact=FACT-31; technical-issue=TECH-006; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:33-58; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:33; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/schema.py:111-136; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/schema.py:111; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/schema.py:74-97
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-13 (omitted): Redis memory configuration defaults to localhost, database 0, port 6379, and key prefix `nat`, while requiring an embedder reference; the builder passes the configured connection and prefix values to the Redis client, index setup, and editor.
+Qualification: Redis connectivity and index setup were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-16 (omitted): Re...
+  Findings shown: 5 of 37 (severity, then id); 32 more: docsfab runs show 085d1443-0e69-4a6b-bcd2-e6fc52c096cf --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository sources at the supplied revision; recorded discovery gaps prevent a claim of exhaustive repository coverage.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository sources at the supplied revision; recorded discovery gaps prevent a claim of exhaustive repository coverage.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No repository command, provider integration, or external service operation was executed. Deployed configuration, credential validity, data permissions, and support policy remain unverified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No repository command, provider integration, or external service operation was executed. Deployed configuration, credential validity, data permissions, and support policy remain unverified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/source/extend/memory.md
+  Limitation: review-finding-fact-metadata-omitted: 16
+  Limitation: review-finding-fact-source-partial: 85
+  Limitation: review-finding-location-partial: 21
+  Limitation: review-findings-duplicate: 27
+  Limitation: per-item codes counted above are listed by docsfab runs show 085d1443-0e69-4a6b-bcd2-e6fc52c096cf --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: 43/100 (Red; threshold 90)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/085d1443-0e69-4a6b-bcd2-e6fc52c096cf/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 119 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 53 host-owned metadata fields and derived 10 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Independent product-owner model, approved environment and data authorization; representative human and agent outcomes; deterministic functional and delivery validation; rendered accessibility and navigation; longitudinal results.
+  Limitation: Inventory is bounded to the inspected repository sources at the supplied revision; recorded discovery gaps prevent a claim of exhaustive repository coverage.
+  Limitation: No repository command, provider integration, or external service operation was executed. Deployed configuration, credential validity, data permissions, and support policy remain unverified.
+  Limitation: The documentation candidate was not inspected in this inventory-only phase.
+  Limitation: This evaluation directly inspected the candidate after the inventory phase; it reviewed 1 of 161 tracked Markdown pages, not the whole documentation set.
+  Limitation: No authoritative versioned product reference model, declared product version, audience profile, runtime environment or owner approval was provided; repository sources are a bounded proxy.
+  Limitation: No human or agent audience attempt ran, and no longitudinal evidence was supplied.
+  Limitation: No rendered build, link check, deterministic quality signals or executable example result was available; native checks unavailable and template mapping unmapped.
+  Limitation: Repository discovery has 119 recorded gaps; target inspection does not resolve exhaustive navigation or other-page coverage.
+  Review findings: partial (37)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:b8aef70d5d8bac897213ed72dace3eae5dab09d2de5378b7b1de7cbc0f7415da
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/085d1443-0e69-4a6b-bcd2-e6fc52c096cf/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/085d1443-0e69-4a6b-bcd2-e6fc52c096cf/quality-report.md
+
+SCAN
+  Repository scan: 34 finding(s); effective advisory.
+exit=0

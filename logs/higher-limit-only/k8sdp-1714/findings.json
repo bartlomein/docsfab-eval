@@ -1,0 +1,1525 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/github.com/aws/aws-sdk-go/service/iam/api.go:40306",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/github.com/aws/aws-sdk-go/service/rds/api.go:49350",
+      "rule": "credential.aws-access-key-id"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/github.com/aws/aws-sdk-go/service/sts/api.go:888",
+      "rule": "credential.aws-access-key-id"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/github.com/pquerna/otp/hotp/hotp.go:75",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/github.com/pquerna/otp/totp/totp.go:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/golang.org/x/crypto/ssh/certs.go:33",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/golang.org/x/sys/unix/syscall_solaris.go:932",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/k8s.io/api/core/v1/types_swagger_doc_generated.go:2380",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/k8s.io/client-go/tools/clientcmd/overrides.go:191",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/sigs.k8s.io/kustomize/api/internal/generators/secret.go:14",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "vendor/golang.org/x/sys/unix/syscall_solaris.go:932",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "vendor/k8s.io/api/core/v1/types_swagger_doc_generated.go:2380",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "vendor/k8s.io/client-go/tools/clientcmd/overrides.go:191",
+      "rule": "credential.assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 388301,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/1a32f379-b8da-4749-b7ca-825be809b235.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "5c15cbe3cb3d184e6651e768e41a481e59f345f5"
+    },
+    "runId": "1a32f379-b8da-4749-b7ca-825be809b235",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "ac55fcac46e058f949f2a76898da528b3ebe33cb8ee89ab579ed1c5fecf109d6",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/1a32f379-b8da-4749-b7ca-825be809b235/index.html",
+    "url": "http://127.0.0.1:8787/reports/1a32f379-b8da-4749-b7ca-825be809b235/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:05:53.029Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 21,
+            "started": 21
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 21,
+          "started": 21
+        },
+        "usage": {
+          "cacheRead": 83886,
+          "cacheWrite": 29801,
+          "input": 15,
+          "output": 1719,
+          "total": 115421,
+          "turns": 5
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:07:20.088Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 10,
+          "started": 10
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 41,
+            "started": 41
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 41,
+          "started": 41
+        },
+        "usage": {
+          "cacheRead": 413635,
+          "cacheWrite": 73539,
+          "input": 30,
+          "output": 4810,
+          "total": 492014,
+          "turns": 10
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:08:21.190Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 26,
+            "started": 26
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 26,
+          "started": 26
+        },
+        "usage": {
+          "cacheRead": 134429,
+          "cacheWrite": 83318,
+          "input": 12,
+          "output": 5323,
+          "total": 223082,
+          "turns": 4
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:09:26.676Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 30,
+            "started": 30
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 30,
+          "started": 30
+        },
+        "usage": {
+          "cacheRead": 211563,
+          "cacheWrite": 108865,
+          "input": 12,
+          "output": 5944,
+          "total": 326384,
+          "turns": 4
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:09:51.827Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 9,
+            "started": 9
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 9,
+          "started": 9
+        },
+        "usage": {
+          "cacheRead": 38845,
+          "cacheWrite": 38157,
+          "input": 9,
+          "output": 1435,
+          "total": 78446,
+          "turns": 3
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:10:06.273Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 14197,
+          "input": 3,
+          "output": 368,
+          "total": 14568,
+          "turns": 1
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:11:41.510Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 4,
+            "started": 4
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 5,
+          "started": 5
+        },
+        "usage": {
+          "cacheRead": 93160,
+          "cacheWrite": 55388,
+          "input": 9,
+          "output": 15168,
+          "total": 163725,
+          "turns": 3
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "repository-inventory-invalid-text-input: 1 tracked file was left out of the repository text index because it is not UTF-8 text, for example \"tests/vendor/sigs.k8s.io/kustomize/kyaml/openapi/kubernetesapi/v1_21_2/swagger.pb\"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.",
+    "content-index-incomplete: Broken internal anchor from README.md at line 37. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 1a32f379-b8da-4749-b7ca-825be809b235 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-41:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-41:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-46:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-46:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-47:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-49:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-49",
+      "review-finding-fact-source-partial:FACT-49:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-49",
+      "review-finding-fact-source-partial:FACT-49:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-49",
+      "review-finding-fact-source-partial:FACT-50:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-50",
+      "review-finding-fact-source-partial:FACT-50:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-50",
+      "review-finding-fact-source-partial:FACT-51:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-51",
+      "review-finding-fact-source-partial:FACT-51:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-51",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-finding-location-partial:TECH-010",
+      "review-finding-location-partial:TECH-011",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation and chart declarations; incomplete repository discovery prevents a completeness claim.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation and chart declarations; incomplete repository discovery prevents a completeness claim.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No command execution, Kubernetes deployment, GPU node, container runtime, or published artifact was inspected.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No command execution, Kubernetes deployment, GPU node, container runtime, or published artifact was inspected.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:No documentation candidate was inspected in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:No documentation candidate was inspected in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:README.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation; 20 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 56 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No representative human or agent understanding/task attempts, deployment execution, or rendered delivery checks.",
+      "No approved product model or external published-release oracle; security, legal, accessibility, and representation-parity checks absent.",
+      "Inventory is bounded to the inspected repository implementation and chart declarations; incomplete repository discovery prevents a completeness claim.",
+      "No command execution, Kubernetes deployment, GPU node, container runtime, or published artifact was inspected.",
+      "No documentation candidate was inspected in this inventory-only phase.",
+      "This run reviewed 1 of 302 tracked Markdown pages in the repository, not the whole documentation set; this limitation of the upstream fact-inventory phase is distinct from the later README reviews.",
+      "Repository discovery is incomplete (20 recorded gaps); rendered navigation and native checks are unavailable.",
+      "No approved versioned product model, audience profile, or representative human or agent attempts supplied.",
+      "No rendered accessibility, localization, legal/policy/support, security/privacy, or representation-parity evidence supplied.",
+      "No single rubric fits a mixed project README: task-guide sections do not describe its whole content, concept-guide misses reference and steps, and API-reference requires HTTP endpoints, authentication, and responses rather than the CLI contract; quality-score.json unavailable."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "cb0b3bc71172e2b6ae1490588ab42c64e4ea812c85e50f882433dbb1a572b42a",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "5c15cbe3cb3d184e6651e768e41a481e59f345f5",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation; 20 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 56 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "No representative human or agent understanding/task attempts, deployment execution, or rendered delivery checks.",
+      "No approved product model or external published-release oracle; security, legal, accessibility, and representation-parity checks absent.",
+      "Inventory is bounded to the inspected repository implementation and chart declarations; incomplete repository discovery prevents a completeness claim.",
+      "No command execution, Kubernetes deployment, GPU node, container runtime, or published artifact was inspected.",
+      "No documentation candidate was inspected in this inventory-only phase.",
+      "This run reviewed 1 of 302 tracked Markdown pages in the repository, not the whole documentation set; this limitation of the upstream fact-inventory phase is distinct from the later README reviews.",
+      "Repository discovery is incomplete (20 recorded gaps); rendered navigation and native checks are unavailable.",
+      "No approved versioned product model, audience profile, or representative human or agent attempts supplied.",
+      "No rendered accessibility, localization, legal/policy/support, security/privacy, or representation-parity evidence supplied.",
+      "No single rubric fits a mixed project README: task-guide sections do not describe its whole content, concept-guide misses reference and steps, and API-reference requires HTTP endpoints, authentication, and responses rather than the CLI contract; quality-score.json unavailable."
+    ]
+  },
+  "resultSha256": "8e36a68160a8019ca9df74b88b2f2d50920ba9abaf8821ff6d1da3d812e0f337",
+  "reviewFindings": [
+    {
+      "code": "F-2",
+      "evidence": "README.md:229-247; api/config/v1/flags.go:74-104; api/config/v1/config.go:33-136; api/config/v1/replicas.go:231-323; cmd/nvidia-device-plugin/main.go:330-337: TECH-002 FACT-1 FACT-3 FACT-5 FACT-6 FACT-13 FACT-8 bounded source comparison.; api/config/v1/strategy.go:28-44: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; cmd/nvidia-device-plugin/main.go:92-96: Source locator of admitted technical fact FACT-1, carried by the host from th...",
+      "id": "F-2",
+      "line": 229,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Explain these source-supported forms, validation, overrides, and startup limits; retain execution qualifications.",
+      "severity": "warning",
+      "summary": "TECH-002 FACT-1: config file deviceListStrategy accepts string or list. Qualification: api/config/v1/flags.go:84-104 was inspected; parsing was not executed. FACT-3: replicated resource requires name and at least two replicas; devices supports all, positive count or recognized references, default all. Qualification: Parsing was not executed; configured resource selection is subsequently constrained by plugin startup. FACT-5: omitted version defaults v1. Qualification: api/config/v1/config.go:48-54,97-136..."
+    },
+    {
+      "code": "F-4",
+      "evidence": "README.md:813-844; cmd/config-manager/main.go:257-293; cmd/config-manager/main.go:335-392; cmd/config-manager/main.go:395-443; deployments/helm/nvidia-device-plugin/values.yaml:101-112: TECH-004 TECH-005 FACT-10 FACT-11 FACT-15 FACT-20 FACT-23 FACT-25 FACT-30 FACT-51.; deployments/helm/nvidia-device-plugin/values.yaml:20-39: Source locator of admitted technical fact FACT-15, carried by the host from the admitted technical verification result.; cmd/config-manager/main.go:308-332: Source locator of admitte...",
+      "id": "F-4",
+      "line": 813,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Correct unknown-selection behavior and document fallbacks, defaults, state changes, and operational prerequisites with qualifications.",
+      "severity": "warning",
+      "summary": "TECH-004 TECH-005 FACT-10: unknown explicit config returns error rather than skipping reconfiguration. Qualification: cmd/config-manager/main.go:351-356 was inspected; the resulting deployment behavior was not observed. FACT-11: no selection/default tries ordered named, single, empty fallbacks, else errors. Qualification: cmd/config-manager/main.go:368-392 was inspected; configured files and fallback execution were not observed. TECH-004 FACT-15: chart enables devicePlugin and disables gfd. Qualification..."
+    },
+    {
+      "code": "EXAMPLE-003",
+      "evidence": "README.md: README.md:195-203; evaluate-document-quality F-12: README.md:195-203; README.md:652-656; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Editorial review and bound style profile.",
+      "id": "finding:review-documentation:EXAMPLE-003:3",
+      "line": 195,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Separate runnable commands from illustrative output, remove prompt markers from command blocks, and introduce output with “Expected output:”. This follows the applicable profile: profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68.",
+      "severity": "info",
+      "summary": "The GPU-job example puts a shell prompt, the log command, and its output in one `shell` block without an “Expected output:” introduction. Readers copying the block cannot distinguish the command from the illustrative result. The same presentation occurs in the Helm-search example at lines 652–656."
+    },
+    {
+      "code": "NAV-001",
+      "evidence": "README.md: README.md:36-38; evaluate-document-quality F-11: README.md:36-38; docs/cdi.md: Editorial and audit source inspection; rendering not tested.",
+      "id": "finding:review-documentation:NAV-001:1",
+      "line": 37,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Link “Using CDI” to its intended documentation page rather than to the in-page fragment.",
+      "severity": "info",
+      "summary": "The Table of Contents presents “Using CDI” as an in-page link, but `#docs/cdi/md` does not match a heading in this page. Readers cannot use that entry to reach the intended topic. This focused run reviewed 1 of 302 tracked Markdown pages, not the whole documentation set; rendered navigation was not assessed."
+    },
+    {
+      "code": "STYLE-004",
+      "evidence": "profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: quality/profiles/nvidia-technical-documentation/style-guide.md:Introduce lists, tables, code examples, and images with a complete sentence.; evaluate-document-quality F-13: README.md:609; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Profile requires introductory sentence for tables.",
+      "id": "finding:review-documentation:STYLE-004:4",
+      "line": 609,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Introduce the table with a complete sentence describing its comparison and explain what `*` means in the `imex.required` column.",
+      "severity": "info",
+      "summary": "The IMEX behavior table appears without a sentence introducing what readers should compare, and its `*` entry is unexplained. Readers must infer how to interpret the default case. The applicable profile requires tables to be introduced with a complete sentence."
+    },
+    {
+      "code": "TASK-002",
+      "evidence": "README.md: README.md:96-113; evaluate-document-quality F-10: README.md:96-113; review-documentation:TASK-002: Independent editorial review of setup flow.",
+      "id": "finding:review-documentation:TASK-002:2",
+      "line": 96,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "State the required restart and runtime-selection steps for each applicable alternative, and connect any required `RuntimeClass` selection to the Pod example.",
+      "severity": "warning",
+      "summary": "The setup section says to restart each runtime and discusses a `RuntimeClass`, but does not give a complete restart instruction for the linked runtime alternatives or explain when and how the `RuntimeClass` applies to the later GPU Pod example. A first-time reader cannot reliably tell which setup actions remain before deployment."
+    },
+    {
+      "code": "FACT-43",
+      "evidence": "source-fact=FACT-43; technical-issue=TECH-001; source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1-15; normalized-source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1; source-locator=versions.mk:15-20; normalized-source-locator=versions.mk:15; uncertainty=versions.mk:20 and deployments/helm/nvidia-device-plugin/Chart.yaml:5-6 were inspected; published releases and artifacts were not inspected.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 650,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-43 (conflicting): Repository build and chart declarations identify v0.19.0 and chart/appVersion 0.19.0, whereas the README calls v0.17.1 the latest release and uses 0.17.1 in its installation examples.\nQualification: versions.mk:20 and deployments/helm/nvidia-device-plugin/Chart.yaml:5-6 were inspected; published releases and artifacts were not inspected.\n\nDocument this source-supported behavior and pre...",
+      "severity": "warning",
+      "summary": "Repository build and chart declarations identify v0.19.0 and chart/appVersion 0.19.0, whereas the README calls v0.17.1 the latest release and uses 0.17.1 in its installation examples."
+    },
+    {
+      "code": "FACT-44",
+      "evidence": "source-fact=FACT-44; technical-issue=TECH-001; source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1-15; normalized-source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1; source-locator=versions.mk:15-20; normalized-source-locator=versions.mk:15; uncertainty=deployments/helm/nvidia-device-plugin/Chart.yaml:10-15 was inspected; dependency resolution was not observed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 650,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-43 (conflicting): Repository build and chart declarations identify v0.19.0 and chart/appVersion 0.19.0, whereas the README calls v0.17.1 the latest release and uses 0.17.1 in its installation examples.\nQualification: versions.mk:20 and deployments/helm/nvidia-device-plugin/Chart.yaml:5-6 were inspected; published releases and artifacts were not inspected.\n\nDocument this source-supported behavior and pre...",
+      "severity": "warning",
+      "summary": "The chart declares a conditional node-feature-discovery dependency at version 0.17.3."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-002; source-locator=api/config/v1/flags.go:74-104; normalized-source-locator=api/config/v1/flags.go:74; source-locator=api/config/v1/strategy.go:28-44; normalized-source-locator=api/config/v1/strategy.go:28; source-locator=cmd/nvidia-device-plugin/main.go:92-96; normalized-source-locator=cmd/nvidia-device-plugin/main.go:92; uncertainty=api/config/v1/flags.go:87-104 was inspected; parsing was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 229,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A configuration file accepts deviceListStrategy as one string or a list of strings.\nQualification: api/config/v1/flags.go:87-104 was inspected; parsing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): A replicated resource requires a name and at least two replicas; its devices selection accepts \"all\", a positive count, or a list of recognized de...",
+      "severity": "warning",
+      "summary": "A configuration file accepts deviceListStrategy as one string or a list of strings."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-002; source-locator=api/config/v1/replicas.go:231-253; normalized-source-locator=api/config/v1/replicas.go:231; source-locator=api/config/v1/replicas.go:268-323; normalized-source-locator=api/config/v1/replicas.go:268; uncertainty=Parsing was not executed; configured resource selection is subsequently constrained by plugin startup.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "line": 229,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A configuration file accepts deviceListStrategy as one string or a list of strings.\nQualification: api/config/v1/flags.go:87-104 was inspected; parsing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): A replicated resource requires a name and at least two replicas; its devices selection accepts \"all\", a positive count, or a list of recognized de...",
+      "severity": "warning",
+      "summary": "A replicated resource requires a name and at least two replicas; its devices selection accepts \"all\", a positive count, or a list of recognized device references, and defaults to \"all\" when omitted."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-002; source-locator=api/config/v1/config.go:33-54; normalized-source-locator=api/config/v1/config.go:33; source-locator=api/config/v1/config.go:97-136; normalized-source-locator=api/config/v1/config.go:97; uncertainty=api/config/v1/config.go:97-136 was inspected; file parsing was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "line": 229,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A configuration file accepts deviceListStrategy as one string or a list of strings.\nQualification: api/config/v1/flags.go:87-104 was inspected; parsing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): A replicated resource requires a name and at least two replicas; its devices selection accepts \"all\", a positive count, or a list of recognized de...",
+      "severity": "warning",
+      "summary": "The plugin reads a specified configuration file into a versioned Config; an omitted version defaults to v1."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-002; source-locator=api/config/v1/config.go:33-54; normalized-source-locator=api/config/v1/config.go:33; source-locator=api/config/v1/config.go:97-136; normalized-source-locator=api/config/v1/config.go:97; uncertainty=api/config/v1/config.go:128-136 was inspected; invalid input was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "line": 229,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A configuration file accepts deviceListStrategy as one string or a list of strings.\nQualification: api/config/v1/flags.go:87-104 was inspected; parsing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): A replicated resource requires a name and at least two replicas; its devices selection accepts \"all\", a positive count, or a list of recognized de...",
+      "severity": "warning",
+      "summary": "A configuration-file version other than v1 is rejected."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-002; source-locator=api/config/v1/config.go:81-95; normalized-source-locator=api/config/v1/config.go:81; source-locator=api/config/v1/replicas.go:36-64; normalized-source-locator=api/config/v1/replicas.go:36; source-locator=cmd/nvidia-device-plugin/main.go:330-337; normalized-source-locator=cmd/nvidia-device-plugin/main.go:330; uncertainty=Startup was not executed; this describes the inspected call path, not every consumer of Config.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "line": 229,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A configuration file accepts deviceListStrategy as one string or a list of strings.\nQualification: api/config/v1/flags.go:87-104 was inspected; parsing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): A replicated resource requires a name and at least two replicas; its devices selection accepts \"all\", a positive count, or a list of recognized de...",
+      "severity": "warning",
+      "summary": "Plugin startup disables configured GPU/MIG resource naming and sharing-resource device selection or unsupported custom renames before constructing plugins."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-002; source-locator=api/config/v1/config.go:59-70; normalized-source-locator=api/config/v1/config.go:59; uncertainty=Configuration loading was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "line": 229,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A configuration file accepts deviceListStrategy as one string or a list of strings.\nQualification: api/config/v1/flags.go:87-104 was inspected; parsing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): A replicated resource requires a name and at least two replicas; its devices selection accepts \"all\", a positive count, or a list of recognized de...",
+      "severity": "warning",
+      "summary": "Explicitly set imex-channel-ids or imex-required flags override their file fields, and an absent or empty nvidiaDevRoot defaults to nvidiaDriverRoot."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-003; source-locator=cmd/nvidia-device-plugin/main.go:147-151; normalized-source-locator=cmd/nvidia-device-plugin/main.go:147; source-locator=cmd/nvidia-device-plugin/main.go:60-103; normalized-source-locator=cmd/nvidia-device-plugin/main.go:60; uncertainty=cmd/nvidia-device-plugin/main.go:147-151 contains a CLI declaration, not an observed invocation.; evaluate-document-quality F-3: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 217,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): The plugin CLI defaults device-discovery strategy to auto.\nQualification: cmd/nvidia-device-plugin/main.go:147-151 contains a CLI declaration, not an observed invocation.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): Auto discovery resolves detected NVML or WSL platforms to nvml and Tegra to tegra; an otherwise unsupported detected platform falls back to nvml...",
+      "severity": "info",
+      "summary": "The plugin CLI defaults device-discovery strategy to auto."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-003; source-locator=cmd/nvidia-device-plugin/plugin-manager.go:91-109; normalized-source-locator=cmd/nvidia-device-plugin/plugin-manager.go:91; uncertainty=Platform detection and resulting device availability were not observed.; evaluate-document-quality F-3: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 217,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): The plugin CLI defaults device-discovery strategy to auto.\nQualification: cmd/nvidia-device-plugin/main.go:147-151 contains a CLI declaration, not an observed invocation.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): Auto discovery resolves detected NVML or WSL platforms to nvml and Tegra to tegra; an otherwise unsupported detected platform falls back to nvml...",
+      "severity": "info",
+      "summary": "Auto discovery resolves detected NVML or WSL platforms to nvml and Tegra to tegra; an otherwise unsupported detected platform falls back to nvml."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-004; source-locator=cmd/config-manager/main.go:335-392; normalized-source-locator=cmd/config-manager/main.go:335; uncertainty=cmd/config-manager/main.go:368-392 was inspected; available files and fallback execution were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 813,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Without a selected name or configured default, the manager tries configured named, single, or empty fallbacks in order and errors if none succeeds.\nQualification: cmd/config-manager/main.go:368-392 was inspected; available files and fallback execution were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): The chart declares devicePlugin.enabled tru...",
+      "severity": "warning",
+      "summary": "Without a selected name or configured default, the manager tries configured named, single, or empty fallbacks in order and errors if none succeeds."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-004; source-locator=deployments/helm/nvidia-device-plugin/values.yaml:101-112; normalized-source-locator=deployments/helm/nvidia-device-plugin/values.yaml:101; source-locator=deployments/helm/nvidia-device-plugin/values.yaml:20-39; normalized-source-locator=deployments/helm/nvidia-device-plugin/values.yaml:20; uncertainty=deployments/helm/nvidia-device-plugin/values.yaml:103-112 is a declaration; installation was not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 813,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Without a selected name or configured default, the manager tries configured named, single, or empty fallbacks in order and errors if none succeeds.\nQualification: cmd/config-manager/main.go:368-392 was inspected; available files and fallback execution were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): The chart declares devicePlugin.enabled tru...",
+      "severity": "warning",
+      "summary": "The chart declares devicePlugin.enabled true and gfd.enabled false."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-004; source-locator=cmd/config-manager/main.go:308-332; normalized-source-locator=cmd/config-manager/main.go:308; source-locator=cmd/config-manager/main.go:395-431; normalized-source-locator=cmd/config-manager/main.go:395; uncertainty=Filesystem state and signaling were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 813,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Without a selected name or configured default, the manager tries configured named, single, or empty fallbacks in order and errors if none succeeds.\nQualification: cmd/config-manager/main.go:368-392 was inspected; available files and fallback execution were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): The chart declares devicePlugin.enabled tru...",
+      "severity": "warning",
+      "summary": "A config selection changes the destination symlink only when its resolved target differs; an unchanged target skips both the update and subsequent signaling."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-004; source-locator=cmd/config-manager/main.go:257-293; normalized-source-locator=cmd/config-manager/main.go:257; uncertainty=cmd/config-manager/main.go:270-272 was inspected; informer events were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "line": 813,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Without a selected name or configured default, the manager tries configured named, single, or empty fallbacks in order and errors if none succeeds.\nQualification: cmd/config-manager/main.go:368-392 was inspected; available files and fallback execution were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): The chart declares devicePlugin.enabled tru...",
+      "severity": "warning",
+      "summary": "On a node-add event, the manager sets the node's selected label value."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-004; source-locator=cmd/config-manager/main.go:257-293; normalized-source-locator=cmd/config-manager/main.go:257; uncertainty=cmd/config-manager/main.go:280-284 was inspected; informer events were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "line": 813,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Without a selected name or configured default, the manager tries configured named, single, or empty fallbacks in order and errors if none succeeds.\nQualification: cmd/config-manager/main.go:368-392 was inspected; available files and fallback execution were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): The chart declares devicePlugin.enabled tru...",
+      "severity": "warning",
+      "summary": "On node deletion, the manager sets an empty selection only if the old selected label was nonempty."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-004; source-locator=cmd/config-manager/main.go:257-293; normalized-source-locator=cmd/config-manager/main.go:257; source-locator=cmd/config-manager/main.go:395-431; normalized-source-locator=cmd/config-manager/main.go:395; uncertainty=cmd/config-manager/main.go:395-431 was inspected; filesystem changes were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "line": 813,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Without a selected name or configured default, the manager tries configured named, single, or empty fallbacks in order and errors if none succeeds.\nQualification: cmd/config-manager/main.go:368-392 was inspected; available files and fallback execution were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): The chart declares devicePlugin.enabled tru...",
+      "severity": "warning",
+      "summary": "A selected configuration changes the destination-file symlink to a source config, or to /dev/null for an empty selection, subject to the no-change check."
+    },
+    {
+      "code": "FACT-49",
+      "evidence": "source-fact=FACT-49; technical-issue=TECH-004; source-locator=cmd/config-manager/main.go:230-263; normalized-source-locator=cmd/config-manager/main.go:230; source-locator=cmd/config-manager/main.go:395-443; normalized-source-locator=cmd/config-manager/main.go:395; uncertainty=Cluster authorization, mounted files, filesystem permissions, and the process to signal require deployment evidence not supplied here.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "line": 813,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Without a selected name or configured default, the manager tries configured named, single, or empty fallbacks in order and errors if none succeeds.\nQualification: cmd/config-manager/main.go:368-392 was inspected; available files and fallback execution were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): The chart declares devicePlugin.enabled tru...",
+      "severity": "warning",
+      "summary": "When using per-node configuration selection, the manager needs access to the Kubernetes node watch and to its source and destination filesystem paths; after a changed symlink it optionally signals a matching process."
+    },
+    {
+      "code": "FACT-51",
+      "evidence": "source-fact=FACT-51; technical-issue=TECH-004; source-locator=cmd/config-manager/main.go:230-263; normalized-source-locator=cmd/config-manager/main.go:230; source-locator=cmd/config-manager/main.go:395-443; normalized-source-locator=cmd/config-manager/main.go:395; uncertainty=Cluster authorization, mounted files, filesystem permissions, and the process to signal require deployment evidence not supplied here.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:8",
+      "line": 813,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-10 (conflicting): An explicitly selected configuration name that is unavailable returns an error before default or fallback selection; README.md:843-844 instead says an unknown value skips reconfiguration.\nQualification: cmd/config-manager/main.go:351-356 was inspected; the resulting deployment behavior was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT...",
+      "severity": "warning",
+      "summary": "When using per-node configuration selection, the manager needs access to the Kubernetes node watch and to its source and destination filesystem paths; after a changed symlink it optionally signals a matching process."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-005; source-locator=api/config/v1/config.go:72-78; normalized-source-locator=api/config/v1/config.go:72; source-locator=api/config/v1/sharing.go:35-45; normalized-source-locator=api/config/v1/sharing.go:35; uncertainty=api/config/v1/config.go:72-76 was inspected; loading was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 358,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): When MPS is configured without failRequestsGreaterThanOne, configuration loading sets that option to true.\nQualification: api/config/v1/config.go:72-76 was inspected; loading was not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-18 (conflicting): When both sharing configurations are replicated, the active sharing strategy is MPS rather than t...",
+      "severity": "warning",
+      "summary": "When MPS is configured without failRequestsGreaterThanOne, configuration loading sets that option to true."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-005; source-locator=api/config/v1/config.go:72-78; normalized-source-locator=api/config/v1/config.go:72; source-locator=api/config/v1/sharing.go:35-45; normalized-source-locator=api/config/v1/sharing.go:35; uncertainty=api/config/v1/sharing.go:35-44 was inspected; simultaneous configuration was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "line": 358,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): When MPS is configured without failRequestsGreaterThanOne, configuration loading sets that option to true.\nQualification: api/config/v1/config.go:72-76 was inspected; loading was not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-18 (conflicting): When both sharing configurations are replicated, the active sharing strategy is MPS rather than t...",
+      "severity": "warning",
+      "summary": "When both sharing configurations are replicated, the active sharing strategy is MPS rather than time-slicing."
+    },
+    {
+      "code": "FACT-41",
+      "evidence": "source-fact=FACT-41; technical-issue=TECH-005; source-locator=cmd/nvidia-device-plugin/main.go:199-215; normalized-source-locator=cmd/nvidia-device-plugin/main.go:199; source-locator=internal/plugin/mps.go:40-71; normalized-source-locator=internal/plugin/mps.go:40; uncertainty=cmd/nvidia-device-plugin/main.go:199-202 was inspected; detection was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "line": 358,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): When MPS is configured without failRequestsGreaterThanOne, configuration loading sets that option to true.\nQualification: api/config/v1/config.go:72-76 was inspected; loading was not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-18 (conflicting): When both sharing configurations are replicated, the active sharing strategy is MPS rather than t...",
+      "severity": "warning",
+      "summary": "Validation rejects a CDI device-list strategy when NVML is not detected."
+    },
+    {
+      "code": "FACT-42",
+      "evidence": "source-fact=FACT-42; technical-issue=TECH-005; source-locator=cmd/nvidia-device-plugin/main.go:199-215; normalized-source-locator=cmd/nvidia-device-plugin/main.go:199; source-locator=internal/plugin/mps.go:40-71; normalized-source-locator=internal/plugin/mps.go:40; uncertainty=cmd/nvidia-device-plugin/main.go:208-215 and internal/plugin/mps.go:40-49 were inspected; startup was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "line": 358,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): When MPS is configured without failRequestsGreaterThanOne, configuration loading sets that option to true.\nQualification: api/config/v1/config.go:72-76 was inspected; loading was not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-18 (conflicting): When both sharing configurations are replicated, the active sharing strategy is MPS rather than t...",
+      "severity": "warning",
+      "summary": "Active MPS rejects mixed MIG strategy and a missing mps-root; MPS plugin construction also rejects MIG devices."
+    },
+    {
+      "code": "FACT-45",
+      "evidence": "source-fact=FACT-45; technical-issue=TECH-005; source-locator=internal/plugin/mps.go:38-71; normalized-source-locator=internal/plugin/mps.go:38; source-locator=internal/plugin/server.go:127-148; normalized-source-locator=internal/plugin/server.go:127; uncertainty=No MPS daemon or target-node setup was inspected.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "line": 358,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): When MPS is configured without failRequestsGreaterThanOne, configuration loading sets that option to true.\nQualification: api/config/v1/config.go:72-76 was inspected; loading was not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-18 (conflicting): When both sharing configurations are replicated, the active sharing strategy is MPS rather than t...",
+      "severity": "warning",
+      "summary": "When MPS sharing is active, plugin start checks an MPS control daemon's health before serving; confirming the daemon is present and healthy requires deployment evidence."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-006; source-locator=internal/plugin/server.go:266-285; normalized-source-locator=internal/plugin/server.go:266; uncertainty=Health events and recovery behavior elsewhere were not executed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 50,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): A health event marks the reported device unhealthy and sends an updated device list; the inspected path defines no transition back to healthy.\nQualification: Health events and recovery behavior elsewhere were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): After startup, a retry timeout, creation of the configured kubelet socket, or SIGHUP restar...",
+      "severity": "warning",
+      "summary": "A health event marks the reported device unhealthy and sends an updated device list; the inspected path defines no transition back to healthy."
+    },
+    {
+      "code": "FACT-21",
+      "evidence": "source-fact=FACT-21; technical-issue=TECH-006; source-locator=cmd/nvidia-device-plugin/main.go:263-284; normalized-source-locator=cmd/nvidia-device-plugin/main.go:263; source-locator=cmd/nvidia-device-plugin/main.go:287-327; normalized-source-locator=cmd/nvidia-device-plugin/main.go:287; uncertainty=No watcher event, timer, signal, or restart was executed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 50,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): A health event marks the reported device unhealthy and sends an updated device list; the inspected path defines no transition back to healthy.\nQualification: Health events and recovery behavior elsewhere were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): After startup, a retry timeout, creation of the configured kubelet socket, or SIGHUP restar...",
+      "severity": "warning",
+      "summary": "After startup, a retry timeout, creation of the configured kubelet socket, or SIGHUP restarts the plugin loop; other handled signals lead to plugin shutdown."
+    },
+    {
+      "code": "FACT-34",
+      "evidence": "source-fact=FACT-34; technical-issue=TECH-006; source-locator=cmd/nvidia-device-plugin/main.go:275-284; normalized-source-locator=cmd/nvidia-device-plugin/main.go:275; source-locator=cmd/nvidia-device-plugin/main.go:378-400; normalized-source-locator=cmd/nvidia-device-plugin/main.go:378; uncertainty=cmd/nvidia-device-plugin/main.go:275-284,388-392 was inspected; no timer or failed start was observed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "line": 50,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): A health event marks the reported device unhealthy and sends an updated device list; the inspected path defines no transition back to healthy.\nQualification: Health events and recovery behavior elsewhere were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): After startup, a retry timeout, creation of the configured kubelet socket, or SIGHUP restar...",
+      "severity": "warning",
+      "summary": "Failure to start a plugin with devices schedules a restart after 30 seconds."
+    },
+    {
+      "code": "FACT-35",
+      "evidence": "source-fact=FACT-35; technical-issue=TECH-006; source-locator=cmd/nvidia-device-plugin/main.go:275-284; normalized-source-locator=cmd/nvidia-device-plugin/main.go:275; source-locator=cmd/nvidia-device-plugin/main.go:378-400; normalized-source-locator=cmd/nvidia-device-plugin/main.go:378; uncertainty=cmd/nvidia-device-plugin/main.go:378-400 was inspected; no no-device startup was observed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "line": 50,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): A health event marks the reported device unhealthy and sends an updated device list; the inspected path defines no transition back to healthy.\nQualification: Health events and recovery behavior elsewhere were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): After startup, a retry timeout, creation of the configured kubelet socket, or SIGHUP restar...",
+      "severity": "warning",
+      "summary": "When no plugins start because none have devices, startup reports that it is waiting indefinitely rather than scheduling that retry."
+    },
+    {
+      "code": "FACT-40",
+      "evidence": "source-fact=FACT-40; technical-issue=TECH-006; source-locator=internal/plugin/server.go:176-225; normalized-source-locator=internal/plugin/server.go:176; uncertainty=Server crashes and timing were not observed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "line": 50,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): A health event marks the reported device unhealthy and sends an updated device list; the inspected path defines no transition back to healthy.\nQualification: Health events and recovery behavior elsewhere were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): After startup, a retry timeout, creation of the configured kubelet socket, or SIGHUP restar...",
+      "severity": "warning",
+      "summary": "The gRPC server loop exits fatally after more than five recent Serve errors, resetting its crash count when more than an hour passes between crashes."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-007; source-locator=internal/plugin/server.go:375-408; normalized-source-locator=internal/plugin/server.go:375; source-locator=internal/plugin/server.go:411-429; normalized-source-locator=internal/plugin/server.go:411; uncertainty=internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "A configured nondefault CDI annotation prefix rewrites the response annotation keys."
+    },
+    {
+      "code": "FACT-30",
+      "evidence": "source-fact=FACT-30; technical-issue=TECH-007; source-locator=internal/plugin/server.go:349-365; normalized-source-locator=internal/plugin/server.go:349; source-locator=internal/plugin/server.go:516-539; normalized-source-locator=internal/plugin/server.go:516; uncertainty=Host nodes, permissions, and container injection were not observed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths are rooted at nvidiaDevRoot and whose container paths use device paths."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-007; source-locator=internal/plugin/server.go:228-255; normalized-source-locator=internal/plugin/server.go:228; uncertainty=Kubelet availability, authorization, and registration success require deployment evidence not supplied here.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "With a nonempty kubelet socket, the plugin sends a registration request containing its endpoint and resource name to the kubelet over a Unix-socket gRPC connection; an empty socket skips registration."
+    },
+    {
+      "code": "FACT-33",
+      "evidence": "source-fact=FACT-33; technical-issue=TECH-007; source-locator=internal/plugin/server.go:45-49; normalized-source-locator=internal/plugin/server.go:45; source-locator=internal/plugin/server.go:496-514; normalized-source-locator=internal/plugin/server.go:496; uncertainty=Mount handling by a container runtime was not observed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:4",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "With volume-mounts, the allocation response sets NVIDIA_VISIBLE_DEVICES to the container mount-root path and creates per-device mounts from /dev/null beneath that root."
+    },
+    {
+      "code": "FACT-47",
+      "evidence": "source-fact=FACT-47; technical-issue=TECH-007; source-locator=internal/plugin/server.go:228-255; normalized-source-locator=internal/plugin/server.go:228; uncertainty=The kubelet endpoint and its response were not inspected; source establishes the attempted interaction, not acceptance.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:5",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "When kubelet registration is enabled by a nonempty socket path, completing registration requires a reachable kubelet socket that accepts the request."
+    },
+    {
+      "code": "FACT-36",
+      "evidence": "source-fact=FACT-36; technical-issue=TECH-008; source-locator=internal/plugin/server.go:305-319; normalized-source-locator=internal/plugin/server.go:305; source-locator=internal/rm/rm.go:78-107; normalized-source-locator=internal/rm/rm.go:78; uncertainty=internal/plugin/server.go:305-319 and internal/rm/rm.go:83-89 were inspected; requests were not executed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "line": 249,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-36 (omitted): Allocate returns an error when a requested device is unknown to its resource manager.\nQualification: internal/plugin/server.go:305-319 and internal/rm/rm.go:83-89 were inspected; requests were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-39 (omitted): Plugin validation rejects unknown device-list and device-ID strategies, invalid discovery or MIG strategies...",
+      "severity": "info",
+      "summary": "Allocate returns an error when a requested device is unknown to its resource manager."
+    },
+    {
+      "code": "FACT-39",
+      "evidence": "source-fact=FACT-39; technical-issue=TECH-008; source-locator=cmd/nvidia-device-plugin/main.go:193-237; normalized-source-locator=cmd/nvidia-device-plugin/main.go:193; uncertainty=No invalid configuration was executed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "line": 249,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-36 (omitted): Allocate returns an error when a requested device is unknown to its resource manager.\nQualification: internal/plugin/server.go:305-319 and internal/rm/rm.go:83-89 were inspected; requests were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-39 (omitted): Plugin validation rejects unknown device-list and device-ID strategies, invalid discovery or MIG strategies...",
+      "severity": "info",
+      "summary": "Plugin validation rejects unknown device-list and device-ID strategies, invalid discovery or MIG strategies, and invalid IMEX channel IDs before plugin construction."
+    },
+    {
+      "code": "FACT-35",
+      "evidence": "source-fact=FACT-35; technical-issue=TECH-008; source-locator=cmd/nvidia-device-plugin/main.go:275-284; normalized-source-locator=cmd/nvidia-device-plugin/main.go:275; source-locator=cmd/nvidia-device-plugin/main.go:378-400; normalized-source-locator=cmd/nvidia-device-plugin/main.go:378; uncertainty=cmd/nvidia-device-plugin/main.go:275-284,388-392 was inspected; no timer or failed start was observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "line": 50,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): A health event marks the reported device unhealthy and sends an updated device list; the inspected path defines no transition back to healthy.\nQualification: Health events and recovery behavior elsewhere were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): After startup, a retry timeout, creation of the configured kubelet socket, or SIGHUP restar...",
+      "severity": "info",
+      "summary": "Failure to start a plugin with devices schedules a restart after 30 seconds."
+    },
+    {
+      "code": "FACT-36",
+      "evidence": "source-fact=FACT-36; technical-issue=TECH-008; source-locator=cmd/nvidia-device-plugin/main.go:275-284; normalized-source-locator=cmd/nvidia-device-plugin/main.go:275; source-locator=cmd/nvidia-device-plugin/main.go:378-400; normalized-source-locator=cmd/nvidia-device-plugin/main.go:378; uncertainty=cmd/nvidia-device-plugin/main.go:378-400 was inspected; no no-device startup was observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:4",
+      "line": 50,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): A health event marks the reported device unhealthy and sends an updated device list; the inspected path defines no transition back to healthy.\nQualification: Health events and recovery behavior elsewhere were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): After startup, a retry timeout, creation of the configured kubelet socket, or SIGHUP restar...",
+      "severity": "info",
+      "summary": "When no plugins start because none have devices, startup reports that it is waiting indefinitely rather than scheduling that retry."
+    },
+    {
+      "code": "FACT-42",
+      "evidence": "source-fact=FACT-42; technical-issue=TECH-008; source-locator=internal/plugin/server.go:176-225; normalized-source-locator=internal/plugin/server.go:176; uncertainty=Server crashes and timing were not observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:5",
+      "line": 50,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): A health event marks the reported device unhealthy and sends an updated device list; the inspected path defines no transition back to healthy.\nQualification: Health events and recovery behavior elsewhere were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): After startup, a retry timeout, creation of the configured kubelet socket, or SIGHUP restar...",
+      "severity": "info",
+      "summary": "The gRPC server loop exits fatally after more than five recent Serve errors, resetting its crash count when more than an hour passes between crashes."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-009; source-locator=internal/plugin/server.go:375-408; normalized-source-locator=internal/plugin/server.go:375; source-locator=internal/plugin/server.go:411-429; normalized-source-locator=internal/plugin/server.go:411; uncertainty=internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "A configured nondefault CDI annotation prefix rewrites the response annotation keys."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-009; source-locator=internal/plugin/server.go:349-365; normalized-source-locator=internal/plugin/server.go:349; source-locator=internal/plugin/server.go:516-539; normalized-source-locator=internal/plugin/server.go:516; uncertainty=Host nodes, permissions, and container injection were not observed.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths are rooted at nvidiaDevRoot and whose container paths use device paths."
+    },
+    {
+      "code": "FACT-32",
+      "evidence": "source-fact=FACT-32; technical-issue=TECH-009; source-locator=internal/plugin/server.go:228-255; normalized-source-locator=internal/plugin/server.go:228; uncertainty=Kubelet availability, authorization, and registration success require deployment evidence not supplied here.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:3",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "With a nonempty kubelet socket, the plugin sends a registration request containing its endpoint and resource name to the kubelet over a Unix-socket gRPC connection; an empty socket skips registration."
+    },
+    {
+      "code": "FACT-34",
+      "evidence": "source-fact=FACT-34; technical-issue=TECH-009; source-locator=internal/plugin/server.go:45-49; normalized-source-locator=internal/plugin/server.go:45; source-locator=internal/plugin/server.go:496-514; normalized-source-locator=internal/plugin/server.go:496; uncertainty=Mount handling by a container runtime was not observed.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:4",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "With volume-mounts, the allocation response sets NVIDIA_VISIBLE_DEVICES to the container mount-root path and creates per-device mounts from /dev/null beneath that root."
+    },
+    {
+      "code": "FACT-49",
+      "evidence": "source-fact=FACT-49; technical-issue=TECH-009; source-locator=internal/plugin/server.go:228-255; normalized-source-locator=internal/plugin/server.go:228; uncertainty=The kubelet endpoint and its response were not inspected; source establishes the attempted interaction, not acceptance.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:5",
+      "line": 308,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): A configured nondefault CDI annotation prefix rewrites the response annotation keys.\nQualification: internal/plugin/server.go:411-428 was inspected; runtime interpretation was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): When a non-CDI strategy is enabled and passDeviceSpecs is true, allocation appends device specifications whose host paths ar...",
+      "severity": "warning",
+      "summary": "When kubelet registration is enabled by a nonempty socket path, completing registration requires a reachable kubelet socket that accepts the request."
+    },
+    {
+      "code": "FACT-37",
+      "evidence": "source-fact=FACT-37; technical-issue=TECH-010; source-locator=internal/plugin/server.go:305-319; normalized-source-locator=internal/plugin/server.go:305; source-locator=internal/rm/rm.go:78-107; normalized-source-locator=internal/rm/rm.go:78; uncertainty=internal/plugin/server.go:305-319 and internal/rm/rm.go:83-89 were inspected; requests were not executed.; evaluate-document-quality F-8: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "line": 249,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-37 (omitted): Allocate returns an error when a requested device is unknown to its resource manager.\nQualification: internal/plugin/server.go:305-319 and internal/rm/rm.go:83-89 were inspected; requests were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-40 (omitted): Plugin validation rejects unknown device-list and device-ID strategies and invalid discovery or MIG strateg...",
+      "severity": "info",
+      "summary": "Allocate returns an error when a requested device is unknown to its resource manager."
+    },
+    {
+      "code": "FACT-40",
+      "evidence": "source-fact=FACT-40; technical-issue=TECH-010; source-locator=cmd/nvidia-device-plugin/main.go:193-237; normalized-source-locator=cmd/nvidia-device-plugin/main.go:193; uncertainty=cmd/nvidia-device-plugin/main.go:193-230 was inspected; invalid configuration was not executed.; evaluate-document-quality F-8: README.md:249-356; internal/plugin/server.go:305-319; internal/rm/rm.go:78-107; cmd/nvidia-device-plugin/main.go:193-237: TECH-010 FACT-37 FACT-40.",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:2",
+      "line": 249,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-37 (omitted): Allocate returns an error when a requested device is unknown to its resource manager.\nQualification: internal/plugin/server.go:305-319 and internal/rm/rm.go:83-89 were inspected; requests were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-40 (omitted): Plugin validation rejects unknown device-list and device-ID strategies and invalid discovery or MIG strateg...",
+      "severity": "info",
+      "summary": "Plugin validation rejects unknown device-list and device-ID strategies and invalid discovery or MIG strategies before plugin construction."
+    },
+    {
+      "code": "FACT-50",
+      "evidence": "source-fact=FACT-50; technical-issue=TECH-011; source-locator=cmd/nvidia-device-plugin/main.go:339-354; normalized-source-locator=cmd/nvidia-device-plugin/main.go:339; source-locator=internal/plugin/factory.go:93-114; normalized-source-locator=internal/plugin/factory.go:93; uncertainty=cmd/nvidia-device-plugin/main.go:339-354 and internal/plugin/factory.go:93-114 were inspected; target-node library access was not observed.; evaluate-document-quality F-9: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "line": 283,
+      "origin": "agent",
+      "path": "README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-50 (omitted): For nvml discovery, startup attempts NVML initialization using a library path resolved from the configured container driver root; confirming that library is accessible on the target node requires deployment evidence.\nQualification: cmd/nvidia-device-plugin/main.go:339-354 and internal/plugin/factory.go:93-114 were inspected; target-node library access was not observed.",
+      "severity": "info",
+      "summary": "For nvml discovery, startup attempts NVML initialization using a library path resolved from the configured container driver root; confirming that library is accessible on the target node requires deployment evidence."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:0cf25ae0ee36be1181cfe940664390276db8db6572cd794666a166b981f9799f",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-41:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-41:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-46:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-46:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-47:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-49:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-49",
+      "review-finding-fact-source-partial:FACT-49:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-49",
+      "review-finding-fact-source-partial:FACT-49:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-49",
+      "review-finding-fact-source-partial:FACT-50:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-50",
+      "review-finding-fact-source-partial:FACT-50:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-50",
+      "review-finding-fact-source-partial:FACT-51:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-51",
+      "review-finding-fact-source-partial:FACT-51:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-51",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-finding-location-partial:TECH-010",
+      "review-finding-location-partial:TECH-011",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation and chart declarations; incomplete repository discovery prevents a completeness claim.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation and chart declarations; incomplete repository discovery prevents a completeness claim.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No command execution, Kubernetes deployment, GPU node, container runtime, or published artifact was inspected.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No command execution, Kubernetes deployment, GPU node, container runtime, or published artifact was inspected.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:No documentation candidate was inspected in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:No documentation candidate was inspected in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:README.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

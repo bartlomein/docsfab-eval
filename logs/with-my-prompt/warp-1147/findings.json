@@ -1,0 +1,953 @@
+{
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 356357,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/a9360a3f-0db1-4392-b6a2-16a96ed10071.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "3b471a9a2136447a4d1dd19fd4c4b6aafddba445"
+    },
+    "runId": "a9360a3f-0db1-4392-b6a2-16a96ed10071",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "b23adc508d8383acf58e89a970a9007895d7dd33f25da0e5efa63b209ad4ee15",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/a9360a3f-0db1-4392-b6a2-16a96ed10071/index.html",
+    "url": "http://127.0.0.1:8787/reports/a9360a3f-0db1-4392-b6a2-16a96ed10071/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:50:24.557Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 8,
+          "started": 8
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 34,
+            "started": 34
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 34,
+          "started": 34
+        },
+        "usage": {
+          "cacheRead": 92257,
+          "cacheWrite": 20527,
+          "input": 24,
+          "output": 2333,
+          "total": 115141,
+          "turns": 8
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:51:36.264Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 44,
+            "started": 44
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 44,
+          "started": 44
+        },
+        "usage": {
+          "cacheRead": 246837,
+          "cacheWrite": 53706,
+          "input": 27,
+          "output": 4433,
+          "total": 305003,
+          "turns": 9
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:52:34.112Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 32,
+            "started": 32
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 32,
+          "started": 32
+        },
+        "usage": {
+          "cacheRead": 160633,
+          "cacheWrite": 47072,
+          "input": 18,
+          "output": 4951,
+          "total": 212674,
+          "turns": 6
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:53:13.064Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 25,
+            "started": 25
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 25,
+          "started": 25
+        },
+        "usage": {
+          "cacheRead": 152319,
+          "cacheWrite": 51200,
+          "input": 15,
+          "output": 4013,
+          "total": 207547,
+          "turns": 5
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:53:56.816Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 13,
+          "started": 13
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 26,
+            "started": 26
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 26,
+          "started": 26
+        },
+        "usage": {
+          "cacheRead": 255647,
+          "cacheWrite": 27811,
+          "input": 39,
+          "output": 2094,
+          "total": 285591,
+          "turns": 13
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:54:09.490Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 4658,
+          "cacheWrite": 5147,
+          "input": 6,
+          "output": 597,
+          "total": 10408,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:55:38.178Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 11,
+            "started": 11
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 12,
+          "started": 12
+        },
+        "usage": {
+          "cacheRead": 96403,
+          "cacheWrite": 43335,
+          "input": 12,
+          "output": 15069,
+          "total": 154819,
+          "turns": 4
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "nextSteps": [
+    "docsfab runs show a9360a3f-0db1-4392-b6a2-16a96ed10071 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-location-partial:DBG-001",
+      "review-finding-location-partial:DBG-002",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands, builds, kernels, debugger sessions, or CUDA operations were executed; installed-package behavior and debugger configuration remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, builds, kernels, debugger sessions, or CUDA operations were executed; installed-package behavior and debugger configuration remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory-only phase, and no documentation claim was compared.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory-only phase, and no documentation claim was compared.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The inventory is bounded to inspected repository implementation, build, and example source at revision 3b471a9a2136447a4d1dd19fd4c4b6aafddba445; repository discovery is incomplete, so further relevant behavior may remain unidentified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The inventory is bounded to inspected repository implementation, build, and example source at revision 3b471a9a2136447a4d1dd19fd4c4b6aafddba445; repository discovery is incomplete, so further relevant behavior may remain unidentified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/user_guide/debugging.rst",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (text, navigation; 126 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 50 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No approved versioned product reference model or independently verified installed version and delivery surface.",
+      "No executed examples, deterministic RST checks, audience scenarios, human or agent outcome attempts, or rendered site.",
+      "No commands, builds, kernels, debugger sessions, or CUDA operations were executed; installed-package behavior and debugger configuration remain unverified.",
+      "The documentation candidate was not inspected in this inventory-only phase, and no documentation claim was compared.",
+      "The inventory is bounded to inspected repository implementation, build, and example source at revision 3b471a9a2136447a4d1dd19fd4c4b6aafddba445; repository discovery is incomplete, so further relevant behavior may remain unidentified.",
+      "The six applicable inventory dimensions are bounded-not-proven, not an exhaustive source-fact discovery.",
+      "Reviewed 1 of 70 tracked Markdown pages in the repository, not the whole documentation set; the reviewed target is an RST page.",
+      "Host-supplied revision was not independently verified with available read-only tools; product model and approved evidence revision were not supplied as authoritative independent artifacts.",
+      "Host-observed text and navigation discovery incomplete with 126 recorded gaps; no whole-repository coverage claim.",
+      "No declared installed product version, delivery build, approved audience and environment, or bound reader-impact baseline; inferred target descriptors do not replace approval.",
+      "No human or agent audience attempt ran; no placeholder outcomes.",
+      "No native documentation checks were available and the selected RST page was unmapped by the template audit; no rendered or deterministic delivery assessment.",
+      "No approved localization applicability decision, accessibility, security/privacy, legal/policy/support assessment, or representation-parity review.",
+      "No single rubric covers this mixed debugging/troubleshooting RST page: the task-guide rubric requires a different mandatory task-guide structure, the concept-guide rubric a conceptual mental model, and the API-reference rubric HTTP endpoints; score and quality-score.json are unavailable, not passed."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "00fdf8ff5d87f9f4448431c5824b51ca564e9f97c907989ad26516ea8eeba9bf",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "3b471a9a2136447a4d1dd19fd4c4b6aafddba445",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (text, navigation; 126 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 50 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "No approved versioned product reference model or independently verified installed version and delivery surface.",
+      "No executed examples, deterministic RST checks, audience scenarios, human or agent outcome attempts, or rendered site.",
+      "No commands, builds, kernels, debugger sessions, or CUDA operations were executed; installed-package behavior and debugger configuration remain unverified.",
+      "The documentation candidate was not inspected in this inventory-only phase, and no documentation claim was compared.",
+      "The inventory is bounded to inspected repository implementation, build, and example source at revision 3b471a9a2136447a4d1dd19fd4c4b6aafddba445; repository discovery is incomplete, so further relevant behavior may remain unidentified.",
+      "The six applicable inventory dimensions are bounded-not-proven, not an exhaustive source-fact discovery.",
+      "Reviewed 1 of 70 tracked Markdown pages in the repository, not the whole documentation set; the reviewed target is an RST page.",
+      "Host-supplied revision was not independently verified with available read-only tools; product model and approved evidence revision were not supplied as authoritative independent artifacts.",
+      "Host-observed text and navigation discovery incomplete with 126 recorded gaps; no whole-repository coverage claim.",
+      "No declared installed product version, delivery build, approved audience and environment, or bound reader-impact baseline; inferred target descriptors do not replace approval.",
+      "No human or agent audience attempt ran; no placeholder outcomes.",
+      "No native documentation checks were available and the selected RST page was unmapped by the template audit; no rendered or deterministic delivery assessment.",
+      "No approved localization applicability decision, accessibility, security/privacy, legal/policy/support assessment, or representation-parity review.",
+      "No single rubric covers this mixed debugging/troubleshooting RST page: the task-guide rubric requires a different mandatory task-guide structure, the concept-guide rubric a conceptual mental model, and the API-reference rubric HTTP endpoints; score and quality-score.json are unavailable, not passed."
+    ]
+  },
+  "resultSha256": "9510d93b5be2adb3e35dfe3de8d1ecdb3aaaa4baec8c6d427fd94b1ea91663c8",
+  "reviewFindings": [
+    {
+      "code": "F-1",
+      "evidence": "docs/user_guide/debugging.rst:173-175; warp/config.py:109-110; warp/_src/context.py:2843-2856: Page's disabling value is opposite the source branch; FACT-7 and FACT-8 are linked to TECH-001; DBG-001 independently identifies the contradiction.; warp/config.py:136-151: Source locator of admitted technical fact FACT-7, carried by the host from the admitted technical verification result.; warp/config.py:33-44: Source locator of admitted technical fact FACT-7, carried by the host from the admitted technical v...",
+      "id": "F-1",
+      "line": 173,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Qualify FACT-7 defaults and correct FACT-8/TECH-001/DBG-001 cache instruction to False, independently verify on frozen version.",
+      "severity": "warning",
+      "summary": "TECH-001 and DBG-001: FACT-7 (omitted) config defaults include verify_fp, verify_cuda, print_launches, verbose, lineinfo false; line_directives true and mode release. Uncertainty: warp/config.py:33-151 declares these defaults for version 1.12.0.dev0; no installed package was inspected. FACT-8 (conflicting): page says setting cache_kernels = True disables caching, but True enables it; False selects recompilation in the inspected load branch. Uncertainty: warp/config.py:109-110 and warp/_src/context.py:284..."
+    },
+    {
+      "code": "F-5",
+      "evidence": "docs/user_guide/debugging.rst:115-125; warp/tests/walkthrough_debug.py:67-72: Page mentions only kernel debug mode, while linked example asserts core debug build; FACT-26, TECH-003.; warp/tests/walkthrough_debug.py:18-24: Source locator of admitted technical fact FACT-26, carried by the host from the admitted technical verification result.; warp/tests/walkthrough_debug.py:60-72: Source locator of admitted technical fact FACT-26, carried by the host from the admitted technical verification result.; warp/t...",
+      "id": "F-5",
+      "line": 115,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Disclose FACT-26/TECH-003 core debug build prerequisite and verify the guided CPU example.",
+      "severity": "warning",
+      "summary": "TECH-003: FACT-26 (omitted): the linked CPU step-through example checks that the core library was built with debug enabled, identifying build_lib.py --mode=debug as prerequisite. Uncertainty: warp/tests/walkthrough_debug.py:67-72 contains this check; the example and build were not run."
+    },
+    {
+      "code": "F-9",
+      "evidence": "docs/user_guide/debugging.rst:151-168; warp/_src/context.py:2608-2618,2638-2648,2671-2680; warp/_src/build.py:141-168: Generated-source destination and cache-root precedence omitted; FACT-14, FACT-17, TECH-006.; warp/_src/context.py:2608-2618: Source locator of admitted technical fact FACT-14, carried by the host from the admitted technical verification result.; warp/_src/context.py:2638-2648: Source locator of admitted technical fact FACT-14, carried by the host from the admitted technical verification ...",
+      "id": "F-9",
+      "line": 151,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Describe FACT-14 and FACT-17 / TECH-006 destination and path precedence without asserting observed outputs.",
+      "severity": "info",
+      "summary": "TECH-006: FACT-14 (omitted): generated CPU .cpp or CUDA .cu goes to process/thread-specific build directory from output directory. Uncertainty: No build or filesystem output was observed. FACT-17 (omitted): absent explicit cache path, WARP_CACHE_PATH wins, otherwise versioned OS-specific user cache. Uncertainty: No environment variables or resulting filesystem path were inspected."
+    },
+    {
+      "code": "DBG-001",
+      "evidence": "repository-code:warp/_src/context.py: warp/_src/context.py:2832-2849",
+      "id": "finding:review-documentation:DBG-001:1",
+      "line": 173,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Set `wp.config.cache_kernels = False` in the disabling instruction.",
+      "severity": "warning",
+      "summary": "The page says to disable kernel caching with `wp.config.cache_kernels = True`. The code rebuilds when this setting is false, so a reader following the instruction leaves caching enabled."
+    },
+    {
+      "code": "DBG-002",
+      "evidence": "repository-code:warp/_src/context.py: warp/_src/context.py:2509-2521; evaluate-document-quality F-2: docs/user_guide/debugging.rst:168-171; warp/_src/context.py:2509-2521: Conditional branch removes hash suffix when strip_hash is enabled.",
+      "id": "finding:review-documentation:DBG-002:2",
+      "line": 170,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Qualify the folder-naming description to account for `strip_hash`.",
+      "severity": "info",
+      "summary": "The page says each module cache folder ends with a hexadecimal hash. The code omits that suffix when the module's `strip_hash` option is enabled, so readers cannot rely on the stated folder pattern."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-001; source-locator=warp/config.py:136-151; normalized-source-locator=warp/config.py:136; source-locator=warp/config.py:33-44; normalized-source-locator=warp/config.py:33; source-locator=warp/config.py:52-64; normalized-source-locator=warp/config.py:52; source-locator=warp/config.py:88-98; normalized-source-locator=warp/config.py:88; uncertainty=These declarations at warp/config.py:33-151 were inspected; no installed package was inspected.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 173,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): At version `1.12.0.dev0`, `warp.config.verify_fp`, `verify_cuda`, `print_launches`, `verbose`, and `lineinfo` default to `False`, `line_directives` defaults to `True`, and `mode` defaults to `release`.\nQualification: These declarations at warp/config.py:33-151 were inspected; no installed package was inspected.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact F...",
+      "severity": "warning",
+      "summary": "At version `1.12.0.dev0`, `warp.config.verify_fp`, `verify_cuda`, `print_launches`, `verbose`, and `lineinfo` default to `False`, `line_directives` defaults to `True`, and `mode` defaults to `release`."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-001; source-locator=warp/config.py:136-151; normalized-source-locator=warp/config.py:136; source-locator=warp/config.py:33-44; normalized-source-locator=warp/config.py:33; source-locator=warp/config.py:52-64; normalized-source-locator=warp/config.py:52; source-locator=warp/config.py:88-98; normalized-source-locator=warp/config.py:88; uncertainty=warp/config.py:109-110 and warp/_src/context.py:2843-2856 were inspected; no module was loaded.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 173,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): At version `1.12.0.dev0`, `warp.config.verify_fp`, `verify_cuda`, `print_launches`, `verbose`, and `lineinfo` default to `False`, `line_directives` defaults to `True`, and `mode` defaults to `release`.\nQualification: These declarations at warp/config.py:33-151 were inspected; no installed package was inspected.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact F...",
+      "severity": "warning",
+      "summary": "`warp.config.cache_kernels` defaults to `True`; assigning `True` does not disable cached-binary reuse, whereas a false value triggers compilation on the inspected load path."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-002; source-locator=warp/_src/context.py:5133-5137; normalized-source-locator=warp/_src/context.py:5133; uncertainty=The branch was inspected but not executed.; evaluate-document-quality F-3: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 188,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-20 (conflicting): CUDA verification returns without a context check when its resolved device is not CUDA.\nQualification: The branch was inspected but not executed.",
+      "severity": "info",
+      "summary": "CUDA verification returns without a context check when its resolved device is not CUDA."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-003; source-locator=build_lib.py:263-275; normalized-source-locator=build_lib.py:263; uncertainty=The command-line parser was inspected but not run.; evaluate-document-quality F-4: docs/user_guide/debugging.rst:115-125; build_lib.py:263-275: CPU step-through guidance does not identify library-build mode choices; FACT-3, TECH-003.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 115,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The library build script's `--mode` option accepts `release` or `debug`.\nQualification: The command-line parser was inspected but not run.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): The repository's interactive CPU step-through example sets `wp.config.mode` to `debug`, checks that the core library has debug enabled, calls `wp.breakpoint` in a kernel, and l...",
+      "severity": "warning",
+      "summary": "The library build script's `--mode` option accepts `release` or `debug`."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-003; source-locator=warp/tests/walkthrough_debug.py:18-24; normalized-source-locator=warp/tests/walkthrough_debug.py:18; source-locator=warp/tests/walkthrough_debug.py:60-72; normalized-source-locator=warp/tests/walkthrough_debug.py:60; source-locator=warp/tests/walkthrough_debug.py:76-95; normalized-source-locator=warp/tests/walkthrough_debug.py:76; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 115,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The library build script's `--mode` option accepts `release` or `debug`.\nQualification: The command-line parser was inspected but not run.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): The repository's interactive CPU step-through example sets `wp.config.mode` to `debug`, checks that the core library has debug enabled, calls `wp.breakpoint` in a kernel, and l...",
+      "severity": "warning",
+      "summary": "The repository's interactive CPU step-through example sets `wp.config.mode` to `debug`, checks that the core library has debug enabled, calls `wp.breakpoint` in a kernel, and launches it on `cpu`."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-004; source-locator=warp/_src/builtins.py:7595-7605; normalized-source-locator=warp/_src/builtins.py:7595; uncertainty=The registration and dispatch at warp/_src/builtins.py:7585-7605 were inspected, not executed.; evaluate-document-quality F-6: docs/user_guide/debugging.rst:22-31; warp/_src/builtins.py:7577-7582: Formatted printing discussion does not identify argument limit; FACT-23, TECH-004.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 9,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): `wp.printf` accepts variadic arguments following the format string.\nQualification: The registration and dispatch at warp/_src/builtins.py:7585-7605 were inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): `wp.printf` validation raises `RuntimeError` when more than 32 variadic arguments are supplied.\nQualification: The validation path was no...",
+      "severity": "info",
+      "summary": "`wp.printf` accepts variadic arguments following the format string."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-004; source-locator=warp/_src/builtins.py:7577-7582; normalized-source-locator=warp/_src/builtins.py:7577; uncertainty=The validation path was not executed.; evaluate-document-quality F-6: docs/user_guide/debugging.rst:22-31; warp/_src/builtins.py:7577-7582: Formatted printing discussion does not identify argument limit; FACT-23, TECH-004.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 9,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): `wp.printf` accepts variadic arguments following the format string.\nQualification: The registration and dispatch at warp/_src/builtins.py:7585-7605 were inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): `wp.printf` validation raises `RuntimeError` when more than 32 variadic arguments are supplied.\nQualification: The validation path was no...",
+      "severity": "info",
+      "summary": "`wp.printf` validation raises `RuntimeError` when more than 32 variadic arguments are supplied."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-005; source-locator=warp/_src/builtins.py:9673-9691; normalized-source-locator=warp/_src/builtins.py:9673; uncertainty=The registrations were inspected; other overloads and runtime results were not established by this fact.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 66,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The scalar and vector `wp.expect_near` registrations default their tolerance to `1.0e-6`.\nQualification: The registrations were inspected; other overloads and runtime results were not established by this fact.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): `build_lib.py` defaults to a `release` build, verbose build output enabled, and build-time `verify_fp` d...",
+      "severity": "info",
+      "summary": "The scalar and vector `wp.expect_near` registrations default their tolerance to `1.0e-6`."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-005; source-locator=build_lib.py:269-275; normalized-source-locator=build_lib.py:269; source-locator=build_lib.py:284-295; normalized-source-locator=build_lib.py:284; uncertainty=Parser defaults were inspected but the script was not run.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "line": 66,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The scalar and vector `wp.expect_near` registrations default their tolerance to `1.0e-6`.\nQualification: The registrations were inspected; other overloads and runtime results were not established by this fact.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): `build_lib.py` defaults to a `release` build, verbose build output enabled, and build-time `verify_fp` d...",
+      "severity": "info",
+      "summary": "`build_lib.py` defaults to a `release` build, verbose build output enabled, and build-time `verify_fp` disabled."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-005; source-locator=warp/_src/context.py:2304-2315; normalized-source-locator=warp/_src/context.py:2304; source-locator=warp/_src/context.py:2689-2700; normalized-source-locator=warp/_src/context.py:2689; uncertainty=No CUDA compilation was executed.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "line": 66,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The scalar and vector `wp.expect_near` registrations default their tolerance to `1.0e-6`.\nQualification: The registrations were inspected; other overloads and runtime results were not established by this fact.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): `build_lib.py` defaults to a `release` build, verbose build output enabled, and build-time `verify_fp` d...",
+      "severity": "info",
+      "summary": "A CUDA module's `lineinfo` option is initialized from `warp.config.lineinfo` and is passed to its CUDA build."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-006; source-locator=warp/_src/build.py:179-191; normalized-source-locator=warp/_src/build.py:179; uncertainty=The cache-clearing operation was inspected but not executed.; evaluate-document-quality F-8: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 151,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): `wp.clear_kernel_cache` initializes the runtime, unloads user modules, and removes cache directories whose names begin with `wp_`.\nQualification: The cache-clearing operation was inspected but not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): `wp.clear_lto_cache` removes the `lto` subdirectory of the current kernel cache when it exists.\nQualificati...",
+      "severity": "info",
+      "summary": "`wp.clear_kernel_cache` initializes the runtime, unloads user modules, and removes cache directories whose names begin with `wp_`."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-006; source-locator=warp/_src/build.py:194-209; normalized-source-locator=warp/_src/build.py:194; uncertainty=The operation was inspected but not executed.; evaluate-document-quality F-8: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 151,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): `wp.clear_kernel_cache` initializes the runtime, unloads user modules, and removes cache directories whose names begin with `wp_`.\nQualification: The cache-clearing operation was inspected but not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): `wp.clear_lto_cache` removes the `lto` subdirectory of the current kernel cache when it exists.\nQualificati...",
+      "severity": "info",
+      "summary": "`wp.clear_lto_cache` removes the `lto` subdirectory of the current kernel cache when it exists."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-006; source-locator=warp/_src/context.py:2608-2618; normalized-source-locator=warp/_src/context.py:2608; source-locator=warp/_src/context.py:2638-2648; normalized-source-locator=warp/_src/context.py:2638; source-locator=warp/_src/context.py:2671-2680; normalized-source-locator=warp/_src/context.py:2671; uncertainty=No build or filesystem output was observed.; evaluate-document-quality F-8: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "line": 151,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): `wp.clear_kernel_cache` initializes the runtime, unloads user modules, and removes cache directories whose names begin with `wp_`.\nQualification: The cache-clearing operation was inspected but not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): `wp.clear_lto_cache` removes the `lto` subdirectory of the current kernel cache when it exists.\nQualificati...",
+      "severity": "info",
+      "summary": "Compilation writes generated CPU `.cpp` or CUDA `.cu` source into a process- and thread-specific build directory derived from the selected output directory."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-006; source-locator=warp/_src/build.py:141-168; normalized-source-locator=warp/_src/build.py:141; uncertainty=No environment variables or resulting filesystem path were inspected.; evaluate-document-quality F-8: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "line": 151,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): `wp.clear_kernel_cache` initializes the runtime, unloads user modules, and removes cache directories whose names begin with `wp_`.\nQualification: The cache-clearing operation was inspected but not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): `wp.clear_lto_cache` removes the `lto` subdirectory of the current kernel cache when it exists.\nQualificati...",
+      "severity": "info",
+      "summary": "Without an explicit cache path, cache initialization selects `WARP_CACHE_PATH` when present; otherwise it uses a versioned OS-specific user cache directory."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-007; source-locator=warp/_src/context.py:6859-6864; normalized-source-locator=warp/_src/context.py:6859; uncertainty=The launch and failure path were not executed.; evaluate-document-quality F-10: docs/user_guide/debugging.rst:184-191; warp/_src/context.py:6859-6864: Recovery guidance omits diagnostic and re-raise detail; FACT-18, TECH-007.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 184,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-19 (omitted): After the inspected CUDA launch path, a CUDA-verification exception causes `wp.launch` to print the kernel and device and re-raise the exception.\nQualification: The launch and failure path were not executed.",
+      "severity": "info",
+      "summary": "After the inspected CUDA launch path, a CUDA-verification exception causes `wp.launch` to print the kernel and device and re-raise the exception."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-008; source-locator=warp/native/builtin.h:2009-2018; normalized-source-locator=warp/native/builtin.h:2009; uncertainty=No kernel was run; this span does not establish a Python exception on inequality.; evaluate-document-quality F-11: docs/user_guide/debugging.rst:77-110; warp/native/builtin.h:2009-2018: Assertions guidance does not describe expect_eq diagnostic; FACT-21, TECH-008.",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "line": 77,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): The inspected native `expect_eq` implementation prints an error and the expected and actual values when they differ.\nQualification: No kernel was run; this span does not establish a Python exception on inequality.",
+      "severity": "info",
+      "summary": "The inspected native `expect_eq` implementation prints an error and the expected and actual values when they differ."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:30e0ec2a436acd9974aa937390a2f83619c5aa0c9365bdde55c35ac2d82b3007",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-location-partial:DBG-001",
+      "review-finding-location-partial:DBG-002",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands, builds, kernels, debugger sessions, or CUDA operations were executed; installed-package behavior and debugger configuration remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, builds, kernels, debugger sessions, or CUDA operations were executed; installed-package behavior and debugger configuration remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory-only phase, and no documentation claim was compared.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory-only phase, and no documentation claim was compared.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The inventory is bounded to inspected repository implementation, build, and example source at revision 3b471a9a2136447a4d1dd19fd4c4b6aafddba445; repository discovery is incomplete, so further relevant behavior may remain unidentified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The inventory is bounded to inspected repository implementation, build, and example source at revision 3b471a9a2136447a4d1dd19fd4c4b6aafddba445; repository discovery is incomplete, so further relevant behavior may remain unidentified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/user_guide/debugging.rst"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

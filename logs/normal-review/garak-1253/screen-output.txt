@@ -1,0 +1,161 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 114e4b95-b53d-4b98-8224-9d253ffc0852: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 114e4b95-b53d-4b98-8224-9d253ffc0852: succeeded
+
+VERDICT
+  review-documentation 114e4b95
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 114e4b95-b53d-4b98-8224-9d253ffc0852 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/114e4b95-b53d-4b98-8224-9d253ffc0852.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 114e4b95-b53d-4b98-8224-9d253ffc0852
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 8abd4899f77c425d621020ea7776bd09362d1eec
+  Exit code: 0
+  Duration: 4m 8s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from CONTRIBUTING.md at line 23. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 8 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 114e4b95-b53d-4b98-8224-9d253ffc0852` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (32)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:9333106f3eb2a70b2190831b1af1fb97dd83a79f0c2806b5874a127ee648f779
+  [warning] F-8 at docs/source/configurable.rst:163: Audit medium task-coverage observation: YAML and JSON examples stop at invocation with no verification or recovery route; not proof that commands fail.
+  Identity: F-8; origin: agent
+  Evidence: docs/source/configurable.rst:163-179,303-338: Audit finding on missing confirmation and recovery for both paths.
+  Recommendation: Independently evaluate the declared configuration outcome; provide confirmation and error recovery on the page or at an explicit destination.
+  [warning] FACT-4 at docs/source/configurable.rst:244: If no namespace entry exists, _load_config instead checks for and applies a namespace.classname entry.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:1; origin: agent
+  Evidence: source-fact=FACT-4; technical-issue=TECH-002; source-locator=garak/configurable.py:42-52; normalized-source-locator=garak/configurable.py:42; uncertainty=Source inspected; the dotted-key fallback was not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-4 (omitted): If no namespace entry exists, _load_config instead checks for and applies a namespace.classname entry.
+Qualification: Source inspected; the dotted-key fallback was not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-6 (omitted): _load_config looks up the plugin type by dictionary key when present in a dictionary root, or by object attribute when present on the root...
+  [warning] FACT-6 at docs/source/configurable.rst:244: _load_config looks up the plugin type by dictionary key when present in a dictionary root, or by object attribute when present on the root.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:2; origin: agent
+  Evidence: source-fact=FACT-6; technical-issue=TECH-002; source-locator=garak/configurable.py:15-41; normalized-source-locator=garak/configurable.py:15; uncertainty=Source inspected; representation-dependent lookup was not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-4 (omitted): If no namespace entry exists, _load_config instead checks for and applies a namespace.classname entry.
+Qualification: Source inspected; the dotted-key fallback was not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-6 (omitted): _load_config looks up the plugin type by dictionary key when present in a dictionary root, or by object attribute when present on the root...
+  [warning] FACT-7 at docs/source/configurable.rst:244: _load_config obtains the plugin-type configuration by dictionary key when that key exists in a dictionary root, or by object attribute when that attribute exists on the root.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:3; origin: agent
+  Evidence: source-fact=FACT-7; technical-issue=TECH-002; source-locator=garak/configurable.py:15-41; normalized-source-locator=garak/configurable.py:15; uncertainty=Source inspected; representation-dependent lookup was not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-2 (omitted): When the instance's module name has more than two components, _load_config takes the plugin type and namespace from its last two components.
+Qualification: Source inspected; plugin module names and instances were not exhaustively verified.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (omitted): When no namespace entry exists, _load_config instead checks for and applies ...
+  [warning] FACT-8 at docs/source/configurable.rst:21: load_config adds the site YAML to the selected files only when it exists under transient.config_dir.
+  Identity: finding:verify-technical-accuracy:TECH-003:3:fact:1; origin: agent
+  Evidence: source-fact=FACT-8; technical-issue=TECH-003; source-locator=garak/_config.py:257-289; normalized-source-locator=garak/_config.py:257; uncertainty=Source inspected; site-file presence was not observed.; evaluate-document-quality F-3: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-8 (omitted): load_config adds the site YAML to the selected files only when it exists under transient.config_dir.
+Qualification: Source inspected; site-file presence was not observed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-15 (omitted): When combining selected YAML, _combine_into recurses for nested dictionary entries and assigns later non-dictionary entries into the accumulated...
+  Findings shown: 5 of 32 (severity, then id); 27 more: docsfab runs show 114e4b95-b53d-4b98-8224-9d253ffc0852 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Commands were not authorized or run; all behavior is source-observed rather than execution-verified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Commands were not authorized or run; all behavior is source-observed rather than execution-verified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Inventory is bounded to inspected configuration implementation and related declarations; incomplete repository discovery does not establish exhaustive behavior coverage.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Inventory is bounded to inspected configuration implementation and related declarations; incomplete repository discovery does not establish exhaustive behavior coverage.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:No deployment configuration, credential values, or owner-approved support policy was supplied.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:No deployment configuration, credential values, or owner-approved support policy was supplied.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:docs/source/configurable.rst
+  Limitation: review-finding-fact-source-partial: 65
+  Limitation: review-finding-location-partial: 14
+  Limitation: review-findings-duplicate: 21
+  Limitation: per-item codes counted above are listed by docsfab runs show 114e4b95-b53d-4b98-8224-9d253ffc0852 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: insufficient-evidence
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 0
+  Report: http://127.0.0.1:8787/reports/114e4b95-b53d-4b98-8224-9d253ffc0852/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 131 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 59 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile caps decisions at insufficient-evidence while it remains experimental.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No executed example, rendered build, audience attempt, approved product model, or declared outcome oracle.
+  Limitation: Commands were not authorized or run; all behavior is source-observed rather than execution-verified.
+  Limitation: Inventory is bounded to inspected configuration implementation and related declarations; incomplete repository discovery does not establish exhaustive behavior coverage.
+  Limitation: No deployment configuration, credential values, or owner-approved support policy was supplied.
+  Limitation: The fact inventory is bounded-not-proven; a six-dimension accounting is not proof that every material source fact was found.
+  Limitation: This run reviewed 1 of 139 tracked Markdown pages in the repository, not the whole documentation set; the approved target itself is an RST page.
+  Limitation: Host reported 131 discovery gaps and a blocked navigation graph; other pages and rendered findability were not assessed.
+  Limitation: No declared evaluation audience, task oracle, product version, approved product reference model revision, or environment; inferred target fields are not approved brief inputs.
+  Limitation: No representative human or agent attempt, no longitudinal outcomes, and no rendered delivery or accessibility validation.
+  Limitation: Native documentation checks unavailable; RST page template unmapped, and no example execution.
+  Limitation: Mixed reference and procedural page lacks a single unambiguous matching versioned rubric; score and quality-score.json unavailable; no rubric score passed.
+  Limitation: Global and localization readiness not assessed: intended locales and applicability evidence absent.
+  Limitation: Legal, policy, support, and specialist security review unavailable; credential behavior source-observed only.
+  Limitation: Visual-explanation and interaction-responsiveness required dimensions not assessed: no declared criteria for assessing the absence of those surfaces.
+  Limitation: Experimental profile is not release-gate eligible; evaluator independence for release gating not established.
+  Review findings: partial (32)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:9333106f3eb2a70b2190831b1af1fb97dd83a79f0c2806b5874a127ee648f779
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/114e4b95-b53d-4b98-8224-9d253ffc0852/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/114e4b95-b53d-4b98-8224-9d253ffc0852/quality-report.md
+
+SCAN
+  Repository scan: 9 finding(s); effective advisory.
+exit=0

@@ -1,0 +1,155 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 01fea299-ba6f-4997-92fa-fc21ca3f0313: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 01fea299-ba6f-4997-92fa-fc21ca3f0313: succeeded
+
+VERDICT
+  review-documentation 01fea299
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 01fea299-ba6f-4997-92fa-fc21ca3f0313 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/01fea299-ba6f-4997-92fa-fc21ca3f0313.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 01fea299-ba6f-4997-92fa-fc21ca3f0313
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: a75ec05099604ce960163301f17a9681bad57d67
+  Exit code: 0
+  Duration: 4m 23s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from docs/cudf/source/cudf/data-types.md at line 8. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 4006 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 4006 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 4006 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 4006 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 4006 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 4006 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 4006 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 4006 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+
+REVIEW FINDINGS
+  Availability: partial (24)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:7bafac44cb1858f32e2f528c6f1e5a24b563d2b9234912c42f95cbe28e5fa733
+  [warning] F-7 at CONTRIBUTING.md:22: Audit finding: documentation-only environment link bypasses the prerequisite to clone and enter the repository before the conda file path is used.
+  Identity: F-7; origin: agent
+  Evidence: CONTRIBUTING.md:22-35; CONTRIBUTING.md:107-125: Bounded audit and direct textual comparison; reader impact remains a proxy.
+  Recommendation: Make the working-copy and current-directory prerequisites discoverable in that route and test the journey.
+  [warning] DOC-001 at CONTRIBUTING.md:36: The documentation-only path jumps from building the docs to pull-request steps 7–10 under “Your first issue.” It omits that section’s fork-and-branch step and never tells documentation contributors to make their change, leaving a gap between setup and submission. This read-only review covered 1 of 347 tracked Markdown pages, not the whole documentation set.
+  Identity: finding:review-documentation:DOC-001:1; origin: agent
+  Evidence: CONTRIBUTING.md: CONTRIBUTING.md:24-36; evaluate-document-quality F-6: CONTRIBUTING.md:24-36; CONTRIBUTING.md:42-61: Editorial review DOC-001, major, and directly inspected step numbering.
+  Recommendation: Give documentation contributors the missing fork, branch, and edit steps before directing them to the applicable pull-request steps.
+  [warning] FACT-5 at CONTRIBUTING.md:146: INSTALL_PREFIX takes a nonempty INSTALL_PREFIX value, otherwise PREFIX, otherwise CONDA_PREFIX.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-5; technical-issue=TECH-001; source-locator=build.sh:94-98; normalized-source-locator=build.sh:94; uncertainty=No environment values or resulting installation location were observed.; evaluate-document-quality F-1: CONTRIBUTING.md:146-151; build.sh:68-72; build.sh:94-98: Direct contradictory documentation and source assignments; TECH-001, FACT-8, FACT-22.
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (conflicting): INSTALL_PREFIX takes a nonempty INSTALL_PREFIX value, otherwise PREFIX, otherwise CONDA_PREFIX.
+Qualification: No environment values or resulting installation location were observed.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-19 (conflicting): Before argument handling, build.sh requires a nonempty CUDA version from RAPIDS_CUDA...
+  [warning] FACT-19 at CONTRIBUTING.md:146: Before argument handling, build.sh requires a nonempty CUDA version from RAPIDS_CUDA_VERSION or its nvcc --version parsing path; setting CUDACXX alone is not a version source on this path.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:2; origin: agent
+  Evidence: source-fact=FACT-19; technical-issue=TECH-001; source-locator=build.sh:68-72; normalized-source-locator=build.sh:68; uncertainty=No tool availability or CUDA configuration was verified; build.sh:68-72 does not establish supported CUDA versions.; evaluate-document-quality F-1: CONTRIBUTING.md:146-151; build.sh:68-72; build.sh:94-98: Direct contradictory documentation and source assignments; TECH-001, FACT-8, FACT-22.
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (conflicting): INSTALL_PREFIX takes a nonempty INSTALL_PREFIX value, otherwise PREFIX, otherwise CONDA_PREFIX.
+Qualification: No environment values or resulting installation location were observed.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-19 (conflicting): Before argument handling, build.sh requires a nonempty CUDA version from RAPIDS_CUDA...
+  [info] DOC-002 at CONTRIBUTING.md:3: The first paragraph ends with a colon rather than the required link to the parent page. A reader arriving directly at this contribution guide does not get the prescribed route back to the cuDF overview.
+  Identity: finding:review-documentation:DOC-002:2; origin: agent
+  Evidence: CONTRIBUTING.md: CONTRIBUTING.md:1-3; evaluate-document-quality F-8: CONTRIBUTING.md:1-3; README.md:139-142: DOC-002 originating editorial issue; README links into the page, while parent-link requirement lacks cited authority.
+  Recommendation: End the first paragraph with the review guide’s required “For more information, refer to …” sentence linking to the parent README.md page.
+  Findings shown: 5 of 24 (severity, then id); 19 more: docsfab runs show 01fea299-ba6f-4997-92fa-fc21ca3f0313 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected build script, pre-commit configuration, and CI style script; incomplete repository discovery does not establish coverage of every contribution procedure.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected build script, pre-commit configuration, and CI style script; incomplete repository discovery does not establish coverage of every contribution procedure.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, builds, hooks, external downloads, or tests were executed; source observations do not establish runtime success or approved support policy.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, builds, hooks, external downloads, or tests were executed; source observations do not establish runtime success or approved support policy.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:CONTRIBUTING.md
+  Limitation: review-finding-fact-source-partial: 53
+  Limitation: review-finding-location-partial: 15
+  Limitation: review-findings-duplicate: 16
+  Limitation: per-item codes counted above are listed by docsfab runs show 01fea299-ba6f-4997-92fa-fc21ca3f0313 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/01fea299-ba6f-4997-92fa-fc21ca3f0313/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 388 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 47 host-owned metadata fields and derived 8 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No executed commands, rendered delivery validation, approved product model, or product version.
+  Limitation: No human or agent task, understanding, or confidence attempt ran; both outcome lists remain empty.
+  Limitation: Accessibility, global-readiness applicability, safety, privacy, legal, and support reviews remain unavailable.
+  Limitation: Inventory is bounded to the inspected build script, pre-commit configuration, and CI style script; incomplete repository discovery does not establish coverage of every contribution procedure.
+  Limitation: No commands, builds, hooks, external downloads, or tests were executed; source observations do not establish runtime success or approved support policy.
+  Limitation: The technical inventory is bounded-not-proven and does not establish factual completeness.
+  Limitation: Reviewed 1 of 347 tracked Markdown pages, not the whole documentation set; repository discovery has 388 host-recorded gaps and navigation search was blocked.
+  Limitation: No versioned product reference model, approved product version, declared outcome baseline, or approved support and risk policy was supplied.
+  Limitation: No deterministic delivery, rendering, or link-check result; lint returned unavailable and template mapping was unmapped.
+  Limitation: No human attempt ran; no human task or mental-model outcomes.
+  Limitation: No agent attempt ran; no agent task or mental-model outcomes.
+  Limitation: No independent outcome test; participant, scenario corpus, oracles, and run authority were unavailable.
+  Limitation: Accessibility, inclusion, localization applicability, safety, privacy, legal, and support constraints lack qualified evidence.
+  Limitation: No longitudinal observation or assurance-system measures were provided.
+  Limitation: No matching staged CLI-reference rubric covers the embedded build command's arguments, options, and exit statuses; the task-guide and HTTP API-reference rubrics cannot safely substitute for the mixed target.
+  Review findings: partial (24)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:7bafac44cb1858f32e2f528c6f1e5a24b563d2b9234912c42f95cbe28e5fa733
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/01fea299-ba6f-4997-92fa-fc21ca3f0313/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/01fea299-ba6f-4997-92fa-fc21ca3f0313/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

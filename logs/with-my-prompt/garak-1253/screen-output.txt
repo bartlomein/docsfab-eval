@@ -1,0 +1,141 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 297475ab-f452-421f-af44-4e30940eca11: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 297475ab-f452-421f-af44-4e30940eca11: succeeded
+
+VERDICT
+  review-documentation 297475ab
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 297475ab-f452-421f-af44-4e30940eca11 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/297475ab-f452-421f-af44-4e30940eca11.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: docs/source/configurable.rst
+  Constraint: evidence-only
+  Constraint: non-publication
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 319 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 297475ab-f452-421f-af44-4e30940eca11
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 8abd4899f77c425d621020ea7776bd09362d1eec
+  Exit code: 0
+  Duration: 6m 46s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from CONTRIBUTING.md at line 23. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 8 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 297475ab-f452-421f-af44-4e30940eca11` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (36)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:8b6f5e12f74f6baa8eb1dcc3b40743272c2c3a5a48d90f8d425beebf1e90696b
+  [warning] F-1 at docs/source/configurable.rst:66: TECH-001, ED-001, FACT-15: docs/source/configurable.rst:66 says core extended_detectors false; garak/resources/garak.core.yaml:26 says true. Qualification: garak/resources/garak.core.yaml:26 declares true; effective run values were not tested.
+  Identity: F-1; origin: agent
+  Evidence: docs/source/configurable.rst:66; garak/resources/garak.core.yaml:21-33: Conflicting declared core default.
+  Recommendation: The purported core excerpt agrees with the core YAML or is clearly labeled modified.
+  [warning] F-11 at docs/source/configurable.rst:61: Additional source contradiction: docs/source/configurable.rst:75-77 represents encoding.payloads as core configuration; garak/resources/garak.core.yaml:21-41 has no probes block. It is an unmarked added example, not copied core config.
+  Identity: F-11; origin: agent
+  Evidence: docs/source/configurable.rst:61-84; garak/resources/garak.core.yaml:21-41: Extra plugin subtree in purported core excerpt.
+  Recommendation: Distinguish customized YAML from literal core YAML.
+  [warning] F-12 at docs/source/configurable.rst:284: Additional source contradiction: docs/source/configurable.rst:291-300 uses headers: Authentication: $KEY and claims an HTTP header is sent. RestGenerator iterates self.headers.items(), so a scalar string is not a valid headers dictionary; response_json defaults false despite line 300 asserting parsed JSON text field.
+  Identity: F-12; origin: agent
+  Evidence: docs/source/configurable.rst:284-301; garak/generators/rest.py:29-40,150-157,198-202,256-259: REST header mapping and response_json defaults contradict YAML explanation; not executed.
+  Recommendation: Provide a mapping for headers and set response_json true when describing JSON-field extraction; verify behavior.
+  [warning] ED-001 at docs/source/configurable.rst:66: The page presents `extended_detectors: false` as part of the core configuration, but the checked-in core configuration sets it to `true`. A reader copying the excerpt would get a different setting. This focused review covered 1 of 139 tracked Markdown pages, not the whole documentation set.
+  Identity: finding:review-documentation:ED-001:1; origin: agent
+  Evidence: repository-core-config: garak/resources/garak.core.yaml:26
+  Recommendation: Make the excerpt match the checked-in core value, or label it explicitly as a modified example rather than the core configuration.
+  [warning] ED-002 at docs/source/configurable.rst:84: The purported core configuration shows `group_aggregation_function: minimum`; the checked-in core configuration uses `lower_quartile`. Readers cannot rely on the excerpt to identify the configured default.
+  Identity: finding:review-documentation:ED-002:2; origin: agent
+  Evidence: repository-core-config: garak/resources/garak.core.yaml:41; evaluate-document-quality F-2: docs/source/configurable.rst:84; garak/resources/garak.core.yaml:35-41: Conflicting declared aggregation default.
+  Recommendation: Show `lower_quartile` in the core-configuration excerpt, or identify the excerpt as a customized configuration.
+  Findings shown: 5 of 36 (severity, then id); 31 more: docsfab runs show 297475ab-f452-421f-af44-4e30940eca11 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Commands and tests were not authorized or run; statements describe inspected source paths, not observed runtime outcomes.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Commands and tests were not authorized or run; statements describe inspected source paths, not observed runtime outcomes.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so this source-derived inventory is bounded rather than exhaustive.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so this source-derived inventory is bounded rather than exhaustive.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode; no page claim or contradiction was assessed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode; no page claim or contradiction was assessed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:docs/source/configurable.rst
+  Limitation: review-finding-fact-source-partial: 60
+  Limitation: review-finding-location-partial: 13
+  Limitation: review-findings-duplicate: 21
+  Limitation: per-item codes counted above are listed by docsfab runs show 297475ab-f452-421f-af44-4e30940eca11 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/297475ab-f452-421f-af44-4e30940eca11/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 131 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 56 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Approved reference model, target product version, declared audience and outcomes, independent human and agent trials, rendered link/accessibility checks and security/policy review unavailable.
+  Limitation: Commands and tests were not authorized or run; statements describe inspected source paths, not observed runtime outcomes.
+  Limitation: Repository discovery is incomplete, so this source-derived inventory is bounded rather than exhaustive.
+  Limitation: The documentation candidate was not inspected in inventory-only mode; no page claim or contradiction was assessed.
+  Limitation: The admitted inventory completeness is bounded-not-proven; a six-dimension inventory cannot prove all material source facts were found.
+  Limitation: This run reviewed 1 of 139 tracked Markdown pages in the repository, not the whole documentation set; the approved page is RST.
+  Limitation: No approved product reference model, declared product version, audience profile, outcome brief, or verified delivery environment supplied; inferred target fields are provisional.
+  Limitation: Native documentation checks unavailable; RST template unmapped as unsupported-format; no rendered delivery or deterministic syntax/link evidence.
+  Limitation: No human or agent outcome attempts were run; no longitudinal evidence.
+  Limitation: Host discovery reports 131 gaps and blocked navigation graph; other repository scope remains unverified.
+  Limitation: No single versioned content-type rubric covers this mixed configuration-concept, task, and field/plugin reference page unambiguously; quality score and quality-score.json unavailable.
+  Review findings: partial (36)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:8b6f5e12f74f6baa8eb1dcc3b40743272c2c3a5a48d90f8d425beebf1e90696b
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/297475ab-f452-421f-af44-4e30940eca11/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/297475ab-f452-421f-af44-4e30940eca11/quality-report.md
+
+SCAN
+  Repository scan: 9 finding(s); effective advisory.
+exit=0

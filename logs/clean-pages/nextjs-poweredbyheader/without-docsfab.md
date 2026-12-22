@@ -1,0 +1,1 @@
+I found no statements on `docs/01-app/03-api-reference/05-config/01-next-config-js/poweredByHeader.mdx` that the source code contradicts. The default is `true` in `packages/next/src/server/config-shared.ts`, and `packages/next/src/server/send-payload.ts` sets `X-Powered-By: Next.js` when enabled and omits it when disabled.

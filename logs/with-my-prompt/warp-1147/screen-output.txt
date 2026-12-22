@@ -1,0 +1,151 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run a9360a3f-0db1-4392-b6a2-16a96ed10071: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run a9360a3f-0db1-4392-b6a2-16a96ed10071: succeeded
+
+VERDICT
+  review-documentation a9360a3f
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show a9360a3f-0db1-4392-b6a2-16a96ed10071 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/a9360a3f-0db1-4392-b6a2-16a96ed10071.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: docs/user_guide/debugging.rst
+  Constraint: evidence-only
+  Constraint: stop-before-mutation
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 425 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: a9360a3f-0db1-4392-b6a2-16a96ed10071
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 3b471a9a2136447a4d1dd19fd4c4b6aafddba445
+  Exit code: 0
+  Duration: 5m 56s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+REVIEW FINDINGS
+  Availability: partial (21)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:30e0ec2a436acd9974aa937390a2f83619c5aa0c9365bdde55c35ac2d82b3007
+  [warning] F-1 at docs/user_guide/debugging.rst:173: TECH-001 and DBG-001: FACT-7 (omitted) config defaults include verify_fp, verify_cuda, print_launches, verbose, lineinfo false; line_directives true and mode release. Uncertainty: warp/config.py:33-151 declares these defaults for version 1.12.0.dev0; no installed package was inspected. FACT-8 (conflicting): page says setting cache_kernels = True disables caching, but True enables it; False selects recompilation in the inspected load branch. Uncertainty: warp/config.py:109-110 and warp/_src/context.py:284...
+  Identity: F-1; origin: agent
+  Evidence: docs/user_guide/debugging.rst:173-175; warp/config.py:109-110; warp/_src/context.py:2843-2856: Page's disabling value is opposite the source branch; FACT-7 and FACT-8 are linked to TECH-001; DBG-001 independently identifies the contradiction.; warp/config.py:136-151: Source locator of admitted technical fact FACT-7, carried by the host from the admitted technical verification result.; warp/config.py:33-44: Source locator of admitted technical fact FACT-7, carried by the host from the admitted technical v...
+  Recommendation: Qualify FACT-7 defaults and correct FACT-8/TECH-001/DBG-001 cache instruction to False, independently verify on frozen version.
+  [warning] F-5 at docs/user_guide/debugging.rst:115: TECH-003: FACT-26 (omitted): the linked CPU step-through example checks that the core library was built with debug enabled, identifying build_lib.py --mode=debug as prerequisite. Uncertainty: warp/tests/walkthrough_debug.py:67-72 contains this check; the example and build were not run.
+  Identity: F-5; origin: agent
+  Evidence: docs/user_guide/debugging.rst:115-125; warp/tests/walkthrough_debug.py:67-72: Page mentions only kernel debug mode, while linked example asserts core debug build; FACT-26, TECH-003.; warp/tests/walkthrough_debug.py:18-24: Source locator of admitted technical fact FACT-26, carried by the host from the admitted technical verification result.; warp/tests/walkthrough_debug.py:60-72: Source locator of admitted technical fact FACT-26, carried by the host from the admitted technical verification result.; warp/t...
+  Recommendation: Disclose FACT-26/TECH-003 core debug build prerequisite and verify the guided CPU example.
+  [warning] DBG-001 at docs/user_guide/debugging.rst:173: The page says to disable kernel caching with `wp.config.cache_kernels = True`. The code rebuilds when this setting is false, so a reader following the instruction leaves caching enabled.
+  Identity: finding:review-documentation:DBG-001:1; origin: agent
+  Evidence: repository-code:warp/_src/context.py: warp/_src/context.py:2832-2849
+  Recommendation: Set `wp.config.cache_kernels = False` in the disabling instruction.
+  [warning] FACT-8 at docs/user_guide/debugging.rst:173: At version `1.12.0.dev0`, `warp.config.verify_fp`, `verify_cuda`, `print_launches`, `verbose`, and `lineinfo` default to `False`, `line_directives` defaults to `True`, and `mode` defaults to `release`.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-8; technical-issue=TECH-001; source-locator=warp/config.py:136-151; normalized-source-locator=warp/config.py:136; source-locator=warp/config.py:33-44; normalized-source-locator=warp/config.py:33; source-locator=warp/config.py:52-64; normalized-source-locator=warp/config.py:52; source-locator=warp/config.py:88-98; normalized-source-locator=warp/config.py:88; uncertainty=These declarations at warp/config.py:33-151 were inspected; no installed package was inspected.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-8 (omitted): At version `1.12.0.dev0`, `warp.config.verify_fp`, `verify_cuda`, `print_launches`, `verbose`, and `lineinfo` default to `False`, `line_directives` defaults to `True`, and `mode` defaults to `release`.
+Qualification: These declarations at warp/config.py:33-151 were inspected; no installed package was inspected.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact F...
+  [warning] FACT-9 at docs/user_guide/debugging.rst:173: `warp.config.cache_kernels` defaults to `True`; assigning `True` does not disable cached-binary reuse, whereas a false value triggers compilation on the inspected load path.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:2; origin: agent
+  Evidence: source-fact=FACT-9; technical-issue=TECH-001; source-locator=warp/config.py:136-151; normalized-source-locator=warp/config.py:136; source-locator=warp/config.py:33-44; normalized-source-locator=warp/config.py:33; source-locator=warp/config.py:52-64; normalized-source-locator=warp/config.py:52; source-locator=warp/config.py:88-98; normalized-source-locator=warp/config.py:88; uncertainty=warp/config.py:109-110 and warp/_src/context.py:2843-2856 were inspected; no module was loaded.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-8 (omitted): At version `1.12.0.dev0`, `warp.config.verify_fp`, `verify_cuda`, `print_launches`, `verbose`, and `lineinfo` default to `False`, `line_directives` defaults to `True`, and `mode` defaults to `release`.
+Qualification: These declarations at warp/config.py:33-151 were inspected; no installed package was inspected.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact F...
+  Findings shown: 5 of 21 (severity, then id); 16 more: docsfab runs show a9360a3f-0db1-4392-b6a2-16a96ed10071 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, builds, kernels, debugger sessions, or CUDA operations were executed; installed-package behavior and debugger configuration remain unverified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, builds, kernels, debugger sessions, or CUDA operations were executed; installed-package behavior and debugger configuration remain unverified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory-only phase, and no documentation claim was compared.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory-only phase, and no documentation claim was compared.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The inventory is bounded to inspected repository implementation, build, and example source at revision 3b471a9a2136447a4d1dd19fd4c4b6aafddba445; repository discovery is incomplete, so further relevant behavior may remain unidentified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The inventory is bounded to inspected repository implementation, build, and example source at revision 3b471a9a2136447a4d1dd19fd4c4b6aafddba445; repository discovery is incomplete, so further relevant behavior may remain unidentified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:docs/user_guide/debugging.rst
+  Limitation: review-finding-fact-metadata-omitted: 1
+  Limitation: review-finding-fact-source-partial: 55
+  Limitation: review-finding-location-partial: 20
+  Limitation: review-findings-duplicate: 15
+  Limitation: per-item codes counted above are listed by docsfab runs show a9360a3f-0db1-4392-b6a2-16a96ed10071 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/a9360a3f-0db1-4392-b6a2-16a96ed10071/
+  Limitation: Repository discovery is incomplete (text, navigation; 126 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 50 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No approved versioned product reference model or independently verified installed version and delivery surface.
+  Limitation: No executed examples, deterministic RST checks, audience scenarios, human or agent outcome attempts, or rendered site.
+  Limitation: No commands, builds, kernels, debugger sessions, or CUDA operations were executed; installed-package behavior and debugger configuration remain unverified.
+  Limitation: The documentation candidate was not inspected in this inventory-only phase, and no documentation claim was compared.
+  Limitation: The inventory is bounded to inspected repository implementation, build, and example source at revision 3b471a9a2136447a4d1dd19fd4c4b6aafddba445; repository discovery is incomplete, so further relevant behavior may remain unidentified.
+  Limitation: The six applicable inventory dimensions are bounded-not-proven, not an exhaustive source-fact discovery.
+  Limitation: Reviewed 1 of 70 tracked Markdown pages in the repository, not the whole documentation set; the reviewed target is an RST page.
+  Limitation: Host-supplied revision was not independently verified with available read-only tools; product model and approved evidence revision were not supplied as authoritative independent artifacts.
+  Limitation: Host-observed text and navigation discovery incomplete with 126 recorded gaps; no whole-repository coverage claim.
+  Limitation: No declared installed product version, delivery build, approved audience and environment, or bound reader-impact baseline; inferred target descriptors do not replace approval.
+  Limitation: No human or agent audience attempt ran; no placeholder outcomes.
+  Limitation: No native documentation checks were available and the selected RST page was unmapped by the template audit; no rendered or deterministic delivery assessment.
+  Limitation: No approved localization applicability decision, accessibility, security/privacy, legal/policy/support assessment, or representation-parity review.
+  Limitation: No single rubric covers this mixed debugging/troubleshooting RST page: the task-guide rubric requires a different mandatory task-guide structure, the concept-guide rubric a conceptual mental model, and the API-reference rubric HTTP endpoints; score and quality-score.json are unavailable, not passed.
+  Review findings: partial (21)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:30e0ec2a436acd9974aa937390a2f83619c5aa0c9365bdde55c35ac2d82b3007
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/a9360a3f-0db1-4392-b6a2-16a96ed10071/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/a9360a3f-0db1-4392-b6a2-16a96ed10071/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

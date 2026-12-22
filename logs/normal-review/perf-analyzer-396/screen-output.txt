@@ -1,0 +1,141 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run fd758cd2-d462-4fc7-b1a5-971e81e9bede: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run fd758cd2-d462-4fc7-b1a5-971e81e9bede: succeeded
+
+VERDICT
+  review-documentation fd758cd2
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show fd758cd2-d462-4fc7-b1a5-971e81e9bede --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/fd758cd2-d462-4fc7-b1a5-971e81e9bede.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: fd758cd2-d462-4fc7-b1a5-971e81e9bede
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: b060a8f93699e8b80e4bd04ab60941dcc1c12793
+  Exit code: 0
+  Duration: 5m 54s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from docs/benchmarking.md at line 105. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+
+REVIEW FINDINGS
+  Availability: partial (48)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:128d6cfeccf7395e6b4ef503850bbe020e6568bd18e84a025b510493a9a385e1
+  [warning] F-1 at genai-perf/genai_perf/config/generate/perf_analyzer_config.py:370: TECH-001 input/config contract: FACT-1 arguments after first -- forwarded to Perf Analyzer (Source inspected; downstream argument acceptance not tested.); FACT-10 bare --extra-inputs name assigned null (common.py:63-69 was inspected; parsing was not executed.); FACT-13 non-template subcommands begin with empty user configuration (create_config.py:44-53 was inspected; subcommands were not run.); FACT-14 YAML model_names comma-separated string/list and CLI list replacement (Source inspected; inputs not exe...
+  Identity: F-1; origin: agent
+  Evidence: genai-perf/genai_perf/config/generate/perf_analyzer_config.py:370-378; genai-perf/genai_perf/subcommand/common.py:60-104; genai-perf/genai_perf/config/input/create_config.py:42-54; genai-perf/genai_perf/config/input/create_config.py:153-164; genai-perf/README.md:576: TECH-001 source comparison; four originating input-representations facts; no CLI execution.; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:75-92: Source locator of admitted technical fact FACT-1, carried by the host from the ...
+  Recommendation: Reconcile FACT-1, FACT-10, FACT-13, FACT-14 with CLI contract and check documented behavior independently.
+  [warning] F-10 at genai-perf/genai_perf/config/input/config_input.py:201: TECH-010: FACT-36 missing payload file raises error (config_input.py:201-210 was inspected; invalid paths were not exercised.); FACT-37 ordinary directory without JSONL errors (file_input_retriever.py:93-104 was inspected; empty directories were not exercised.); FACT-39 payload rejects explicit concurrency/request rate/request-count mode (Source inspected; invalid combinations not executed.).
+  Identity: F-10; origin: agent
+  Evidence: genai-perf/genai_perf/config/input/config_input.py:201-214; genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:93-104; genai-perf/genai_perf/config/input/config_command.py:199-217; genai-perf/README.md:729-737: TECH-010 input validation and recovery limitations.; genai-perf/genai_perf/inputs/retrievers/base_file_input_retriever.py:45-60: Source locator of admitted technical fact FACT-36, carried by the host from the admitted technical verification result.
+  Recommendation: Document FACT-36, FACT-37 and FACT-39 invalid cases and verify recovery instructions.
+  [warning] F-12 at genai-perf/genai_perf/subcommand/subcommand.py:81: TECH-012: FACT-40 Perf Analyzer check=True, telemetry cleanup and no retry on failure (Source inspected; external process failures not exercised.); FACT-41 main prints traceback/logs and returns 1 on exception, 0 on success (Source inspected; exit status not observed in execution.); FACT-43 tokenizer resolution needed for non-checkpoint profile (No local tokenizer files, network access, or remote repository were verified.); FACT-45 perf_analyzer binary needed for profiling (perf_analyzer_config.py:239-24...
+  Identity: F-12; origin: agent
+  Evidence: genai-perf/genai_perf/subcommand/subcommand.py:81-101; genai-perf/genai_perf/main.py:40-62; genai-perf/genai_perf/tokenizer.py:43-61; genai-perf/genai_perf/subcommand/profile.py:70-82; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:239-245; genai-perf/README.md:155-164: TECH-012 exit status, prerequisites and failure path.; genai-perf/genai_perf/config/input/config_tokenizer.py:69-79: Source locator of admitted technical fact FACT-43, carried by the host from the admitted technical verific...
+  Recommendation: Document FACT-40, FACT-41, FACT-43 and FACT-45 prerequisites and failure/exit contract; independently exercise supported conditions.
+  [warning] F-18 at genai-perf/README.md:43: Audit A1: output and goodput mentions lack contextual route to existing guide pages; this is not an orphan-page finding.
+  Identity: F-18; origin: agent
+  Evidence: genai-perf/README.md:43-46; genai-perf/README.md:946-954; audit-documentation:A1: Bounded page-link observation; intended dependency unconfirmed.
+  Recommendation: Confirm reader journeys and check intended contextual routes.
+  [warning] F-19 at genai-perf/README.md:468: Audit R1: API key instructed directly in command; credential-handling policy and exposure are unknown, so no security violation established.
+  Identity: F-19; origin: agent
+  Evidence: genai-perf/README.md:468-477; audit-documentation:R1: Security-sensitive wording, not policy compliance determination.
+  Recommendation: Qualified security reviewer compares instruction with approved credential guidance.
+  Findings shown: 5 of 48 (severity, then id); 43 more: docsfab runs show fd758cd2-d462-4fc7-b1a5-971e81e9bede --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected GenAI-Perf CLI, configuration, input, and profiling implementation; incomplete repository discovery and uninspected operations prevent a completeness claim.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected GenAI-Perf CLI, configuration, input, and profiling implementation; incomplete repository discovery and uninspected operations prevent a completeness claim.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands or external services were executed; observed runtime behavior, packaged contents, server responses, and integration support remain unverified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands or external services were executed; observed runtime behavior, packaged contents, server responses, and integration support remain unverified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:genai-perf/README.md
+  Limitation: review-finding-fact-metadata-omitted: 83
+  Limitation: review-finding-fact-source-partial: 139
+  Limitation: review-finding-location-partial: 30
+  Limitation: review-findings-duplicate: 25
+  Limitation: per-item codes counted above are listed by docsfab runs show fd758cd2-d462-4fc7-b1a5-971e81e9bede --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 2
+  Report: http://127.0.0.1:8787/reports/fd758cd2-d462-4fc7-b1a5-971e81e9bede/
+  Limitation: Repository discovery is incomplete (text, navigation; 10 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 74 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Approved release/version and product model, deployed endpoint and credential-policy authority, independent command and rendering checks, and human and agent reader trials are unavailable.
+  Limitation: Inventory is bounded to inspected GenAI-Perf CLI, configuration, input, and profiling implementation; incomplete repository discovery and uninspected operations prevent a completeness claim.
+  Limitation: No commands or external services were executed; observed runtime behavior, packaged contents, server responses, and integration support remain unverified.
+  Limitation: Reviewed 1 of 27 tracked Markdown pages, not the whole documentation set; discovery has ten recorded text/navigation gaps.
+  Limitation: No declared product release, approved versioned product model, audience brief, risk policy, or verified delivery surface was provided; inferred target fields are not approvals.
+  Limitation: No human or agent attempt ran; task success, mental-model transfer and calibrated reader confidence remain unassessed.
+  Limitation: Repository-native lint unavailable; target template unmapped; no deterministic rendered, anchor, or link check.
+  Limitation: Security credential policy, target-server authorization and deployment readiness need separate qualified evidence.
+  Limitation: Required currency, terminology, visual explanation, delivery, interaction, legal, and human-agent parity evidence is missing; localization applicability unknown.
+  Limitation: No rubric covers the CLI command, option, argument and exit-status contract: API-reference-v0.1 requires HTTP endpoints and responses, while task-guide-v0.1 does not score CLI reference. quality-score.json and rubric score unavailable; this does not constitute a scoring pass.
+  Review findings: partial (48)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:128d6cfeccf7395e6b4ef503850bbe020e6568bd18e84a025b510493a9a385e1
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/fd758cd2-d462-4fc7-b1a5-971e81e9bede/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/fd758cd2-d462-4fc7-b1a5-971e81e9bede/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

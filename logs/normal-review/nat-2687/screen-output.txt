@@ -1,0 +1,147 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 08948023-5f56-411d-b3fb-8aaaa14f78f5: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 08948023-5f56-411d-b3fb-8aaaa14f78f5: succeeded
+
+VERDICT
+  review-documentation 08948023
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 08948023-5f56-411d-b3fb-8aaaa14f78f5 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-tool-evidence-limited, audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/08948023-5f56-411d-b3fb-8aaaa14f78f5.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 08948023-5f56-411d-b3fb-8aaaa14f78f5
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 0772a531b8d4b9b35f38bbc764d7a743fc46198a
+  Exit code: 0
+  Duration: 5m 21s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-tool-evidence-limited
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited,audit-tool-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality,step:review-documentation
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from examples/frameworks/nat_autogen_demo/README.md at line 87. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 3061 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 3061 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 3061 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 3061 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 3061 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 3061 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 3061 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 3061 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  credential-like-content: 95 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 08948023-5f56-411d-b3fb-8aaaa14f78f5` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (45)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:4b3172fda1a33af69a0f203849fb250eea7d8b1006381a65db841680bf08f595
+  [warning] F-2 at docs/source/build-workflows/object-store.md:100: TECH-002 MySQL: FACT-3 bucket pattern omitted. The constructor was not executed. FACT-7 config defaults omitted. The environment and configuration construction were not observed; the port default expression converts its value with int. FACT-13 pool and schema creation omitted. Database state and execution of the statements were not observed. FACT-15 joined deletion omitted. Database behavior and affected-row semantics were not tested. FACT-16 transactional put/upsert omitted. Database transactions and af...
+  Identity: F-2; origin: agent
+  Evidence: docs/source/build-workflows/object-store.md:100-110: TECH-002: FACT-3, FACT-7, FACT-13, FACT-15, FACT-16, FACT-21, FACT-27, FACT-28; admitted source locators carried by host.; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-46: Source locator of admitted technical fact FACT-3, carried by the host from the admitted technical verification result.; packages/nvidia_nat_mysql/src/nat/plugins/mysql/object_store.py:32-58: Source locator of admitted technical fact FACT-7, carried by the ...
+  Recommendation: Explain MySQL validation, defaults, mutations, destination, and error branches conditionally.
+  [warning] F-3 at docs/source/build-workflows/object-store.md:89: TECH-003 S3: FACT-9 credentials defaults omitted. Environment values, SDK credential resolution, and connection behavior were not inspected or executed. FACT-10 bucket and optional endpoint/region omitted. Configuration validation was not executed. FACT-11 conditional ContentType and Metadata omitted. SDK requests were not executed; effects of omitted fields on stored objects were not established. FACT-14 client lifecycle and conditional create_bucket omitted. Remote bucket state, SDK responses, and clea...
+  Identity: F-3; origin: agent
+  Evidence: docs/source/build-workflows/object-store.md:89-98: TECH-003: FACT-9, FACT-10, FACT-11, FACT-14, FACT-22, FACT-29, FACT-30; admitted source locators carried by host.; packages/nvidia_nat_s3/src/nat/plugins/s3/object_store.py:27-41: Source locator of admitted technical fact FACT-10, carried by the host from the admitted technical verification result.; packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:100-115: Source locator of admitted technical fact FACT-11, carried by the host from the admitte...
+  Recommendation: Explain S3 configuration, startup, put, and error conditions without asserting SDK results.
+  [warning] F-5 at docs/source/build-workflows/object-store.md:89: TECH-005: FACT-36 conditional S3 bucket-creation authorization omitted. Identity and bucket-policy evidence for s3_object_store.py:72-81 was not inspected. FACT-37 S3 put authorization omitted. Identity and bucket-policy evidence for s3_object_store.py:111-115 was not inspected. FACT-38 MySQL connection prerequisite omitted. Server availability and accepted credentials require deployment evidence; neither was verified. FACT-39 schema/table privileges omitted. Server and identity privileges for mysql_obje...
+  Identity: F-5; origin: agent
+  Evidence: docs/source/build-workflows/object-store.md:89-110: TECH-005: FACT-36, FACT-37, FACT-38, FACT-39, FACT-40, FACT-41 admitted source locators carried by host.; packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:111-115: Source locator of admitted technical fact FACT-36, carried by the host from the admitted technical verification result.; packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:72-81: Source locator of admitted technical fact FACT-36, carried by the host from the admitted tec...
+  Recommendation: State conditional S3 and MySQL service and authorization prerequisites, without inventing deployment policy.
+  [warning] F-9 at docs/source/build-workflows/object-store.md:201: Audit recovery finding: named duplicate/missing-key errors lack next steps.
+  Identity: F-9; origin: agent
+  Evidence: docs/source/build-workflows/object-store.md:201-207: Only provider extension link follows error list.
+  Recommendation: Provide source-verified recovery instructions or labeled recovery link.
+  [warning] EDIT-001 at docs/source/build-workflows/object-store.md:179: A reader following the HTTP examples is directed to port 9000, which this page configures as the S3 endpoint. The FastAPI front end has no port override in the example and defaults to port 8000, so the commands do not identify the documented file server. This is a static source comparison, not an execution result.
+  Identity: finding:review-documentation:EDIT-001:1; origin: agent
+  Evidence: fastapi-front-end-config: packages/nvidia_nat_core/src/nat/front_ends/fastapi/fastapi_front_end_config.py:238; evaluate-document-quality F-8: docs/source/build-workflows/object-store.md:162-195; packages/nvidia_nat_core/src/nat/front_ends/fastapi/fastapi_front_end_config.py:236-238: EDIT-001 editorial origin and static source comparison.
+  Recommendation: Distinguish the S3 endpoint from the FastAPI address and use the configured FastAPI port in the HTTP examples.
+  Findings shown: 5 of 45 (severity, then id); 40 more: docsfab runs show 08948023-5f56-411d-b3fb-8aaaa14f78f5 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:docs/source/build-workflows/object-store.md
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation paths at revision 0772a531b8d4b9b35f38bbc764d7a743fc46198a; discovery gaps prevent a completeness claim.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation paths at revision 0772a531b8d4b9b35f38bbc764d7a743fc46198a; discovery gaps prevent a completeness claim.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, backend operations, external services, deployed configuration, or owner support policy were verified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, backend operations, external services, deployed configuration, or owner support policy were verified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The Redis CLI names a conditional module in packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-42 and 216-224, but no Redis implementation was established by the inspected source; Redis backend behavior remains unverified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The Redis CLI names a conditional module in packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-42 and 216-224, but no Redis implementation was established by the inspected source; Redis backend behavior remains unverified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/source/build-workflows/object-store.md
+  Limitation: review-finding-fact-metadata-omitted: 21
+  Limitation: review-finding-fact-source-partial: 93
+  Limitation: review-finding-location-partial: 18
+  Limitation: review-findings-duplicate: 29
+  Limitation: per-item codes counted above are listed by docsfab runs show 08948023-5f56-411d-b3fb-8aaaa14f78f5 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/08948023-5f56-411d-b3fb-8aaaa14f78f5/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 166 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 50 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Human and agent prerequisites, scenario oracles, and immutable delivery candidate were missing; no attempts ran.
+  Limitation: No rendered build, link, accessible page, backend response, or endpoint implementation check; no approved versioned model.
+  Limitation: Inventory is bounded to the inspected repository implementation paths at revision 0772a531b8d4b9b35f38bbc764d7a743fc46198a; discovery gaps prevent a completeness claim.
+  Limitation: No commands, backend operations, external services, deployed configuration, or owner support policy were verified.
+  Limitation: The Redis CLI names a conditional module in packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-42 and 216-224, but no Redis implementation was established by the inspected source; Redis backend behavior remains unverified.
+  Limitation: Reviewed 1 of 311 tracked Markdown pages in the repository, not the whole documentation set; 166 discovery gaps and blocked navigation remain.
+  Limitation: No authoritative versioned product model, product release, or immutable rendered delivery surface.
+  Limitation: Human and agent trials stopped at prerequisites; neither has an observed outcome.
+  Limitation: No rendered accessibility, localization, legal/policy, delivery, or longitudinal validation.
+  Limitation: Rubric unavailable: hybrid reference/procedural page cannot safely be scored as task guide, concept guide, or API reference; no matching CLI-reference rubric is staged.
+  Review findings: partial (45)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:4b3172fda1a33af69a0f203849fb250eea7d8b1006381a65db841680bf08f595
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/08948023-5f56-411d-b3fb-8aaaa14f78f5/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/08948023-5f56-411d-b3fb-8aaaa14f78f5/quality-report.md
+
+SCAN
+  Repository scan: 113 finding(s); effective advisory.
+exit=0

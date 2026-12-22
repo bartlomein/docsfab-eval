@@ -1,0 +1,136 @@
+# DocsFab: how I tested it and where I'd take it
+
+## How I tested it
+
+I found 20 pull requests where someone fixed a mistake in the docs. I went back to right before each fix and ran DocsFab on the page to see if it would catch the same mistake.[^1]
+
+It could run on 16 of them. I used GPT-6 Sol through OpenRouter and ran each page once.
+
+**First run.** I used the normal review with DocsFab's built-in instructions. I didn't add anything.
+
+It caught 5 of 16, and 2 of those only partly. It took about 5 minutes per page.[^2]
+
+**Second run.** I used the same review and added my own prompt. I wrote it after seeing what the first run missed:
+
+> Review the documentation page `<page>` in this repository against the repository's source code. Report every place where the page states something the code contradicts: wrong names, flags, defaults, values, commands, file paths, or examples. For each one give the line on the page, what the page says, what the code actually does, and the code file that proves it. Only report things the page gets wrong. Do not modify any files.
+
+It caught 12 of 16, at about 8 minutes per page. If you count the 4 pages that couldn't run as misses, that's 5 and then 12 out of 20.[^3]
+
+I also raised the limit on how much DocsFab can read at once. To make sure that wasn't the reason, I raised only the limit on the 11 pages it missed, without my prompt. It missed all 11 again, so I think it was the prompt.[^4]
+
+I also gave the same model my prompt without DocsFab, and it caught all 16. So the model can find these mistakes, and I think some get lost in DocsFab's steps.[^14]
+
+I'd still use DocsFab. If it runs on every pull request, people need to trust it. DocsFab shows its proof, can't merge anything on its own, and saves a record of every run. It just needs to catch as much as the plain model does.
+
+I also ran 5 pages I thought were fine, to check for false alarms. DocsFab flagged 8 things and 3 were real mistakes. Without DocsFab, the model flagged 7 and 3 were real.[^1]
+
+I also had it update and write docs on a copy of my own project, [Oko](https://github.com/bartlomein/oko).[^5][^6]
+
+## What I liked
+
+- I had it write a page for Oko. It flagged one line it couldn't prove and said which file it needed.[^6]
+- It gives me the file and line in the code for what it finds, so I can go check it.
+- I like the commands. I used `doctor` to see if I was set up right, `plan` to see the steps before spending money, and `why` when a run failed.
+- I renamed a setting in my copy of Oko and asked it to fix the docs. It found all 3 pages and only changed those lines.[^7]
+
+## What I didn't like
+
+- I had to know what to ask. The normal review caught 5 of 16, and it got to 12 once I added my prompt.[^1]
+- I asked it to review one page of [Oko](https://github.com/bartlomein/oko)'s docs. I had changed a default in the code a few days before and forgot to update that page. DocsFab caught it, but I only saw it when I opened the saved report. The screen showed 5 of the 33 things it found, and this wasn't one of them.[^8][^9]
+- The findings are hard to read. There's an example in idea 4.
+- The page it wrote for Oko had no command to copy, even though the main facts I checked were right. It also asked for a file that was already in the repo.[^6]
+- It takes 5 to 8 minutes for one page.[^10]
+- I tried it with Nemotron on 5 pages, and 4 of the runs failed at the last step. NVIDIA's docs already say it has trouble there. From the logs, the last step asks for one big report, and Nemotron's was too long or in the wrong format.[^11]
+- Some links on the docs site are broken.
+  - On the [Runtime CLI page](https://docs.nvidia.com/docsfab/reference/status-and-configuration/runtime-cli-and-configuration), the "Runtime CLI usage" link goes to "Page not found."
+- I couldn't run the check for outdated docs from the public repo.
+  - I ran `check_freshness.py check` like the docs say, and it stopped because `.docsfab/reference-model/freshness.json` was missing.[^12]
+
+## How I'd take it to the next level
+
+I'd work on these in this order. The eval harness comes first because it tells us if the others are working.
+
+### 1. Build an eval harness
+
+What I did here is a small version of this. DocsFab already has a tool for comparing models with an AI judge, so I'd build on that. I'd take real doc fixes, run DocsFab on the pages from before the fix, and get a score every time we change something.
+
+- When someone fixes a mistake in the docs, it becomes a new test.
+- Some of the pages have nothing wrong with them, so we know DocsFab leaves those alone.
+- A script checks the easy things, like whether the wrong name is gone. An AI judge handles the rest, like whether the fix means the same thing as the real one.
+- The AI judge can be wrong too, so someone who writes the docs looks at a few of its answers and says if they agree. We save those answers. They show us where the judge gets it wrong so we can fix its prompt, and we can use them to test a new judge later.
+
+### 2. Make it fast enough for CI
+
+I see this tool being incredibly important in CI. Docs go out of date when the code changes, so that's the best time to catch it.
+
+A review takes 5 to 8 minutes per page. If that runs on every pull request, people will turn it off.
+
+Each pull request would get a quick check for wrong facts, and the full review could run overnight.
+
+The same model checked a page for mistakes in about 45 seconds on average without DocsFab,[^10] so I think a quick check is possible. I'd track time in the eval harness too, so we notice if it gets slower.
+
+### 3. Get Nemotron to finish
+
+I'd split that last report into smaller pieces and run the same pages again.
+
+Nemotron only caught 1 of the 5 mistakes [without DocsFab](logs/nemotron-without-docsfab) (2 of the 5 answers came back broken), so I'd expect this to fix the failed runs first. Catching more mistakes would take more work.
+
+### 4. Make the findings easy to read
+
+Here's what DocsFab printed for one real mistake:[^13]
+
+```text
+[warning] F-1 at README.md:1076: README.md:1076-1079 local-clone docker build
+names deployments/container/Dockerfile.ubuntu, but this revision contains
+deployments/container/Dockerfile; no build was run.
+Identity: F-1; origin: agent
+Evidence: README.md:1076-1079; deployments/container/Dockerfile;
+deployments/container/Makefile: Audit high-severity local build-path finding.
+Recommendation: Verify a local-clone build against a file present at the
+selected revision.
+```
+
+There's already a standard format for this called [SARIF](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning). GitHub reads it and shows each finding on the exact line in the pull request. The same mistake would be:
+
+```json
+{
+  "ruleId": "wrong",
+  "level": "error",
+  "message": { "text": "Dockerfile.ubuntu doesn't exist. Use Dockerfile." },
+  "locations": [{
+    "physicalLocation": {
+      "artifactLocation": { "uri": "README.md" },
+      "region": { "startLine": 1078 }
+    }
+  }]
+}
+```
+
+Every finding would be marked wrong, missing or style, so the wrong ones can go first. I'd check each one with something like Zod, so a badly formed one never gets saved.
+
+### 5. Try a ranking model for finding outdated pages
+
+When code changes, DocsFab's GitLab pilot already picks which pages to review. From the docs, it goes by things like which pages link to each other or name the file that changed.
+
+I'd try a small ranking model that reads the change and scores every page. I built something close to this for code with Oko, but I haven't tried it on docs. I'd use the eval harness to see if it picks better pages than the current rules. If it doesn't, I'd drop it.
+
+## Proof
+
+- [All 20 pages](proof.md), with the pull requests and both results
+- [The logs](logs) from every run
+- [The rules](test/RULES.md) I wrote before testing, and [the scripts](test) to run it again
+
+[^1]: [Every page, with the pull requests and results](proof.md)
+[^2]: [Logs from the normal review](logs/normal-review)
+[^3]: [Logs with my prompt](logs/with-my-prompt)
+[^4]: [Logs with only the limit raised](logs/higher-limit-only)
+[^5]: [Logs from updating Oko's docs](logs/oko-update)
+[^6]: [Logs from writing a page for Oko](logs/oko-create)
+[^7]: [The changes it made to Oko's docs](logs/oko-update/changes.patch)
+[^8]: [What the screen showed](logs/oko-review/screen-output.txt)
+[^9]: [The saved report](logs/oko-review/report.md)
+[^10]: [Time for every page](logs/times.md)
+[^11]: [Logs from the Nemotron runs](logs/nemotron)
+[^12]: [What the command printed](logs/freshness-check.txt)
+[^13]: [The full screen output](logs/with-my-prompt/k8sdp-1714/screen-output.txt)
+[^14]: [The answers from the model without DocsFab](logs/without-docsfab)

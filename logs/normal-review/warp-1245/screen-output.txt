@@ -1,0 +1,137 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 967d4e12-daf8-458d-a5ae-1d16439959fc: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 967d4e12-daf8-458d-a5ae-1d16439959fc: succeeded
+
+VERDICT
+  review-documentation 967d4e12
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 967d4e12-daf8-458d-a5ae-1d16439959fc --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/967d4e12-daf8-458d-a5ae-1d16439959fc.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 967d4e12-daf8-458d-a5ae-1d16439959fc
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 9be0dc4cf2d00edade57f78468271b24f4b08137
+  Exit code: 0
+  Duration: 4m 44s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+REVIEW FINDINGS
+  Availability: partial (48)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:7657e3338b4790e11f0fc65ed3cf5d222acab6a10b7069026f24a575528dcc2e
+  [warning] F-1 at docs/domain_modules/sparse.rst:21: TECH-001; REV-001; FACT-6: COO example uses out-of-range block indices and placeholder one-dimensional float values rather than establishing 2x2 blocks. Constructor derives block type from values.dtype except for three-dimensional values. Constructor was inspected at warp/_src/sparse.py:645-655, not executed; candidate values are placeholders.
+  Identity: F-1; origin: agent
+  Evidence: docs/domain_modules/sparse.rst:21-33; warp/_src/sparse.py:645-655: REV-001 and TECH-001 example and constructor conflict.; warp/_src/sparse.py:623-655: Source locator of admitted technical fact FACT-6, carried by the host from the admitted technical verification result.
+  Recommendation: Provide consistent in-range triplets and concrete block-typed values with a verified creation result.
+  [warning] F-10 at docs/domain_modules/sparse.rst:187: TECH-008 environment-prerequisite: FACT-45 bsr_mm reuse_topology requires populated work_arrays and structurally similar operands (Structural similarity is specified in the implementation docstring; its adequacy and reuse results were not executed.); FACT-46 graph capture nonmasked topology computation requires max_new_nnz or reuse_topology, while masked path avoids branch (Graph capture and capacity adequacy were not verified; this branch condition alone does not establish successful capture for every i...
+  Identity: F-10; origin: agent
+  Evidence: docs/domain_modules/sparse.rst:187-207: TECH-008 bounded execution prerequisite inventory.; warp/_src/sparse.py:2023-2071: Source locator of admitted technical fact FACT-45, carried by the host from the admitted technical verification result.; warp/_src/sparse.py:2074-2114: Source locator of admitted technical fact FACT-45, carried by the host from the admitted technical verification result.; warp/_src/sparse.py:2181-2186: Source locator of admitted technical fact FACT-45, carried by the host from the ad...
+  Recommendation: Explain capture, topology reuse and transposition caveats for applicable tasks, with documented execution prerequisites.
+  [warning] F-2 at docs/domain_modules/sparse.rst:209: TECH-002; REV-003; FACT-13: bsr_axpy third positional parameter is alpha, not output C; y is mutable output. Signature was inspected at warp/_src/sparse.py:1556-1563, not executed. FACT-14: absent y allocates output and sets beta zero; masked addition needs y. Branches were inspected at warp/_src/sparse.py:1582-1589, not executed.
+  Identity: F-2; origin: agent
+  Evidence: docs/domain_modules/sparse.rst:209-215; warp/_src/sparse.py:1556-1563; warp/_src/sparse.py:1579-1589: REV-003 and TECH-002 mismatch; implementation includes allocation and masked guard.
+  Recommendation: Correct positional/keyword arguments and show which matrix changes; explain omitted-output and masked behavior.
+  [warning] F-8 at docs/domain_modules/sparse.rst:111: TECH-006 destination-and-trust: FACT-33 matrix offsets, columns and values are allocated on selected device (Device allocation and the assumption that all three arrays remain colocated were not tested.); FACT-35 CUDA count-transfer buffer uses pinned CPU storage/event; capture can return no buffer (Allocation branches were inspected at warp/_src/sparse.py:292-309; CUDA transfer was not executed.); FACT-36 bsr_mm rejects mixed-device matrices (The rejection path was not executed.); FACT-37 bsr_mv requires...
+  Identity: F-8; origin: agent
+  Evidence: docs/domain_modules/sparse.rst:111-133: TECH-006 bounded device and transfer inventory.; warp/_src/sparse.py:355-382: Source locator of admitted technical fact FACT-33, carried by the host from the admitted technical verification result.; warp/_src/sparse.py:95-107: Source locator of admitted technical fact FACT-33, carried by the host from the admitted technical verification result.; warp/_src/sparse.py:166-184: Source locator of admitted technical fact FACT-35, carried by the host from the admitted tec...
+  Recommendation: State applicable same-device and count-transfer constraints for reader-facing sparse tasks or link their reference contracts.
+  [warning] REV-001 at docs/domain_modules/sparse.rst:21: The first creation example describes a matrix with 2 rows and 2 columns of blocks, but its triplets use row index 2 and column indices 2 and 3. It also leaves block values as an ellipsis. A reader cannot use the example to create the matrix it describes.
+  Identity: finding:review-documentation:REV-001:1; origin: agent
+  Evidence: sparse-page: docs/domain_modules/sparse.rst:21-33
+  Recommendation: Provide matching, in-range triplets and concrete values of the stated block shape, or label the snippet as a non-runnable schematic and supply a usable creation example.
+  Findings shown: 5 of 48 (severity, then id); 43 more: docsfab runs show 967d4e12-daf8-458d-a5ae-1d16439959fc --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:docs/domain_modules/sparse.rst
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, examples, builds, or tests were executed; source-observed paths do not establish runtime or packaged behavior.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, examples, builds, or tests were executed; source-observed paths do not establish runtime or packaged behavior.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this inventory is bounded to the directly inspected sparse implementation, public re-export, and cited native host source, not exhaustive repository coverage.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this inventory is bounded to the directly inspected sparse implementation, public re-export, and cited native host source, not exhaustive repository coverage.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:docs/domain_modules/sparse.rst
+  Limitation: review-finding-fact-source-partial: 160
+  Limitation: review-finding-location-partial: 19
+  Limitation: review-findings-duplicate: 39
+  Limitation: per-item codes counted above are listed by docsfab runs show 967d4e12-daf8-458d-a5ae-1d16439959fc --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/967d4e12-daf8-458d-a5ae-1d16439959fc/
+  Limitation: Repository discovery is incomplete (text, navigation; 120 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 50 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Versioned approved reference model, declared reader outcomes, environment, and rendered delivery surface are missing.
+  Limitation: No human or agent participant task or mental-model evidence; no runtime, deterministic render, or accessibility check.
+  Limitation: No commands, examples, builds, or tests were executed; source-observed paths do not establish runtime or packaged behavior.
+  Limitation: Repository discovery is incomplete; this inventory is bounded to the directly inspected sparse implementation, public re-export, and cited native host source, not exhaustive repository coverage.
+  Limitation: The documentation candidate was not inspected in this inventory-only phase.
+  Limitation: Fact inventory completeness is bounded-not-proven; stronger completeness confidence requires independent frozen-source comparison.
+  Limitation: This run reviewed 1 of 72 tracked Markdown pages in the repository, not the whole documentation set; target is an RST page and count is host-supplied.
+  Limitation: Text and navigation discovery incomplete, with 120 host-recorded gaps; exhaustive navigation and repository scope unverified.
+  Limitation: No declared audience, intended outcome, product version, environment, approved reference-model revision, or delivered surface was available; target context fields are explicit unknowns or inferences.
+  Limitation: No verified human or agent attempt; test-audience-understanding reported insufficient-evidence, not a participant outcome.
+  Limitation: Native documentation checks unavailable and RST template check unmapped; no deterministic render, links, accessibility, or example execution result.
+  Limitation: Sparse solver implementation was read for REV-004, separately from the technical inventory, which did not admit solver source.
+  Limitation: Rubric unavailable: conceptual overview, task examples, and API-like details do not establish one unambiguous content type; concept-guide requires mental-model/boundaries/related-tasks and task-guide requires full prerequisite/procedure/recovery sections.
+  Limitation: Required dimensions not assessed: currency-version-fidelity, delivery-integrity, audience-fit, visual-explanation, mental-model-transfer, interaction-responsiveness, calibrated-confidence; required constraints without specialist evidence also remain unassessed.
+  Review findings: partial (48)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:7657e3338b4790e11f0fc65ed3cf5d222acab6a10b7069026f24a575528dcc2e
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/967d4e12-daf8-458d-a5ae-1d16439959fc/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/967d4e12-daf8-458d-a5ae-1d16439959fc/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

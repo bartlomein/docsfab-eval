@@ -1,0 +1,506 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-documenso/selftest.py:100",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-public/replay/prefetch_gate.py:120",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-public/replay/verdicts.py:209",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-public/selftest.py:346",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-twenty/oko-server.py:20",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/compare-codex.test.mjs:128",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/smoke-release.py:143",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/test-cache.py:58",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/test_benchmark_observability.py:91",
+      "rule": "credential.github-token"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/main.rs:384",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/ranking.rs:190",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/ranking_tests.rs:114",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/cli.rs:480",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/cli.rs:492",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/fixtures/httpx/httpx/_auth.py:165",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/fixtures/httpx/tests/test_auth.py:109",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/fixtures/httpx/tests/test_auth.py:150",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/mcp.rs:515",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/setup.rs:142",
+      "rule": "credential.metadata-assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": {
+      "limitation": "repository-content-digest-unavailable",
+      "status": "unavailable"
+    },
+    "durationMs": 351441,
+    "exitCode": 2,
+    "patchPath": "/home/eval/.config/docsfab/.docsfab/patches/4bf0d0b2-7c58-4289-b9f7-d82b48816c64.patch",
+    "patchSha256": "d06aea89e0fee712c42e39efa5776b39ef23c9504fd7319cf605ec3a93c82352",
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/4bf0d0b2-7c58-4289-b9f7-d82b48816c64.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "de9075aceac734169bd8bf69b61c7e4739cd25c0"
+    },
+    "runId": "4bf0d0b2-7c58-4289-b9f7-d82b48816c64",
+    "status": "needs-input",
+    "workflow": "create-documentation"
+  },
+  "htmlReport": null,
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:26:34.914Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 36,
+            "started": 36
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 36,
+          "started": 36
+        },
+        "usage": {
+          "cacheRead": 589311,
+          "cacheWrite": 138913,
+          "input": 18,
+          "output": 2191,
+          "total": 730433,
+          "turns": 6
+        }
+      },
+      "stepId": "plan-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:27:50.679Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 18,
+            "started": 18
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 18,
+          "started": 18
+        },
+        "usage": {
+          "cacheRead": 329925,
+          "cacheWrite": 130801,
+          "input": 12,
+          "output": 3348,
+          "total": 464086,
+          "turns": 4
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:28:19.403Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 2,
+            "started": 2
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 22,
+            "started": 22
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 24,
+          "started": 24
+        },
+        "usage": {
+          "cacheRead": 594367,
+          "cacheWrite": 124512,
+          "input": 18,
+          "output": 2602,
+          "total": 721499,
+          "turns": 6
+        }
+      },
+      "stepId": "write-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:29:24.697Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 18,
+            "started": 18
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 18,
+          "started": 18
+        },
+        "usage": {
+          "cacheRead": 648973,
+          "cacheWrite": 137802,
+          "input": 18,
+          "output": 3320,
+          "total": 790113,
+          "turns": 6
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:31:06.421Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 21,
+            "started": 21
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 21,
+          "started": 21
+        },
+        "usage": {
+          "cacheRead": 438140,
+          "cacheWrite": 125673,
+          "input": 15,
+          "output": 2193,
+          "total": 566021,
+          "turns": 5
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:31:41.745Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 19,
+            "started": 19
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 19,
+          "started": 19
+        },
+        "usage": {
+          "cacheRead": 388360,
+          "cacheWrite": 145213,
+          "input": 12,
+          "output": 3284,
+          "total": 536869,
+          "turns": 4
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "repository-inventory-text-max-file-bytes-bound: 19855220 exceeds repository.inventoryTextMaxFileBytes = 8388608 bytes. Raise DOCSFAB_REPOSITORY_INVENTORY_TEXT_MAX_FILE_BYTES, or repository.inventoryTextMaxFileBytes in the host limits file, above the observed size of the largest left-out file (at most 536870887 bytes), then rerun the same command. Follow the named remediation. 5 tracked files were left out of the repository text index; the inventory records each by path.",
+    "content-index-incomplete: Broken internal target from README.md at line 102. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.",
+    "context-corpus-packet-input-share-basis-points-bound: step \"lint-documentation\" context packet measured 50121 estimated tokens before the trim, over the 50000-token budget that context.corpusPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_CORPUS_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a corpus context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-corpus-packet-input-share-basis-points-bound: step \"provisional-technical-verification\" context packet measured 50121 estimated tokens before the trim, over the 50000-token budget that context.corpusPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_CORPUS_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a corpus context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-corpus-packet-input-share-basis-points-bound: step \"review-documentation\" context packet measured 50121 estimated tokens before the trim, over the 50000-token budget that context.corpusPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_CORPUS_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a corpus context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-corpus-packet-input-share-basis-points-bound: step \"verify-technical-accuracy\" context packet measured 50121 estimated tokens before the trim, over the 50000-token budget that context.corpusPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_CORPUS_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a corpus context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window."
+  ],
+  "nextSteps": [
+    "docsfab do --continue 4bf0d0b2-7c58-4289-b9f7-d82b48816c64",
+    "Continue the original job after supplying the named InputAsk fills: Source for documented behavior on docs/diagnostics.md (path)."
+  ],
+  "product": {
+    "disposition": "needs-input",
+    "findings": [
+      "authoring-candidate-unverified-coverage"
+    ],
+    "limitations": [
+      "review-findings-selected-candidate-assessment-incomplete",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/diagnostics.md"
+    ],
+    "openDecisions": [
+      "decision:source-support:documented-behavior:docs/diagnostics.md"
+    ]
+  },
+  "quality": null,
+  "resultSha256": "3fc8b4ea3267d1aa3b98e2201041d02898f89ee6d63e84150562c0833ddcc8ba",
+  "reviewFindings": [
+    {
+      "code": "EDT-001",
+      "evidence": "profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:19",
+      "id": "finding:review-documentation:EDT-001:1",
+      "line": 28,
+      "origin": "agent",
+      "path": "docs/diagnostics.md",
+      "recommendation": "Spell out Model Context Protocol (MCP) and command-line interface (CLI) at their first prose uses, preserving literal identifiers and event names.",
+      "severity": "info",
+      "summary": "Readers who use Oko outside an MCP client may not recognize “MCP” at its first use on line 28 or “CLI” on line 34. This is an editorial judgment, not evidence of observed reader confusion. The bound NVIDIA technical documentation profile requires uncommon abbreviations to be spelled out on first use."
+    },
+    {
+      "code": "navigation-not-checked",
+      "id": "navigation:navigation-not-checked:run",
+      "origin": "deterministic",
+      "path": null,
+      "severity": "warning",
+      "summary": "Reachability of the run's new pages was not checked: the repository declares no navigation and the pages' root has no index. Link the new pages from an index page."
+    }
+  ],
+  "schemaVersion": 1
+}

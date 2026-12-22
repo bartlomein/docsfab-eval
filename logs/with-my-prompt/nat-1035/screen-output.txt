@@ -1,0 +1,143 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run a85de241-67c8-4bc2-9c91-30cb3d204779: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run a85de241-67c8-4bc2-9c91-30cb3d204779: succeeded
+
+VERDICT
+  review-documentation a85de241
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show a85de241-67c8-4bc2-9c91-30cb3d204779 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/a85de241-67c8-4bc2-9c91-30cb3d204779.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: docs/source/extend/memory.md
+  Constraint: evidence-only
+  Constraint: stop-before-mutation
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 444 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: a85de241-67c8-4bc2-9c91-30cb3d204779
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 191af04f5a881e6d508619773c0b5f0932493354
+  Exit code: 0
+  Duration: 7m 39s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from README.md at line 104. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 29 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show a85de241-67c8-4bc2-9c91-30cb3d204779` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (39)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:f1efe54b49797237e46f9b31ee5fd363348b53ceca2a56926c6d41230b285325
+  [warning] F-11 at packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43: TECH-008 FACT-29: Redis factory obtains embedder, requests test embedding and ensures index exists. Uncertainty: Embedder availability, Redis connectivity, and index creation were not verified. FACT-30: Mem0 factory requires MEM0_API_KEY and raises RuntimeError if absent. Uncertainty: Credential validity and external authorization were not verified. FACT-31: Zep factory requires ZEP_API_KEY and raises RuntimeError if absent. Uncertainty: Credential validity and external authorization were not verified.
+  Identity: F-11; origin: agent
+  Evidence: packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43-56; packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:31-47; packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:29-45: Factory prerequisite and failure implementation.; packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:24-30: Source locator of admitted technical fact FACT-29, carried by the host from the admitted technical verification result.; packages/nvidia_nat_redis/src/nat/plugins/redis/schema.py:111-120: S...
+  Recommendation: Document backend prerequisites without revealing credentials; independently check connectivity and authorization.
+  [warning] F-12 at packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:98: TECH-009 FACT-27: delete-memory tool passes user_id; ZepEditor.remove_items requires session_id and raises ValueError without it. This is a source-observed product defect, not a completed fix or a claim that page explicitly states the wrong parameter. Uncertainty: The resulting tool invocation was not executed.
+  Identity: F-12; origin: agent
+  Evidence: packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:98-105; src/nat/tool/memory_tools/delete_memory_tool.py:51-64; docs/source/extend/memory.md:243: Conflicting tool/editor call contracts under broad backend-equivalence claim.
+  Recommendation: Record product-owner decision and qualify documentation's backend promise; execute invocation to establish runtime result.
+  [warning] F-5 at src/nat/tool/memory_tools/add_memory_tool.py:66: TECH-004 mutable fact FACT-19: add tool synthesizes a one-message user conversation when memory is nonempty and conversation absent. Uncertainty: The tool was not executed.
+  Identity: F-5; origin: agent
+  Evidence: src/nat/tool/memory_tools/add_memory_tool.py:66-74: Implementation assignment to MemoryItem conversation.
+  Recommendation: Explain this applicable input conversion or explicitly scope it out.
+  [warning] F-6 at src/nat/tool/memory_tools/add_memory_tool.py:66: TECH-004 failure facts: FACT-24: empty conversation and memory lead add tool to raise ToolException instead of add_items. Uncertainty: The path was not executed; its outer exception handler wraps the raised exception. FACT-25: get tool returns `Memories as a JSON:` plus JSON serialization on success and wraps exceptions as ToolException. Uncertainty: No search or serialization was executed.
+  Identity: F-6; origin: agent
+  Evidence: src/nat/tool/memory_tools/add_memory_tool.py:66-77; src/nat/tool/memory_tools/get_memory_tool.py:54-70: Conditional exception and returned string implementation.
+  Recommendation: Provide applicable failure/response and recovery guidance; test execution separately.
+  [warning] F-8 at packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50: TECH-006 mutable facts: FACT-17: Mem0Editor pops run_id from item metadata before submission. Uncertainty: The editor was not executed; downstream client behavior is unknown. FACT-18: RedisEditor.remove_items matches all prefix:memory:* keys and passes those keys to delete. Uncertainty: Redis key contents and deletion results were not observed.
+  Identity: F-8; origin: agent
+  Evidence: packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50-69; packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:214-228: Mutation and deletion implementation, not an observed external outcome.
+  Recommendation: Explain mutation and deletion scope with backend-specific qualification.
+  Findings shown: 5 of 39 (severity, then id); 34 more: docsfab runs show a85de241-67c8-4bc2-9c91-30cb3d204779 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Commands, examples, and tests were not executed; external service configuration, authorization, and responses were not independently verified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Commands, examples, and tests were not executed; external service configuration, authorization, and responses were not independently verified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so other relevant source facts may remain undiscovered.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so other relevant source facts may remain undiscovered.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded source inventory, not a comparison with the documentation candidate; no documentation candidate was inspected.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded source inventory, not a comparison with the documentation candidate; no documentation candidate was inspected.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/source/extend/memory.md
+  Limitation: review-finding-fact-metadata-omitted: 20
+  Limitation: review-finding-fact-source-partial: 84
+  Limitation: review-finding-location-partial: 17
+  Limitation: review-findings-duplicate: 26
+  Limitation: per-item codes counted above are listed by docsfab runs show a85de241-67c8-4bc2-9c91-30cb3d204779 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: 37/100 (Red; threshold 90)
+  Hard-gate failures: 2
+  Report: http://127.0.0.1:8787/reports/a85de241-67c8-4bc2-9c91-30cb3d204779/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 119 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 62 host-owned metadata fields and derived 10 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No verified human or agent task attempt, independent scenario oracle, reader-context baseline, or longitudinal outcome.
+  Limitation: No rendered delivery, deterministic documentation validation, or accessibility and legal/policy assessment.
+  Limitation: No confirmed product version or authoritative approved versioned product model; the repository revision is not a substitute.
+  Limitation: Commands, examples, and tests were not executed; external service configuration, authorization, and responses were not independently verified.
+  Limitation: Repository discovery is incomplete, so other relevant source facts may remain undiscovered.
+  Limitation: This is a bounded source inventory, not a comparison with the documentation candidate; no documentation candidate was inspected.
+  Limitation: The six applicable technical dimensions form a bounded-not-proven inventory, not proof of factual completeness; this evaluator inspected the approved page and selected implementation spans, not every frozen source path.
+  Limitation: This run reviewed 1 of 161 tracked Markdown pages, not the whole documentation set; 119 discovery gaps include blocked navigation.
+  Limitation: No independent audience task attempt or longitudinal observation; human and agent outcome lists are empty.
+  Limitation: No repository-native documentation check, rendered delivery/accessibility review, or approved legal/policy review was available.
+  Limitation: No authoritative versioned product reference model or confirmed product version was supplied; repository-source-bounded target model is a locator, not an approval.
+  Limitation: Required currency-version-fidelity, delivery-integrity, audience-fit, visual-explanation, mental-model-transfer, task-effectiveness, efficiency-friction, contextualization, interaction-responsiveness, accessibility-and-inclusion, legal-policy-support, and human-agent-representation-parity remain unassessed for their respective missing evidence.
+  Review findings: partial (39)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:f1efe54b49797237e46f9b31ee5fd363348b53ceca2a56926c6d41230b285325
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/a85de241-67c8-4bc2-9c91-30cb3d204779/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/a85de241-67c8-4bc2-9c91-30cb3d204779/quality-report.md
+
+SCAN
+  Repository scan: 34 finding(s); effective advisory.
+exit=0

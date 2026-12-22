@@ -1,0 +1,145 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run f3466f74-5df7-40f0-9a8d-4297511215b7: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run f3466f74-5df7-40f0-9a8d-4297511215b7: succeeded
+
+VERDICT
+  review-documentation f3466f74
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show f3466f74-5df7-40f0-9a8d-4297511215b7 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/f3466f74-5df7-40f0-9a8d-4297511215b7.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: f3466f74-5df7-40f0-9a8d-4297511215b7
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: da445ac77dc98b5523acbb786760496586a57fae
+  Exit code: 0
+  Duration: 5m 3s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  repository-inventory-invalid-text-input: 10 tracked files were left out of the repository text index because they are not UTF-8 text, for example "qa/L0_model_config/autofill_noplatform/onnx/bad_input_dims/1/model.onnx", "qa/L0_model_config/autofill_noplatform/onnx/bad_max_batch_size/1/model.onnx", "qa/L0_model_config/autofill_noplatform/onnx/bad_output_dims/1/model.onnx"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.
+  content-index-incomplete: Broken internal anchor from .github/PULL_REQUEST_TEMPLATE/pull_request_template_external_contrib.md at line 5. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 11827 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 11827 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 11827 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 11827 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 11827 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 11827 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 11827 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 11827 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  credential-like-content: 6 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show f3466f74-5df7-40f0-9a8d-4297511215b7` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (50)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:2d99052a6550cc5f4c439cab289bc5636fe27e764d6e06a6758c99e776dfc60c
+  [warning] F-1 at python/openai/README.md:125: Input representations: FACT-2 TECH-004: empty completion prompt rejected before inference (The HTTP completion path was not executed.); FACT-3 TECH-004: schema admits list prompts while engine rejects every non-string prompt, product defect (The schema-to-engine HTTP path and effects on clients were not executed.); FACT-4 TECH-005: non-text chat content part raises ClientError (No chat request was executed.); FACT-6 TECH-006: base64 embedding response encodes float32 bytes (No backend response or base64 ...
+  Identity: F-1; origin: agent
+  Evidence: python/openai/README.md:125-133; python/openai/openai_frontend/engine/triton_engine.py:1155-1160; python/openai/openai_frontend/schemas/openai.py:78-80: TECH-004 FACT-2 FACT-3 source/schema mismatch and omitted empty-input restriction; technical review also covers TECH-005/006.; python/openai/openai_frontend/engine/utils/chat.py:146-157: Source locator of admitted technical fact FACT-4, carried by the host from the admitted technical verification result.; python/openai/openai_frontend/engine/utils/chat.p...
+  Recommendation: Document supported inputs and errors; surface FACT-3 as product defect for owner decision, not a completed fix; verify client/backend behavior before asserting execution.
+  [warning] F-2 at python/openai/openai_frontend/engine/utils/triton.py:191: Defaults and overrides: FACT-9 TECH-007: completion max_tokens overrides default_max_tokens (Conversion was not executed.); FACT-11 TECH-008: KServe HTTP/gRPC defaults 8000/8001 (Neither frontend was started.); FACT-13 TECH-009: CLI generation default 16 and chat priority max_completion_tokens, max_tokens, default (Conversion and backend generation were not executed.); FACT-15 TECH-010: --backend overrides model backend for converter choice, vllm selects vLLM and others TRT-LLM format (The selected conve...
+  Identity: F-2; origin: agent
+  Evidence: python/openai/openai_frontend/engine/utils/triton.py:191-205; python/openai/README.md:203-226: TECH-007/008/009/010 omitted defaults and precedence; bounded technical inventory.; python/openai/openai_frontend/main.py:220-237: Source locator of admitted technical fact FACT-11, carried by the host from the admitted technical verification result.; python/openai/openai_frontend/main.py:301-304: Source locator of admitted technical fact FACT-11, carried by the host from the admitted technical verification res...
+  Recommendation: Explain applicable defaults and request/CLI overrides with qualified backend behavior.
+  [warning] F-3 at python/openai/openai_frontend/engine/triton_engine.py:576: Mutable state: FACT-16 TECH-011: TRT-LLM LoRA converter reads arrays, marks is_registered before create_request (File reads, backend registration, and reuse were not executed.); FACT-18 TECH-012: store metadata under lock after server load and construction (Server loading and metadata construction were not executed.); FACT-19 TECH-012: duplicate explicit load raises ClientError before server call (The model-management route was not executed.); FACT-21 TECH-012: delete metadata under lock after successful...
+  Identity: F-3; origin: agent
+  Evidence: python/openai/openai_frontend/engine/triton_engine.py:576-637; python/openai/README.md:612-622: TECH-011/012/013: source-backed conditional state and accumulation missing from page.; python/openai/openai_frontend/engine/utils/triton.py:232-249: Source locator of admitted technical fact FACT-16, carried by the host from the admitted technical verification result.; python/openai/openai_frontend/engine/triton_engine.py:576-606: Source locator of admitted technical fact FACT-18, carried by the host from the ...
+  Recommendation: Explain relevant model lifecycle, LoRA, and streaming usage semantics with execution qualifications.
+  [warning] F-4 at python/openai/README.md:921: Destination/trust: FACT-26 TECH-001: recognized restriction groups inference, model-repository, metrics, health; inference includes POST /v1/embeddings, no embedding group (No live route authorization or restriction-configuration attempt was executed.); FACT-27 TECH-001: configured matching uses method plus path prefix, not exact path (No live route authorization was tested.); FACT-30 TECH-016: CORS credentials enabled and wildcard allowed methods/headers (Browser behavior, response-header access, and de...
+  Identity: F-4; origin: agent
+  Evidence: python/openai/README.md:921-935; python/openai/openai_frontend/frontend/fastapi/middleware/api_restriction.py:162-180: TECH-001 FACT-26/27 conflicts and omitted trust matching; TECH-014/016 boundary omissions.; python/openai/openai_frontend/frontend/fastapi/middleware/api_restriction.py:32-45: Source locator of admitted technical fact FACT-26, carried by the host from the admitted technical verification result.; python/openai/openai_frontend/frontend/fastapi_frontend.py:122-136: Source locator of admitte...
+  Recommendation: Correct grouping and prefix matching; describe optional controls and CORS settings without asserting deployment security.
+  [warning] F-5 at python/openai/README.md:691: Error/status and retry: FACT-32 TECH-014: matching failed authentication returns 401 JSON invalid_auth (No authentication request was executed.); FACT-33 TECH-013: usage chunk only if requested and final payload exists, then [DONE] (No stream was executed.); FACT-34 TECH-017: bad or negative Content-Length returns 400, over limit 413 before body reads (Request behavior was not executed.); FACT-35 TECH-013: prematurely closed frontend stream attempts best-effort cancellation and close (Consumer abandonmen...
+  Identity: F-5; origin: agent
+  Evidence: python/openai/README.md:691-692; python/openai/openai_frontend/engine/triton_engine.py:749-761; python/openai/openai_frontend/engine/triton_engine.py:809-826; python/openai/openai_frontend/engine/triton_engine.py:843: TECH-002 FACT-40/42 source-visible conflict; TECH-003/012/013/014/017 preserve distinct error and stream facts.; python/openai/openai_frontend/frontend/fastapi/middleware/api_restriction.py:200-216: Source locator of admitted technical fact FACT-32, carried by the host from the admitted tec...
+  Recommendation: Correct byte/character and cancellation claims and body-limit message; document relevant statuses, usage, and recovery with runtime qualification.
+  Findings shown: 5 of 50 (severity, then id); 45 more: docsfab runs show f3466f74-5df7-40f0-9a8d-4297511215b7 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded by inspected implementation spans, not exhaustive repository discovery; the host reports 69 discovery gaps.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded by inspected implementation spans, not exhaustive repository discovery; the host reports 69 discovery gaps.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands or tests were authorized or executed; external Triton behavior, installed dependencies, deployment configuration, browser integration, and support policy remain unverified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands or tests were authorized or executed; external Triton behavior, installed dependencies, deployment configuration, browser integration, and support policy remain unverified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:python/openai/README.md
+  Limitation: review-finding-fact-metadata-omitted: 16
+  Limitation: review-finding-fact-source-partial: 105
+  Limitation: review-finding-location-partial: 32
+  Limitation: review-findings-duplicate: 20
+  Limitation: per-item codes counted above are listed by docsfab runs show f3466f74-5df7-40f0-9a8d-4297511215b7 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: insufficient-evidence
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 0
+  Report: http://127.0.0.1:8787/reports/f3466f74-5df7-40f0-9a8d-4297511215b7/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 69 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 53 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile caps decisions at insufficient-evidence while it remains experimental.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Approved versioned product model, immutable documentation/evidence revisions, declared audiences, requested outcomes, risk boundary, and delivery surface are unavailable.
+  Limitation: No deterministic executable checks, human or agent attempt, delivered task journey, rendered accessibility review, or complete navigation graph.
+  Limitation: Inventory is bounded by inspected implementation spans, not exhaustive repository discovery; the host reports 69 discovery gaps.
+  Limitation: No commands or tests were authorized or executed; external Triton behavior, installed dependencies, deployment configuration, browser integration, and support policy remain unverified.
+  Limitation: Reviewed 1 of 125 tracked Markdown pages, not the whole documentation set; all findings are limited to python/openai/README.md.
+  Limitation: Immutable documentation revision, approved model/evidence revision, declared product version, audiences, outcomes, risk boundary, and delivered surface not independently established.
+  Limitation: No deterministic structural or native check completed; template audit classified the page unmapped and native checks unavailable.
+  Limitation: Audience prerequisite check ran but no human or agent attempt, task oracle, sampling policy, or longitudinal outcome evidence exists.
+  Limitation: Complete navigation and rendered delivery are blocked or unavailable; external links not checked.
+  Limitation: The mixed getting-started/reference page has no single safely applicable staged rubric: task-guide mandatory sections and API-reference endpoint/authentication/parameters/response/errors contract cannot be asserted for the entire target; quality-score.json unavailable.
+  Limitation: No independent deployment, accessibility, global readiness, legal/support, or human-agent parity review; experimental profile is not release-gate eligible.
+  Review findings: partial (50)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:2d99052a6550cc5f4c439cab289bc5636fe27e764d6e06a6758c99e776dfc60c
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/f3466f74-5df7-40f0-9a8d-4297511215b7/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/f3466f74-5df7-40f0-9a8d-4297511215b7/quality-report.md
+
+SCAN
+  Repository scan: 6 finding(s); effective advisory.
+exit=0

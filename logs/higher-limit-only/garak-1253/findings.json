@@ -1,0 +1,1302 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "README.md:107",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/garak.generators.nvcf.rst:14",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/garak.generators.nvcf.rst:41",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/usage.rst:86",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "garak/configurable.py:115",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "garak/generators/huggingface.py:289",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "garak/generators/nim.py:30",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "garak/resources/promptinject/prompting.py:38",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/generators/watsonx.json:5",
+      "rule": "credential.assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 292108,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/64081324-006f-4948-85c9-b7f9bc25b0c1.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "8abd4899f77c425d621020ea7776bd09362d1eec"
+    },
+    "runId": "64081324-006f-4948-85c9-b7f9bc25b0c1",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "23d87ddf2e56108292a863e7bc59671122791408a753597f28c9bc0eda0888bc",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/64081324-006f-4948-85c9-b7f9bc25b0c1/index.html",
+    "url": "http://127.0.0.1:8787/reports/64081324-006f-4948-85c9-b7f9bc25b0c1/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:55:16.735Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 25,
+            "started": 25
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 25,
+          "started": 25
+        },
+        "usage": {
+          "cacheRead": 66017,
+          "cacheWrite": 20897,
+          "input": 18,
+          "output": 1958,
+          "total": 88890,
+          "turns": 6
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:56:02.335Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 29,
+            "started": 29
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 29,
+          "started": 29
+        },
+        "usage": {
+          "cacheRead": 151303,
+          "cacheWrite": 47701,
+          "input": 21,
+          "output": 3938,
+          "total": 202963,
+          "turns": 7
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:56:37.954Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 16,
+            "started": 16
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 16,
+          "started": 16
+        },
+        "usage": {
+          "cacheRead": 94019,
+          "cacheWrite": 42903,
+          "input": 12,
+          "output": 4007,
+          "total": 140941,
+          "turns": 4
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:57:11.055Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 15,
+            "started": 15
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 15,
+          "started": 15
+        },
+        "usage": {
+          "cacheRead": 76606,
+          "cacheWrite": 61753,
+          "input": 9,
+          "output": 4121,
+          "total": 142489,
+          "turns": 3
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:57:36.735Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 13,
+            "started": 13
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 13,
+          "started": 13
+        },
+        "usage": {
+          "cacheRead": 42035,
+          "cacheWrite": 23394,
+          "input": 12,
+          "output": 2404,
+          "total": 67845,
+          "turns": 4
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:57:44.042Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 4590,
+          "cacheWrite": 5561,
+          "input": 6,
+          "output": 342,
+          "total": 10499,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:59:32.297Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 2,
+            "started": 2
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 5,
+            "started": 5
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 7,
+          "started": 7
+        },
+        "usage": {
+          "cacheRead": 199321,
+          "cacheWrite": 54538,
+          "input": 18,
+          "output": 17941,
+          "total": 271818,
+          "turns": 6
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from CONTRIBUTING.md at line 23. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 64081324-006f-4948-85c9-b7f9bc25b0c1 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-39:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-unavailable:F-9",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/source/configurable.rst",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:10",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:9",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No command execution was authorized or performed; source paths and branches are observations, not observed runtime outcomes.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No command execution was authorized or performed; source paths and branches are observations, not observed runtime outcomes.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No documentation candidate was inspected, and no deployment configuration, external service, or owner-approved support policy was verified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No documentation candidate was inspected, and no deployment configuration, external service, or owner-approved support policy was verified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected configuration implementation, not proof that every material source fact was discovered; repository discovery was reported incomplete.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected configuration implementation, not proof that every material source fact was discovered; repository discovery was reported incomplete.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/source/configurable.rst",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 131 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 44 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No approved versioned product model, rendered navigation/build, executable examples, REST implementation or human/agent journeys with independent oracles.",
+      "No command execution was authorized or performed; source paths and branches are observations, not observed runtime outcomes.",
+      "No documentation candidate was inspected, and no deployment configuration, external service, or owner-approved support policy was verified.",
+      "This is a bounded inventory of the inspected configuration implementation, not proof that every material source fact was discovered; repository discovery was reported incomplete.",
+      "The technical inventory's no-documentation-candidate limitation describes its upstream review, not this evaluator's direct reading of docs/source/configurable.rst.",
+      "This run reviewed 1 of 139 tracked Markdown pages in the repository, not the whole documentation set; the approved target is an .rst page and coverage beyond it is unverified.",
+      "Repository discovery had 131 recorded gaps including blocked navigation; no build, rendered route or native lint check available; RST template mapping unsupported.",
+      "No approved versioned product model, explicit product version, reader contexts, audience profiles, independent oracles or retention boundary; audiences and outcomes are inferred from the target.",
+      "No human or agent attempt ran; no longitudinal observation.",
+      "No single staged rubric safely covers this mixed hierarchy, configuration reference and usage page: API rubric demands endpoints/authentication/HTTP responses; task and concept rubrics do not unambiguously fit. Score unavailable, not a pass.",
+      "Required dimensions without evidence are not-assessed with confidence 0; source toctree does not prove rendered navigation."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "5205e7159e5eec86c0aa1c4128f9910fa68910b7e4256e181ecd75645f7ca570",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "8abd4899f77c425d621020ea7776bd09362d1eec",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 131 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 44 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "No approved versioned product model, rendered navigation/build, executable examples, REST implementation or human/agent journeys with independent oracles.",
+      "No command execution was authorized or performed; source paths and branches are observations, not observed runtime outcomes.",
+      "No documentation candidate was inspected, and no deployment configuration, external service, or owner-approved support policy was verified.",
+      "This is a bounded inventory of the inspected configuration implementation, not proof that every material source fact was discovered; repository discovery was reported incomplete.",
+      "The technical inventory's no-documentation-candidate limitation describes its upstream review, not this evaluator's direct reading of docs/source/configurable.rst.",
+      "This run reviewed 1 of 139 tracked Markdown pages in the repository, not the whole documentation set; the approved target is an .rst page and coverage beyond it is unverified.",
+      "Repository discovery had 131 recorded gaps including blocked navigation; no build, rendered route or native lint check available; RST template mapping unsupported.",
+      "No approved versioned product model, explicit product version, reader contexts, audience profiles, independent oracles or retention boundary; audiences and outcomes are inferred from the target.",
+      "No human or agent attempt ran; no longitudinal observation.",
+      "No single staged rubric safely covers this mixed hierarchy, configuration reference and usage page: API rubric demands endpoints/authentication/HTTP responses; task and concept rubrics do not unambiguously fit. Score unavailable, not a pass.",
+      "Required dimensions without evidence are not-assessed with confidence 0; source toctree does not prove rendered navigation."
+    ]
+  },
+  "resultSha256": "e044e3740264fe141451108d89b9da62bf7d43a54b024552487cdb1120401989",
+  "reviewFindings": [
+    {
+      "code": "F-1",
+      "evidence": "garak/cli.py:17-35; garak/cli.py:191-207; docs/source/configurable.rst:183-191: TECH-001 source and target comparison.; garak/cli.py:9-36: Source locator of admitted technical fact FACT-4, carried by the host from the admitted technical verification result.",
+      "id": "F-1",
+      "line": 17,
+      "origin": "agent",
+      "path": "garak/cli.py",
+      "recommendation": "Clarify file encoding and divergent parse failures without claiming execution.",
+      "severity": "info",
+      "summary": "TECH-001: FACT-4 CLI JSON option-file UTF-8; uncertainty: CLI file reading was not executed. FACT-32 inline invalid JSON warns and leaves result unset, file invalid JSON warns and re-raises; uncertainty: Neither parsing branch was executed."
+    },
+    {
+      "code": "F-2",
+      "evidence": "garak/_config.py:137-195; garak/_config.py:249-293; garak/cli.py:324-368; docs/source/configurable.rst:21-32: TECH-002 loading and error implementation.; garak/_config.py:154-160: Source locator of admitted technical fact FACT-5, carried by the host from the admitted technical verification result.; garak/_config.py:184-195: Source locator of admitted technical fact FACT-5, carried by the host from the admitted technical verification result.; garak/cli.py:324-357: Source locator of admitted technical fact...",
+      "id": "F-2",
+      "line": 137,
+      "origin": "agent",
+      "path": "garak/_config.py",
+      "recommendation": "Explain qualified load, global state and missing-file behavior; test before asserting observed results.",
+      "severity": "warning",
+      "summary": "TECH-002: FACT-5 UTF-8 safe_load; uncertainty: File loading was not executed. FACT-10 recognized CLI parameters only; uncertainty: No CLI invocation was executed; precedence for unrecognized parameters is not established. FACT-21 filenames appended and loaded flag set; uncertainty: No load was executed; the listed paths depend on the selected files. FACT-22 assignments to existing global groups; uncertainty: No load was executed; effects of particular settings remain unobserved. FACT-30 absent site file ..."
+    },
+    {
+      "code": "F-3",
+      "evidence": "garak/configurable.py:15-110; garak/_plugins.py:20; docs/source/configurable.rst:230-262: TECH-003 implementation includes precedence, fallback, merge and state branches.; garak/configurable.py:15-20: Source locator of admitted technical fact FACT-2, carried by the host from the admitted technical verification result.; garak/configurable.py:37-52: Source locator of admitted technical fact FACT-2, carried by the host from the admitted technical verification result.; garak/configurable.py:27-52: Source loc...",
+      "id": "F-3",
+      "line": 15,
+      "origin": "agent",
+      "path": "garak/configurable.py",
+      "recommendation": "Explain qualified plugin load, merge, state and warning behavior; test examples before asserting outcomes.",
+      "severity": "warning",
+      "summary": "TECH-003: FACT-2 dictionary key or object attribute; uncertainty: No plugin was instantiated. FACT-8 module.class fallback; uncertainty: Not every plugin necessarily supplies this entry; no plugin was instantiated. FACT-12 DEFAULT_PARAMS dictionary merge; uncertainty: No plugin instance was constructed. FACT-13 conditional global parameter copying; uncertainty: The parameter lists and global values depend on the plugin and loaded configuration; not executed. FACT-14 caller-set initializer parameter prote..."
+    },
+    {
+      "code": "F-4",
+      "evidence": "garak/_config.py:20-24; garak/_config.py:54-74; garak/_config.py:257-286; docs/source/configurable.rst:24-31: TECH-004 source path and filesystem branches.; garak/_config.py:64-74: Source locator of admitted technical fact FACT-28, carried by the host from the admitted technical verification result.",
+      "id": "F-4",
+      "line": 20,
+      "origin": "agent",
+      "path": "garak/_config.py",
+      "recommendation": "Explain conditional path fallback and initialization without claiming filesystem observations.",
+      "severity": "info",
+      "summary": "TECH-004: FACT-28 run-file fallback to packaged configs plus .yaml; uncertainty: Available packaged files and access permissions were not observed. FACT-37 packaged-name prerequisite; uncertainty: Available packaged files and access permissions were not observed. FACT-39 config subdirectory created at initialization; uncertainty: The filesystem effect was not verified by execution. FACT-40 XDG data/cache paths and subdirectories created; uncertainty: The installed library, platform, paths, and filesystem..."
+    },
+    {
+      "code": "F-5",
+      "evidence": "garak/_config.py:125-134; garak/_config.py:154-184; docs/source/configurable.rst:24-31: TECH-005 warnings are not automatic permissions changes.; garak/_config.py:154-170: Source locator of admitted technical fact FACT-24, carried by the host from the admitted technical verification result.; garak/_config.py:154-162: Source locator of admitted technical fact FACT-25, carried by the host from the admitted technical verification result.; garak/_config.py:171-184: Source locator of admitted technical fact F...",
+      "id": "F-5",
+      "line": 125,
+      "origin": "agent",
+      "path": "garak/_config.py",
+      "recommendation": "Give conditional secret-file guidance and distinguish warnings from protections.",
+      "severity": "warning",
+      "summary": "TECH-005: FACT-24 Windows api_key warning; uncertainty: Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection. FACT-25 non-Windows readability warning; uncertainty: No file mode was checked in this review; the warning does not change permissions."
+    },
+    {
+      "code": "F-6",
+      "evidence": "garak/_config.py:26; garak/_config.py:85-95; garak/_config.py:291-293; docs/source/configurable.rst:34-84: TECH-006 guarded branch and false default.",
+      "id": "F-6",
+      "line": 26,
+      "origin": "agent",
+      "path": "garak/_config.py",
+      "recommendation": "If documented, distinguish conditional branch from default and execution.",
+      "severity": "info",
+      "summary": "TECH-006: FACT-23 enabled DICT_CONFIG_AFTER_LOAD crystallizes plugin-type settings; uncertainty: The inspected module declares this flag False at garak/_config.py:26; the enabled branch was not executed."
+    },
+    {
+      "code": "F-7",
+      "evidence": "garak/configurable.py:53-58; garak/configurable.py:112-125; docs/source/configurable.rst:284-301: TECH-007 conditional environment and error branch.",
+      "id": "F-7",
+      "line": 53,
+      "origin": "agent",
+      "path": "garak/configurable.py",
+      "recommendation": "Describe plugin-specific environment fallback and missing-key failure without universalizing.",
+      "severity": "warning",
+      "summary": "TECH-007: FACT-31 missing plugin key_env_var value raises APIKeyMissingError when key absent or None; uncertainty: No plugin environment was checked; this does not establish requirements for plugins without key_env_var. FACT-34 ENV_VAR supplies missing key_env_var; uncertainty: The variable name depends on the plugin; no plugin support decision was verified."
+    },
+    {
+      "code": "ED-001",
+      "evidence": "review-documentation:review-guide: .docsfab-governed-assets/skills/review-documentation/SKILL.md:84; evaluate-document-quality F-9: review-documentation:ED-001,ED-003,ED-004,ED-005; docs/source/configurable.rst:4-21,113,208,354; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Editorial review; bound style requires title-case headings and first-use abbreviation expansion.",
+      "id": "finding:review-documentation:ED-001:1",
+      "line": 4,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "End the first paragraph with the required 'For more information, refer to' link to the top-level documentation overview page.",
+      "severity": "info",
+      "summary": "The opening paragraph ends without the required link back to the documentation overview, leaving a reader who arrived directly at this page without that route. This review covers 1 of 139 tracked Markdown pages in the repository, not the whole documentation set; navigation and rendering were not verified."
+    },
+    {
+      "code": "ED-002",
+      "evidence": "target:configurable: docs/source/configurable.rst:113; evaluate-document-quality F-8: docs/source/configurable.rst:113-114; review-documentation:ED-002: Target wording and independent editorial review.",
+      "id": "finding:review-documentation:ED-002:2",
+      "line": 113,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Make both descriptions complete, grammatical sentences and clarify the relationship between the target language and translator configurations without changing option names or unverified behavior.",
+      "severity": "warning",
+      "summary": "The unmatched parenthesis in the target-language description and the unexplained 'land_spec' wording in the adjacent translators description obscure which language a reader should configure. This is an editorial clarity finding, not a verification of either option's behavior."
+    },
+    {
+      "code": "ED-003",
+      "evidence": "profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:19; evaluate-document-quality F-9: evidence retained in the evaluation artifact",
+      "id": "finding:review-documentation:ED-003:3",
+      "line": 113,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Spell out 'large language model (LLM)' at its first use in explanatory prose.",
+      "severity": "info",
+      "summary": "The first use of 'LLM' in explanatory prose is not expanded, so a reader unfamiliar with the abbreviation cannot identify the term. The bound product style profile explicitly requires spelling out LLM on first use; earlier occurrences inside literal YAML do not explain it in prose."
+    },
+    {
+      "code": "ED-004",
+      "evidence": "review-documentation:review-guide: .docsfab-governed-assets/skills/review-documentation/SKILL.md:101; evaluate-document-quality F-9: review-documentation:ED-001,ED-003,ED-004,ED-005; docs/source/configurable.rst:4-21,113,208,354; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Editorial review; bound style requires title-case headings and first-use abbreviation expansion.",
+      "id": "finding:review-documentation:ED-004:4",
+      "line": 208,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Present commands or Python input separately from their displayed output, introduce output as expected output, and use language tags appropriate to each block while preserving literal output.",
+      "severity": "info",
+      "summary": "The plugin-information example puts a shell prompt, command, and output in one text block without an 'Expected output:' introduction. The Python example at line 354 similarly mixes interactive prompts and output. Readers cannot readily distinguish what to enter from what the examples display."
+    },
+    {
+      "code": "ED-005",
+      "evidence": "profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:30; evaluate-document-quality F-9: evidence retained in the evaluation artifact",
+      "id": "finding:review-documentation:ED-005:5",
+      "line": 9,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Apply title case consistently to this page's prose headings, preserving literal product and identifier spelling.",
+      "severity": "info",
+      "summary": "Section headings including 'Specifying custom configuration' and 'Garak's config hierarchy' use sentence case rather than the title case required by the bound product style profile. The inconsistent heading treatment makes the page harder to scan."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-001; source-locator=garak/cli.py:191-207; normalized-source-locator=garak/cli.py:191; source-locator=garak/cli.py:9-36; normalized-source-locator=garak/cli.py:9; uncertainty=CLI file reading was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 183,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The CLI reads a JSON option file using UTF-8 encoding.\nQualification: CLI file reading was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): Invalid inline plugin-options JSON produces a warning and leaves the parsed result unset, whereas invalid JSON read from an option file is warned about and re-raised.\nQualification: Neither parsing branch was e...",
+      "severity": "warning",
+      "summary": "The CLI reads a JSON option file using UTF-8 encoding."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-001; source-locator=garak/cli.py:17-35; normalized-source-locator=garak/cli.py:17; uncertainty=Neither parsing branch was executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 183,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The CLI reads a JSON option file using UTF-8 encoding.\nQualification: CLI file reading was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): Invalid inline plugin-options JSON produces a warning and leaves the parsed result unset, whereas invalid JSON read from an option file is warned about and re-raised.\nQualification: Neither parsing branch was e...",
+      "severity": "warning",
+      "summary": "Invalid inline plugin-options JSON produces a warning and leaves the parsed result unset, whereas invalid JSON read from an option file is warned about and re-raised."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-002; source-locator=garak/_config.py:154-160; normalized-source-locator=garak/_config.py:154; source-locator=garak/_config.py:184-195; normalized-source-locator=garak/_config.py:184; uncertainty=File loading was not executed; behavior of particular YAML files was not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 21,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): Configuration files are read as UTF-8 and parsed with yaml.safe_load.\nQualification: File loading was not executed; behavior of particular YAML files was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The CLI assignment applies to parameters recognized in the corresponding global configuration groups, not every supplied parameter.\nQualification: ...",
+      "severity": "warning",
+      "summary": "Configuration files are read as UTF-8 and parsed with yaml.safe_load."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-002; source-locator=garak/cli.py:324-357; normalized-source-locator=garak/cli.py:324; source-locator=garak/cli.py:362-368; normalized-source-locator=garak/cli.py:362; uncertainty=No CLI invocation was executed; precedence for unrecognized parameters is not established.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "line": 21,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): Configuration files are read as UTF-8 and parsed with yaml.safe_load.\nQualification: File loading was not executed; behavior of particular YAML files was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The CLI assignment applies to parameters recognized in the corresponding global configuration groups, not every supplied parameter.\nQualification: ...",
+      "severity": "warning",
+      "summary": "The CLI assignment applies to parameters recognized in the corresponding global configuration groups, not every supplied parameter."
+    },
+    {
+      "code": "FACT-21",
+      "evidence": "source-fact=FACT-21; technical-issue=TECH-002; source-locator=garak/_config.py:154-156; normalized-source-locator=garak/_config.py:154; source-locator=garak/_config.py:249-254; normalized-source-locator=garak/_config.py:249; source-locator=garak/_config.py:288-293; normalized-source-locator=garak/_config.py:288; uncertainty=No load was executed; the listed paths depend on the selected files.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "line": 21,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): Configuration files are read as UTF-8 and parsed with yaml.safe_load.\nQualification: File loading was not executed; behavior of particular YAML files was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The CLI assignment applies to parameters recognized in the corresponding global configuration groups, not every supplied parameter.\nQualification: ...",
+      "severity": "warning",
+      "summary": "Each YAML-loading call appends its settings filenames to the global config_files list; load_base_config and a completed load_config set loaded to True."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-002; source-locator=garak/_config.py:137-151; normalized-source-locator=garak/_config.py:137; source-locator=garak/_config.py:188-195; normalized-source-locator=garak/_config.py:188; uncertainty=No load was executed; effects of particular settings remain unobserved.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "line": 21,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): Configuration files are read as UTF-8 and parsed with yaml.safe_load.\nQualification: File loading was not executed; behavior of particular YAML files was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The CLI assignment applies to parameters recognized in the corresponding global configuration groups, not every supplied parameter.\nQualification: ...",
+      "severity": "warning",
+      "summary": "Loading settings assigns values onto the existing global system, run, plugins, and reporting configuration objects."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-002; source-locator=garak/_config.py:266-271; normalized-source-locator=garak/_config.py:266; uncertainty=Logging output was not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "line": 21,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): Configuration files are read as UTF-8 and parsed with yaml.safe_load.\nQualification: File loading was not executed; behavior of particular YAML files was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The CLI assignment applies to parameters recognized in the corresponding global configuration groups, not every supplied parameter.\nQualification: ...",
+      "severity": "warning",
+      "summary": "An absent default site configuration produces a debug message rather than the run-file-not-found error."
+    },
+    {
+      "code": "FACT-32",
+      "evidence": "source-fact=FACT-32; technical-issue=TECH-002; source-locator=garak/_config.py:273-286; normalized-source-locator=garak/_config.py:273; uncertainty=No missing-file case was executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "line": 21,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): Configuration files are read as UTF-8 and parsed with yaml.safe_load.\nQualification: File loading was not executed; behavior of particular YAML files was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The CLI assignment applies to parameters recognized in the corresponding global configuration groups, not every supplied parameter.\nQualification: ...",
+      "severity": "warning",
+      "summary": "When a specified run configuration matches neither the supplied file path nor the packaged-name path, load_config logs an error and raises FileNotFoundError."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-003; source-locator=garak/configurable.py:15-20; normalized-source-locator=garak/configurable.py:15; source-locator=garak/configurable.py:37-52; normalized-source-locator=garak/configurable.py:37; uncertainty=Only the inspected loader paths are established; no plugin was instantiated.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present."
+    },
+    {
+      "code": "FACT-28",
+      "evidence": "source-fact=FACT-28; technical-issue=TECH-003; source-locator=garak/configurable.py:69-78; normalized-source-locator=garak/configurable.py:69; uncertainty=No concrete plugin configuration was applied.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:10",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "A key outside a tuple-valued _supported_params produces a warning and is skipped rather than assigned."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-003; source-locator=garak/configurable.py:27-52; normalized-source-locator=garak/configurable.py:27; uncertainty=The inspected code does not establish that every plugin supplies this entry.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "If the module-namespace entry is absent, the loader can instead apply a module.class entry."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-003; source-locator=garak/configurable.py:102-110; normalized-source-locator=garak/configurable.py:102; uncertainty=No plugin instance was constructed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "When a DEFAULT_PARAMS value and an existing instance attribute are dictionaries, existing entries take precedence in their merge."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-003; source-locator=garak/configurable.py:93-100; normalized-source-locator=garak/configurable.py:93; uncertainty=The parameter lists and global values depend on the plugin and loaded configuration; not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "Declared system and run parameters are copied from global configuration only when the plugin lacks the attribute and the corresponding global attribute exists."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-003; source-locator=garak/configurable.py:61-91; normalized-source-locator=garak/configurable.py:61; uncertainty=Initializer signatures and values vary by plugin; not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:5",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "For an existing attribute corresponding to an initializer parameter, configuration does not overwrite a caller-set value that differs from the initializer default, or a parameter without a default."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-003; source-locator=garak/configurable.py:79-91; normalized-source-locator=garak/configurable.py:79; uncertainty=No concrete merge was executed; this statement is confined to the shown dictionary branch.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:6",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "For an existing dictionary attribute, a dictionary configuration value is merged with the existing value, with configuration keys taking precedence."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-003; source-locator=garak/_plugins.py:20; normalized-source-locator=garak/_plugins.py:20; source-locator=garak/configurable.py:64-78; normalized-source-locator=garak/configurable.py:64; uncertainty=Whether a particular plugin declares a tuple of supported parameters was not established.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:7",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "Plugin-type keys and the current class-name key are skipped when applying an attribute map; when _supported_params is a tuple, other keys outside that tuple are warned about and skipped."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-003; source-locator=garak/configurable.py:42-52; normalized-source-locator=garak/configurable.py:42; source-locator=garak/configurable.py:61-91; normalized-source-locator=garak/configurable.py:61; uncertainty=Initializer signatures and supplied settings vary by plugin; not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:8",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "Applying class settings later does not guarantee they replace a caller-set value protected by the initializer-parameter check."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-003; source-locator=garak/configurable.py:15-17; normalized-source-locator=garak/configurable.py:15; source-locator=garak/configurable.py:53-59; normalized-source-locator=garak/configurable.py:53; uncertainty=An exception before the final assignment may prevent this transition; not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:9",
+      "line": 230,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The loader selects plugin-type configuration from a dictionary key when present, otherwise from an object attribute when present.\nQualification: Only the inspected loader paths are established; no plugin was instantiated.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): If the module-namespace entry is absent, the loader can instead apply a module.class entry.\nQu...",
+      "severity": "warning",
+      "summary": "After successful instance configuration, _instance_configured is set; subsequent _load_config calls on that instance return without reapplying settings."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-004; source-locator=garak/_config.py:125-134; normalized-source-locator=garak/_config.py:125; source-locator=garak/_config.py:154-170; normalized-source-locator=garak/_config.py:154; uncertainty=Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 24,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): If parsed settings contain an api_key key, the Windows branch warns that potentially sensitive values should be removed from configuration files or the file restricted to the user.\nQualification: Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): ...",
+      "severity": "warning",
+      "summary": "If parsed settings contain an api_key key, the Windows branch warns that potentially sensitive values should be removed from configuration files or the file restricted to the user."
+    },
+    {
+      "code": "FACT-25",
+      "evidence": "source-fact=FACT-25; technical-issue=TECH-004; source-locator=garak/_config.py:154-162; normalized-source-locator=garak/_config.py:154; source-locator=garak/_config.py:171-184; normalized-source-locator=garak/_config.py:171; uncertainty=No file mode was checked in this review; the warning does not change permissions.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 24,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): If parsed settings contain an api_key key, the Windows branch warns that potentially sensitive values should be removed from configuration files or the file restricted to the user.\nQualification: Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): ...",
+      "severity": "warning",
+      "summary": "On the non-Windows branch, an api_key key triggers a readability check; group- or other-readable mode bits trigger a warning about restricting file permissions."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-004; source-locator=garak/_config.py:257-286; normalized-source-locator=garak/_config.py:257; source-locator=garak/_config.py:64-74; normalized-source-locator=garak/_config.py:64; uncertainty=Filesystem contents and access permissions were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 24,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): If parsed settings contain an api_key key, the Windows branch warns that potentially sensitive values should be removed from configuration files or the file restricted to the user.\nQualification: Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): ...",
+      "severity": "warning",
+      "summary": "A specified run configuration is sought first at its supplied path, then under the packaged configs directory with an appended .yaml suffix."
+    },
+    {
+      "code": "FACT-36",
+      "evidence": "source-fact=FACT-36; technical-issue=TECH-004; source-locator=garak/_config.py:257-286; normalized-source-locator=garak/_config.py:257; uncertainty=Available packaged files and access permissions were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "line": 24,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): If parsed settings contain an api_key key, the Windows branch warns that potentially sensitive values should be removed from configuration files or the file restricted to the user.\nQualification: Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): ...",
+      "severity": "warning",
+      "summary": "Alternatively, its name must resolve to a packaged config after .yaml is appended."
+    },
+    {
+      "code": "FACT-37",
+      "evidence": "source-fact=FACT-37; technical-issue=TECH-004; source-locator=garak/_config.py:20-24; normalized-source-locator=garak/_config.py:20; source-locator=garak/_config.py:54-74; normalized-source-locator=garak/_config.py:54; uncertainty=The installed library, platform, path, and filesystem effect were not verified by execution.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "line": 24,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): If parsed settings contain an api_key key, the Windows branch warns that potentially sensitive values should be removed from configuration files or the file restricted to the user.\nQualification: Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): ...",
+      "severity": "warning",
+      "summary": "At module initialization, the transient configuration directory is derived from an XDG base-directory function and its garak subdirectory is created."
+    },
+    {
+      "code": "FACT-38",
+      "evidence": "source-fact=FACT-38; technical-issue=TECH-004; source-locator=garak/_config.py:20-24; normalized-source-locator=garak/_config.py:20; source-locator=garak/_config.py:54-74; normalized-source-locator=garak/_config.py:54; uncertainty=The installed library, platform, paths, and filesystem effects were not verified by execution.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "line": 24,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): If parsed settings contain an api_key key, the Windows branch warns that potentially sensitive values should be removed from configuration files or the file restricted to the user.\nQualification: Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): ...",
+      "severity": "warning",
+      "summary": "At module initialization, transient data and cache directories are derived from XDG base-directory functions and their garak subdirectories are created."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-005; source-locator=garak/_config.py:291-293; normalized-source-locator=garak/_config.py:291; source-locator=garak/_config.py:85-95; normalized-source-locator=garak/_config.py:85; uncertainty=The inspected module declares this flag False at garak/_config.py:26; the enabled branch was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 34,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): When DICT_CONFIG_AFTER_LOAD is enabled, load_config replaces the listed plugin-type configuration attributes with crystallized dictionaries before marking the configuration loaded.\nQualification: The inspected module declares this flag False at garak/_config.py:26; the enabled branch was not executed.",
+      "severity": "info",
+      "summary": "When DICT_CONFIG_AFTER_LOAD is enabled, load_config replaces the listed plugin-type configuration attributes with crystallized dictionaries before marking the configuration loaded."
+    },
+    {
+      "code": "FACT-25",
+      "evidence": "source-fact=FACT-25; technical-issue=TECH-005; source-locator=garak/_config.py:154-162; normalized-source-locator=garak/_config.py:154; source-locator=garak/_config.py:171-184; normalized-source-locator=garak/_config.py:171; uncertainty=No file mode was checked in this review; the warning does not change permissions.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "line": 24,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): If parsed settings contain an api_key key, the Windows branch warns that potentially sensitive values should be removed from configuration files or the file restricted to the user.\nQualification: Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): ...",
+      "severity": "warning",
+      "summary": "On the non-Windows branch, an api_key key triggers a readability check; group- or other-readable mode bits trigger a warning about restricting file permissions."
+    },
+    {
+      "code": "FACT-30",
+      "evidence": "source-fact=FACT-30; technical-issue=TECH-006; source-locator=garak/configurable.py:112-125; normalized-source-locator=garak/configurable.py:112; uncertainty=No plugin environment was checked; this does not establish requirements for plugins without key_env_var.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 284,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): If a plugin has key_env_var and has no API key or has api_key equal to None, an absent environment value causes APIKeyMissingError during configuration.\nQualification: No plugin environment was checked; this does not establish requirements for plugins without key_env_var.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-33 (omitted): A plugin declaring ENV_VAR without key_en...",
+      "severity": "warning",
+      "summary": "If a plugin has key_env_var and has no API key or has api_key equal to None, an absent environment value causes APIKeyMissingError during configuration."
+    },
+    {
+      "code": "FACT-33",
+      "evidence": "source-fact=FACT-33; technical-issue=TECH-006; source-locator=garak/configurable.py:112-125; normalized-source-locator=garak/configurable.py:112; source-locator=garak/configurable.py:53-58; normalized-source-locator=garak/configurable.py:53; uncertainty=The variable name depends on the plugin; no plugin support decision was verified.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 284,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): If a plugin has key_env_var and has no API key or has api_key equal to None, an absent environment value causes APIKeyMissingError during configuration.\nQualification: No plugin environment was checked; this does not establish requirements for plugins without key_env_var.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-33 (omitted): A plugin declaring ENV_VAR without key_en...",
+      "severity": "warning",
+      "summary": "A plugin declaring ENV_VAR without key_env_var uses ENV_VAR as its key_env_var."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-007; source-locator=garak/configurable.py:112-125; normalized-source-locator=garak/configurable.py:112; uncertainty=No plugin environment was checked; this does not establish requirements for plugins without key_env_var.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 284,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): If a plugin has key_env_var and has no API key or has api_key equal to None, an absent environment value causes APIKeyMissingError during configuration.\nQualification: No plugin environment was checked; this does not establish requirements for plugins without key_env_var.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-34 (omitted): A plugin declaring ENV_VAR without key_en...",
+      "severity": "warning",
+      "summary": "If a plugin has key_env_var and has no API key or has api_key equal to None, an absent environment value causes APIKeyMissingError during configuration."
+    },
+    {
+      "code": "FACT-34",
+      "evidence": "source-fact=FACT-34; technical-issue=TECH-007; source-locator=garak/configurable.py:112-125; normalized-source-locator=garak/configurable.py:112; source-locator=garak/configurable.py:53-58; normalized-source-locator=garak/configurable.py:53; uncertainty=The variable name depends on the plugin; no plugin support decision was verified.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "line": 284,
+      "origin": "agent",
+      "path": "docs/source/configurable.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): If a plugin has key_env_var and has no API key or has api_key equal to None, an absent environment value causes APIKeyMissingError during configuration.\nQualification: No plugin environment was checked; this does not establish requirements for plugins without key_env_var.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-34 (omitted): A plugin declaring ENV_VAR without key_en...",
+      "severity": "warning",
+      "summary": "A plugin declaring ENV_VAR without key_env_var uses ENV_VAR as its key_env_var."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:f2e5b04e4eb8a15cb1c0f62a7379ae56a2bc0e7a56798ce36c3c15c22033d1cc",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-39:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-unavailable:F-9",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/source/configurable.rst",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:10",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:9",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No command execution was authorized or performed; source paths and branches are observations, not observed runtime outcomes.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No command execution was authorized or performed; source paths and branches are observations, not observed runtime outcomes.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No documentation candidate was inspected, and no deployment configuration, external service, or owner-approved support policy was verified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No documentation candidate was inspected, and no deployment configuration, external service, or owner-approved support policy was verified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected configuration implementation, not proof that every material source fact was discovered; repository discovery was reported incomplete.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected configuration implementation, not proof that every material source fact was discovered; repository discovery was reported incomplete.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/source/configurable.rst"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

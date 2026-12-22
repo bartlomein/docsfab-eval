@@ -1,0 +1,1201 @@
+{
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 462491,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/b98a856e-60fc-478f-b2a8-d4dcee846426.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "16f0764b5f4ff64b2516f805bc96307a1034a834"
+    },
+    "runId": "b98a856e-60fc-478f-b2a8-d4dcee846426",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "attempt": 1,
+      "class": "contract-shape",
+      "code": "json-unexpected-token",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "verify-technical-accuracy"
+    }
+  ],
+  "htmlReport": {
+    "digestSha256": "14196785bc056b50dafe9d3e60011d125d463aea7d9ae5c25042da1c9641b7c0",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/b98a856e-60fc-478f-b2a8-d4dcee846426/index.html",
+    "url": "http://127.0.0.1:8787/reports/b98a856e-60fc-478f-b2a8-d4dcee846426/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:24:08.956Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 10,
+          "started": 10
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 36,
+            "started": 36
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 36,
+          "started": 36
+        },
+        "usage": {
+          "cacheRead": 116123,
+          "cacheWrite": 20248,
+          "input": 30,
+          "output": 2657,
+          "total": 139058,
+          "turns": 10
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:25:18.556Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 29,
+            "started": 29
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 29,
+          "started": 29
+        },
+        "usage": {
+          "cacheRead": 152678,
+          "cacheWrite": 38467,
+          "input": 21,
+          "output": 3042,
+          "total": 194208,
+          "turns": 7
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:26:26.541Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 15,
+            "started": 15
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 15,
+          "started": 15
+        },
+        "usage": {
+          "cacheRead": 72604,
+          "cacheWrite": 35665,
+          "input": 12,
+          "output": 2265,
+          "total": 110546,
+          "turns": 4
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:27:35.151Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 14,
+            "started": 14
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 14,
+          "started": 14
+        },
+        "usage": {
+          "cacheRead": 50282,
+          "cacheWrite": 41089,
+          "input": 9,
+          "output": 2173,
+          "total": 93553,
+          "turns": 3
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:28:27.550Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 12,
+          "started": 12
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 34,
+            "started": 34
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 34,
+          "started": 34
+        },
+        "usage": {
+          "cacheRead": 309170,
+          "cacheWrite": 40171,
+          "input": 36,
+          "output": 3197,
+          "total": 352574,
+          "turns": 12
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:29:02.183Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 4804,
+          "cacheWrite": 5776,
+          "input": 6,
+          "output": 389,
+          "total": 10975,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:31:07.749Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 14,
+            "started": 14
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 15,
+          "started": 15
+        },
+        "usage": {
+          "cacheRead": 99995,
+          "cacheWrite": 47418,
+          "input": 12,
+          "output": 17118,
+          "total": 164543,
+          "turns": 4
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "nextSteps": [
+    "docsfab runs show b98a856e-60fc-478f-b2a8-d4dcee846426 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-14",
+      "review-finding-location-partial:F-15",
+      "review-finding-location-partial:F-16",
+      "review-finding-location-partial:F-17",
+      "review-finding-location-partial:F-18",
+      "review-finding-location-partial:F-19",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-20",
+      "review-finding-location-partial:F-21",
+      "review-finding-location-partial:F-22",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-findings-coverage-unverified:verify-technical-accuracy:doc/en/historical-notes.rst",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:10",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:11",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:12",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:13",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:14",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:15",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:16",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:9",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No repository commands, tests, packaged artifact, installed plugins, or external environment were executed or inspected.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No repository commands, tests, packaged artifact, installed plugins, or external environment were executed or inspected.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory phase; no page claim or omission has been assessed.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory phase; no page claim or omission has been assessed.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The inventory is bounded to the inspected current-revision entry-point, configuration, and package-metadata spans. Repository discovery is incomplete, and historical release behavior and other implementation paths remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The inventory is bounded to the inspected current-revision entry-point, configuration, and package-metadata spans. Repository discovery is incomplete, and historical release behavior and other implementation paths remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:doc/en/historical-notes.rst",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "wrong-version-instruction"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (text, navigation; 296 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 83 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No historical-release source matched to the 2.x/3.x claims; current source only supports current-facing contradictions.",
+      "No rendered checks or participant attempts; human and agent outcomes are both empty.",
+      "No repository commands, tests, packaged artifact, installed plugins, or external environment were executed or inspected.",
+      "The documentation candidate was not inspected in this inventory phase; no page claim or omission has been assessed.",
+      "The inventory is bounded to the inspected current-revision entry-point, configuration, and package-metadata spans. Repository discovery is incomplete, and historical release behavior and other implementation paths remain unverified.",
+      "The six-dimension technical fact inventory is bounded-not-proven; current-source inventory does not establish complete coverage of material historical-page facts.",
+      "Reviewed 1 of 291 tracked Markdown pages in the repository, not the whole documentation set; the approved target is an RST page.",
+      "Repository text and navigation discovery incomplete with 296 recorded gaps; only the approved page and selected evidence were directly inspected.",
+      "Historical 2.x and 3.x claims lack version-matched source; a current-source contradiction does not independently disprove every historical assertion.",
+      "No rendered delivery or deterministic RST validation; native checks unavailable and template audit marked unsupported-format.",
+      "No independent human or agent audience attempt ran; no representative scenario oracle or verified task outcomes.",
+      "No approved exhaustive product reference model, systematic constraint review, or longitudinal evidence was supplied.",
+      "The selected rubric set has no historical-note/reference rubric matching this page: API-reference requires HTTP endpoints, authentication, and responses; task and concept rubrics also do not match."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "6379590283ee9359fc037f6da7d7192ceb793cfab38aa5969bd3dc6baa1d8607",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "16f0764b5f4ff64b2516f805bc96307a1034a834",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (text, navigation; 296 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 83 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "No historical-release source matched to the 2.x/3.x claims; current source only supports current-facing contradictions.",
+      "No rendered checks or participant attempts; human and agent outcomes are both empty.",
+      "No repository commands, tests, packaged artifact, installed plugins, or external environment were executed or inspected.",
+      "The documentation candidate was not inspected in this inventory phase; no page claim or omission has been assessed.",
+      "The inventory is bounded to the inspected current-revision entry-point, configuration, and package-metadata spans. Repository discovery is incomplete, and historical release behavior and other implementation paths remain unverified.",
+      "The six-dimension technical fact inventory is bounded-not-proven; current-source inventory does not establish complete coverage of material historical-page facts.",
+      "Reviewed 1 of 291 tracked Markdown pages in the repository, not the whole documentation set; the approved target is an RST page.",
+      "Repository text and navigation discovery incomplete with 296 recorded gaps; only the approved page and selected evidence were directly inspected.",
+      "Historical 2.x and 3.x claims lack version-matched source; a current-source contradiction does not independently disprove every historical assertion.",
+      "No rendered delivery or deterministic RST validation; native checks unavailable and template audit marked unsupported-format.",
+      "No independent human or agent audience attempt ran; no representative scenario oracle or verified task outcomes.",
+      "No approved exhaustive product reference model, systematic constraint review, or longitudinal evidence was supplied.",
+      "The selected rubric set has no historical-note/reference rubric matching this page: API-reference requires HTTP endpoints, authentication, and responses; task and concept rubrics also do not match."
+    ]
+  },
+  "resultSha256": "8ff29d6c19057d16d2e2fdee8d605d6ab68f3243eb6bbed36e0cd2c842a74abe",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-unframed-reply",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 3,
+        "physicalRequests": 3,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 0,
+        "parseOffset": 0,
+        "redactions": 0,
+        "replyChars": 21,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 21,
+            "role": "head",
+            "start": 0,
+            "text": "insufficient-evidence"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-token",
+          "offset": 0,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 21,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "json-unexpected-token",
+        "location": "$response"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 3,
+        "physicalRequests": 3,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "verify-technical-accuracy"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "F-10",
+      "evidence": "src/_pytest/config/findpaths.py:306-315; src/_pytest/config/findpaths.py:331-342: TECH-001 FACT-4; bounded source inventory.",
+      "id": "F-10",
+      "line": 306,
+      "origin": "agent",
+      "path": "src/_pytest/config/findpaths.py",
+      "recommendation": "Assess only under an established current configuration-reference requirement.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-4 (defaults-and-overrides): explicit config file replaces discovery and -o/--override-ini updates configuration; not a proven omission defect for historical notes. Uncertainty: Configuration selection was not executed; this describes the cited revision only."
+    },
+    {
+      "code": "F-11",
+      "evidence": "src/_pytest/config/findpaths.py:166-202: TECH-001 FACT-5; bounded source inventory.",
+      "id": "F-11",
+      "line": 166,
+      "origin": "agent",
+      "path": "src/_pytest/config/findpaths.py",
+      "recommendation": "Evaluate current discovery precedence only if required by historical-page scope.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-5 (defaults-and-overrides): discovery checks pytest.toml, .pytest.toml, pytest.ini, .pytest.ini, pyproject.toml, tox.ini, setup.cfg in order; absence from historical page is not a proven defect. Uncertainty: The search was not executed; whether a particular file qualifies depends on its contents and the loader."
+    },
+    {
+      "code": "F-12",
+      "evidence": "src/_pytest/config/__init__.py:1495-1503; src/_pytest/config/__init__.py:1530-1537: TECH-001 FACT-6; bounded source inventory.",
+      "id": "F-12",
+      "line": 1495,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Confirm page scope before requiring current option-order coverage.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-6 (defaults-and-overrides): enabled PYTEST_ADDOPTS precedes arguments and configured addopts is prepended afterward; absent from historical page, not established as a defect. Uncertainty: Argument parsing was not executed; plugin or parser effects beyond the cited operations were not assessed."
+    },
+    {
+      "code": "F-13",
+      "evidence": "src/_pytest/config/__init__.py:172-186: TECH-001 FACT-7; bounded source inventory.",
+      "id": "F-13",
+      "line": 172,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Assess only if current main defaults are a required historical topic.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-7 (defaults-and-overrides): pytest.main reads sys.argv[1:] by default; not a proven defect when omitted from historical page. Uncertainty: The entry point was not executed."
+    },
+    {
+      "code": "F-14",
+      "evidence": "src/_pytest/config/__init__.py:1344-1354: TECH-001 FACT-8; bounded source inventory.",
+      "id": "F-14",
+      "line": 1344,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Assess only if current mutable-state behavior is required on a historical page.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-8 (mutable-state): pythonpath entries are prepended to sys.path and cleanup removes matching entries still present; absent from page, not a proven defect. Uncertainty: Cleanup was not executed; the cited removal checks membership rather than preserving an original sys.path snapshot."
+    },
+    {
+      "code": "F-15",
+      "evidence": "src/_pytest/config/__init__.py:191-215: TECH-001 FACT-9; bounded source inventory.",
+      "id": "F-15",
+      "line": 191,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Assess only if process-state effects belong in this historical page.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-9 (mutable-state): ordinary pytest.main sets PYTEST_VERSION and restores or removes its previous value; not a proven defect when omitted. Uncertainty: The path was not executed; the early --version return precedes this mutation."
+    },
+    {
+      "code": "F-16",
+      "evidence": "src/_pytest/config/__init__.py:1541-1551: TECH-001 FACT-10; bounded source inventory.",
+      "id": "F-16",
+      "line": 1541,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Require separate scope and external-plugin evidence before claiming support obligations.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-10 (destination-and-trust): unless disabled, startup asks plugin manager to load installed pytest11 entry points; not a proven omission defect. Uncertainty: No installed distribution, plugin code, or deployment configuration was inspected or executed; this is not a support decision."
+    },
+    {
+      "code": "F-17",
+      "evidence": "src/_pytest/config/__init__.py:200-207: TECH-001 FACT-11; bounded source inventory.",
+      "id": "F-17",
+      "line": 200,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Assess only if current exit-status contract is required for this page.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-11 (error-status-retry): pytest.main casts recognized hook results to ExitCode and returns other integer results unchanged; omission is not a proven historical-page defect. Uncertainty: The hook path was not executed; the result depends on the invoked hook."
+    },
+    {
+      "code": "F-18",
+      "evidence": "src/_pytest/config/__init__.py:99-121: TECH-001 FACT-12; bounded source inventory.",
+      "id": "F-18",
+      "line": 99,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Assess status mapping under a separately established current reference requirement.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-12 (error-status-retry): ExitCode declares OK=0, TESTS_FAILED=1, INTERRUPTED=2, INTERNAL_ERROR=3, USAGE_ERROR=4, NO_TESTS_COLLECTED=5; not a proven omission defect. Uncertainty: These are declarations in the frozen revision; no test run established which conditions produce each status."
+    },
+    {
+      "code": "F-19",
+      "evidence": "src/_pytest/config/__init__.py:195-215: TECH-001 FACT-13; bounded source inventory.",
+      "id": "F-19",
+      "line": 195,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Assess only if current error handling is required in historical notes.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-13 (error-status-retry): pytest.main returns USAGE_ERROR for ConftestImportFailure during config prep or caught UsageError; not a proven page defect. Uncertainty: Neither error path was executed; other exceptions are not covered by this statement."
+    },
+    {
+      "code": "F-20",
+      "evidence": "src/_pytest/config/__init__.py:1422-1433: TECH-001 FACT-14; bounded source inventory.",
+      "id": "F-20",
+      "line": 1422,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Require historical relevance before classifying omission as a defect.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-14 (environment-prerequisite): configured minversion above the running version raises UsageError; omitted but not a proven page defect. Uncertainty: The comparison branch was not executed; no historical version requirement is inferred."
+    },
+    {
+      "code": "F-21",
+      "evidence": "pyproject.toml:48-56: TECH-001 FACT-15; bounded source inventory.",
+      "id": "F-21",
+      "line": 48,
+      "origin": "agent",
+      "path": "pyproject.toml",
+      "recommendation": "Assess only if current installation prerequisites are required here.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-15 (environment-prerequisite): metadata conditionally declares colorama on Windows and exceptiongroup and tomli below Python 3.11; not a proven page omission defect. Uncertainty: Dependency resolution and installation were not observed."
+    },
+    {
+      "code": "F-22",
+      "evidence": "pyproject.toml:27-27; pyproject.toml:8-10: TECH-001 FACT-16; bounded source inventory.",
+      "id": "F-22",
+      "line": 27,
+      "origin": "agent",
+      "path": "pyproject.toml",
+      "recommendation": "Require version-matched historical evidence before suggesting earlier releases require Python 3.10.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-16 (environment-prerequisite): metadata declares Python 3.10 or newer; omission is not a proven historical-page defect. Uncertainty: This is a declaration for the frozen revision, not evidence of historical release requirements or installation in a particular environment."
+    },
+    {
+      "code": "F-7",
+      "evidence": "src/_pytest/config/__init__.py:342-365: TECH-001 FACT-1; bounded current entry-point inventory.",
+      "id": "F-7",
+      "line": 342,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "If current entry-point coverage is separately required, assess this behavior against its own page and version; do not infer a historical-page obligation.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-1 (input-representations): current _prepareconfig routes plugin-name strings to consider_pluginarg and registers other plugin objects; omitted by historical page, not established as a historical-page defect. Uncertainty: Plugin initialization and any external plugin behavior were not executed."
+    },
+    {
+      "code": "F-8",
+      "evidence": "src/_pytest/config/__init__.py:342-354: TECH-001 FACT-2; bounded source inventory.",
+      "id": "F-8",
+      "line": 342,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Assess only if a current entry-point contract is required for this page.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-2 (input-representations): _prepareconfig rejects arguments neither path-like nor a list with TypeError; absent from historical page, not a proven defect. Uncertainty: The branch was not executed; this does not establish handling of every possible list element."
+    },
+    {
+      "code": "F-9",
+      "evidence": "src/_pytest/config/__init__.py:172-186; src/_pytest/config/__init__.py:342-354: TECH-001 FACT-3; bounded source inventory.",
+      "id": "F-9",
+      "line": 172,
+      "origin": "agent",
+      "path": "src/_pytest/config/__init__.py",
+      "recommendation": "Assess separately if a current entry-point reference is in scope.",
+      "severity": "info",
+      "summary": "TECH-001 FACT-3 (input-representations): pytest.main accepts list arguments or a path-like argument converted to a list; absent from historical page, not a proven defect. Uncertainty: The source path was inspected but not executed; this describes the frozen revision, not historical releases."
+    },
+    {
+      "code": "HIST-001",
+      "evidence": "repository-source: src/_pytest/nodes.py:352-386; evaluate-document-quality F-1: doc/en/historical-notes.rst:36-75; src/_pytest/nodes.py:352-386: Current marker access methods do not include get_marker; HIST-001 review-documentation.",
+      "id": "finding:review-documentation:HIST-001:1",
+      "line": 36,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Identify `get_marker` as a removed historical API, while retaining the applicable replacement guidance.",
+      "severity": "warning",
+      "summary": "The page says `Node.get_marker(name)` is deprecated, which suggests readers can still call it. The current `Node` implementation provides `iter_markers` and `get_closest_marker`, but no `get_marker` method."
+    },
+    {
+      "code": "HIST-002",
+      "evidence": "repository-source: src/_pytest/fixtures.py:1871-1900; evaluate-document-quality F-2: doc/en/historical-notes.rst:135-138; src/_pytest/fixtures.py:1871-1900; doc/en/deprecations.rst:1192-1210: HIST-002 review-documentation, source registration and versionremoved note.",
+      "id": "finding:review-documentation:HIST-002:2",
+      "line": 135,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Remove the claim of continuing prefix support and distinguish the historical syntax from currently discoverable fixtures.",
+      "severity": "warning",
+      "summary": "The page says functions named `pytest_funcarg__NAME` remain supported. Current fixture discovery registers only objects of type `FixtureFunctionDefinition`, so that name prefix alone does not declare a fixture. A reader adapting old code could retain a fixture that pytest does not discover."
+    },
+    {
+      "code": "HIST-003",
+      "evidence": "repository-source: src/_pytest/mark/structures.py:137-163; evaluate-document-quality F-3: doc/en/historical-notes.rst:179-189; src/_pytest/mark/structures.py:137-163; src/_pytest/mark/structures.py:183-233: HIST-003 review-documentation; current conversion and arity check.",
+      "id": "finding:review-documentation:HIST-003:3",
+      "line": 179,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "State that the illustrated legacy parameter-marking syntax is no longer supported, rather than describing its removal as a future plan.",
+      "severity": "warning",
+      "summary": "The page presents `pytest.mark.xfail((\"6*9\", 42))` inside `parametrize` values as an old syntax merely planned for removal in pytest 4.0. Current parameter parsing does not unpack the `MarkDecorator` into marked values; it checks the resulting values against the two argument names. Readers cannot use the example to interpret current parametrization behavior."
+    },
+    {
+      "code": "HIST-004",
+      "evidence": "repository-source: src/_pytest/skipping.py:98-119; evaluate-document-quality F-4: doc/en/historical-notes.rst:229-234; src/_pytest/skipping.py:98-119: HIST-004 review-documentation; the supplied string is compiled unchanged.",
+      "id": "finding:review-documentation:HIST-004:4",
+      "line": 233,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Use `(3,3)` in the explanation to match the condition supplied in the example.",
+      "severity": "info",
+      "summary": "The page says the preceding condition `sys.version_info >= (3,3)` is evaluated as `sys.version_info >= (3,0)`. The evaluator compiles and evaluates the supplied condition string, without changing that version tuple. The differing value misexplains the example."
+    },
+    {
+      "code": "HIST-005",
+      "evidence": "repository-source: src/pytest/__init__.py:98-185; evaluate-document-quality F-5: doc/en/historical-notes.rst:266-279; src/pytest/__init__.py:1-185: HIST-005 review-documentation; module imports and exports show no config attribute.",
+      "id": "finding:review-documentation:HIST-005:5",
+      "line": 270,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Replace the global `pytest.config` example with an approach that obtains configuration through a currently supported API, preserving the distinction between string and boolean conditions.",
+      "severity": "warning",
+      "summary": "The purported boolean-condition equivalent calls `pytest.config.getvalue(\"db\")`. The current `pytest` public module does not expose `config`, so a reader copying this expression cannot obtain the configuration that way. This review covered 1 of 291 tracked Markdown pages, not the whole documentation set."
+    },
+    {
+      "code": "HIST-006",
+      "evidence": "repository-source: src/pytest/__init__.py:43-61; evaluate-document-quality F-6: doc/en/historical-notes.rst:307-310; src/pytest/__init__.py:43-61; src/pytest/__init__.py:98-160: HIST-006 review-documentation; Instance absent from imports and public export list.",
+      "id": "finding:review-documentation:HIST-006:6",
+      "line": 310,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Limit the current import advice to objects actually exposed through `pytest`, and describe `Instance` separately as historical.",
+      "severity": "info",
+      "summary": "The page says users can import `pytest` and access all the listed objects through it, including `Instance`. The public module imports `Module`, `Function`, `Class`, `File`, and `Item`, but does not expose `Instance`. A reader looking for `pytest.Instance` cannot find it."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:342-365; normalized-source-locator=src/_pytest/config/__init__.py:342; uncertainty=Plugin initialization and any external plugin behavior were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:1541-1551; normalized-source-locator=src/_pytest/config/__init__.py:1541; uncertainty=No installed distribution, plugin code, or deployment configuration was inspected or executed; this is not a support decision.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:10",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "Unless disabled by PYTEST_DISABLE_PLUGIN_AUTOLOAD or the parsed disable_plugin_autoload option, configuration startup asks the plugin manager to load installed pytest11 entry-point plugins."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:200-207; normalized-source-locator=src/_pytest/config/__init__.py:200; uncertainty=The hook path was not executed; the result depends on the invoked hook.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:11",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "After the command-line-main hook returns, pytest.main converts a recognized result to ExitCode and returns an unrecognized integer result unchanged."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:99-121; normalized-source-locator=src/_pytest/config/__init__.py:99; uncertainty=These are declarations in the frozen revision; no test run established which conditions produce each status.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:12",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "ExitCode declares OK=0, TESTS_FAILED=1, INTERRUPTED=2, INTERNAL_ERROR=3, USAGE_ERROR=4, and NO_TESTS_COLLECTED=5."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:195-215; normalized-source-locator=src/_pytest/config/__init__.py:195; uncertainty=Neither error path was executed; other exceptions are not covered by this statement.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:13",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "pytest.main returns USAGE_ERROR for a ConftestImportFailure during configuration preparation or a caught UsageError."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:1422-1433; normalized-source-locator=src/_pytest/config/__init__.py:1422; uncertainty=The comparison branch was not executed; no historical version requirement is inferred.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:14",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "If configured minversion exceeds the running pytest version, configuration raises UsageError."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-001; source-locator=pyproject.toml:48-56; normalized-source-locator=pyproject.toml:48; uncertainty=Dependency resolution and installation were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:15",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "Package metadata conditionally declares colorama on Windows, exceptiongroup below Python 3.11, and tomli below Python 3.11 as dependencies."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-001; source-locator=pyproject.toml:27-27; normalized-source-locator=pyproject.toml:27; source-locator=pyproject.toml:8-10; normalized-source-locator=pyproject.toml:8; uncertainty=This is a declaration for the frozen revision, not evidence of historical release requirements or installation in a particular environment.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:16",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "Package metadata declares pytest requires Python 3.10 or newer."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:342-354; normalized-source-locator=src/_pytest/config/__init__.py:342; uncertainty=The branch was not executed; this does not establish handling of every possible list element.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "_prepareconfig raises TypeError when supplied arguments are neither path-like nor a list."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:172-186; normalized-source-locator=src/_pytest/config/__init__.py:172; source-locator=src/_pytest/config/__init__.py:342-354; normalized-source-locator=src/_pytest/config/__init__.py:342; uncertainty=The source path was inspected but not executed; this describes the frozen revision, not historical releases.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "pytest.main accepts a list of argument strings or a single path-like argument; _prepareconfig converts the path-like argument to a one-element list."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-001; source-locator=src/_pytest/config/findpaths.py:306-315; normalized-source-locator=src/_pytest/config/findpaths.py:306; source-locator=src/_pytest/config/findpaths.py:331-342; normalized-source-locator=src/_pytest/config/findpaths.py:331; uncertainty=Configuration selection was not executed; this describes the cited revision only.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "An explicit configuration file is loaded instead of automatic configuration-file discovery, and parsed -o/--override-ini values update the selected configuration dictionary."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-001; source-locator=src/_pytest/config/findpaths.py:166-202; normalized-source-locator=src/_pytest/config/findpaths.py:166; uncertainty=The search was not executed; whether a particular file qualifies depends on its contents and the loader.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:5",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "Automatic configuration discovery checks pytest.toml, .pytest.toml, pytest.ini, .pytest.ini, pyproject.toml, tox.ini, then setup.cfg in that order at each searched directory."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:1495-1503; normalized-source-locator=src/_pytest/config/__init__.py:1495; source-locator=src/_pytest/config/__init__.py:1530-1537; normalized-source-locator=src/_pytest/config/__init__.py:1530; uncertainty=Argument parsing was not executed; plugin or parser effects beyond the cited operations were not assessed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:6",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "When addopts processing is enabled, parsed PYTEST_ADDOPTS arguments precede supplied arguments, and configured addopts arguments are subsequently prepended."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:172-186; normalized-source-locator=src/_pytest/config/__init__.py:172; uncertainty=The entry point was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:7",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "When pytest.main receives no args argument, it reads arguments from sys.argv[1:]."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:1344-1354; normalized-source-locator=src/_pytest/config/__init__.py:1344; uncertainty=Cleanup was not executed; the cited removal checks membership rather than preserving an original sys.path snapshot.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:8",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "Configured pythonpath entries are inserted at the front of sys.path, and cleanup removes matching entries that remain present."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-001; source-locator=src/_pytest/config/__init__.py:191-215; normalized-source-locator=src/_pytest/config/__init__.py:191; uncertainty=The path was not executed; the early --version return precedes this mutation.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:9",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): When plugins are supplied to _prepareconfig, plugin names are passed to consider_pluginarg and other plugin objects are registered.\nQualification: Plugin initialization and any external plugin behavior were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): _prepareconfig raises TypeError when supplied arguments are neither path-like nor a list.\nQuali...",
+      "severity": "info",
+      "summary": "During the ordinary pytest.main path, PYTEST_VERSION is set to the current version and its previous value is restored on exit, or removed if it was previously absent."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:f2b09ab81f008076fb8c54b80e6fe0f0e2d852988dfebd0a77fad5f61dc7ee26",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-14",
+      "review-finding-location-partial:F-15",
+      "review-finding-location-partial:F-16",
+      "review-finding-location-partial:F-17",
+      "review-finding-location-partial:F-18",
+      "review-finding-location-partial:F-19",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-20",
+      "review-finding-location-partial:F-21",
+      "review-finding-location-partial:F-22",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-findings-coverage-unverified:verify-technical-accuracy:doc/en/historical-notes.rst",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:10",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:11",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:12",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:13",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:14",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:15",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:16",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:9",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No repository commands, tests, packaged artifact, installed plugins, or external environment were executed or inspected.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No repository commands, tests, packaged artifact, installed plugins, or external environment were executed or inspected.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory phase; no page claim or omission has been assessed.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory phase; no page claim or omission has been assessed.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The inventory is bounded to the inspected current-revision entry-point, configuration, and package-metadata spans. Repository discovery is incomplete, and historical release behavior and other implementation paths remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The inventory is bounded to the inspected current-revision entry-point, configuration, and package-metadata spans. Repository discovery is incomplete, and historical release behavior and other implementation paths remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:doc/en/historical-notes.rst"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

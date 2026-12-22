@@ -1,0 +1,152 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 13bf793d-e611-42ff-8b1f-0dfe1db16657: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 13bf793d-e611-42ff-8b1f-0dfe1db16657: succeeded
+
+VERDICT
+  review-documentation 13bf793d
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 13bf793d-e611-42ff-8b1f-0dfe1db16657 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/13bf793d-e611-42ff-8b1f-0dfe1db16657.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 13bf793d-e611-42ff-8b1f-0dfe1db16657
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 8afd62105cf46e7251f56645253e15cfcd1da678
+  Exit code: 0
+  Duration: 4m 25s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from changelogs/0.4.x.md at line 364. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 22 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 13bf793d-e611-42ff-8b1f-0dfe1db16657` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (36)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:a13272b692a8e3206f33f3b0ff4e1b74e003cf6527ffe0816bd15b5b52d7bbcb
+  [warning] F-2 at docs/concepts/projects/init.md:40: TECH-005: FACT-13 .python-version respects existing version-file checks (Filesystem-dependent checks were not executed.); FACT-15 Python requirement precedence (Interpreter discovery and downloads were not executed; availability is environment-dependent.); FACT-26 find_or_download can use configured mirrors (No network request or download was observed; actual destination, availability, and mirror configuration require separate evidence.); FACT-36 environment-dependent selected requirement (Which branch s...
+  Identity: F-2; origin: agent
+  Evidence: docs/concepts/projects/init.md:40-60; crates/uv/src/commands/project/init.rs:361-395,449-482,543-560,610-705: Source branches qualify shown Python version; no interpreter or network operation observed.; crates/uv/src/commands/project/init.rs:449-482: Source locator of admitted technical fact FACT-13, carried by the host from the admitted technical verification result.; crates/uv/src/settings.rs:577-577: Source locator of admitted technical fact FACT-13, carried by the host from the admitted technical ver...
+  Recommendation: Explain Python selection precedence, pin-file checks, and possible interpreter acquisition as conditional behavior.
+  [warning] F-3 at docs/concepts/projects/init.md:331: TECH-007: FACT-16 packaged apps, libraries, and bare projects with build systems attempt author inference unless --author-from overrides (Git configuration and whether inference succeeds were not observed.); FACT-17 unpackaged apps and bare without build system do not infer it by default (Source inspected; generated TOML was not observed.); FACT-37 author depends on Git name or email (No Git configuration was inspected and the lookup was not executed.). Bare blanket metadata claim conflicts with the buil...
+  Identity: F-3; origin: agent
+  Evidence: docs/concepts/projects/init.md:331-342; crates/uv/src/commands/project/init.rs:757-764,870-884,1268-1327: Source selects author inference by project kind; actual Git config unknown.; crates/uv/src/commands/project/init.rs:757-764: Source locator of admitted technical fact FACT-16, carried by the host from the admitted technical verification result.; crates/uv/src/commands/project/init.rs:870-884: Source locator of admitted technical fact FACT-16, carried by the host from the admitted technical verificati...
+  Recommendation: Qualify bare author claim for build-system choice and author override; distinguish optional Git inference from guaranteed output.
+  [warning] FACT-23 at docs/concepts/projects/init.md:20: When a discovered workspace neither excludes nor already includes the new project, project initialization adds its path to the parent workspace's pyproject.toml.
+  Identity: finding:verify-technical-accuracy:TECH-004:4:fact:1; origin: agent
+  Evidence: source-fact=FACT-23; technical-issue=TECH-004; source-locator=crates/uv/src/commands/project/init.rs:398-448; normalized-source-locator=crates/uv/src/commands/project/init.rs:398; uncertainty=Workspace discovery, membership, and filesystem effects were not executed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-23 (omitted): When a discovered workspace neither excludes nor already includes the new project, project initialization adds its path to the parent workspace's pyproject.toml.
+Qualification: Workspace discovery, membership, and filesystem effects were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-24 (omitted): If an eligible parent workspace is discovered, initialization ...
+  [warning] FACT-24 at docs/concepts/projects/init.md:20: If an eligible parent workspace is discovered, initialization can write the parent workspace's pyproject.toml as well as files under the new project path.
+  Identity: finding:verify-technical-accuracy:TECH-004:4:fact:2; origin: agent
+  Evidence: source-fact=FACT-24; technical-issue=TECH-004; source-locator=crates/uv/src/commands/project/init.rs:411-448; normalized-source-locator=crates/uv/src/commands/project/init.rs:411; uncertainty=The applicable workspace configuration and write permissions are unknown.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-23 (omitted): When a discovered workspace neither excludes nor already includes the new project, project initialization adds its path to the parent workspace's pyproject.toml.
+Qualification: Workspace discovery, membership, and filesystem effects were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-24 (omitted): If an eligible parent workspace is discovered, initialization ...
+  [warning] FACT-29 at docs/concepts/projects/init.md:20: A parent-workspace discovery error other than missing pyproject or non-workspace stops project initialization unless --no-workspace is selected.
+  Identity: finding:verify-technical-accuracy:TECH-004:4:fact:3; origin: agent
+  Evidence: source-fact=FACT-29; technical-issue=TECH-004; source-locator=crates/uv/src/commands/project/init.rs:312-355; normalized-source-locator=crates/uv/src/commands/project/init.rs:312; uncertainty=Workspace discovery was not executed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-23 (omitted): When a discovered workspace neither excludes nor already includes the new project, project initialization adds its path to the parent workspace's pyproject.toml.
+Qualification: Workspace discovery, membership, and filesystem effects were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-24 (omitted): If an eligible parent workspace is discovered, initialization ...
+  Findings shown: 5 of 36 (severity, then id); 31 more: docsfab runs show 13bf793d-e611-42ff-8b1f-0dfe1db16657 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No commands were authorized or executed; generated files, subprocess outcomes, and interpreter selection were not observed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands were authorized or executed; generated files, subprocess outcomes, and interpreter selection were not observed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No documentation candidate was inspected or compared.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No documentation candidate was inspected or compared.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a revision-bound source inventory, not a completeness proof; host-reported repository discovery is incomplete.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a revision-bound source inventory, not a completeness proof; host-reported repository discovery is incomplete.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/concepts/projects/init.md
+  Limitation: review-finding-fact-metadata-omitted: 2
+  Limitation: review-finding-fact-source-partial: 96
+  Limitation: review-finding-location-partial: 25
+  Limitation: review-findings-duplicate: 26
+  Limitation: per-item codes counted above are listed by docsfab runs show 13bf793d-e611-42ff-8b1f-0dfe1db16657 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/13bf793d-e611-42ff-8b1f-0dfe1db16657/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 130 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 59 host-owned metadata fields and derived 8 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Human and agent task/understanding outcomes and a scenario oracle are unavailable; neither population has an observed attempt.
+  Limitation: Source-delivery checks, rendered navigation, accessibility, localization, legal/support review, and runtime checks are unavailable.
+  Limitation: No commands were authorized or executed; generated files, subprocess outcomes, and interpreter selection were not observed.
+  Limitation: No documentation candidate was inspected or compared.
+  Limitation: This is a revision-bound source inventory, not a completeness proof; host-reported repository discovery is incomplete.
+  Limitation: Reviewed 1 of 197 tracked Markdown pages, not the whole documentation set; 130 repository discovery gaps remain.
+  Limitation: No human or agent audience attempt ran; no pre-existing scenario oracle or participant authority was supplied.
+  Limitation: No rendered page, bound documentation checks, working links, accessibility or localization check was supplied; lint status unavailable and template mapping unmapped.
+  Limitation: Product version, actual runtime environment, representative audience, explicit outcomes, and approved model beyond frozen source were not supplied.
+  Limitation: The conceptual-path page mixes explanations and procedural examples; concept-guide versus task-guide rubric eligibility is ambiguous. No score or quality-score.json is available.
+  Limitation: Assurance-system and longitudinal evidence unavailable.
+  Review findings: partial (36)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:a13272b692a8e3206f33f3b0ff4e1b74e003cf6527ffe0816bd15b5b52d7bbcb
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/13bf793d-e611-42ff-8b1f-0dfe1db16657/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/13bf793d-e611-42ff-8b1f-0dfe1db16657/quality-report.md
+
+SCAN
+  Repository scan: 26 finding(s); effective advisory.
+exit=0

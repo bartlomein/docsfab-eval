@@ -1,0 +1,2248 @@
+{
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 659843,
+    "exitCode": 1,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/e1a9388f-29da-4dda-9c83-f13c5442292c.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "3b471a9a2136447a4d1dd19fd4c4b6aafddba445"
+    },
+    "runId": "e1a9388f-29da-4dda-9c83-f13c5442292c",
+    "status": "failed",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "run"
+    },
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "step",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 1,
+      "class": "contract-shape",
+      "code": "evaluation-schema-required",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "class": "contract-shape",
+      "code": "quality-envelope-json",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 4,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "htmlReport": null,
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:40:10.824Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 18,
+          "started": 18
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 17,
+            "started": 17
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 17,
+          "started": 17
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 305458,
+          "output": 7938,
+          "total": 313396,
+          "turns": 18
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:41:09.758Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 20,
+          "started": 20
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 19,
+            "started": 19
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 19,
+          "started": 19
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 481199,
+          "output": 10843,
+          "total": 492042,
+          "turns": 20
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:41:57.480Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 3,
+            "started": 3
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 3,
+          "started": 3
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 63269,
+          "output": 10431,
+          "total": 73700,
+          "turns": 4
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:42:14.941Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 12,
+          "started": 12
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 11,
+            "started": 11
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 11,
+          "started": 11
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 102945,
+          "output": 1963,
+          "total": 104908,
+          "turns": 12
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 4,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:50:24.935Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 4,
+            "started": 4
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 4,
+          "started": 4
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 234360,
+          "output": 23470,
+          "total": 257830,
+          "turns": 6
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "nextSteps": [
+    "docsfab runs show e1a9388f-29da-4dda-9c83-f13c5442292c --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "The bounded malformed-response correction policy ended. Inspect admitted attempt evidence and correct the stage producer or response contract before starting a new run."
+  ],
+  "product": {
+    "disposition": null,
+    "findings": [],
+    "limitations": [
+      "structured-product-outcome-unavailable",
+      "planner-diagnostic-unavailable",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/user_guide/debugging.rst",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: docs/user_guide/debugging.rst.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: docs/user_guide/debugging.rst.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:31>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:31>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:36>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:36>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:28>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:28>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:31>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:31>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:36>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:36>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:28>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:28>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/user_guide/debugging.rst",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": null,
+  "resultSha256": "e01dd99d5c4c797370bd434e7f352c875f23c4111be76cdabc17f467c615d516",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 1,
+        "physicalRequests": 1,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "evaluation-schema-required",
+        "location": "$.hard_gate_failures"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 12,
+        "physicalRequests": 12,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 9284,
+        "parseOffset": 10308,
+        "redactions": 0,
+        "replyChars": 10308,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\"evaluation\":{\"target\":{\"documentation_families\":[\"procedural\"],\"documentation_family_evidence\":[{\"family\":\"procedural\",\"paths\":[\"docs/user_guide/debugging.rst\"],\"method\":\"manual-reviewed\",\"evidence_locator\":\"docs/user_guide/debugging.rst\",\"rationale\":\"The document contains step-by-step procedures for debugging Warp kernels.\"}],\"product_reference_model\":{\"id\":\"warp\",\"version\":\"1.12.0.dev0\"},\"product_version\":\"1.12.0.dev0\",\"environment\":[\"unknown\"],\"risk_boundary\":\"unknown\",\"risk_classes\":[\"general-informat"
+          },
+          {
+            "end": 10308,
+            "role": "tail",
+            "start": 9796,
+            "text": "v0.1\",\"scores\":{\"technical_accuracy\":0,\"completeness\":0,\"task_success\":0,\"source_grounding\":0,\"clarity\":0,\"style_compliance\":0},\"total\":0,\"hard_gates\":{\"critical_factual_errors\":0,\"unsupported_critical_claims\":0,\"broken_required_examples\":0,\"missing_mandatory_content\":1,\"security_compliance_violations\":0,\"invalid_required_artifacts\":0},\"decision\":\"fail\",\"confidence\":0.0,\"rationale\":\"The document lacks technical evidence, has missing audience and outcome information, and contains style and clarity issues.\"}}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-end",
+          "offset": 10308,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 10308,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "quality-envelope-json",
+        "location": "$.evaluation"
+      },
+      "retriesRemaining": 1,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-cut-answer",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 3,
+        "physicalRequests": 3,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 30609,
+        "redactions": 0,
+        "replyChars": 31633,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\n  \"target\": {\n    \"documentation_families\": [\n      \"troubleshooting\"\n    ],\n    \"documentation_family_evidence\": [\n      {\n        \"family\": \"troubleshooting\",\n        \"paths\": [\n          \"docs/user_guide/debugging.rst\"\n        ],\n        \"method\": \"manual-reviewed\",\n        \"evidence_locator\": \"docs/user_guide/debugging.rst\",\n        \"rationale\": \"The file is located in the user guide and covers debugging techniques, which is a troubleshooting topic.\"\n      }\n    ],\n    \"product_reference_model\": {\n   "
+          },
+          {
+            "end": 31633,
+            "role": "tail",
+            "start": 31121,
+            "text": "y locators), so it is recorded unverified. Removed: [\\\"<unreadable-locator:36>\\\"].\",\n    \"Host degradation: the input-representations dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\\\"<unreadable-locator:41>\\\"].\",\n    \"Host degradation: the mutable-state dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\\\"<unreadable-locator:28>\\\"]\"\n  ]\n}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "status": "parsed"
+        },
+        "paths": [
+          {
+            "count": 1,
+            "path": "$",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "path": "$.target",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.target.documentation_families",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 15,
+            "minLength": 15,
+            "path": "$.target.documentation_families[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.target.documentation_family_evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "path": "$.target.documentation_family_evidence[]",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 15,
+            "minLength": 15,
+            "path": "$.target.documentation_family_evidence[].family",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.target.documentation_family_evidence[].paths",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 29,
+            "minLength": 29,
+            "path": "$.target.documentation_family_evidence[].paths[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 15,
+            "minLength": 15,
+            "path": "$.target.documentation_family_evidence[].method",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 29,
+            "minLength": 29,
+            "path": "$.target.documentation_family_evidence[].evidence_locator",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 104,
+            "minLength": 104,
+            "path": "$.target.documentation_family_evidence[].rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.target.product_reference_model",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.target.product_reference_model.id",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.target.product_reference_model.version",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.target.product_version",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.target.environment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.target.risk_boundary",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.target.risk_classes",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 19,
+            "minLength": 19,
+            "path": "$.target.risk_classes[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.target.audiences",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.target.audiences[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.target.intended_outcomes",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.target.intended_outcomes[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.target.intended_outcome_classes",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.target.intended_outcome_classes[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.layers",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "path": "$.layers.trustworthy_information",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.layers.trustworthy_information.dimensions",
+            "type": "array"
+          },
+          {
+            "count": 8,
+            "path": "$.layers.trustworthy_information.dimensions[]",
+            "type": "object"
+          },
+          {
+            "count": 8,
+            "maxLength": 25,
+            "minLength": 11,
+            "path": "$.layers.trustworthy_information.dimensions[].dimension_id",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.layers.trustworthy_information.dimensions[].applicability",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "maxLength": 13,
+            "minLength": 12,
+            "path": "$.layers.trustworthy_information.dimensions[].assessment",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "path": "$.layers.trustworthy_information.dimensions[].confidence",
+            "type": "number"
+          },
+          {
+            "count": 8,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.layers.trustworthy_information.dimensions[].evidence",
+            "type": "array"
+          },
+          {
+            "count": 8,
+            "path": "$.layers.trustworthy_information.dimensions[].evidence[]",
+            "type": "object"
+          },
+          {
+            "count": 8,
+            "maxLength": 25,
+            "minLength": 17,
+            "path": "$.layers.trustworthy_information.dimensions[].evidence[].evidence_class",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "maxLength": 6,
+            "minLength": 4,
+            "path": "$.layers.trustworthy_information.dimensions[].evidence[].strength",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "maxLength": 32,
+            "minLength": 12,
+            "path": "$.layers.trustworthy_information.dimensions[].evidence[].locator",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "maxLength": 224,
+            "minLength": 33,
+            "path": "$.layers.trustworthy_information.dimensions[].evidence[].description",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.layers.trustworthy_information.dimensions[].measures",
+            "type": "array"
+          },
+          {
+            "count": 8,
+            "maxLength": 144,
+            "minLength": 43,
+            "path": "$.layers.trustworthy_information.dimensions[].rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.layers.trustworthy_information.hard_gate_failures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 7,
+            "minLength": 7,
+            "path": "$.layers.trustworthy_information.limitations",
+            "type": "array"
+          },
+          {
+            "count": 7,
+            "maxLength": 217,
+            "minLength": 197,
+            "path": "$.layers.trustworthy_information.limitations[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.layers.transferable_understanding",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 10,
+            "minLength": 10,
+            "path": "$.layers.transferable_understanding.dimensions",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "path": "$.layers.transferable_understanding.dimensions[]",
+            "type": "object"
+          },
+          {
+            "count": 10,
+            "maxLength": 24,
+            "minLength": 7,
+            "path": "$.layers.transferable_understanding.dimensions[].dimension_id",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.layers.transferable_understanding.dimensions[].applicability",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 13,
+            "minLength": 3,
+            "path": "$.layers.transferable_understanding.dimensions[].assessment",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "path": "$.layers.transferable_understanding.dimensions[].confidence",
+            "type": "number"
+          },
+          {
+            "count": 10,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.layers.transferable_understanding.dimensions[].evidence",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "path": "$.layers.transferable_understanding.dimensions[].evidence[]",
+            "type": "object"
+          },
+          {
+            "count": 10,
+            "maxLength": 25,
+            "minLength": 17,
+            "path": "$.layers.transferable_understanding.dimensions[].evidence[].evidence_class",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 6,
+            "minLength": 4,
+            "path": "$.layers.transferable_understanding.dimensions[].evidence[].strength",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 32,
+            "minLength": 11,
+            "path": "$.layers.transferable_understanding.dimensions[].evidence[].locator",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 224,
+            "minLength": 29,
+            "path": "$.layers.transferable_understanding.dimensions[].evidence[].description",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.layers.transferable_understanding.dimensions[].measures",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "maxLength": 156,
+            "minLength": 43,
+            "path": "$.layers.transferable_understanding.dimensions[].rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.layers.transferable_understanding.hard_gate_failures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.layers.transferable_understanding.limitations",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "path": "$.layers.effective_experience",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 10,
+            "minLength": 10,
+            "path": "$.layers.effective_experience.dimensions",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "path": "$.layers.effective_experience.dimensions[]",
+            "type": "object"
+          },
+          {
+            "count": 10,
+            "maxLength": 26,
+            "minLength": 11,
+            "path": "$.layers.effective_experience.dimensions[].dimension_id",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.layers.effective_experience.dimensions[].applicability",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 13,
+            "minLength": 12,
+            "path": "$.layers.effective_experience.dimensions[].assessment",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "path": "$.layers.effective_experience.dimensions[].confidence",
+            "type": "number"
+          },
+          {
+            "count": 10,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.layers.effective_experience.dimensions[].evidence",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "path": "$.layers.effective_experience.dimensions[].evidence[]",
+            "type": "object"
+          },
+          {
+            "count": 10,
+            "maxLength": 25,
+            "minLength": 18,
+            "path": "$.layers.effective_experience.dimensions[].evidence[].evidence_class",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 6,
+            "minLength": 4,
+            "path": "$.layers.effective_experience.dimensions[].evidence[].strength",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 34,
+            "minLength": 11,
+            "path": "$.layers.effective_experience.dimensions[].evidence[].locator",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 138,
+            "minLength": 40,
+            "path": "$.layers.effective_experience.dimensions[].evidence[].description",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.layers.effective_experience.dimensions[].measures",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "maxLength": 138,
+            "minLength": 40,
+            "path": "$.layers.effective_experience.dimensions[].rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.layers.effective_experience.hard_gate_failures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.layers.effective_experience.limitations",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.accessibility_and_inclusion",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.constraints.accessibility_and_inclusion.applicability",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.constraints.accessibility_and_inclusion.assessment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.accessibility_and_inclusion.confidence",
+            "type": "number"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.constraints.accessibility_and_inclusion.evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.accessibility_and_inclusion.evidence[]",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 25,
+            "minLength": 25,
+            "path": "$.constraints.accessibility_and_inclusion.evidence[].evidence_class",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 4,
+            "minLength": 4,
+            "path": "$.constraints.accessibility_and_inclusion.evidence[].strength",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.constraints.accessibility_and_inclusion.evidence[].locator",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 50,
+            "minLength": 50,
+            "path": "$.constraints.accessibility_and_inclusion.evidence[].description",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.constraints.accessibility_and_inclusion.measures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 50,
+            "minLength": 50,
+            "path": "$.constraints.accessibility_and_inclusion.rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.global_and_localization_readiness",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.constraints.global_and_localization_readiness.applicability",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.constraints.global_and_localization_readiness.assessment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.global_and_localization_readiness.confidence",
+            "type": "number"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.constraints.global_and_localization_readiness.evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.global_and_localization_readiness.evidence[]",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 25,
+            "minLength": 25,
+            "path": "$.constraints.global_and_localization_readiness.evidence[].evidence_class",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 4,
+            "minLength": 4,
+            "path": "$.constraints.global_and_localization_readiness.evidence[].strength",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.constraints.global_and_localization_readiness.evidence[].locator",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 56,
+            "minLength": 56,
+            "path": "$.constraints.global_and_localization_readiness.evidence[].description",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.constraints.global_and_localization_readiness.measures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 56,
+            "minLength": 56,
+            "path": "$.constraints.global_and_localization_readiness.rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.safety_security_privacy",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.constraints.safety_security_privacy.applicability",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.constraints.safety_security_privacy.assessment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.safety_security_privacy.confidence",
+            "type": "number"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.constraints.safety_security_privacy.evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.safety_security_privacy.evidence[]",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 25,
+            "minLength": 25,
+            "path": "$.constraints.safety_security_privacy.evidence[].evidence_class",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 4,
+            "minLength": 4,
+            "path": "$.constraints.safety_security_privacy.evidence[].strength",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.constraints.safety_security_privacy.evidence[].locator",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 51,
+            "minLength": 51,
+            "path": "$.constraints.safety_security_privacy.evidence[].description",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.constraints.safety_security_privacy.measures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 51,
+            "minLength": 51,
+            "path": "$.constraints.safety_security_privacy.rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.legal_policy_support",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.constraints.legal_policy_support.applicability",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.constraints.legal_policy_support.assessment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.legal_policy_support.confidence",
+            "type": "number"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.constraints.legal_policy_support.evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "path": "$.constraints.legal_policy_support.evidence[]",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 25,
+            "minLength": 25,
+            "path": "$.constraints.legal_policy_support.evidence[].evidence_class",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 4,
+            "minLength": 4,
+            "path": "$.constraints.legal_policy_support.evidence[].strength",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.constraints.legal_policy_support.evidence[].locator",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 59,
+            "minLength": 59,
+            "path": "$.constraints.legal_policy_support.evidence[].description",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.constraints.legal_policy_support.measures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 59,
+            "minLength": 59,
+            "path": "$.constraints.legal_policy_support.rationale",
+            "type": "string"
+          }
+        ],
+        "replyChars": 31633,
+        "root": "object",
+        "schemaVersion": 1,
+        "topLevelKeyCount": 6,
+        "topLevelKeys": [
+          "target",
+          "layers",
+          "constraints",
+          "hard_gate_failures",
+          "findings",
+          "limitations"
+        ],
+        "truncation": [
+          {
+            "bound": 128,
+            "limit": "inference.rejectedReplyShapeMaxEntries",
+            "omitted": 29,
+            "scope": "paths"
+          }
+        ],
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "quality-envelope-shape",
+        "location": "$"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 4,
+      "conditionRetryability": "eligible",
+      "decisionToken": "exhausted",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 6,
+        "physicalRequests": 6,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 7864,
+        "redactions": 0,
+        "replyChars": 8888,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\"evaluation\":{\"target\":{\"documentation_families\":[\"troubleshooting\"],\"documentation_family_evidence\":[{\"family\":\"troubleshooting\",\"paths\":[\"docs/user_guide/debugging.rst\"],\"method\":\"path-convention\",\"evidence_locator\":\"docs/index.rst:366\",\"rationale\":\"Included in the index.rst toctree under User Guide.\"}],\"product_reference_model\":{\"id\":\"warp\",\"version\":\"1.12.0.dev0\"},\"product_version\":\"1.12.0.dev0\",\"environment\":\"unknown\",\"risk_boundary\":\"unknown\",\"risk_classes\":[\"general-information\"],\"audiences\":[\"unkno"
+          },
+          {
+            "end": 8888,
+            "role": "tail",
+            "start": 8376,
+            "text": "sures\":[],\"rationale\":\"No evidence provided for this constraint.\"},\"human_agent_representation_parity\":{\"applicability\":\"required\",\"assessment\":\"not-assessed\",\"confidence\":0.0,\"evidence\":[],\"measures\":[],\"rationale\":\"No evidence provided for this constraint.\"}},\"hard_gate_failures\":[],\"findings\":[],\"limitations\":[\"Missing audience declaration\",\"Missing product evidence declaration\",\"Missing intended outcomes declaration\",\"Missing risk boundary declaration\",\"Missing explicit documentation set declaration\"]}}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "status": "parsed"
+        },
+        "paths": [
+          {
+            "count": 1,
+            "path": "$",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.target",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.evaluation.target.documentation_families",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 15,
+            "minLength": 15,
+            "path": "$.evaluation.target.documentation_families[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.evaluation.target.documentation_family_evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.target.documentation_family_evidence[]",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 15,
+            "minLength": 15,
+            "path": "$.evaluation.target.documentation_family_evidence[].family",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.evaluation.target.documentation_family_evidence[].paths",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 29,
+            "minLength": 29,
+            "path": "$.evaluation.target.documentation_family_evidence[].paths[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 15,
+            "minLength": 15,
+            "path": "$.evaluation.target.documentation_family_evidence[].method",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 18,
+            "minLength": 18,
+            "path": "$.evaluation.target.documentation_family_evidence[].evidence_locator",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 51,
+            "minLength": 51,
+            "path": "$.evaluation.target.documentation_family_evidence[].rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.target.product_reference_model",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 4,
+            "minLength": 4,
+            "path": "$.evaluation.target.product_reference_model.id",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.evaluation.target.product_reference_model.version",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.evaluation.target.product_version",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 7,
+            "minLength": 7,
+            "path": "$.evaluation.target.environment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 7,
+            "minLength": 7,
+            "path": "$.evaluation.target.risk_boundary",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.evaluation.target.risk_classes",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 19,
+            "minLength": 19,
+            "path": "$.evaluation.target.risk_classes[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.evaluation.target.audiences",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 7,
+            "minLength": 7,
+            "path": "$.evaluation.target.audiences[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.evaluation.target.intended_outcomes",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 7,
+            "minLength": 7,
+            "path": "$.evaluation.target.intended_outcomes[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.evaluation.target.intended_outcome_classes",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 11,
+            "minLength": 11,
+            "path": "$.evaluation.target.intended_outcome_classes[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.layers",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.layers.trustworthy_information",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.layers.trustworthy_information.dimensions",
+            "type": "array"
+          },
+          {
+            "count": 8,
+            "path": "$.evaluation.layers.trustworthy_information.dimensions[]",
+            "type": "object"
+          },
+          {
+            "count": 8,
+            "maxLength": 25,
+            "minLength": 11,
+            "path": "$.evaluation.layers.trustworthy_information.dimensions[].dimension_id",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.layers.trustworthy_information.dimensions[].applicability",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.evaluation.layers.trustworthy_information.dimensions[].assessment",
+            "type": "string"
+          },
+          {
+            "count": 8,
+            "path": "$.evaluation.layers.trustworthy_information.dimensions[].confidence",
+            "type": "number"
+          },
+          {
+            "count": 8,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.layers.trustworthy_information.dimensions[].evidence",
+            "type": "array"
+          },
+          {
+            "count": 8,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.layers.trustworthy_information.dimensions[].measures",
+            "type": "array"
+          },
+          {
+            "count": 8,
+            "maxLength": 40,
+            "minLength": 40,
+            "path": "$.evaluation.layers.trustworthy_information.dimensions[].rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.layers.trustworthy_information.hard_gate_failures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.layers.trustworthy_information.limitations",
+            "type": "array"
+          },
+          {
+            "count": 8,
+            "maxLength": 56,
+            "minLength": 42,
+            "path": "$.evaluation.layers.trustworthy_information.limitations[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.layers.transferable_understanding",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 10,
+            "minLength": 10,
+            "path": "$.evaluation.layers.transferable_understanding.dimensions",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "path": "$.evaluation.layers.transferable_understanding.dimensions[]",
+            "type": "object"
+          },
+          {
+            "count": 10,
+            "maxLength": 24,
+            "minLength": 7,
+            "path": "$.evaluation.layers.transferable_understanding.dimensions[].dimension_id",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.layers.transferable_understanding.dimensions[].applicability",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.evaluation.layers.transferable_understanding.dimensions[].assessment",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "path": "$.evaluation.layers.transferable_understanding.dimensions[].confidence",
+            "type": "number"
+          },
+          {
+            "count": 10,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.layers.transferable_understanding.dimensions[].evidence",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.layers.transferable_understanding.dimensions[].measures",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "maxLength": 40,
+            "minLength": 40,
+            "path": "$.evaluation.layers.transferable_understanding.dimensions[].rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.layers.transferable_understanding.hard_gate_failures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 10,
+            "minLength": 10,
+            "path": "$.evaluation.layers.transferable_understanding.limitations",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "maxLength": 55,
+            "minLength": 38,
+            "path": "$.evaluation.layers.transferable_understanding.limitations[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.layers.effective_experience",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 10,
+            "minLength": 10,
+            "path": "$.evaluation.layers.effective_experience.dimensions",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "path": "$.evaluation.layers.effective_experience.dimensions[]",
+            "type": "object"
+          },
+          {
+            "count": 10,
+            "maxLength": 26,
+            "minLength": 11,
+            "path": "$.evaluation.layers.effective_experience.dimensions[].dimension_id",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.layers.effective_experience.dimensions[].applicability",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.evaluation.layers.effective_experience.dimensions[].assessment",
+            "type": "string"
+          },
+          {
+            "count": 10,
+            "path": "$.evaluation.layers.effective_experience.dimensions[].confidence",
+            "type": "number"
+          },
+          {
+            "count": 10,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.layers.effective_experience.dimensions[].evidence",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.layers.effective_experience.dimensions[].measures",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "maxLength": 40,
+            "minLength": 40,
+            "path": "$.evaluation.layers.effective_experience.dimensions[].rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.layers.effective_experience.hard_gate_failures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 10,
+            "minLength": 10,
+            "path": "$.evaluation.layers.effective_experience.limitations",
+            "type": "array"
+          },
+          {
+            "count": 10,
+            "maxLength": 57,
+            "minLength": 42,
+            "path": "$.evaluation.layers.effective_experience.limitations[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.accessibility_and_inclusion",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.constraints.accessibility_and_inclusion.applicability",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.evaluation.constraints.accessibility_and_inclusion.assessment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.accessibility_and_inclusion.confidence",
+            "type": "number"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.accessibility_and_inclusion.evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.accessibility_and_inclusion.measures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 41,
+            "minLength": 41,
+            "path": "$.evaluation.constraints.accessibility_and_inclusion.rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.global_and_localization_readiness",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.constraints.global_and_localization_readiness.applicability",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.evaluation.constraints.global_and_localization_readiness.assessment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.global_and_localization_readiness.confidence",
+            "type": "number"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.global_and_localization_readiness.evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.global_and_localization_readiness.measures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 41,
+            "minLength": 41,
+            "path": "$.evaluation.constraints.global_and_localization_readiness.rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.safety_security_privacy",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.constraints.safety_security_privacy.applicability",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.evaluation.constraints.safety_security_privacy.assessment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.safety_security_privacy.confidence",
+            "type": "number"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.safety_security_privacy.evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.safety_security_privacy.measures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 41,
+            "minLength": 41,
+            "path": "$.evaluation.constraints.safety_security_privacy.rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.legal_policy_support",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.constraints.legal_policy_support.applicability",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.evaluation.constraints.legal_policy_support.assessment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.legal_policy_support.confidence",
+            "type": "number"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.legal_policy_support.evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.legal_policy_support.measures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 41,
+            "minLength": 41,
+            "path": "$.evaluation.constraints.legal_policy_support.rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.human_agent_representation_parity",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.evaluation.constraints.human_agent_representation_parity.applicability",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.evaluation.constraints.human_agent_representation_parity.assessment",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "path": "$.evaluation.constraints.human_agent_representation_parity.confidence",
+            "type": "number"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.human_agent_representation_parity.evidence",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.constraints.human_agent_representation_parity.measures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 41,
+            "minLength": 41,
+            "path": "$.evaluation.constraints.human_agent_representation_parity.rationale",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.hard_gate_failures",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 0,
+            "minLength": 0,
+            "path": "$.evaluation.findings",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "maxLength": 5,
+            "minLength": 5,
+            "path": "$.evaluation.limitations",
+            "type": "array"
+          },
+          {
+            "count": 5,
+            "maxLength": 46,
+            "minLength": 28,
+            "path": "$.evaluation.limitations[]",
+            "type": "string"
+          }
+        ],
+        "replyChars": 8888,
+        "root": "object",
+        "schemaVersion": 1,
+        "topLevelKeyCount": 1,
+        "topLevelKeys": [
+          "evaluation"
+        ],
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "quality-envelope-shape",
+        "location": "$"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "exhausted",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "STYLE-001",
+      "evidence": "style-guide.md: style-guide.md:37",
+      "id": "finding:review-documentation:STYLE-001:1",
+      "line": 70,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Revise the introductory text to form a complete sentence before the code block, for example: 'As an alternative to the previous global setting, debug mode can be turned on in a per-module basis by setting:' or rephrase to complete the thought.",
+      "severity": "info",
+      "summary": "The code block is not introduced by a complete sentence. The text 'As an alternative to the previous global setting, debug mode can be turned on in a per-module basis by setting' is incomplete and does not form a complete sentence before the code block."
+    },
+    {
+      "code": "STYLE-002",
+      "evidence": "style-guide.md: style-guide.md:14",
+      "id": "finding:review-documentation:STYLE-002:2",
+      "line": 84,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Split the sentence into two or more sentences to improve readability.",
+      "severity": "info",
+      "summary": "Sentence is 35 words, exceeding the recommended limit of 30 words."
+    },
+    {
+      "code": "STYLE-003",
+      "evidence": "style-guide.md: style-guide.md:23",
+      "id": "finding:review-documentation:STYLE-003:3",
+      "line": 124,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Replace 'see' with 'refer to'.",
+      "severity": "info",
+      "summary": "Uses 'see' instead of the preferred 'refer to'."
+    },
+    {
+      "code": "STYLE-004",
+      "evidence": "style-guide.md: style-guide.md:14",
+      "id": "finding:review-documentation:STYLE-004:4",
+      "line": 127,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Split the sentence into two or more sentences to improve readability.",
+      "severity": "info",
+      "summary": "Sentence is 35 words, exceeding the recommended limit of 30 words."
+    },
+    {
+      "code": "STYLE-005",
+      "evidence": "style-guide.md: style-guide.md:17",
+      "id": "finding:review-documentation:STYLE-005:5",
+      "line": 170,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Change 'an bug' to 'a bug'.",
+      "severity": "info",
+      "summary": "Typo: 'an bug' should be 'a bug'."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": null,
+    "availability": "partial",
+    "limitations": [
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/user_guide/debugging.rst",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: docs/user_guide/debugging.rst.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: docs/user_guide/debugging.rst.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:31>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:31>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:36>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:36>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:28>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:28>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:31>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:31>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:36>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:36>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:41>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:28>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:28>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/user_guide/debugging.rst"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

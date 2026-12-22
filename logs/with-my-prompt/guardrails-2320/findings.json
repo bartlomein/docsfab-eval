@@ -1,0 +1,1008 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/README.md:54",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/run_aiperf.py:134",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/run_aiperf.py:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/tests/test_run_aiperf.py:353",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/configure-rails/colang/colang-1/tutorials/8-tracing/1_tracing_quickstart.ipynb:106",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/configure-rails/guardrail-catalog/community/polygraf.mdx:13",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/getting-started/installation-guide.mdx:60",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/integration/langchain/agent-middleware.mdx:49",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/integration/langchain/langgraph-integration.mdx:42",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/list-models.mdx:88",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/overview.mdx:37",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/run-guardrails-server.mdx:165",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-python-apis/overview.mdx:40",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/configs/llm/hf_pipeline_llama2/config.py:62",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/configs/nemoguards_cache/README.md:216",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/gliner_pii_detection_nim.ipynb:531",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/eval/check.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/clavata/request.py:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/gliner/actions.py:87",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/hf_classifier/backends.py:81",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/jailbreak_detection/actions.py:171",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/polygraf/actions.py:210",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/trend_micro/rail_config.py:63",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/llm/frameworks/default.py:126",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/rails/llm/llmrails.py:539",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_model_engine.py:353",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_model_engine.py:494",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_rail_guard.py:187",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/http/test_instrumentation.py:77",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/http/test_instrumentation.py:78",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/integrations/langchain/llm/models/test_langchain_initialization_methods.py:56",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/integrations/langchain/llm/test_langchain_integration.py:273",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/_helpers.py:208",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/record_fixtures.py:173",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/record_fixtures.py:173",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_client_config.py:263",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_errors.py:94",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_openai_compatible_live.py:982",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_openai_compatible_live.py:982",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/models/test_instrumented.py:145",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/clients/test_openai_chat.py:30",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/clients/test_openai_embeddings.py:24",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/conftest.py:46",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/server/test_error_handling.py:93",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/test_cassette_sanitization.py:145",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/utils.py:20",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_clavata.py:148",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_embeddings_providers_mock.py:164",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_gliner.py:813",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_jailbreak_actions.py:145",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_jailbreak_config.py:155",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_llmrails.py:907",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_llmrails.py:942",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_rails_config.py:313",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_rails_config.py:36",
+      "rule": "credential.openai-api-key"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 477704,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/f395fb3a-ae44-4ddf-b65c-7f9e3756e08b.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "a1bbf336113604a1b558184ec5cd6d510f170ef7"
+    },
+    "runId": "f395fb3a-ae44-4ddf-b65c-7f9e3756e08b",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "b222fb952b071f347d5f7e6adba0a7416ec2d245297a19fd042ab59a9770582d",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/f395fb3a-ae44-4ddf-b65c-7f9e3756e08b/index.html",
+    "url": "http://127.0.0.1:8787/reports/f395fb3a-ae44-4ddf-b65c-7f9e3756e08b/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:55:40.391Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 32,
+            "started": 32
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 32,
+          "started": 32
+        },
+        "usage": {
+          "cacheRead": 83131,
+          "cacheWrite": 23849,
+          "input": 18,
+          "output": 2190,
+          "total": 109188,
+          "turns": 6
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:56:49.431Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 45,
+            "started": 45
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 45,
+          "started": 45
+        },
+        "usage": {
+          "cacheRead": 343169,
+          "cacheWrite": 63938,
+          "input": 27,
+          "output": 5078,
+          "total": 412212,
+          "turns": 9
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:59:09.062Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 29,
+            "started": 29
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 29,
+          "started": 29
+        },
+        "usage": {
+          "cacheRead": 186243,
+          "cacheWrite": 70170,
+          "input": 15,
+          "output": 5621,
+          "total": 262049,
+          "turns": 5
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:59:48.736Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 29,
+            "started": 29
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 29,
+          "started": 29
+        },
+        "usage": {
+          "cacheRead": 125472,
+          "cacheWrite": 74100,
+          "input": 12,
+          "output": 4168,
+          "total": 203752,
+          "turns": 4
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:00:41.338Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 22,
+            "started": 22
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 22,
+          "started": 22
+        },
+        "usage": {
+          "cacheRead": 195176,
+          "cacheWrite": 48107,
+          "input": 21,
+          "output": 1925,
+          "total": 245229,
+          "turns": 7
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:01:14.177Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 9890,
+          "input": 3,
+          "output": 573,
+          "total": 10466,
+          "turns": 1
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:02:38.780Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 12,
+            "started": 12
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 13,
+          "started": 13
+        },
+        "usage": {
+          "cacheRead": 187547,
+          "cacheWrite": 48167,
+          "input": 18,
+          "output": 13441,
+          "total": 249173,
+          "turns": 6
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from CHANGELOG.md at line 846. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show f395fb3a-ae44-4ddf-b65c-7f9e3756e08b --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:TECH-001",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: The AIPerf preflight in run_aiperf.py:256-280 is not contradicted by a page claim. Source locators: benchmark/aiperf/run_aiperf.py:256-274; benchmark/aiperf/run_aiperf.py:276-280:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: The page makes no contrary claim about the AIPerf wrapper's /v1/models preflight or conditional authorization header. Source locators: benchmark/aiperf/run_aiperf.py:256-274; benchmark/aiperf/run_aiperf.py:276-280:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-DESTINATION-AND-TRUST-3: The page runs the supplied local sweep configuration, not the external single-concurrency configuration. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:169-177; benchmark/aiperf/run_aiperf.py:338-346:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-DESTINATION-AND-TRUST-3: The single-concurrency external-service example in single_concurrency.yaml:12-20 is not used by the reviewed page. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:169-177; benchmark/aiperf/run_aiperf.py:338-346:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: The Locust executable required by run_locust.py:115-140 is outside the page's AIPerf procedure. Source locators: benchmark/locust/run_locust.py:115-140; benchmark/locust/run_locust.py:210-211:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: The page documents an AIPerf run, not a Locust benchmark. Source locators: benchmark/locust/run_locust.py:115-140; benchmark/locust/run_locust.py:210-211:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: The mock-server file check in run_server.py:77-84 is not contradicted by the page's supplied Procfile paths. Source locators: benchmark/mock_llm_server/run_server.py:67-84; benchmark/mock_llm_server/run_server.py:87-111:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: The page provides existing mock-server configuration paths and makes no contrary claim about path validation. Source locators: benchmark/mock_llm_server/run_server.py:67-84; benchmark/mock_llm_server/run_server.py:87-111:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: The curl and jq prerequisites in validate_mocks.sh:51-59 are not misstated by the page. Source locators: benchmark/scripts/validate_mocks.sh:247-255; benchmark/scripts/validate_mocks.sh:51-59:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: The page invokes endpoint validation but does not claim that curl or jq is unnecessary or that the script checks different ports. Source locators: benchmark/scripts/validate_mocks.sh:247-255; benchmark/scripts/validate_mocks.sh:51-59:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:15:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-5: The external single-concurrency configuration in single_concurrency.yaml:16-20 is not used by the reviewed page. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:16-20; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:15:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-5: The page uses the local sweep configuration, not the external configuration that names NVIDIA_API_KEY. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:16-20; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:16:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: Illustrative successful-run output does not claim that a failed AIPerf subprocess prevents later combinations. Source locators: benchmark/aiperf/run_aiperf.py:338-354; benchmark/aiperf/run_aiperf.py:404-435:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:16:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: The failure handling in run_aiperf.py:404-435 does not contradict the page's illustrative successful-run output. Source locators: benchmark/aiperf/run_aiperf.py:338-354; benchmark/aiperf/run_aiperf.py:404-435:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:17:Rejected source obligation OBL-ERROR-STATUS-RETRY-2: The Locust preflight in run_locust.py:82-113 is outside the page's procedure. Source locators: benchmark/locust/run_locust.py:40-45; benchmark/locust/run_locust.py:82-113:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:17:Rejected source obligation OBL-ERROR-STATUS-RETRY-2: The page does not describe Locust preflight or its health-path fallback. Source locators: benchmark/locust/run_locust.py:40-45; benchmark/locust/run_locust.py:82-113:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:18:Rejected source obligation OBL-ERROR-STATUS-RETRY-3: The page's nine-run example does not assert a sweep limit contrary to the source's 100-run limit. Source locators: benchmark/aiperf/run_aiperf.py:87-111:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:18:Rejected source obligation OBL-ERROR-STATUS-RETRY-3: The sweep limit in run_aiperf.py:87-111 does not contradict the page's nine-run example. Source locators: benchmark/aiperf/run_aiperf.py:87-111:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:19:Rejected source obligation OBL-ERROR-STATUS-RETRY-4: The AIPerf preflight error in run_aiperf.py:256-280 is not contradicted by a page claim. Source locators: benchmark/aiperf/run_aiperf.py:256-280:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:19:Rejected source obligation OBL-ERROR-STATUS-RETRY-4: The page makes no contrary claim about AIPerf preflight failure on a non-200 response. Source locators: benchmark/aiperf/run_aiperf.py:256-280:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded by the inspected repository sources and the frozen review scope; incomplete repository discovery prevents a claim of exhaustive source coverage.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded by the inspected repository sources and the frozen review scope; incomplete repository discovery prevents a claim of exhaustive source coverage.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:20:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: The Locust response classification in locustfile.py:63-73 is outside the page's procedure. Source locators: benchmark/locust/locustfile.py:63-73:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:20:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: The page does not describe Locust's HTTP response classification. Source locators: benchmark/locust/locustfile.py:63-73:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:21:Rejected source obligation OBL-ERROR-STATUS-RETRY-6: The model rejection in api.py:71-80 is not contradicted by the page's endpoint description. Source locators: benchmark/mock_llm_server/api.py:270-279; benchmark/mock_llm_server/api.py:336-345; benchmark/mock_llm_server/api.py:71-80:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:21:Rejected source obligation OBL-ERROR-STATUS-RETRY-6: The page lists completion endpoints but makes no contrary claim about mismatched-model rejection. Source locators: benchmark/mock_llm_server/api.py:270-279; benchmark/mock_llm_server/api.py:336-345; benchmark/mock_llm_server/api.py:71-80:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:22:Rejected source obligation OBL-INPUT-REPRESENTATIONS-1: The sweep validation in aiperf_models.py:91-123 is not contradicted by a claim on the reviewed page; this request is limited to statements the page gets wrong. Source locators: benchmark/aiperf/aiperf_models.py:86-123:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:22:Rejected source obligation OBL-INPUT-REPRESENTATIONS-1: The sweep-key and nonempty-list validation concerns inputs the page does not describe; the requested comparison is limited to claims the page contradicts. Source locators: benchmark/aiperf/aiperf_models.py:86-123:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:23:Rejected source obligation OBL-INPUT-REPRESENTATIONS-2: The Locust task in locustfile.py:44-69 is outside the page's AIPerf and mock-server procedure. Source locators: benchmark/locust/locustfile.py:44-69:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:23:Rejected source obligation OBL-INPUT-REPRESENTATIONS-2: The page does not describe the Locust task or its request payload. Source locators: benchmark/locust/locustfile.py:44-69:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:24:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The page names a supplied AIPerf configuration but makes no contrary claim about its required YAML fields. Source locators: benchmark/aiperf/aiperf_models.py:26-74; benchmark/aiperf/aiperf_models.py:77-89; benchmark/aiperf/run_aiperf.py:64-72:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:24:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The required YAML fields in aiperf_models.py:26-89 are not misstated by the reviewed page. Source locators: benchmark/aiperf/aiperf_models.py:26-74; benchmark/aiperf/aiperf_models.py:77-89; benchmark/aiperf/run_aiperf.py:64-72:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:25:Rejected source obligation OBL-INPUT-REPRESENTATIONS-5: The Locust CLI in run_locust.py:252-284 is not part of the reviewed page's procedure. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:252-284:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:25:Rejected source obligation OBL-INPUT-REPRESENTATIONS-5: The page gives an AIPerf procedure, not a Locust wrapper command or configuration. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:252-284:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:26:Rejected source obligation OBL-INPUT-REPRESENTATIONS-6: The page lists the mock chat endpoint but makes no contrary claim about the accepted message schema. Source locators: benchmark/mock_llm_server/api.py:270-279; benchmark/mock_llm_server/models.py:21-45:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:26:Rejected source obligation OBL-INPUT-REPRESENTATIONS-6: The request shape in models.py:21-45 is not contradicted by the page's endpoint listing. Source locators: benchmark/mock_llm_server/api.py:270-279; benchmark/mock_llm_server/models.py:21-45:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:27:Rejected source obligation OBL-INPUT-REPRESENTATIONS-7: The page lists the mock text endpoint but makes no contrary claim about prompt representations or joining. Source locators: benchmark/mock_llm_server/api.py:336-351; benchmark/mock_llm_server/models.py:48-65:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:27:Rejected source obligation OBL-INPUT-REPRESENTATIONS-7: The prompt representations in models.py:48-65 are not contradicted by the page's endpoint listing. Source locators: benchmark/mock_llm_server/api.py:336-351; benchmark/mock_llm_server/models.py:48-65:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:28:Rejected source obligation OBL-INPUT-REPRESENTATIONS-8: The optional mock-server CLI arguments in run_server.py:46-74 are not misstated by the page. Source locators: benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:28:Rejected source obligation OBL-INPUT-REPRESENTATIONS-8: The page describes --config-file for the mock server but makes no contrary claim about the other CLI options. Source locators: benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:29:Rejected source obligation OBL-MUTABLE-STATE-1: The Locust dry-run behavior in run_locust.py:163-211 is outside the page's procedure. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:177-211:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:29:Rejected source obligation OBL-MUTABLE-STATE-1: The page contains no Locust dry-run procedure or output-artifact claim. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:177-211:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No repository commands, services, subprocesses, or external integrations were executed.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No repository commands, services, subprocesses, or external integrations were executed.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:30:Rejected source obligation OBL-MUTABLE-STATE-2: The page does not describe AIPerf single-run dry-run side effects. Source locators: benchmark/aiperf/run_aiperf.py:313-350:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:30:Rejected source obligation OBL-MUTABLE-STATE-2: The single-run dry-run behavior in run_aiperf.py:313-350 is not claimed by the page. Source locators: benchmark/aiperf/run_aiperf.py:313-350:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:31:Rejected source obligation OBL-MUTABLE-STATE-3: The page does not describe AIPerf sweep dry-run side effects. Source locators: benchmark/aiperf/run_aiperf.py:360-397:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:31:Rejected source obligation OBL-MUTABLE-STATE-3: The sweep dry-run behavior in run_aiperf.py:360-397 is not claimed by the page. Source locators: benchmark/aiperf/run_aiperf.py:360-397:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: The page's supplied nine-value sweep does not claim a different override order. Source locators: benchmark/aiperf/run_aiperf.py:144-161:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: The sweep override in run_aiperf.py:144-161 is not contradicted by the page. Source locators: benchmark/aiperf/run_aiperf.py:144-161:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: The default in config.py:28-33 is not a default claimed by the page. Source locators: benchmark/mock_llm_server/config.py:28-59:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: The page does not state an omitted-settings default for unsafe_probability. Source locators: benchmark/mock_llm_server/config.py:28-59:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: The defaults in aiperf_models.py:26-85 are not contradicted by a page claim. Source locators: benchmark/aiperf/aiperf_models.py:26-55; benchmark/aiperf/aiperf_models.py:77-89:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: The page does not assert different defaults for these AIPerf configuration fields. Source locators: benchmark/aiperf/aiperf_models.py:26-55; benchmark/aiperf/aiperf_models.py:77-89:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-5: The Locust defaults in locust_models.py:37-69 are outside the page's procedure. Source locators: benchmark/locust/locust_models.py:37-69:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-5: The page does not describe Locust configuration defaults. Source locators: benchmark/locust/locust_models.py:37-69:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-6: The mock-server CLI defaults in run_server.py:46-73 are not claimed by the page; its ports come from the Procfile. Source locators: benchmark/mock_llm_server/run_server.py:46-73:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-6: The page's mock-server ports and worker counts come from explicit Procfile arguments, not claims about CLI defaults. Source locators: benchmark/mock_llm_server/run_server.py:46-73:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-9: The CONFIG_FILE precedence in run_server.py:87-110 is not contradicted by the page's description of the Procfile arguments. Source locators: benchmark/mock_llm_server/run_server.py:87-110:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-9: The page does not claim that --config-file takes precedence over CONFIG_FILE. Source locators: benchmark/mock_llm_server/run_server.py:87-110:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-DESTINATION-AND-TRUST-1: The Locust destination in run_locust.py:193-211 is outside the page's procedure. Source locators: benchmark/locust/locustfile.py:44-69; benchmark/locust/run_locust.py:193-211:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-DESTINATION-AND-TRUST-1: The page does not describe a Locust run or its subprocess environment variables. Source locators: benchmark/locust/locustfile.py:44-69; benchmark/locust/run_locust.py:193-211:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:benchmark/README.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "insufficient-evidence",
+    "hardGateFailures": [],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 40 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 23 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No runtime command or service execution, deterministic rendered/link checks, or representative human or agent audience task attempts.",
+      "This run reviewed 1 of 313 tracked Markdown pages, not the whole documentation set; discovery has 40 gaps, including blocked navigation evidence.",
+      "Missing `curl` and `jq` prerequisites at `benchmark/README.md:62-70` (`benchmark/scripts/validate_mocks.sh:51-59`) are an omission, not a source contradiction; excluded from the requested wrong-statement list.",
+      "The technical fact inventory is bounded, not proof of exhaustive source coverage; implementation and timing were not executed.",
+      "Product version, approved reference model, representative audience, and delivered entry point have not been established beyond the frozen source comparison.",
+      "Remaining explicit technical inventory limitations are preserved separately in evaluation.limitations, including rejected obligations that are not page contradictions."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "75ae48557b59270ba2ac5ad4c8a4a41a750f9b9feee0e0d0de569252ecff7f33",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "a1bbf336113604a1b558184ec5cd6d510f170ef7",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "decisionPolicyField": "experimental_profile_maximum_decision",
+          "decisionPolicyValue": "insufficient-evidence",
+          "kind": "profile-decision-policy",
+          "profileId": "docsfab-documentation-quality",
+          "profileStatus": "experimental",
+          "profileVersion": "v0.1",
+          "releaseGateEligible": false
+        },
+        "limitation": "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+        "reason": "experimental-profile-ceiling"
+      },
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "confidence": 0.25,
+      "decision": "fail",
+      "id": "task-guide-v0.1",
+      "interpretationBand": "Yellow",
+      "status": "available",
+      "threshold": 90,
+      "total": 61
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 40 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 23 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "No runtime command or service execution, deterministic rendered/link checks, or representative human or agent audience task attempts.",
+      "This run reviewed 1 of 313 tracked Markdown pages, not the whole documentation set; discovery has 40 gaps, including blocked navigation evidence.",
+      "Missing `curl` and `jq` prerequisites at `benchmark/README.md:62-70` (`benchmark/scripts/validate_mocks.sh:51-59`) are an omission, not a source contradiction; excluded from the requested wrong-statement list.",
+      "The technical fact inventory is bounded, not proof of exhaustive source coverage; implementation and timing were not executed.",
+      "Product version, approved reference model, representative audience, and delivered entry point have not been established beyond the frozen source comparison.",
+      "Remaining explicit technical inventory limitations are preserved separately in evaluation.limitations, including rejected obligations that are not page contradictions."
+    ]
+  },
+  "resultSha256": "0ca0df11b8a77cd98a2bf08283ac4a9fb06464577565feb150aef229cd283d5f",
+  "reviewFindings": [
+    {
+      "code": "F-1",
+      "evidence": "benchmark/README.md:193-208; benchmark/mock_llm_server/config.py:37-59; benchmark/mock_llm_server/response_data.py:43-63,99-144: Page's field names and one-process claim conflict with settings and sampling implementation; TECH-001 ACC-001 FACT-3 FACT-4.; benchmark/mock_llm_server/configs/meta-llama-3.3-70b-instruct.env:1-19: Source locator of admitted technical fact FACT-3, carried by the host from the admitted technical verification result.; benchmark/mock_llm_server/configs/nvidia-llama-3.1-nemoguard-8...",
+      "id": "F-1",
+      "line": 193,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Correct lines 193-208 to identify E2E_LATENCY_* for non-streaming and TTFT_*/CHUNK_LATENCY_* for streaming, verified against both env files and response sampling.",
+      "severity": "warning",
+      "summary": "TECH-001, ACC-001: benchmark/README.md:195-197,205-208 says LATENCY_MEAN_SECONDS, LATENCY_STD_SECONDS, LATENCY_MIN_SECONDS and LATENCY_MAX_SECONDS govern response latency. FACT-3 (conflicting): application-model env uses E2E_LATENCY_* instead. The env file was inspected; effective loaded settings and response timing were not observed. FACT-4 (conflicting): content-safety-model env uses E2E_LATENCY_* instead. The env file was inspected; effective loaded settings and response timing were not observed. Non-..."
+    },
+    {
+      "code": "ACC-001",
+      "evidence": "benchmark/mock_llm_server/config.py: benchmark/mock_llm_server/config.py:37-57",
+      "id": "finding:review-documentation:ACC-001:1",
+      "line": 193,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Replace the latency explanation and field list at lines 193–208 with the actual E2E_LATENCY_*, TTFT_*, and CHUNK_LATENCY_* names, distinguishing non-streaming from streaming behavior.",
+      "severity": "warning",
+      "summary": "The page says response latency uses the listed LATENCY_* settings and one sampling process. The mock server instead uses E2E_LATENCY_* settings for non-streaming responses and separate TTFT_* and CHUNK_LATENCY_* settings for streaming responses. Readers cannot configure latency using the documented field names."
+    },
+    {
+      "code": "ACC-002",
+      "evidence": "benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:20-23,35-37; evaluate-document-quality F-2: benchmark/README.md:7,127,135-153; benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:20-23,35-37: Nine concurrency values and 60-second duration per run conflict with a few-minutes expectation.",
+      "id": "finding:review-documentation:ACC-002:2",
+      "line": 7,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Qualify the time estimate or give one consistent with the configured nine-run sweep.",
+      "severity": "info",
+      "summary": "The page says the benchmark can run in a few minutes. The supplied sweep config specifies nine runs of 60 seconds each, so benchmark time alone is at least nine minutes before warmup and other overhead. That understates the time a reader needs to allow."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-001; source-locator=benchmark/mock_llm_server/configs/meta-llama-3.3-70b-instruct.env:1-19; normalized-source-locator=benchmark/mock_llm_server/configs/meta-llama-3.3-70b-instruct.env:1; uncertainty=The env file was inspected; effective loaded settings and response timing were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 195,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-3 (conflicting): The supplied application-model env file names its end-to-end latency settings E2E_LATENCY_MIN_SECONDS, E2E_LATENCY_MAX_SECONDS, E2E_LATENCY_MEAN_SECONDS, and E2E_LATENCY_STD_SECONDS, rather than the page's LATENCY_* field names.\nQualification: The env file was inspected; effective loaded settings and response timing were not observed.\n\nCorrect the documentation to this source-supported ...",
+      "severity": "warning",
+      "summary": "The supplied application-model env file names its end-to-end latency settings E2E_LATENCY_MIN_SECONDS, E2E_LATENCY_MAX_SECONDS, E2E_LATENCY_MEAN_SECONDS, and E2E_LATENCY_STD_SECONDS, rather than the page's LATENCY_* field names."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-001; source-locator=benchmark/mock_llm_server/configs/nvidia-llama-3.1-nemoguard-8b-content-safety.env:1-19; normalized-source-locator=benchmark/mock_llm_server/configs/nvidia-llama-3.1-nemoguard-8b-content-safety.env:1; uncertainty=The env file was inspected; effective loaded settings and response timing were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 195,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-3 (conflicting): The supplied application-model env file names its end-to-end latency settings E2E_LATENCY_MIN_SECONDS, E2E_LATENCY_MAX_SECONDS, E2E_LATENCY_MEAN_SECONDS, and E2E_LATENCY_STD_SECONDS, rather than the page's LATENCY_* field names.\nQualification: The env file was inspected; effective loaded settings and response timing were not observed.\n\nCorrect the documentation to this source-supported ...",
+      "severity": "warning",
+      "summary": "The supplied content-safety-model env file names its end-to-end latency settings E2E_LATENCY_MIN_SECONDS, E2E_LATENCY_MAX_SECONDS, E2E_LATENCY_MEAN_SECONDS, and E2E_LATENCY_STD_SECONDS, rather than the page's LATENCY_* field names."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:9b5a86c89aadb1f085cb93626da0c77c7e879f8f541d4b55725fa9d84bd2d195",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:TECH-001",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: The AIPerf preflight in run_aiperf.py:256-280 is not contradicted by a page claim. Source locators: benchmark/aiperf/run_aiperf.py:256-274; benchmark/aiperf/run_aiperf.py:276-280:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: The page makes no contrary claim about the AIPerf wrapper's /v1/models preflight or conditional authorization header. Source locators: benchmark/aiperf/run_aiperf.py:256-274; benchmark/aiperf/run_aiperf.py:276-280:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-DESTINATION-AND-TRUST-3: The page runs the supplied local sweep configuration, not the external single-concurrency configuration. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:169-177; benchmark/aiperf/run_aiperf.py:338-346:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-DESTINATION-AND-TRUST-3: The single-concurrency external-service example in single_concurrency.yaml:12-20 is not used by the reviewed page. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:169-177; benchmark/aiperf/run_aiperf.py:338-346:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: The Locust executable required by run_locust.py:115-140 is outside the page's AIPerf procedure. Source locators: benchmark/locust/run_locust.py:115-140; benchmark/locust/run_locust.py:210-211:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: The page documents an AIPerf run, not a Locust benchmark. Source locators: benchmark/locust/run_locust.py:115-140; benchmark/locust/run_locust.py:210-211:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: The mock-server file check in run_server.py:77-84 is not contradicted by the page's supplied Procfile paths. Source locators: benchmark/mock_llm_server/run_server.py:67-84; benchmark/mock_llm_server/run_server.py:87-111:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: The page provides existing mock-server configuration paths and makes no contrary claim about path validation. Source locators: benchmark/mock_llm_server/run_server.py:67-84; benchmark/mock_llm_server/run_server.py:87-111:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: The curl and jq prerequisites in validate_mocks.sh:51-59 are not misstated by the page. Source locators: benchmark/scripts/validate_mocks.sh:247-255; benchmark/scripts/validate_mocks.sh:51-59:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: The page invokes endpoint validation but does not claim that curl or jq is unnecessary or that the script checks different ports. Source locators: benchmark/scripts/validate_mocks.sh:247-255; benchmark/scripts/validate_mocks.sh:51-59:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:15:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-5: The external single-concurrency configuration in single_concurrency.yaml:16-20 is not used by the reviewed page. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:16-20; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:15:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-5: The page uses the local sweep configuration, not the external configuration that names NVIDIA_API_KEY. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:16-20; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:16:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: Illustrative successful-run output does not claim that a failed AIPerf subprocess prevents later combinations. Source locators: benchmark/aiperf/run_aiperf.py:338-354; benchmark/aiperf/run_aiperf.py:404-435:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:16:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: The failure handling in run_aiperf.py:404-435 does not contradict the page's illustrative successful-run output. Source locators: benchmark/aiperf/run_aiperf.py:338-354; benchmark/aiperf/run_aiperf.py:404-435:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:17:Rejected source obligation OBL-ERROR-STATUS-RETRY-2: The Locust preflight in run_locust.py:82-113 is outside the page's procedure. Source locators: benchmark/locust/run_locust.py:40-45; benchmark/locust/run_locust.py:82-113:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:17:Rejected source obligation OBL-ERROR-STATUS-RETRY-2: The page does not describe Locust preflight or its health-path fallback. Source locators: benchmark/locust/run_locust.py:40-45; benchmark/locust/run_locust.py:82-113:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:18:Rejected source obligation OBL-ERROR-STATUS-RETRY-3: The page's nine-run example does not assert a sweep limit contrary to the source's 100-run limit. Source locators: benchmark/aiperf/run_aiperf.py:87-111:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:18:Rejected source obligation OBL-ERROR-STATUS-RETRY-3: The sweep limit in run_aiperf.py:87-111 does not contradict the page's nine-run example. Source locators: benchmark/aiperf/run_aiperf.py:87-111:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:19:Rejected source obligation OBL-ERROR-STATUS-RETRY-4: The AIPerf preflight error in run_aiperf.py:256-280 is not contradicted by a page claim. Source locators: benchmark/aiperf/run_aiperf.py:256-280:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:19:Rejected source obligation OBL-ERROR-STATUS-RETRY-4: The page makes no contrary claim about AIPerf preflight failure on a non-200 response. Source locators: benchmark/aiperf/run_aiperf.py:256-280:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded by the inspected repository sources and the frozen review scope; incomplete repository discovery prevents a claim of exhaustive source coverage.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded by the inspected repository sources and the frozen review scope; incomplete repository discovery prevents a claim of exhaustive source coverage.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:20:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: The Locust response classification in locustfile.py:63-73 is outside the page's procedure. Source locators: benchmark/locust/locustfile.py:63-73:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:20:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: The page does not describe Locust's HTTP response classification. Source locators: benchmark/locust/locustfile.py:63-73:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:21:Rejected source obligation OBL-ERROR-STATUS-RETRY-6: The model rejection in api.py:71-80 is not contradicted by the page's endpoint description. Source locators: benchmark/mock_llm_server/api.py:270-279; benchmark/mock_llm_server/api.py:336-345; benchmark/mock_llm_server/api.py:71-80:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:21:Rejected source obligation OBL-ERROR-STATUS-RETRY-6: The page lists completion endpoints but makes no contrary claim about mismatched-model rejection. Source locators: benchmark/mock_llm_server/api.py:270-279; benchmark/mock_llm_server/api.py:336-345; benchmark/mock_llm_server/api.py:71-80:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:22:Rejected source obligation OBL-INPUT-REPRESENTATIONS-1: The sweep validation in aiperf_models.py:91-123 is not contradicted by a claim on the reviewed page; this request is limited to statements the page gets wrong. Source locators: benchmark/aiperf/aiperf_models.py:86-123:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:22:Rejected source obligation OBL-INPUT-REPRESENTATIONS-1: The sweep-key and nonempty-list validation concerns inputs the page does not describe; the requested comparison is limited to claims the page contradicts. Source locators: benchmark/aiperf/aiperf_models.py:86-123:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:23:Rejected source obligation OBL-INPUT-REPRESENTATIONS-2: The Locust task in locustfile.py:44-69 is outside the page's AIPerf and mock-server procedure. Source locators: benchmark/locust/locustfile.py:44-69:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:23:Rejected source obligation OBL-INPUT-REPRESENTATIONS-2: The page does not describe the Locust task or its request payload. Source locators: benchmark/locust/locustfile.py:44-69:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:24:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The page names a supplied AIPerf configuration but makes no contrary claim about its required YAML fields. Source locators: benchmark/aiperf/aiperf_models.py:26-74; benchmark/aiperf/aiperf_models.py:77-89; benchmark/aiperf/run_aiperf.py:64-72:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:24:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The required YAML fields in aiperf_models.py:26-89 are not misstated by the reviewed page. Source locators: benchmark/aiperf/aiperf_models.py:26-74; benchmark/aiperf/aiperf_models.py:77-89; benchmark/aiperf/run_aiperf.py:64-72:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:25:Rejected source obligation OBL-INPUT-REPRESENTATIONS-5: The Locust CLI in run_locust.py:252-284 is not part of the reviewed page's procedure. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:252-284:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:25:Rejected source obligation OBL-INPUT-REPRESENTATIONS-5: The page gives an AIPerf procedure, not a Locust wrapper command or configuration. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:252-284:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:26:Rejected source obligation OBL-INPUT-REPRESENTATIONS-6: The page lists the mock chat endpoint but makes no contrary claim about the accepted message schema. Source locators: benchmark/mock_llm_server/api.py:270-279; benchmark/mock_llm_server/models.py:21-45:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:26:Rejected source obligation OBL-INPUT-REPRESENTATIONS-6: The request shape in models.py:21-45 is not contradicted by the page's endpoint listing. Source locators: benchmark/mock_llm_server/api.py:270-279; benchmark/mock_llm_server/models.py:21-45:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:27:Rejected source obligation OBL-INPUT-REPRESENTATIONS-7: The page lists the mock text endpoint but makes no contrary claim about prompt representations or joining. Source locators: benchmark/mock_llm_server/api.py:336-351; benchmark/mock_llm_server/models.py:48-65:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:27:Rejected source obligation OBL-INPUT-REPRESENTATIONS-7: The prompt representations in models.py:48-65 are not contradicted by the page's endpoint listing. Source locators: benchmark/mock_llm_server/api.py:336-351; benchmark/mock_llm_server/models.py:48-65:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:28:Rejected source obligation OBL-INPUT-REPRESENTATIONS-8: The optional mock-server CLI arguments in run_server.py:46-74 are not misstated by the page. Source locators: benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:28:Rejected source obligation OBL-INPUT-REPRESENTATIONS-8: The page describes --config-file for the mock server but makes no contrary claim about the other CLI options. Source locators: benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:29:Rejected source obligation OBL-MUTABLE-STATE-1: The Locust dry-run behavior in run_locust.py:163-211 is outside the page's procedure. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:177-211:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:29:Rejected source obligation OBL-MUTABLE-STATE-1: The page contains no Locust dry-run procedure or output-artifact claim. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:177-211:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No repository commands, services, subprocesses, or external integrations were executed.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No repository commands, services, subprocesses, or external integrations were executed.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:30:Rejected source obligation OBL-MUTABLE-STATE-2: The page does not describe AIPerf single-run dry-run side effects. Source locators: benchmark/aiperf/run_aiperf.py:313-350:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:30:Rejected source obligation OBL-MUTABLE-STATE-2: The single-run dry-run behavior in run_aiperf.py:313-350 is not claimed by the page. Source locators: benchmark/aiperf/run_aiperf.py:313-350:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:31:Rejected source obligation OBL-MUTABLE-STATE-3: The page does not describe AIPerf sweep dry-run side effects. Source locators: benchmark/aiperf/run_aiperf.py:360-397:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:31:Rejected source obligation OBL-MUTABLE-STATE-3: The sweep dry-run behavior in run_aiperf.py:360-397 is not claimed by the page. Source locators: benchmark/aiperf/run_aiperf.py:360-397:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: The page's supplied nine-value sweep does not claim a different override order. Source locators: benchmark/aiperf/run_aiperf.py:144-161:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: The sweep override in run_aiperf.py:144-161 is not contradicted by the page. Source locators: benchmark/aiperf/run_aiperf.py:144-161:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: The default in config.py:28-33 is not a default claimed by the page. Source locators: benchmark/mock_llm_server/config.py:28-59:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: The page does not state an omitted-settings default for unsafe_probability. Source locators: benchmark/mock_llm_server/config.py:28-59:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: The defaults in aiperf_models.py:26-85 are not contradicted by a page claim. Source locators: benchmark/aiperf/aiperf_models.py:26-55; benchmark/aiperf/aiperf_models.py:77-89:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: The page does not assert different defaults for these AIPerf configuration fields. Source locators: benchmark/aiperf/aiperf_models.py:26-55; benchmark/aiperf/aiperf_models.py:77-89:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-5: The Locust defaults in locust_models.py:37-69 are outside the page's procedure. Source locators: benchmark/locust/locust_models.py:37-69:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-5: The page does not describe Locust configuration defaults. Source locators: benchmark/locust/locust_models.py:37-69:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-6: The mock-server CLI defaults in run_server.py:46-73 are not claimed by the page; its ports come from the Procfile. Source locators: benchmark/mock_llm_server/run_server.py:46-73:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-6: The page's mock-server ports and worker counts come from explicit Procfile arguments, not claims about CLI defaults. Source locators: benchmark/mock_llm_server/run_server.py:46-73:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-9: The CONFIG_FILE precedence in run_server.py:87-110 is not contradicted by the page's description of the Procfile arguments. Source locators: benchmark/mock_llm_server/run_server.py:87-110:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-9: The page does not claim that --config-file takes precedence over CONFIG_FILE. Source locators: benchmark/mock_llm_server/run_server.py:87-110:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-DESTINATION-AND-TRUST-1: The Locust destination in run_locust.py:193-211 is outside the page's procedure. Source locators: benchmark/locust/locustfile.py:44-69; benchmark/locust/run_locust.py:193-211:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-DESTINATION-AND-TRUST-1: The page does not describe a Locust run or its subprocess environment variables. Source locators: benchmark/locust/locustfile.py:44-69; benchmark/locust/run_locust.py:193-211:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:benchmark/README.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

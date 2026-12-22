@@ -1,0 +1,143 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 56890846-2bc8-406f-90aa-6a14a816eed7: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 56890846-2bc8-406f-90aa-6a14a816eed7: succeeded
+
+VERDICT
+  review-documentation 56890846
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 56890846-2bc8-406f-90aa-6a14a816eed7 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/56890846-2bc8-406f-90aa-6a14a816eed7.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 56890846-2bc8-406f-90aa-6a14a816eed7
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 191af04f5a881e6d508619773c0b5f0932493354
+  Exit code: 0
+  Duration: 4m 23s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from README.md at line 104. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 2694 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 2694 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 2694 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 2694 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 2694 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 2694 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 2694 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 2694 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  credential-like-content: 29 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 56890846-2bc8-406f-90aa-6a14a816eed7` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (43)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:fd3c679cfe9198d817ddba080d4be341abda70ffe367c89f918e8f48acfc3c1b
+  [warning] F-2 at docs/source/extend/memory.md:83: TECH-002; EDIT-002: FACT-20 registered build function is required (src/nat/builder/workflow_builder.py:797-806 was inspected; custom registration was not executed.); FACT-35 duplicate or absent client raises ValueError (Error paths were not executed.). No concrete registration path; audit medium provider-registration gap consolidated here.
+  Identity: F-2; origin: agent
+  Evidence: docs/source/extend/memory.md:83-85,139-141,218-233; src/nat/builder/workflow_builder.py:797-818; packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:16-32: Page alternatives omit build-function registration and confirmation.
+  Recommendation: Show source-backed config-to-build registration and verification, including lookup errors; independently test task.
+  [warning] F-4 at docs/source/extend/memory.md:160: TECH-004: FACT-6 delete tool passes user_id (The effect depends on the selected editor; the tool was not executed.); FACT-7 get tool forwards query, top_k, user_id (Search results and external backend behavior were not observed.); FACT-11 tools default to saas_memory, configurable (Whether a workflow defines that name was not verified.); FACT-30 Mem0 delete for memory_id, delete_all for user_id, neither does nothing (External deletion results were not verified.); FACT-34 get/delete wrap exceptions (No er...
+  Identity: F-4; origin: agent
+  Evidence: docs/source/extend/memory.md:160-213; src/nat/tool/memory_tools/delete_memory_tool.py:51-66; src/nat/tool/memory_tools/get_memory_tool.py:54-70; packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:105-115: Tool and Mem0 dispatch paths establish distinct operations.; src/nat/memory/models.py:104-112: Source locator of admitted technical fact FACT-6, carried by the host from the admitted technical verification result.; src/nat/memory/models.py:87-101: Source locator of admitted technical fact ...
+  Recommendation: Describe built-in tool inputs, default override, backend deletion, and errors with appropriate qualifications.
+  [warning] F-5 at docs/source/extend/memory.md:220: TECH-005: FACT-23 Redis removes prefixed keys without filtering supplied user_id (The set of matching keys and actual deletions depend on an uninspected Redis instance; no deletion was executed.); FACT-25 Zep requires session_id but delete tool supplies user_id (packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:98-105 and src/nat/tool/memory_tools/delete_memory_tool.py:51-64 were inspected; the composed path was not executed.). These are source-observed product defects, not completed ...
+  Identity: F-5; origin: agent
+  Evidence: docs/source/extend/memory.md:220-243; packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:214-228; packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:98-105; src/nat/tool/memory_tools/delete_memory_tool.py:51-66: Deletion implementations and tool composition conflict with interchangeable-backend implication.
+  Recommendation: Disclose bounded product defects and obtain product-owner decision; verify backend behavior before recommending deletion.
+  [warning] F-6 at docs/source/extend/memory.md:175: TECH-006: FACT-22 Mem0 pops run_id from metadata (The effect on supplied model instances and external storage was not executed.); FACT-26 Mem0 passes host/key and memory data to client (The client library's actual network destination and Mem0 service processing were not inspected.); FACT-27 Redis writes memory data to configured client (Redis server configuration, access controls, and persistence were not verified.); FACT-28 Zep passes conversation under user_id session (The client library's actual netwo...
+  Identity: F-6; origin: agent
+  Evidence: docs/source/extend/memory.md:175-213; packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50-69: Page does not bound destination/trust and mutable metadata differences.; packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:23-49: Source locator of admitted technical fact FACT-26, carried by the host from the admitted technical verification result.; packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:24-56: Source locator of admitted technical fact FACT-27, carried by the host fr...
+  Recommendation: Document provider-specific data flows and metadata mutation, with external destinations explicitly unverified.
+  [warning] EDIT-002 at docs/source/extend/memory.md:83: The procedure tells readers to connect the configuration to the builder, but offers only speculative alternatives and no concrete registration step. A reader following the numbered steps cannot determine what to implement before using the configured memory client. This is a documentation-path finding, not a claim that the example was executed.
+  Identity: finding:review-documentation:EDIT-002:2; origin: agent
+  Evidence: packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py: packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:16-32
+  Recommendation: Show or link to a concrete, source-backed memory registration pattern, including how the config type is associated with the client builder, before the configuration and usage steps.
+  Findings shown: 5 of 43 (severity, then id); 38 more: docsfab runs show 56890846-2bc8-406f-90aa-6a14a816eed7 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded by inspected repository source; incomplete repository discovery does not establish exhaustive behavior coverage.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded by inspected repository source; incomplete repository discovery does not establish exhaustive behavior coverage.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, provider integrations, or external services were executed or inspected; declared package constraints do not establish the installed environment or support policy.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, provider integrations, or external services were executed or inspected; declared package constraints do not establish the installed environment or support policy.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/source/extend/memory.md
+  Limitation: review-finding-fact-metadata-omitted: 9
+  Limitation: review-finding-fact-source-partial: 91
+  Limitation: review-finding-location-partial: 22
+  Limitation: review-findings-duplicate: 30
+  Limitation: per-item codes counted above are listed by docsfab runs show 56890846-2bc8-406f-90aa-6a14a816eed7 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: 34/100 (Red; threshold 90)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/56890846-2bc8-406f-90aa-6a14a816eed7/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 119 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 53 host-owned metadata fields and derived 10 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No human or agent task or understanding outcomes; no observed rendered delivery or runnable provider example.
+  Limitation: Product version, authoritative reference model, external-service behavior, and approved policy/support boundary were not supplied.
+  Limitation: Inventory is bounded by inspected repository source; incomplete repository discovery does not establish exhaustive behavior coverage.
+  Limitation: No commands, provider integrations, or external services were executed or inspected; declared package constraints do not establish the installed environment or support policy.
+  Limitation: Reviewed 1 of 161 tracked Markdown pages, not the whole documentation set; 119 discovery gaps and blocked navigation search prevent exhaustive repository and rendered-findability claims.
+  Limitation: No declared product version, approved product model, formal audience or risk brief; target classifications here are provisional page-grounded inferences.
+  Limitation: No audience attempts ran for human or agent; no direct transfer or task-outcome evidence.
+  Limitation: No deterministic build, rendering, link validation, or native documentation checks available; template audit unmapped.
+  Limitation: No approved legal, privacy, security, accessibility, localization, or provider-support policy evidence; external destinations uninspected.
+  Limitation: No observed interactive delivery, presentation, visual-explanation suitability, reading-time or sustained longitudinal evidence.
+  Limitation: No material source independently examined beyond bounded source comparison; six applicable fact dimensions do not prove exhaustive discovery.
+  Review findings: partial (43)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:fd3c679cfe9198d817ddba080d4be341abda70ffe367c89f918e8f48acfc3c1b
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/56890846-2bc8-406f-90aa-6a14a816eed7/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/56890846-2bc8-406f-90aa-6a14a816eed7/quality-report.md
+
+SCAN
+  Repository scan: 34 finding(s); effective advisory.
+exit=0

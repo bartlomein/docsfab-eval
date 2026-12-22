@@ -1,0 +1,145 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run a67c95e6-bfc2-4cad-a04b-f81c66f0047d: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run a67c95e6-bfc2-4cad-a04b-f81c66f0047d: succeeded
+
+VERDICT
+  review-documentation a67c95e6
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show a67c95e6-bfc2-4cad-a04b-f81c66f0047d --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-tool-evidence-limited, audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/a67c95e6-bfc2-4cad-a04b-f81c66f0047d.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: README.md
+  Constraint: evidence-only
+  Constraint: non-publication
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 693 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: a67c95e6-bfc2-4cad-a04b-f81c66f0047d
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 5c15cbe3cb3d184e6651e768e41a481e59f345f5
+  Exit code: 0
+  Duration: 12m 51s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-tool-evidence-limited
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited,audit-tool-evidence-limited
+  Product outcome evidence: step:audit-documentation,step:evaluate-document-quality
+
+LIMITATIONS
+  repository-inventory-invalid-text-input: 1 tracked file was left out of the repository text index because it is not UTF-8 text, for example "tests/vendor/sigs.k8s.io/kustomize/kyaml/openapi/kubernetesapi/v1_21_2/swagger.pb"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.
+  content-index-incomplete: Broken internal anchor from README.md at line 37. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 13 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show a67c95e6-bfc2-4cad-a04b-f81c66f0047d` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (58)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:28aac1bc4e82598af6e6e0829fa87cec5a5306d0c44909a70fce0cca6485867a
+  [warning] F-1 at README.md:1076: README.md:1076-1079 local-clone docker build names deployments/container/Dockerfile.ubuntu, but this revision contains deployments/container/Dockerfile; no build was run.
+  Identity: F-1; origin: agent
+  Evidence: README.md:1076-1079; deployments/container/Dockerfile; deployments/container/Makefile: Audit high-severity local build-path finding.
+  Recommendation: Verify a local-clone build against a file present at the selected revision.
+  [warning] F-3 at README.md:1003: TECH-002, TECH-003 / FACT-11: README.md:1003-1023 calls disabling the device plugin alone the basic standalone GFD install; current chart defaults gfd.enabled=false, so setting only devicePlugin.enabled=false does not enable GFD. deployments/helm/nvidia-device-plugin/values.yaml:103-111 declares the values; the chart was not rendered. The README pins 0.17.1; that historical chart was not checked.
+  Identity: F-3; origin: agent
+  Evidence: README.md:1003-1023; deployments/helm/nvidia-device-plugin/values.yaml:103-111: Current chart GFD default conflicts with standalone command expectation; pinned version qualification retained.; deployments/helm/nvidia-device-plugin/values.yaml:20-28: Source locator of admitted technical fact FACT-11, carried by the host from the admitted technical verification result.
+  Recommendation: Verify behavior against the pinned chart and current chart separately, and make GFD enablement explicit where required.
+  [warning] EXAMPLE-003 at README.md:826: The node-label command shows an en dash followed by a hyphen in –-overwrite, rather than the two ASCII hyphens used in the nearby example. A reader copying this command cannot pass the intended --overwrite option. This is a static textual finding, not an execution result.
+  Identity: finding:review-documentation:EXAMPLE-003:3; origin: agent
+  Evidence: repository:README.md: README.md:825-837; evaluate-document-quality F-6: README.md:825-835: Adjacent examples have differing characters.
+  Recommendation: Use the literal --overwrite option in the command.
+  [warning] NAV-001 at README.md:37: The table-of-contents link for Using CDI points to #docs/cdi/md, which is not a heading on this page, so readers cannot use it to reach the CDI guide. This review covered README.md—1 of 302 tracked Markdown pages—not the whole documentation set.
+  Identity: finding:review-documentation:NAV-001:1; origin: agent
+  Evidence: repository:README.md: README.md:35-43; evaluate-document-quality F-4: README.md:35-43; docs/cdi.md: Fragment does not name a README heading.
+  Recommendation: Link Using CDI to the existing docs/cdi.md page rather than to a nonexistent fragment.
+  [warning] NAV-002 at README.md:625: The GPU Feature Discovery links at lines 625 and 981 start with /docs/, making them site-root-relative rather than repository-relative links. Readers viewing this repository README cannot reliably reach the intended guide through them.
+  Identity: finding:review-documentation:NAV-002:2; origin: agent
+  Evidence: repository:README.md: README.md:623-625; evaluate-document-quality F-5: README.md:625,981; docs/gpu-feature-discovery/README.md: Editorial review identified both source links; rendered destination not tested.
+  Recommendation: Use repository-relative links to docs/gpu-feature-discovery/README.md at both locations, retaining the intended fragments.
+  Findings shown: 5 of 58 (severity, then id); 53 more: docsfab runs show a67c95e6-bfc2-4cad-a04b-f81c66f0047d --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No repository commands, chart rendering, tests, plugin execution, or external deployment checks were authorized or performed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No repository commands, chart rendering, tests, plugin execution, or external deployment checks were authorized or performed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so uninspected source paths and claims remain outside this inventory.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so uninspected source paths and claims remain outside this inventory.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded source inventory, not a comparison with README.md; the documentation candidate was not inspected.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded source inventory, not a comparison with README.md; the documentation candidate was not inspected.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:README.md
+  Limitation: review-finding-fact-metadata-omitted: 2
+  Limitation: review-finding-fact-source-partial: 76
+  Limitation: review-finding-location-partial: 42
+  Limitation: review-findings-duplicate: 15
+  Limitation: per-item codes counted above are listed by docsfab runs show a67c95e6-bfc2-4cad-a04b-f81c66f0047d --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/a67c95e6-bfc2-4cad-a04b-f81c66f0047d/
+  Limitation: Repository discovery is incomplete (structure, text, navigation; 20 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 107 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Direct task completion and mental-model transfer results for representative human and agent audiences.
+  Limitation: Rendered navigation, accessibility, security, localization, policy/support, and delivery-surface observations.
+  Limitation: No repository commands, chart rendering, tests, plugin execution, or external deployment checks were authorized or performed.
+  Limitation: Repository discovery is incomplete, so uninspected source paths and claims remain outside this inventory.
+  Limitation: This is a bounded source inventory, not a comparison with README.md; the documentation candidate was not inspected.
+  Limitation: The six applicable factInventory dimensions are bounded-not-proven, not an exhaustive source-fact discovery claim; the wrapper's third limitation applies to its inventory, while independent README review did inspect the candidate.
+  Limitation: This run reviewed 1 of 302 tracked Markdown pages, not the whole documentation set.
+  Limitation: No authoritative external latest-release evidence or pinned historical chart rendering; repository version discrepancy alone does not prove external release status.
+  Limitation: No native documentation checks were available; template mapping was unmapped for README.md.
+  Limitation: No rendered link/delivery checks, accessible rendering, localization, legal/policy or security evaluation.
+  Limitation: No audience scenario corpus, representative human or agent attempt, or longitudinal observation.
+  Limitation: No unambiguous single content-type rubric covers this mixed README; quality-score.json is unavailable.
+  Review findings: partial (58)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:28aac1bc4e82598af6e6e0829fa87cec5a5306d0c44909a70fce0cca6485867a
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/a67c95e6-bfc2-4cad-a04b-f81c66f0047d/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/a67c95e6-bfc2-4cad-a04b-f81c66f0047d/quality-report.md
+
+SCAN
+  Repository scan: 14 finding(s); effective advisory.
+exit=0

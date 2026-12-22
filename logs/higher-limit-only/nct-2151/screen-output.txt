@@ -1,0 +1,146 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 5072259a-84c8-4d3b-b8e0-135b04d3211f: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 5072259a-84c8-4d3b-b8e0-135b04d3211f: succeeded
+
+VERDICT
+  review-documentation 5072259a
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 5072259a-84c8-4d3b-b8e0-135b04d3211f --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/5072259a-84c8-4d3b-b8e0-135b04d3211f.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 5072259a-84c8-4d3b-b8e0-135b04d3211f
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: f18b57912a20e967c5f045475f512191d24ef821
+  Exit code: 0
+  Duration: 4m 46s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from tests/vendor/github.com/go-logr/logr/CONTRIBUTING.md at line 16. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 3 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 5072259a-84c8-4d3b-b8e0-135b04d3211f` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (44)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:3a920b798880fd6e1dd27b792653fdd091074a2b5d84129ab76c79b3d8b8581d
+  [warning] F-11 at cmd/nvidia-ctk/README.md:7: Audit task gaps: runtime configuration lacks engine choice, verification and restart route; CDI use lacks verification or recovery route. No reader task outcomes observed.
+  Identity: F-11; origin: agent
+  Evidence: cmd/nvidia-ctk/README.md:7-17,44-72; cmd/nvidia-ctk/runtime/configure/configure.go:343-350: Focused audit omissions; runtime logs restart recommendation but does not restart.
+  Recommendation: Provide source-bounded engine-selection, verification and diagnostic/recovery destinations for both journeys.
+  [warning] F-2 at cmd/nvidia-ctk/README.md:7: TECH-002 runtime contract omissions: FACT-5 config-file targets containerd/crio/docker; Validation was inspected, not executed; OCI-hook mode returns earlier in validation. FACT-6 hook/oci-hook route to hook creation; unsupported modes warn and normalize to config-file; Control flow was inspected, not executed. FACT-13 containerd/crio default executable resolves to /usr/bin/nvidia-container-runtime and nonabsolute paths are rejected; Validation was inspected, not executed. FACT-14 crio clears CDI, docker...
+  Identity: F-2; origin: agent
+  Evidence: cmd/nvidia-ctk/README.md:7-17; cmd/nvidia-ctk/runtime/configure/configure.go:193-245,247-289,291-352,378-395: TECH-002; FACT-5, FACT-6, FACT-13, FACT-14, FACT-16, FACT-17, FACT-18, FACT-24, FACT-31, FACT-34, FACT-38, FACT-39, FACT-41, FACT-42; admitted source locators for each fact retained in technical handoff.; cmd/nvidia-ctk/runtime/configure/configure.go:118-123: Source locator of admitted technical fact FACT-5, carried by the host from the admitted technical verification result.; cmd/nvidia-ctk/runt...
+  Recommendation: Provide source-qualified engine/mode/default/destination/restart and error contracts with engine-specific boundary and verification; preserve FACT-5, FACT-6, FACT-13, FACT-14, FACT-16, FACT-17, FACT-18, FACT-24, FACT-31, FACT-34, FACT-38, FACT-39, FACT-41, FACT-42 and TECH-002.
+  [warning] F-4 at cmd/nvidia-ctk/README.md:44: TECH-004 CDI contract: FACT-1 lowercases/validates mode and validates device-name strategies; Validation was inspected, not executed. FACT-9 default device IDs all; The flag declaration was inspected; generation was not executed. FACT-11 none sets no-all-device when false and excludes merged all-device; The branches were inspected; generation and downstream library results were not observed. FACT-12 YAML default, inferred extension format unless explicit, warn on explicit format mismatch; Flag-library Is...
+  Identity: F-4; origin: agent
+  Evidence: cmd/nvidia-ctk/README.md:44-72; cmd/nvidia-ctk/cdi/generate/generate.go:266-330,424-477; pkg/nvcdi/spec/spec.go:45-110: TECH-004 FACT-1 FACT-9 FACT-11 FACT-12 FACT-19 FACT-26 FACT-28 FACT-35 FACT-36 FACT-40 FACT-43; admitted source locators carried per fact.; cmd/nvidia-ctk/cdi/generate/generate.go:130-141: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; cmd/nvidia-ctk/cdi/generate/generate.go:266-285: Source locator of admitted tech...
+  Recommendation: State CDI options/defaults/validation/output and failure/precondition boundaries with qualifications, or provide version-bound matching reference and verified task route.
+  [warning] IA-001 at cmd/nvidia-ctk/README.md:19: The configuration section is a level-two heading, while the runtime and CDI sections are level-three headings. This makes configuration appear to sit outside the Functionality section and places CDI under configuration, obscuring the relationship among the three CLI tasks. This focused run reviewed 1 of 85 tracked Markdown pages, not the whole documentation set.
+  Identity: finding:review-documentation:IA-001:1; origin: agent
+  Evidence: cmd/nvidia-ctk/README.md: cmd/nvidia-ctk/README.md:5-44; evaluate-document-quality F-7: cmd/nvidia-ctk/README.md:5-44: Independent editorial IA-001; observed heading levels.
+  Recommendation: Make the runtime, configuration, and CDI task headings siblings under Functionality.
+  [warning] FACT-29 at cmd/nvidia-ctk/README.md:42: In config-file mode, runtime configure selects its configuration-file destination unless dry-run is set; dry-run selects standard output.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-29; technical-issue=TECH-001; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:355-386; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:355; source-locator=pkg/config/engine/api.go:19-22; normalized-source-locator=pkg/config/engine/api.go:19; uncertainty=The source was inspected, not executed; no daemon configuration was verified.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-29 (conflicting): In config-file mode, runtime configure selects its configuration-file destination unless dry-run is set; dry-run selects standard output.
+Qualification: The source was inspected, not executed; no daemon configuration was verified.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-30 (omitted): Runtime configure can load a selected TOML file or a contai...
+  Findings shown: 5 of 44 (severity, then id); 39 more: docsfab runs show 5072259a-84c8-4d3b-b8e0-135b04d3211f --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:cmd/nvidia-ctk/README.md
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, examples, daemon integrations, device discovery, or filesystem effects were executed; observations describe inspected source paths only.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, examples, daemon integrations, device discovery, or filesystem effects were executed; observations describe inspected source paths only.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:The documentation target was not read or compared in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:The documentation target was not read or compared in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded source inventory at repository revision f18b57912a20e967c5f045475f512191d24ef821, not proof that all relevant behaviors were discovered; host-reported repository discovery gaps remain.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded source inventory at repository revision f18b57912a20e967c5f045475f512191d24ef821, not proof that all relevant behaviors were discovered; host-reported repository discovery gaps remain.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:cmd/nvidia-ctk/README.md
+  Limitation: review-finding-fact-metadata-omitted: 19
+  Limitation: review-finding-fact-source-partial: 149
+  Limitation: review-finding-location-partial: 12
+  Limitation: review-findings-duplicate: 34
+  Limitation: per-item codes counted above are listed by docsfab runs show 5072259a-84c8-4d3b-b8e0-135b04d3211f --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/5072259a-84c8-4d3b-b8e0-135b04d3211f/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 25 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 50 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No approved product model, product version, declared audience, environment, independent frozen documentation revision, or downstream integration proof.
+  Limitation: No executed command, render, link, delivery, human or agent audience attempt, or longitudinal evidence.
+  Limitation: No commands, examples, daemon integrations, device discovery, or filesystem effects were executed; observations describe inspected source paths only.
+  Limitation: The documentation target was not read or compared in this inventory-only phase.
+  Limitation: This is a bounded source inventory at repository revision f18b57912a20e967c5f045475f512191d24ef821, not proof that all relevant behaviors were discovered; host-reported repository discovery gaps remain.
+  Limitation: This evaluation did read cmd/nvidia-ctk/README.md directly; technical inventory phase did not. Reviewed 1 of 85 tracked Markdown pages, not the whole documentation set.
+  Limitation: No independent verification of a frozen documentation revision, product version, approved reference model, declared audience or deployment environment was supplied.
+  Limitation: No human or agent attempt ran; comprehension, task effectiveness, and representation parity remain unassessed.
+  Limitation: No deterministic Markdown render, links, repository-native doc checks, runtime command execution, or external delivery check was available; template audit marked the page unmapped.
+  Limitation: Host discovery is incomplete with 25 recorded gaps, including blocked navigation; this does not expand the reviewed scope.
+  Limitation: No version-matched integration proof supports the claim that Podman and other named tools load the generated CDI file or that the Podman invocation works.
+  Limitation: No matching versioned CLI-reference rubric covers command, option, argument, and exit-status contracts; API-reference rubric requires HTTP endpoints, authentication, and responses. quality-score.json unavailable; this missing score has not passed.
+  Limitation: The experimental profile is not release-gate eligible. No assurance-system measures or longitudinal observations were supplied.
+  Review findings: partial (44)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:3a920b798880fd6e1dd27b792653fdd091074a2b5d84129ab76c79b3d8b8581d
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/5072259a-84c8-4d3b-b8e0-135b04d3211f/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/5072259a-84c8-4d3b-b8e0-135b04d3211f/quality-report.md
+
+SCAN
+  Repository scan: 3 finding(s); effective advisory.
+exit=0

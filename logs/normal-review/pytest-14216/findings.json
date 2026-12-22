@@ -1,0 +1,545 @@
+{
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 179001,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/bd47ab96-1835-442a-95fa-1d9fa099af7a.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "16f0764b5f4ff64b2516f805bc96307a1034a834"
+    },
+    "runId": "bd47ab96-1835-442a-95fa-1d9fa099af7a",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "d496a49e10fe3db9e08460de7e3d5adf40c5133e76cf78afbfdbfc966f621711",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/bd47ab96-1835-442a-95fa-1d9fa099af7a/index.html",
+    "url": "http://127.0.0.1:8787/reports/bd47ab96-1835-442a-95fa-1d9fa099af7a/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:18:33.034Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 8,
+          "started": 8
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 32,
+            "started": 32
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 32,
+          "started": 32
+        },
+        "usage": {
+          "cacheRead": 82680,
+          "cacheWrite": 18300,
+          "input": 24,
+          "output": 2362,
+          "total": 103366,
+          "turns": 8
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:18:54.143Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 16,
+            "started": 16
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 16,
+          "started": 16
+        },
+        "usage": {
+          "cacheRead": 48053,
+          "cacheWrite": 28524,
+          "input": 12,
+          "output": 1600,
+          "total": 78189,
+          "turns": 4
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:19:18.685Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 10,
+            "started": 10
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 10,
+          "started": 10
+        },
+        "usage": {
+          "cacheRead": 38682,
+          "cacheWrite": 17633,
+          "input": 12,
+          "output": 1712,
+          "total": 58039,
+          "turns": 4
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:19:25.461Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 4706,
+          "cacheWrite": 5759,
+          "input": 6,
+          "output": 455,
+          "total": 10926,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:21:00.068Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 2,
+            "started": 2
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 3,
+            "started": 3
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 5,
+          "started": 5
+        },
+        "usage": {
+          "cacheRead": 79122,
+          "cacheWrite": 37193,
+          "input": 12,
+          "output": 16184,
+          "total": 132511,
+          "turns": 4
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "nextSteps": [
+    "docsfab runs show bd47ab96-1835-442a-95fa-1d9fa099af7a --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-findings-coverage-unverified:verify-technical-accuracy:doc/en/historical-notes.rst",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: doc/en/historical-notes.rst.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: doc/en/historical-notes.rst.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; no exhaustive source coverage is established.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; no exhaustive source coverage is established.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:doc/en/historical-notes.rst",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "insufficient-evidence",
+    "hardGateFailures": [],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (text, navigation; 296 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 32 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "Approved model, historical version/outcome criteria, admitted implementation source, rendered HTML/accessibility checks, human/agent attempts, and policy review unavailable.",
+      "Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: doc/en/historical-notes.rst.",
+      "Repository discovery is incomplete; no exhaustive source coverage is established.",
+      "The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "input-representations: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "defaults-and-overrides: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "mutable-state: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "destination-and-trust: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "error-status-retry: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "environment-prerequisite: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "Fact inventory completeness is bounded-not-proven, not proof of full source-fact coverage.",
+      "This run reviewed 1 of 291 tracked Markdown pages in the repository, not the whole documentation set; the approved page is RST.",
+      "No approved product model, historical product version, outcome brief, or rendered delivery verification was provided.",
+      "No audience attempt ran; human and agent outcomes remain empty.",
+      "RST template conformance unmapped; no supported native documentation checks available.",
+      "Experimental profile is not release-gate eligible; no content-type rubric unambiguously covers this historical reference/migration page.",
+      "Earlier EDIT-001 first-sentence allegation conflicts with doc/en/historical-notes.rst:4-5; only title and parent-link portions remain."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "e273076936d1ad2f8bc0209b4d87e2a75d087f236327e8a171595d3106fd9fe2",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "16f0764b5f4ff64b2516f805bc96307a1034a834",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "decisionPolicyField": "experimental_profile_maximum_decision",
+          "decisionPolicyValue": "insufficient-evidence",
+          "kind": "profile-decision-policy",
+          "profileId": "docsfab-documentation-quality",
+          "profileStatus": "experimental",
+          "profileVersion": "v0.1",
+          "releaseGateEligible": false
+        },
+        "limitation": "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+        "reason": "experimental-profile-ceiling"
+      },
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (text, navigation; 296 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 32 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "Approved model, historical version/outcome criteria, admitted implementation source, rendered HTML/accessibility checks, human/agent attempts, and policy review unavailable.",
+      "Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: doc/en/historical-notes.rst.",
+      "Repository discovery is incomplete; no exhaustive source coverage is established.",
+      "The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "input-representations: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "defaults-and-overrides: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "mutable-state: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "destination-and-trust: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "error-status-retry: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "environment-prerequisite: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.",
+      "Fact inventory completeness is bounded-not-proven, not proof of full source-fact coverage.",
+      "This run reviewed 1 of 291 tracked Markdown pages in the repository, not the whole documentation set; the approved page is RST.",
+      "No approved product model, historical product version, outcome brief, or rendered delivery verification was provided.",
+      "No audience attempt ran; human and agent outcomes remain empty.",
+      "RST template conformance unmapped; no supported native documentation checks available.",
+      "Experimental profile is not release-gate eligible; no content-type rubric unambiguously covers this historical reference/migration page.",
+      "Earlier EDIT-001 first-sentence allegation conflicts with doc/en/historical-notes.rst:4-5; only title and parent-link portions remain."
+    ]
+  },
+  "resultSha256": "455f0f71254398d530946833149ad9a9d30fa4af8c04ba8a7f844de868cdd79d",
+  "reviewFindings": [
+    {
+      "code": "F-3",
+      "evidence": "doc/en/index.rst:11-30; doc/en/contents.rst:91-101; doc/en/deprecations.rst:1449-1451: Source navigation only; no rendered check.",
+      "id": "F-3",
+      "line": 11,
+      "origin": "agent",
+      "path": "doc/en/index.rst",
+      "recommendation": "Inspect rendered HTML route or document placement rationale.",
+      "severity": "warning",
+      "summary": "A1: possible less-direct HTML root route; contents and deprecations also link target, so orphaning unproven."
+    },
+    {
+      "code": "EDIT-001",
+      "evidence": "doc/en/historical-notes.rst: doc/en/historical-notes.rst:1-5; evaluate-document-quality F-4: doc/en/historical-notes.rst:1-5; doc/en/contents.rst:98-99: Title and opening inspected directly; first sentence names pytest.",
+      "id": "finding:review-documentation:EDIT-001:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Apply the review guide's page-entry requirements: name pytest in the title and first sentence, and end the opening paragraph with the prescribed parent-page link. The page appears in the toctree at doc/en/contents.rst:98-99.",
+      "severity": "info",
+      "summary": "The title omits pytest, the first sentence does not name it, and the opening paragraph lacks the required link to the parent page. A reader arriving directly has less context and no route back. This focused run reviewed 1 of 291 tracked Markdown pages in the repository, not the whole documentation set."
+    },
+    {
+      "code": "EDIT-002",
+      "evidence": "profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: quality/profiles/nvidia-technical-documentation/style-guide.md:Use title case for headings; evaluate-document-quality F-5: doc/en/historical-notes.rst:10-11,33-34; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Heading text and bound title-case policy.",
+      "id": "finding:review-documentation:EDIT-002:2",
+      "line": 10,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Use title case for the page's prose headings while preserving literal identifiers and references.",
+      "severity": "info",
+      "summary": "Section headings such as “Marker revamp and iteration” and “Updating code” use sentence case, making the page inconsistent with the bound heading rule."
+    },
+    {
+      "code": "EDIT-003",
+      "evidence": "doc/en/historical-notes.rst: doc/en/historical-notes.rst:229-234; evaluate-document-quality F-1: doc/en/historical-notes.rst:224-234: Code and explanatory expressions differ.",
+      "id": "finding:review-documentation:EDIT-003:3",
+      "line": 229,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Make the quoted expression in the explanation match the example, or explicitly explain why it differs.",
+      "severity": "warning",
+      "summary": "The skip-condition example tests Python version (3,3), but the explanation says pytest evaluates a condition containing (3,0). A reader cannot tell which expression the explanation is intended to describe. This is a static inconsistency, not an execution finding."
+    },
+    {
+      "code": "EDIT-004",
+      "evidence": "doc/en/historical-notes.rst: doc/en/historical-notes.rst:112-115; evaluate-document-quality F-2: doc/en/historical-notes.rst:112-115,186-189: Undated future and planned removal statements.",
+      "id": "finding:review-documentation:EDIT-004:4",
+      "line": 114,
+      "origin": "agent",
+      "path": "doc/en/historical-notes.rst",
+      "recommendation": "Anchor these forward-looking statements to the version or period in which they were written, and distinguish historical plans from current behavior using verified release evidence. Do not present the plans as current without that check.",
+      "severity": "warning",
+      "summary": "An undated “future major release” prediction, alongside the statement at line 189 that removal is “planned” for pytest 4.0, gives readers no way to distinguish historical plans from current guidance on a historical-notes page."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:83e6268d19952585175d44431d631b92b19ee23a9848f664089862c9b13ea541",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-findings-coverage-unverified:verify-technical-accuracy:doc/en/historical-notes.rst",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: doc/en/historical-notes.rst.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: doc/en/historical-notes.rst.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; no exhaustive source coverage is established.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; no exhaustive source coverage is established.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:doc/en/historical-notes.rst"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

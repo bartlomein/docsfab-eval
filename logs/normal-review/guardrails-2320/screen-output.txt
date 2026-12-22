@@ -1,0 +1,156 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 9efea7a9-c772-4c89-b07a-c033367f5795: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 9efea7a9-c772-4c89-b07a-c033367f5795: succeeded
+
+VERDICT
+  review-documentation 9efea7a9
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 9efea7a9-c772-4c89-b07a-c033367f5795 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/9efea7a9-c772-4c89-b07a-c033367f5795.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 9efea7a9-c772-4c89-b07a-c033367f5795
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: a1bbf336113604a1b558184ec5cd6d510f170ef7
+  Exit code: 0
+  Duration: 4m 26s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from CHANGELOG.md at line 846. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 48 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 9efea7a9-c772-4c89-b07a-c033367f5795` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (30)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:35bd3dc2bdd3faabfa96375e9e019d3fed0c7a92eb1bb524a95f59cd568b8b6d
+  [warning] F-1 at benchmark/aiperf/run_aiperf.py:113: TECH-001 FACT-14 (omitted): AIPerf's batch-run debug log joins the unsanitized command, unlike its dedicated API-key-sanitizing logger. Debug logging was not executed; exposure depends on a configured key and enabled debug logging.
+  Identity: F-1; origin: agent
+  Evidence: benchmark/aiperf/run_aiperf.py:113-142; benchmark/aiperf/run_aiperf.py:386-402; benchmark/README.md:125-131: Conditional credential exposure; the documented local sample does not configure a key.
+  Recommendation: Document conditional debug-logging exposure without implying the local sample uses a key.
+  [warning] F-11 at benchmark/README.md:3: Audit finding: The promised tradeoff-decision journey ends at the results location rather than a comparison or interpretation.
+  Identity: F-11; origin: agent
+  Evidence: benchmark/README.md:3-5,125-155: No results-interpretation step appears on the reviewed page.
+  Recommendation: Bound the promise to result generation or add applicable interpretation guidance.
+  [warning] F-6 at benchmark/aiperf/run_aiperf.py:256: TECH-006: FACT-16 (omitted): AIPerf checks /v1/models before a run and raises on a connection error or response status other than 200. Preflight responses were not observed. FACT-17 (omitted): AIPerf records subprocess failures in its single- and batch-run summaries; the shown paths do not retry failed subprocess runs. Failure handling was not executed; external AIPerf behavior is outside this observation.
+  Identity: F-6; origin: agent
+  Evidence: benchmark/aiperf/run_aiperf.py:256-281,313-354,360-435; benchmark/README.md:125-155: TECH-006 preflight and failure paths.; benchmark/aiperf/run_aiperf.py:256-274: Source locator of admitted technical fact FACT-16, carried by the host from the admitted technical verification result.; benchmark/aiperf/run_aiperf.py:276-281: Source locator of admitted technical fact FACT-16, carried by the host from the admitted technical verification result.; benchmark/aiperf/run_aiperf.py:313-354: Source locator of admit...
+  Recommendation: Describe preflight errors and subprocess-failure recovery without promising automatic retry.
+  [warning] F-7 at benchmark/scripts/validate_mocks.sh:18: REV-001 and TECH-007: FACT-21 (omitted): The validation script exits nonzero if any endpoint check failed. The script was not run; endpoint health is unknown. FACT-24 (omitted): The endpoint-validation script requires curl and jq and exits if either command is unavailable. Tool installation was not checked.
+  Identity: F-7; origin: agent
+  Evidence: benchmark/scripts/validate_mocks.sh:18-20,51-59,247-270; benchmark/README.md:61-70: Validation dependencies and failure exit are omitted.; benchmark/scripts/validate_mocks.sh:247-270: Source locator of admitted technical fact FACT-21, carried by the host from the admitted technical verification result.; benchmark/scripts/validate_mocks.sh:18-20: Source locator of admitted technical fact FACT-24, carried by the host from the admitted technical verification result.; benchmark/scripts/validate_mocks.sh:51-5...
+  Recommendation: State the curl and jq prerequisites and give actionable validation-failure guidance.
+  [warning] F-8 at benchmark/README.md:193: The page's latency configuration fields use LATENCY_* while the source defines E2E_LATENCY_*, TTFT_*, and CHUNK_LATENCY_*. The audit handoff was resolved by direct source comparison.
+  Identity: F-8; origin: agent
+  Evidence: benchmark/README.md:193-208; benchmark/mock_llm_server/config.py:37-57: Source field definitions do not match the page.
+  Recommendation: Align configuration field names and described behavior with current source.
+  Findings shown: 5 of 30 (severity, then id); 25 more: docsfab runs show 9efea7a9-c772-4c89-b07a-c033367f5795 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: benchmark/locust/run_locust.py:82-113 implements preflight for the separate Locust wrapper, not the target's validation script or AIPerf runner. Source locators: benchmark/locust/run_locust.py:82-113:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: benchmark/locust/run_locust.py:82-113 implements preflight for the separate Locust wrapper, not this page's validation script or AIPerf runner. Source locators: benchmark/locust/run_locust.py:82-113:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: benchmark/locust/locust_models.py:71-78 concerns the Locust wrapper, which this page does not introduce or instruct readers to use. Source locators: benchmark/locust/locust_models.py:71-78:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: benchmark/locust/locust_models.py:71-78 establishes a validator for the separate Locust wrapper, which the target does not use. Source locators: benchmark/locust/locust_models.py:71-78:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-INPUT-REPRESENTATIONS-4: benchmark/locust/run_locust.py:229-239 concerns the Locust wrapper, outside this page's AIPerf quickstart. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:229-239:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-INPUT-REPRESENTATIONS-4: benchmark/locust/run_locust.py:229-239 loads configuration for the separate Locust wrapper, not the documented AIPerf procedure. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:229-239:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-MUTABLE-STATE-1: benchmark/locust/run_locust.py:163-197 concerns the separate Locust procedure, not the documented benchmark run. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:184-197:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-MUTABLE-STATE-1: benchmark/locust/run_locust.py:163-197 describes a separate Locust procedure, not this page's benchmark run. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:184-197:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-MUTABLE-STATE-3: benchmark/locust/run_locust.py:193-211 describes subprocess state for an unmentioned Locust procedure. Source locators: benchmark/locust/locustfile.py:44-60; benchmark/locust/run_locust.py:193-211:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-MUTABLE-STATE-3: benchmark/locust/run_locust.py:193-211 propagates environment values for a separate, undocumented Locust procedure. Source locators: benchmark/locust/locustfile.py:44-60; benchmark/locust/run_locust.py:193-211:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:15:Repository discovery is incomplete; this is a bounded inventory of directly inspected benchmark implementation and configuration sources, not exhaustive repository coverage.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:15:Repository discovery is incomplete; this is a bounded inventory of directly inspected benchmark implementation and configuration sources, not exhaustive repository coverage.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:1:External service configuration, credential authorization, and installed benchmark-tool compatibility were not verified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:External service configuration, credential authorization, and installed benchmark-tool compatibility were not verified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, servers, benchmark runs, or external services were executed; cited behavior is source-observed rather than runtime-verified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, servers, benchmark runs, or external services were executed; cited behavior is source-observed rather than runtime-verified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: benchmark/locust/locust_models.py:37-69 defines defaults for a separate Locust procedure not covered by this page. Source locators: benchmark/locust/locust_models.py:37-69; benchmark/locust/run_locust.py:115-140:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: benchmark/locust/run_locust.py:115-140 constructs a command for the separate Locust procedure, which the target does not instruct readers to run. Source locators: benchmark/locust/locust_models.py:37-69; benchmark/locust/run_locust.py:115-140:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-7: benchmark/Procfile:7-8 explicitly supplies the workers and ports for the mock services in this procedure; benchmark/mock_llm_server/run_server.py:46-74 defines defaults for other invocations. Source locators: benchmark/mock_llm_server/run_server.py:102-111; benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-7: benchmark/mock_llm_server/run_server.py:46-74 defines standalone CLI defaults, but the page's Procfile procedure explicitly supplies its host-facing worker and port settings. Source locators: benchmark/mock_llm_server/run_server.py:102-111; benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: benchmark/locust/locustfile.py:52-73 describes requests from the separate Locust client, not the client used in this page. Source locators: benchmark/locust/locustfile.py:52-73; benchmark/locust/run_locust.py:119-120:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: benchmark/locust/locustfile.py:52-73 sends requests from the separate Locust client, not the client in the documented procedure. Source locators: benchmark/locust/locustfile.py:52-73; benchmark/locust/run_locust.py:119-120:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DESTINATION-AND-TRUST-4: benchmark/aiperf/configs/single_concurrency.yaml:12-20 configures an external-service sample; benchmark/README.md:125-131 instead selects the local sweep sample. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:256-274:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DESTINATION-AND-TRUST-4: benchmark/aiperf/configs/single_concurrency.yaml:12-20 is an external-service sample; this page instructs use of the local sweep sample instead. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:256-274:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DESTINATION-AND-TRUST-5: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:12-18 selects the local service without api_key_env_var; the conditional credential path in benchmark/aiperf/run_aiperf.py:169-178 is not triggered by this sample. Source locators: benchmark/aiperf/run_aiperf.py:169-178; benchmark/aiperf/run_aiperf.py:261-269:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DESTINATION-AND-TRUST-5: benchmark/aiperf/run_aiperf.py:169-178 and :261-269 describe conditional credentials, but the local sweep sample used by this page does not configure api_key_env_var. Source locators: benchmark/aiperf/run_aiperf.py:169-178; benchmark/aiperf/run_aiperf.py:261-269:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:12-18 does not configure api_key_env_var, so the conditional requirement in benchmark/aiperf/run_aiperf.py:169-177 is not triggered by the documented sample. Source locators: benchmark/aiperf/aiperf_models.py:40-42; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:12-18 does not name an API-key environment variable; the conditional requirement does not apply to this page's sample. Source locators: benchmark/aiperf/aiperf_models.py:40-42; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: benchmark/locust/run_locust.py:163-226 defines exit paths for a separate Locust wrapper absent from this procedure. Source locators: benchmark/locust/run_locust.py:163-182; benchmark/locust/run_locust.py:210-226:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: benchmark/locust/run_locust.py:163-226 describes return paths of a separate, unmentioned Locust wrapper. Source locators: benchmark/locust/run_locust.py:163-182; benchmark/locust/run_locust.py:210-226:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:benchmark/README.md
+  Limitation: review-finding-fact-metadata-omitted: 4
+  Limitation: review-finding-fact-source-partial: 66
+  Limitation: review-finding-location-partial: 18
+  Limitation: review-findings-duplicate: 18
+  Limitation: per-item codes counted above are listed by docsfab runs show 9efea7a9-c772-4c89-b07a-c033367f5795 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: 46/100 (Red; threshold 90)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/9efea7a9-c772-4c89-b07a-c033367f5795/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 40 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 50 host-owned metadata fields and derived 10 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No independent audience trial, approved product model or version, executed validation, or rendered delivery assessment is available.
+  Limitation: This run reviewed 1 of 313 tracked Markdown pages in the repository, not the whole documentation set.
+  Limitation: Fact inventory completeness is bounded-not-proven; no exhaustive frozen-source comparison was performed.
+  Limitation: No commands, servers, benchmark runs, or external services were executed; cited behavior is source-observed rather than runtime-verified.
+  Limitation: Repository discovery is incomplete; this is a bounded inventory of directly inspected benchmark implementation and configuration sources, not exhaustive repository coverage.
+  Limitation: The evaluation JSON retains the separate source-obligation scope exclusions and remaining method gaps.
+  Review findings: partial (30)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:35bd3dc2bdd3faabfa96375e9e019d3fed0c7a92eb1bb524a95f59cd568b8b6d
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/9efea7a9-c772-4c89-b07a-c033367f5795/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/9efea7a9-c772-4c89-b07a-c033367f5795/quality-report.md
+
+SCAN
+  Repository scan: 55 finding(s); effective advisory.
+exit=0

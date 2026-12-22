@@ -1,0 +1,164 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 6d165f85-1332-4359-b313-d42ed287cddc: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 6d165f85-1332-4359-b313-d42ed287cddc: succeeded
+
+VERDICT
+  review-documentation 6d165f85
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 6d165f85-1332-4359-b313-d42ed287cddc --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/6d165f85-1332-4359-b313-d42ed287cddc.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 6d165f85-1332-4359-b313-d42ed287cddc
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: a1bbf336113604a1b558184ec5cd6d510f170ef7
+  Exit code: 0
+  Duration: 3m 54s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from CHANGELOG.md at line 846. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  credential-like-content: 48 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 6d165f85-1332-4359-b313-d42ed287cddc` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (24)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:03c61eab8a74814faab78fbd1ec81471e33ed59342e6acc5478e732c53d74e59
+  [warning] F-2 at docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:96: TECH-002: FACT-10 omits root config.yaml and root config/config.yml or config/config.yaml as single-config triggers and the resulting sole root-basename ID. The startup and listing branches were inspected, not executed. FACT-22 omits eligible child config subdirectories in multi-config mode. The deployment directory layout and startup state were not verified. FACT-23 omits the additional root-file and root-config-subdirectory single-config triggers. The deployment directory layout and startup state were ...
+  Identity: F-2; origin: agent
+  Evidence: docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:96-97; nemoguardrails/server/api.py:141-151; nemoguardrails/server/api.py:258-273; nemoguardrails/server/api.py:332-339: The startup conditions and discovery helper support more layouts than the page names.; nemoguardrails/server/api.py:258-261: Source locator of admitted technical fact FACT-10, carried by the host from the admitted technical verification result.; nemoguardrails/server/api.py:263-273: Source locator of admitted technical fact...
+  Recommendation: Describe the supported startup and child layouts, distinguishing single-config from multi-config results.
+  [warning] F-4 at docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:56: TECH-004 retains distinct configuration-use boundaries: FACT-1 permits guardrails.config_ids as a list (The schema was inspected, not executed.); FACT-2 normalizes a truthy config_id when config_ids is null (The validator and request schema were inspected, not executed.); FACT-4 rejects non-null config_id and config_ids together (The validator was inspected, not executed.); FACT-5 gives nonempty request config_ids precedence over server default_config_id (The branch was inspected, not executed.); FACT-7 ...
+  Identity: F-4; origin: agent
+  Evidence: docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:56-76; nemoguardrails/server/schemas/openai.py:307-318; nemoguardrails/server/schemas/openai.py:341-363; nemoguardrails/server/api.py:641-662: The example uses one config_id without explaining alternative inputs, normalization, precedence, or selected failure boundaries.; nemoguardrails/server/schemas/openai.py:310-318: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; nemo...
+  Recommendation: Explain the material configuration-use input, default, ID-validation, and error boundaries relevant to using a listed ID; verify example behavior before claiming successful execution.
+  [warning] REV-002 at docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:32: The Python example imports `requests` without identifying it as a dependency or linking to setup instructions. A reader using this page as a standalone task cannot tell what must be installed before running the example; this is an editorial prerequisite gap, not an execution finding.
+  Identity: finding:review-documentation:REV-002:2; origin: agent
+  Evidence: docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx: docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:32; evaluate-document-quality F-8: docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:32-39: The standalone example begins with an unintroduced third-party import.
+  Recommendation: State the Python example’s `requests` prerequisite before the code block and direct readers to the existing server setup instructions for starting the server.
+  [warning] FACT-13 at docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:83: An eligible immediate child can also appear when config.yml or config.yaml is inside that child's config subdirectory.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-13; technical-issue=TECH-001; source-locator=nemoguardrails/server/api.py:263-273; normalized-source-locator=nemoguardrails/server/api.py:263; source-locator=nemoguardrails/server/api.py:332-339; normalized-source-locator=nemoguardrails/server/api.py:332; uncertainty=The filesystem scan was inspected, not executed; directory contents were not verified.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-13 (omitted): An eligible immediate child can also appear when config.yml or config.yaml is inside that child's config subdirectory.
+Qualification: The filesystem scan was inspected, not executed; directory contents were not verified.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-14 (conflicting): An immediate child whose name begins with '.' or '_' is excluded from...
+  [warning] FACT-14 at docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:83: An immediate child whose name begins with '.' or '_' is excluded from the multi-config listing even if it contains a configuration file.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:2; origin: agent
+  Evidence: source-fact=FACT-14; technical-issue=TECH-001; source-locator=nemoguardrails/server/api.py:263-273; normalized-source-locator=nemoguardrails/server/api.py:263; source-locator=nemoguardrails/server/api.py:332-339; normalized-source-locator=nemoguardrails/server/api.py:332; uncertainty=The filtering branch was inspected, not executed; directory contents were not verified.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-13 (omitted): An eligible immediate child can also appear when config.yml or config.yaml is inside that child's config subdirectory.
+Qualification: The filesystem scan was inspected, not executed; directory contents were not verified.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-14 (conflicting): An immediate child whose name begins with '.' or '_' is excluded from...
+  Findings shown: 5 of 24 (severity, then id); 19 more: docsfab runs show 6d165f85-1332-4359-b313-d42ed287cddc --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, HTTP examples, tests, builds, installed-package checks, or deployed-environment checks were executed. The inspected tests call the public FastAPI app through TestClient but their assertions are source-observed, not test results.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, HTTP examples, tests, builds, installed-package checks, or deployed-environment checks were executed. The inspected tests call the public FastAPI app through TestClient but their assertions are source-observed, not test results.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No external browser standard or deployed CORS configuration was inspected.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No external browser standard or deployed CORS configuration was inspected.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: nemoguardrails/server/api.py:212-233 configures optional CORS middleware, but the scoped candidate uses curl and Python requests and makes no browser cross-origin claim; that conditional integration is not triggered by this page. Source locators: nemoguardrails/server/api.py:212-233:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: nemoguardrails/server/api.py:212-233 configures optional browser cross-origin behavior, but the scoped candidate uses curl and Python requests rather than a browser cross-origin request. Source locators: nemoguardrails/server/api.py:212-233:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:4:Repository discovery was reported incomplete; this is a bounded inventory of the inspected implementation paths, not exhaustive source coverage.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:4:Repository discovery was reported incomplete; this is a bounded inventory of the inspected implementation paths, not exhaustive source coverage.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx
+  Limitation: review-finding-fact-metadata-omitted: 2
+  Limitation: review-finding-fact-source-partial: 76
+  Limitation: review-finding-location-partial: 16
+  Limitation: review-findings-duplicate: 19
+  Limitation: per-item codes counted above are listed by docsfab runs show 6d165f85-1332-4359-b313-d42ed287cddc --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: 50/100 (Red; threshold 92)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/6d165f85-1332-4359-b313-d42ed287cddc/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 40 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 47 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No executed HTTP request, Python example, test, Fern build, rendered inspection, or link check establishes functional or delivery behavior.
+  Limitation: No representative human or agent attempt establishes task success, understanding transfer, friction, or calibrated confidence.
+  Limitation: No independently checked deployed version, concrete example-directory contents, or comprehensive cross-page comparison establishes those claims.
+  Limitation: Accessibility, localization applicability, security/privacy, legal/support, and human–agent parity lack independent assessment.
+  Limitation: No commands, HTTP examples, tests, builds, installed-package checks, or deployed-environment checks were executed. The inspected tests call the public FastAPI app through TestClient but their assertions are source-observed, not test results.
+  Limitation: No external browser standard or deployed CORS configuration was inspected.
+  Limitation: Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: nemoguardrails/server/api.py:212-233 configures optional CORS middleware, but the scoped candidate uses curl and Python requests and makes no browser cross-origin claim; that conditional integration is not triggered by this page. Source locators: nemoguardrails/server/api.py:212-233
+  Limitation: Repository discovery was reported incomplete; this is a bounded inventory of the inspected implementation paths, not exhaustive source coverage.
+  Limitation: The admitted six-dimension source fact inventory is bounded-not-proven, not proof of factual completeness.
+  Limitation: This run reviewed 1 of 313 tracked Markdown pages, not the whole documentation set; discovery has 40 recorded gaps.
+  Limitation: No separately approved versioned product reference model, product version, representative audience, or outcome specification was supplied; source comparison is revision-bound.
+  Limitation: The concrete examples/configs/content_safety path and three illustrated directory contents were not established by the admitted sources.
+  Limitation: Deterministic checks were unavailable or not run; no rendered-page, link, example-execution, or endpoint-call result was supplied.
+  Limitation: No representative human or agent audience attempt ran; no scenario corpus or usable oracle was supplied.
+  Limitation: No independent accessibility, localization, security/privacy, legal/support, or human–agent parity assessment was supplied.
+  Limitation: The experimental profile is not release-gate eligible.
+  Review findings: partial (24)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:03c61eab8a74814faab78fbd1ec81471e33ed59342e6acc5478e732c53d74e59
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/6d165f85-1332-4359-b313-d42ed287cddc/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/6d165f85-1332-4359-b313-d42ed287cddc/quality-report.md
+
+SCAN
+  Repository scan: 55 finding(s); effective advisory.
+exit=0

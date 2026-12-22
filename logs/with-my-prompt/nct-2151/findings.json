@@ -1,0 +1,1529 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/golang.org/x/crypto/ssh/certs.go:33",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/vendor/golang.org/x/sys/unix/syscall_solaris.go:932",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "vendor/golang.org/x/sys/unix/syscall_solaris.go:932",
+      "rule": "credential.metadata-assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 427362,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/20ef0e7e-6746-4a14-a9fc-c0b985947a94.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "f18b57912a20e967c5f045475f512191d24ef821"
+    },
+    "runId": "20ef0e7e-6746-4a14-a9fc-c0b985947a94",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "2cebed94aafd752d9329d662554813da8110b6fd7a30bb091fef3ac6b6214573",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/20ef0e7e-6746-4a14-a9fc-c0b985947a94/index.html",
+    "url": "http://127.0.0.1:8787/reports/20ef0e7e-6746-4a14-a9fc-c0b985947a94/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:49:21.607Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 38,
+            "started": 38
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 38,
+          "started": 38
+        },
+        "usage": {
+          "cacheRead": 175551,
+          "cacheWrite": 35264,
+          "input": 27,
+          "output": 3006,
+          "total": 213848,
+          "turns": 9
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:50:33.867Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 36,
+            "started": 36
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 36,
+          "started": 36
+        },
+        "usage": {
+          "cacheRead": 221078,
+          "cacheWrite": 73348,
+          "input": 21,
+          "output": 4614,
+          "total": 299061,
+          "turns": 7
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:52:11.724Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 30,
+            "started": 30
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 30,
+          "started": 30
+        },
+        "usage": {
+          "cacheRead": 228586,
+          "cacheWrite": 66146,
+          "input": 18,
+          "output": 7345,
+          "total": 302095,
+          "turns": 6
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:53:05.756Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 26,
+            "started": 26
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 26,
+          "started": 26
+        },
+        "usage": {
+          "cacheRead": 211390,
+          "cacheWrite": 72842,
+          "input": 15,
+          "output": 6209,
+          "total": 290456,
+          "turns": 5
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:53:35.710Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 23,
+            "started": 23
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 23,
+          "started": 23
+        },
+        "usage": {
+          "cacheRead": 128650,
+          "cacheWrite": 45219,
+          "input": 21,
+          "output": 1511,
+          "total": 175401,
+          "turns": 7
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:54:00.528Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 8824,
+          "cacheWrite": 9615,
+          "input": 6,
+          "output": 435,
+          "total": 18880,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:55:40.983Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 10,
+            "started": 10
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 11,
+          "started": 11
+        },
+        "usage": {
+          "cacheRead": 126351,
+          "cacheWrite": 54539,
+          "input": 12,
+          "output": 16833,
+          "total": 197735,
+          "turns": 4
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal target from tests/vendor/github.com/go-logr/logr/CONTRIBUTING.md at line 16. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 20ef0e7e-6746-4a14-a9fc-c0b985947a94 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-12:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-metadata-omitted:FACT-12:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-metadata-omitted:FACT-18:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-24:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-6:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-39:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-unavailable:F-3",
+      "review-finding-location-unavailable:F-4",
+      "review-finding-location-unavailable:F-5",
+      "review-findings-coverage-unverified:verify-technical-accuracy:cmd/nvidia-ctk/README.md",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands or tests were executed, so runtime outputs, filesystem changes, and installed-environment behavior remain unobserved.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands or tests were executed, so runtime outputs, filesystem changes, and installed-environment behavior remain unobserved.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No documentation candidate was inspected or compared in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No documentation candidate was inspected or compared in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of inspected repository source, not proof that every material source fact was found; host-reported repository discovery is incomplete.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of inspected repository source, not proof that every material source fact was found; host-reported repository discovery is incomplete.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:cmd/nvidia-ctk/README.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "broken-required-example"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 25 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 38 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No independent product-version model, external CDI consumer configuration, installed GPU/Podman run, deterministic render, or representative human/agent outcome is available.",
+      "No commands or tests were executed, so runtime outputs, filesystem changes, and installed-environment behavior remain unobserved.",
+      "No documentation candidate was inspected or compared in this inventory-only phase.",
+      "This is a bounded inventory of inspected repository source, not proof that every material source fact was found; host-reported repository discovery is incomplete.",
+      "This run reviewed 1 of 85 tracked Markdown pages, not the whole documentation set; repository discovery has 25 recorded gaps.",
+      "No authoritative product release or external Podman/containerd/cri-o configuration reference was supplied; external CDI consumption and currency remain unverified.",
+      "No approved independent audience attempt, representative scenario oracle, or human and agent outcome record exists; audience fit, transfer, task effectiveness, and parity are not assessed.",
+      "No deterministic documentation lint, render, link, accessibility, or delivery check was available; navigation discovery is incomplete.",
+      "Required experience dimensions findability, orientation-navigation, efficiency-friction, prevention-recovery, workflow-continuity, contextualization, interaction-responsiveness, presentation-coherence, and calibrated-confidence lack observed journeys or rendered evidence.",
+      "Required understanding dimensions purpose-rationale, terminology, editorial-style, and visual-explanation have no independent method or suitability assessment.",
+      "Safety, security, privacy, legal policy, support, and localization applicability have no independent review or applicable policy evidence.",
+      "No CLI-reference rubric covering commands, options, arguments, and exit status is staged. API-reference-v0.1 requires HTTP endpoint, authentication, and response sections and cannot be substituted; quality-score.json is unavailable.",
+      "The selected docsfab-documentation-quality profile is experimental, release_gate_eligible=false; this is not release approval."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "aa2ce02f30a6c49dad6858af83cc0aabf57785d60cb2f3faac8e33b9b02ecc36",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "f18b57912a20e967c5f045475f512191d24ef821",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 25 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 38 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "No independent product-version model, external CDI consumer configuration, installed GPU/Podman run, deterministic render, or representative human/agent outcome is available.",
+      "No commands or tests were executed, so runtime outputs, filesystem changes, and installed-environment behavior remain unobserved.",
+      "No documentation candidate was inspected or compared in this inventory-only phase.",
+      "This is a bounded inventory of inspected repository source, not proof that every material source fact was found; host-reported repository discovery is incomplete.",
+      "This run reviewed 1 of 85 tracked Markdown pages, not the whole documentation set; repository discovery has 25 recorded gaps.",
+      "No authoritative product release or external Podman/containerd/cri-o configuration reference was supplied; external CDI consumption and currency remain unverified.",
+      "No approved independent audience attempt, representative scenario oracle, or human and agent outcome record exists; audience fit, transfer, task effectiveness, and parity are not assessed.",
+      "No deterministic documentation lint, render, link, accessibility, or delivery check was available; navigation discovery is incomplete.",
+      "Required experience dimensions findability, orientation-navigation, efficiency-friction, prevention-recovery, workflow-continuity, contextualization, interaction-responsiveness, presentation-coherence, and calibrated-confidence lack observed journeys or rendered evidence.",
+      "Required understanding dimensions purpose-rationale, terminology, editorial-style, and visual-explanation have no independent method or suitability assessment.",
+      "Safety, security, privacy, legal policy, support, and localization applicability have no independent review or applicable policy evidence.",
+      "No CLI-reference rubric covering commands, options, arguments, and exit status is staged. API-reference-v0.1 requires HTTP endpoint, authentication, and response sections and cannot be substituted; quality-score.json is unavailable.",
+      "The selected docsfab-documentation-quality profile is experimental, release_gate_eligible=false; this is not release approval."
+    ]
+  },
+  "resultSha256": "70eba3f3209b6b45d2a9bf374717e5eefe88304c69f58f6569e8ea730a8573b8",
+  "reviewFindings": [
+    {
+      "code": "F-1",
+      "evidence": "cmd/nvidia-ctk/README.md:53-72; cmd/nvidia-ctk/cdi/generate/generate.go:148-153,280-285; pkg/nvcdi/namer.go:59-78: TECH-001, TECH-002, TECH-003: preceding command does not choose type-index; generated index entry for GPU 0 is nvidia.com/gpu=0, not gpu0; MIG index is without mig prefix. NVIDIA style rule on verifying commands and defaults: profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68.; cmd/nvidia-ctk/cdi/generate/generate.go:148-153: Source locator of...",
+      "id": "F-1",
+      "line": 53,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Make page lines 59, 60, and 72 match index/UUID default generated entries, or select --device-name-strategy=type-index for the applicable generation command; inspect generated specification and test the Podman request in a suitable environment.",
+      "severity": "warning",
+      "summary": "TECH-001 page line 59 says nvidia.com/gpu=gpu{INDEX}; TECH-002 line 60 says nvidia.com/gpu=mig{GPU_INDEX}:{MIG_INDEX}; TECH-003 line 72 requests gpu0 after default generation. FACT-6 [TECH-001, TECH-002, TECH-003]: index names are 0 and 1:0; type-index names are gpu0 and mig1:0; invalid strategies are rejected. Uncertainty: cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and 280-285 and pkg/nvcdi/namer.go:40-78 were inspected; generation was not executed. FACT-16 [TECH-001, TECH-002, TECH-003]: default s..."
+    },
+    {
+      "code": "F-2",
+      "evidence": "cmd/nvidia-ctk/README.md:42; cmd/nvidia-ctk/runtime/configure/configure.go:337-350,378-386: TECH-004 and TECH-005: getOutputConfigPath returns stdout only for dry-run, otherwise configured destination; Save consumes it.; cmd/nvidia-ctk/runtime/configure/configure.go:337-350: Source locator of admitted technical fact FACT-30, carried by the host from the admitted technical verification result.; cmd/nvidia-ctk/runtime/configure/configure.go:378-386: Source locator of admitted technical fact FACT-30, carrie...",
+      "id": "F-2",
+      "line": 42,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Qualify the stdout statement by command and document runtime configure's dry-run and file destinations; verify actual destinations in a suitable environment.",
+      "severity": "warning",
+      "summary": "TECH-004 page line 42 says all commands output to STDOUT by default; runtime configure writes to its main configuration or nonempty drop-in unless --dry-run. FACT-30 [TECH-004, TECH-005]: config-file mode --dry-run saves to standard output. Uncertainty: cmd/nvidia-ctk/runtime/configure/configure.go:337-350 and 378-382 were inspected; saving was not executed. FACT-31 [TECH-004, TECH-005]: without --dry-run config-file mode saves to a nonempty drop-in or main config, not standard output. Uncertainty: cmd/n..."
+    },
+    {
+      "code": "F-3",
+      "evidence": "verify-technical-accuracy.factInventory:FACT-8,FACT-9,FACT-10,FACT-12,FACT-13,FACT-18,FACT-24,FACT-27,FACT-34,FACT-35,FACT-38,FACT-39; cmd/nvidia-ctk/runtime/configure/configure.go:247-277,280-340; pkg/config/engine/containerd/config_drop_in.go:62-89; pkg/config/engine/docker/docker.go:106-122: TECH-005 bounded source inventory; this finding records omissions, not additional contradicted page claims.; cmd/nvidia-ctk/runtime/configure/configure.go:118-128: Source locator of admitted technical fact FACT-8,...",
+      "id": "F-3",
+      "origin": "agent",
+      "path": null,
+      "recommendation": "For a CLI reference, cover runtime configure's accepted values, defaults, path selection, mutation, error behavior, and prerequisites with source-backed qualifiers; do not infer observed runtime behavior.",
+      "severity": "info",
+      "summary": "TECH-005 runtime configure CLI contract omissions at page line 7. FACT-8 [TECH-005]: --runtime accepts containerd, crio, docker and rejects others. Uncertainty: The validation path was not executed. FACT-9 [TECH-005]: --config-mode=oci-hook or hook selects OCI-hook; otherwise unsupported mode warns and normalizes to config-file. Uncertainty: cmd/nvidia-ctk/runtime/configure/configure.go:193-204 and 280-288 were inspected; the branches were not executed. FACT-10 [TECH-005]: config-file containerd/crio def..."
+    },
+    {
+      "code": "F-4",
+      "evidence": "verify-technical-accuracy.factInventory:FACT-2,FACT-4,FACT-11,FACT-21,FACT-26; cmd/nvidia-ctk/config/config.go:130-155,165-180,189-221; cmd/nvidia-ctk/config/flags/options.go:42-72: TECH-006 bounded config input, default, deletion and destination facts; omissions are distinct from contradictions.; cmd/nvidia-ctk/config/config.go:165-180: Source locator of admitted technical fact FACT-2, carried by the host from the admitted technical verification result.; cmd/nvidia-ctk/config/config.go:189-221: Source l...",
+      "id": "F-4",
+      "origin": "agent",
+      "path": null,
+      "recommendation": "Document the config command's input, default, deletion, and output contract with source-backed qualifications.",
+      "severity": "info",
+      "summary": "TECH-006 config CLI contract omissions at page line 19. FACT-2 [TECH-006]: bare boolean --set means true; nonboolean without '=' is rejected. Uncertainty: The conversion path was not executed. FACT-4 [TECH-006]: repeated --set inputs accepted. Uncertainty: cmd/nvidia-ctk/config/config.go:81-88 and 130-139 were inspected; repeated inputs were not executed. FACT-11 [TECH-006]: default config path derived from nvidia-container-runtime/config.toml under /etc, overridden by NVIDIA_CTK_CONFIG_FILE_PATH or root..."
+    },
+    {
+      "code": "F-5",
+      "evidence": "verify-technical-accuracy.factInventory:FACT-7,FACT-15,FACT-23,FACT-29,FACT-33,FACT-36,FACT-37; cmd/nvidia-ctk/cdi/generate/generate.go:266-296,309-343,350-369; pkg/nvcdi/spec/spec.go:45-75: TECH-007 bounded CDI generator option, default, output, error, and prerequisite inventory; these are omissions, not new contradictory statements.; cmd/nvidia-ctk/cdi/generate/generate.go:130-140: Source locator of admitted technical fact FACT-7, carried by the host from the admitted technical verification result.; cm...",
+      "id": "F-5",
+      "origin": "agent",
+      "path": null,
+      "recommendation": "Cover CDI generation options, output, errors, and environment prerequisites in a CLI-appropriate reference while distinguishing source declarations from execution and support policy.",
+      "severity": "info",
+      "summary": "TECH-007 CDI generation CLI contract omissions at page line 44. FACT-7 [TECH-007]: --mode validates auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, wsl. Uncertainty: Validation was not executed; this is an accepted-value declaration, not a support-policy decision. FACT-15 [TECH-007]: YAML default; recognized output extension selects JSON or YAML unless --format explicit. Uncertainty: Format selection was not executed. FACT-23 [TECH-007]: device ID none activates no-all-device ..."
+    },
+    {
+      "code": "F-6",
+      "evidence": "cmd/nvidia-ctk/main.go:100-105; cmd/nvidia-ctk/README.md:1-73: TECH-008 source implementation logs the CLI error then calls os.Exit(1); not an observed process run.",
+      "id": "F-6",
+      "line": 100,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/main.go",
+      "recommendation": "Provide source-backed CLI failure and exit-status guidance with a runtime-verification qualification.",
+      "severity": "info",
+      "summary": "TECH-008 page line 1 omits CLI exit-status contract. FACT-32 [TECH-008]: when top-level run returns error, main logs and exits status 1. Uncertainty: Process exit status was not observed."
+    },
+    {
+      "code": "CLI-001",
+      "evidence": "repository-source: cmd/nvidia-ctk/runtime/configure/configure.go:175; evaluate-document-quality F-7: cmd/nvidia-ctk/README.md:12-17; cmd/nvidia-ctk/runtime/configure/configure.go:175-179: CLI-001 review-documentation locator configure.go:175; implementation at lines 175-179 declares the alias and its intended effect.",
+      "id": "finding:review-documentation:CLI-001:1",
+      "line": 14,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "No correction is warranted for this command.",
+      "severity": "error",
+      "summary": "The page says `nvidia-ctk runtime configure --set-as-default` adds the NVIDIA runtime as the default. That command is supported, so this is not a code contradiction."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-001; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148-153; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246-258; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246; uncertainty=cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and pkg/nvcdi/namer.go:56-78 were inspected; generated specifications were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 59,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-16 (conflicting): cdi generate defaults to index and uuid device-name strategies, not type-index; index names have no gpu or mig prefix, whereas type-index supplies those prefixes.\nQualification: cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and pkg/nvcdi/namer.go:56-78 were inspected; generated specifications were not observed.",
+      "severity": "warning",
+      "summary": "cdi generate defaults to index and uuid device-name strategies, not type-index; index names have no gpu or mig prefix, whereas type-index supplies those prefixes."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-001; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148-153; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246-258; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246; uncertainty=cmd/nvidia-ctk/cdi/generate/generate.go:148-153 was inspected; generation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 59,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-6 (conflicting): The accepted device-name strategies are index, uuid, and type-index; index produces names such as 0 and 1:0, whereas type-index produces gpu0 and mig1:0, and unrecognized strategies are rejected.\nQualification: cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and 280-285 and pkg/nvcdi/namer.go:40-78 were inspected; generation was not executed.\n\nCorrect the documentation to this source-su...",
+      "severity": "warning",
+      "summary": "cdi generate defaults to index and uuid device-name strategies, not type-index."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-002; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148-153; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246-258; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246; uncertainty=cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and pkg/nvcdi/namer.go:56-78 were inspected; generated specifications were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 60,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-16 (conflicting): cdi generate defaults to index and uuid device-name strategies, not type-index; index names have no gpu or mig prefix, whereas type-index supplies those prefixes.\nQualification: cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and pkg/nvcdi/namer.go:56-78 were inspected; generated specifications were not observed.",
+      "severity": "warning",
+      "summary": "cdi generate defaults to index and uuid device-name strategies, not type-index; index names have no gpu or mig prefix, whereas type-index supplies those prefixes."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-002; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148-153; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246-258; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246; uncertainty=cmd/nvidia-ctk/cdi/generate/generate.go:148-153 was inspected; generation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "line": 60,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-6 (conflicting): The accepted device-name strategies are index, uuid, and type-index; index produces names such as 0 and 1:0, whereas type-index produces gpu0 and mig1:0, and unrecognized strategies are rejected.\nQualification: cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and 280-285 and pkg/nvcdi/namer.go:40-78 were inspected; generation was not executed.\n\nCorrect the documentation to this source-su...",
+      "severity": "warning",
+      "summary": "cdi generate defaults to index and uuid device-name strategies, not type-index."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-003; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148-153; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246-258; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246; uncertainty=cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and pkg/nvcdi/namer.go:56-78 were inspected; generated specifications were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 72,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-16 (conflicting): cdi generate defaults to index and uuid device-name strategies, not type-index; index names have no gpu or mig prefix, whereas type-index supplies those prefixes.\nQualification: cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and pkg/nvcdi/namer.go:56-78 were inspected; generated specifications were not observed.",
+      "severity": "warning",
+      "summary": "cdi generate defaults to index and uuid device-name strategies, not type-index; index names have no gpu or mig prefix, whereas type-index supplies those prefixes."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-003; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148-153; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246-258; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:246; uncertainty=cmd/nvidia-ctk/cdi/generate/generate.go:148-153 was inspected; generation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 72,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-6 (conflicting): The accepted device-name strategies are index, uuid, and type-index; index produces names such as 0 and 1:0, whereas type-index produces gpu0 and mig1:0, and unrecognized strategies are rejected.\nQualification: cmd/nvidia-ctk/cdi/generate/generate.go:148-153 and 280-285 and pkg/nvcdi/namer.go:40-78 were inspected; generation was not executed.\n\nCorrect the documentation to this source-su...",
+      "severity": "warning",
+      "summary": "cdi generate defaults to index and uuid device-name strategies, not type-index."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:118-128; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:118; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:206-211; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:206; uncertainty=The validation path was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values."
+    },
+    {
+      "code": "FACT-33",
+      "evidence": "source-fact=FACT-33; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:269-277; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:269; uncertainty=The rejection paths were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:10",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "runtime configure rejects a docker drop-in path and rejects a nonabsolute nonempty drop-in path."
+    },
+    {
+      "code": "FACT-34",
+      "evidence": "source-fact=FACT-34; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:293-340; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:293; uncertainty=Failures and error text were not observed at runtime.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:11",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "runtime configure returns errors from loading, adding the runtime, or saving its configuration."
+    },
+    {
+      "code": "FACT-37",
+      "evidence": "source-fact=FACT-37; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:213-221; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:213; uncertainty=No host executable or environment was checked.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:12",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "For containerd or crio, a supplied NVIDIA runtime executable path must be absolute after default-path resolution."
+    },
+    {
+      "code": "FACT-38",
+      "evidence": "source-fact=FACT-38; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:193-200; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:193; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:389-395; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:389; uncertainty=Hook creation and host path availability were not checked.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:13",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "In OCI-hook mode, the NVIDIA runtime hook executable path must be absolute before hook creation is attempted."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:140-155; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:140; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:193-204; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:193; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:280-288; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:280",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupported."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:213-221; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:213; uncertainty=The conditional validation path was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "For containerd and crio, validation replaces the default nvidia-container-runtime executable value with /usr/bin/nvidia-container-runtime."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:129-134; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:129; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:258-267; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:258; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:49-50; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:49",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "The default drop-in destination resolves to /etc/containerd/conf.d/99-nvidia.toml for containerd, /etc/crio/crio.conf.d/99-nvidia.toml for crio, and no drop-in for docker."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:247-267; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:247; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:45-50; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:45; uncertainty=Default selection was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "Without an explicit --config, runtime configure selects /etc/containerd/config.toml, /etc/crio/crio.conf, or /etc/docker/daemon.json according to the selected runtime."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:118-123; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:118; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:156-179; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:156; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:35-54; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:35",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "runtime configure defaults to docker, names the added runtime nvidia, and initially uses nvidia-container-runtime as its executable value."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:181-185; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:181; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:333-335; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:333; source-locator=pkg/config/engine/containerd/config.go:123-128; normalized-source-locator=pkg/config/engine/containerd/config.go:123",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "When CDI is requested, runtime configure calls EnableCDI; the docker implementation sets features.cdi=true and the containerd implementation sets its CRI plugin's enable_cdi=true."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:298-316; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:298; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:324-340; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:324; source-locator=pkg/config/engine/containerd/config_drop_in.go:62-89; normalized-source-locator=pkg/config/engine/containerd/config_drop_in.go:62",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:8",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "When containerd uses a drop-in, saving it can also update the top-level containerd config to include the drop-in import."
+    },
+    {
+      "code": "FACT-30",
+      "evidence": "source-fact=FACT-30; technical-issue=TECH-004; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:337-350; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:337; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:378-386; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:378; uncertainty=Saving was not executed; filesystem effects were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:9",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects an OCI-hook operation for --config-mode=oci-hook or hook; other supplied modes are normalized to config-file after a warning if unsupp...",
+      "severity": "info",
+      "summary": "runtime configure saves to standard output for --dry-run; otherwise it saves to the drop-in path when nonempty, or to the main config path."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/config/config.go:165-180; normalized-source-locator=cmd/nvidia-ctk/config/config.go:165; source-locator=cmd/nvidia-ctk/config/config.go:189-221; normalized-source-locator=cmd/nvidia-ctk/config/config.go:189; uncertainty=The conversion path was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 19,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For --set, a bare boolean key means true; a non-boolean key without '=' is rejected.\nQualification: The conversion path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The config command accepts repeated --set inputs.\nQualification: cmd/nvidia-ctk/config/config.go:81-88 and 130-139 were inspected; repeated inputs were not executed.\n\nDocument th...",
+      "severity": "info",
+      "summary": "For --set, a bare boolean key means true; a non-boolean key without '=' is rejected."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:337-350; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:337; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:378-386; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:378; uncertainty=cmd/nvidia-ctk/runtime/configure/configure.go:337-350 and 378-386 were inspected; filesystem effects were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:10",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects the OCI-hook operation for --config-mode=oci-hook or hook; otherwise it normalizes the mode to config-file, warning for an unsupported...",
+      "severity": "info",
+      "summary": "Without --dry-run, runtime configure saves to a nonempty drop-in path or otherwise to the main config path, rather than defaulting to standard output."
+    },
+    {
+      "code": "FACT-34",
+      "evidence": "source-fact=FACT-34; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:269-277; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:269; uncertainty=cmd/nvidia-ctk/runtime/configure/configure.go:193-204 and 269-277 were inspected; rejection paths were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:11",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects the OCI-hook operation for --config-mode=oci-hook or hook; otherwise it normalizes the mode to config-file, warning for an unsupported...",
+      "severity": "info",
+      "summary": "In config-file mode, runtime configure rejects a docker drop-in path and a nonabsolute nonempty drop-in path."
+    },
+    {
+      "code": "FACT-35",
+      "evidence": "source-fact=FACT-35; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:293-340; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:293; uncertainty=cmd/nvidia-ctk/runtime/configure/configure.go:280-340 was inspected; failures were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:12",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects the OCI-hook operation for --config-mode=oci-hook or hook; otherwise it normalizes the mode to config-file, warning for an unsupported...",
+      "severity": "info",
+      "summary": "In config-file mode, runtime configure returns errors from loading, adding the runtime, or saving its configuration."
+    },
+    {
+      "code": "FACT-38",
+      "evidence": "source-fact=FACT-38; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:213-221; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:213; uncertainty=cmd/nvidia-ctk/runtime/configure/configure.go:193-221 was inspected; no host executable or environment was checked.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:13",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects the OCI-hook operation for --config-mode=oci-hook or hook; otherwise it normalizes the mode to config-file, warning for an unsupported...",
+      "severity": "info",
+      "summary": "In config-file mode for containerd or crio, the NVIDIA runtime executable path must be absolute after default-path resolution."
+    },
+    {
+      "code": "FACT-39",
+      "evidence": "source-fact=FACT-39; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:193-200; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:193; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:389-395; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:389; uncertainty=Hook creation and host path availability were not checked.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:14",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects the OCI-hook operation for --config-mode=oci-hook or hook; otherwise it normalizes the mode to config-file, warning for an unsupported...",
+      "severity": "info",
+      "summary": "In OCI-hook mode, the NVIDIA runtime hook executable path must be absolute before hook creation is attempted."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/config/config.go:130-155; normalized-source-locator=cmd/nvidia-ctk/config/config.go:130; source-locator=cmd/nvidia-ctk/config/config.go:58-88; normalized-source-locator=cmd/nvidia-ctk/config/config.go:58; source-locator=cmd/nvidia-ctk/config/config.go:97-109; normalized-source-locator=cmd/nvidia-ctk/config/config.go:97; uncertainty=cmd/nvidia-ctk/config/config.go:81-88 and 130-139 were inspected; repeated inputs were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "line": 19,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For --set, a bare boolean key means true; a non-boolean key without '=' is rejected.\nQualification: The conversion path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The config command accepts repeated --set inputs.\nQualification: cmd/nvidia-ctk/config/config.go:81-88 and 130-139 were inspected; repeated inputs were not executed.\n\nDocument th...",
+      "severity": "info",
+      "summary": "The config command accepts repeated --set inputs."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-005; source-locator=api/config/v1/config.go:33-35; normalized-source-locator=api/config/v1/config.go:33; source-locator=api/config/v1/config.go:77-88; normalized-source-locator=api/config/v1/config.go:77; source-locator=cmd/nvidia-ctk/config/config.go:73-80; normalized-source-locator=cmd/nvidia-ctk/config/config.go:73; uncertainty=Environment-dependent resolution was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "line": 19,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For --set, a bare boolean key means true; a non-boolean key without '=' is rejected.\nQualification: The conversion path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The config command accepts repeated --set inputs.\nQualification: cmd/nvidia-ctk/config/config.go:81-88 and 130-139 were inspected; repeated inputs were not executed.\n\nDocument th...",
+      "severity": "info",
+      "summary": "The config command's default toolkit configuration path is derived from nvidia-container-runtime/config.toml under /etc, overridden by NVIDIA_CTK_CONFIG_FILE_PATH or, for the root directory, XDG_CONFIG_HOME."
+    },
+    {
+      "code": "FACT-21",
+      "evidence": "source-fact=FACT-21; technical-issue=TECH-005; source-locator=api/config/v1/toml.go:222-242; normalized-source-locator=api/config/v1/toml.go:222; source-locator=cmd/nvidia-ctk/config/config.go:130-139; normalized-source-locator=cmd/nvidia-ctk/config/config.go:130; uncertainty=cmd/nvidia-ctk/config/config.go:130-139 and api/config/v1/toml.go:222-225 were inspected; no deletion was executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "line": 19,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For --set, a bare boolean key means true; a non-boolean key without '=' is rejected.\nQualification: The conversion path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The config command accepts repeated --set inputs.\nQualification: cmd/nvidia-ctk/config/config.go:81-88 and 130-139 were inspected; repeated inputs were not executed.\n\nDocument th...",
+      "severity": "info",
+      "summary": "A parsed nil config --set value deletes its TOML key."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/config/config.go:142-152; normalized-source-locator=cmd/nvidia-ctk/config/config.go:142; source-locator=cmd/nvidia-ctk/config/config.go:97-108; normalized-source-locator=cmd/nvidia-ctk/config/config.go:97; source-locator=cmd/nvidia-ctk/config/flags/options.go:42-72; normalized-source-locator=cmd/nvidia-ctk/config/flags/options.go:42",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "line": 19,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For --set, a bare boolean key means true; a non-boolean key without '=' is rejected.\nQualification: The conversion path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The config command accepts repeated --set inputs.\nQualification: cmd/nvidia-ctk/config/config.go:81-88 and 130-139 were inspected; repeated inputs were not executed.\n\nDocument th...",
+      "severity": "info",
+      "summary": "With --in-place, the config command writes to its input config path."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:118-123; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:118; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:156-179; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:156; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:35-54; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:35",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:6",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects the OCI-hook operation for --config-mode=oci-hook or hook; otherwise it normalizes the mode to config-file, warning for an unsupported...",
+      "severity": "info",
+      "summary": "runtime configure defaults to docker, names the added runtime nvidia, and initially uses nvidia-container-runtime as its executable value."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:181-185; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:181; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:333-335; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:333; source-locator=pkg/config/engine/containerd/config.go:123-128; normalized-source-locator=pkg/config/engine/containerd/config.go:123",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:7",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects the OCI-hook operation for --config-mode=oci-hook or hook; otherwise it normalizes the mode to config-file, warning for an unsupported...",
+      "severity": "info",
+      "summary": "In config-file mode, when CDI is requested for docker or containerd, runtime configure calls EnableCDI; docker sets features.cdi=true and containerd sets its CRI plugin's enable_cdi=true."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:298-316; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:298; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:324-340; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:324; source-locator=pkg/config/engine/containerd/config_drop_in.go:62-89; normalized-source-locator=pkg/config/engine/containerd/config_drop_in.go:62",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:8",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects the OCI-hook operation for --config-mode=oci-hook or hook; otherwise it normalizes the mode to config-file, warning for an unsupported...",
+      "severity": "info",
+      "summary": "When containerd uses a drop-in, saving it can also update the top-level containerd config to include the drop-in import."
+    },
+    {
+      "code": "FACT-30",
+      "evidence": "source-fact=FACT-30; technical-issue=TECH-005; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:337-350; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:337; source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:378-386; normalized-source-locator=cmd/nvidia-ctk/runtime/configure/configure.go:378; uncertainty=cmd/nvidia-ctk/runtime/configure/configure.go:337-350 and 378-382 were inspected; saving was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:9",
+      "line": 7,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): runtime configure accepts containerd, crio, or docker as its --runtime value and rejects other values.\nQualification: The validation path was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): runtime configure selects the OCI-hook operation for --config-mode=oci-hook or hook; otherwise it normalizes the mode to config-file, warning for an unsupported...",
+      "severity": "info",
+      "summary": "In config-file mode, runtime configure saves to standard output with --dry-run."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-006; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148-153; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:148; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:280-285; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:280; source-locator=pkg/nvcdi/namer.go:40-48; normalized-source-locator=pkg/nvcdi/namer.go:40; source-locator=pkg/nvcdi/namer.go:56-69; normalized-source-locator=pkg/nvcdi/namer.go:56",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): cdi generate accepts index, uuid, and type-index device-name strategies and rejects an unrecognized strategy.\nQualification: Strategy validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was ...",
+      "severity": "info",
+      "summary": "cdi generate accepts index, uuid, and type-index device-name strategies and rejects an unrecognized strategy."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-006; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:130-140; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:130; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:266-278; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:266; source-locator=pkg/nvcdi/mode.go:27-52; normalized-source-locator=pkg/nvcdi/mode.go:27; source-locator=pkg/nvcdi/mode.go:66-107; normalized-source-locator=pkg/nvcdi/mode.go:66",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): cdi generate accepts index, uuid, and type-index device-name strategies and rejects an unrecognized strategy.\nQualification: Strategy validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was ...",
+      "severity": "info",
+      "summary": "cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-006; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:117-128; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:117; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:289-296; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:289; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:333-343; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:333; uncertainty=Format selection was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): cdi generate accepts index, uuid, and type-index device-name strategies and rejects an unrecognized strategy.\nQualification: Strategy validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was ...",
+      "severity": "info",
+      "summary": "cdi generate defaults to YAML; a recognized output filename extension selects JSON or YAML unless --format was explicitly set."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-006; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:309-312; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:309; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:424-431; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:424; uncertainty=Specification generation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): cdi generate accepts index, uuid, and type-index device-name strategies and rejects an unrecognized strategy.\nQualification: Strategy validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was ...",
+      "severity": "info",
+      "summary": "Selecting device ID none turns on no-all-device, preventing addition of the merged all device."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-006; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:316-330; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:316; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:350-369; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:350; source-locator=pkg/nvcdi/spec/spec.go:45-75; normalized-source-locator=pkg/nvcdi/spec/spec.go:45; uncertainty=pkg/nvcdi/spec/spec.go:45-75 was inspected; filesystem permissions were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): cdi generate accepts index, uuid, and type-index device-name strategies and rejects an unrecognized strategy.\nQualification: Strategy validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was ...",
+      "severity": "info",
+      "summary": "The specification Save operation applies configured permissions to the output file."
+    },
+    {
+      "code": "FACT-32",
+      "evidence": "source-fact=FACT-32; technical-issue=TECH-006; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:266-285; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:266; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:316-330; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:316; uncertainty=Failure paths were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:6",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): cdi generate accepts index, uuid, and type-index device-name strategies and rejects an unrecognized strategy.\nQualification: Strategy validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was ...",
+      "severity": "info",
+      "summary": "cdi generate rejects invalid formats, modes, or naming strategies and propagates generation and save errors."
+    },
+    {
+      "code": "FACT-35",
+      "evidence": "source-fact=FACT-35; technical-issue=TECH-006; source-locator=api/config/v1/config.go:216-235; normalized-source-locator=api/config/v1/config.go:216; source-locator=api/config/v1/config.go:247-272; normalized-source-locator=api/config/v1/config.go:247; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:287; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:287; uncertainty=Host PATH contents and executable availability were not checked.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:7",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): cdi generate accepts index, uuid, and type-index device-name strategies and rejects an unrecognized strategy.\nQualification: Strategy validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was ...",
+      "severity": "info",
+      "summary": "CDI generation resolves a relative or omitted CDI-hook executable path by searching for the executable and falling back to a default path."
+    },
+    {
+      "code": "FACT-36",
+      "evidence": "source-fact=FACT-36; technical-issue=TECH-006; source-locator=cmd/nvidia-ctk/cdi/generate/config.go:73-90; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/config.go:73; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:155-163; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:155; uncertainty=Value-source precedence and host configuration were not exercised.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:8",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): cdi generate accepts index, uuid, and type-index device-name strategies and rejects an unrecognized strategy.\nQualification: Strategy validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was ...",
+      "severity": "info",
+      "summary": "For cdi generate, driver-root can come from the nvidia-container-cli.root toolkit configuration value when the flag's other value sources do not supply it."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-007; source-locator=cmd/nvidia-ctk/main.go:100-105; normalized-source-locator=cmd/nvidia-ctk/main.go:100; uncertainty=Process exit status was not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): If the top-level CLI run returns an error, main logs it and exits with status 1.\nQualification: Process exit status was not observed.",
+      "severity": "info",
+      "summary": "If the top-level CLI run returns an error, main logs it and exits with status 1."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-007; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:117-128; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:117; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:289-296; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:289; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:333-343; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:333; uncertainty=Format selection was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was not executed; this is an accepted-value declaration, not a support-policy decision.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): cdi generate defaults to YAML; a recognized output filename extension selects ...",
+      "severity": "info",
+      "summary": "cdi generate defaults to YAML; a recognized output filename extension selects JSON or YAML unless --format was explicitly set."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-007; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:309-312; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:309; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:424-431; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:424; uncertainty=Specification generation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was not executed; this is an accepted-value declaration, not a support-policy decision.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): cdi generate defaults to YAML; a recognized output filename extension selects ...",
+      "severity": "info",
+      "summary": "Selecting device ID none turns on no-all-device, preventing addition of the merged all device."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-007; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:316-330; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:316; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:350-369; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:350; source-locator=pkg/nvcdi/spec/spec.go:45-75; normalized-source-locator=pkg/nvcdi/spec/spec.go:45; uncertainty=pkg/nvcdi/spec/spec.go:45-75 was inspected; filesystem permissions were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:4",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was not executed; this is an accepted-value declaration, not a support-policy decision.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): cdi generate defaults to YAML; a recognized output filename extension selects ...",
+      "severity": "info",
+      "summary": "The specification Save operation applies configured permissions to the output file."
+    },
+    {
+      "code": "FACT-33",
+      "evidence": "source-fact=FACT-33; technical-issue=TECH-007; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:266-285; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:266; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:316-330; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:316; uncertainty=Failure paths were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:5",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was not executed; this is an accepted-value declaration, not a support-policy decision.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): cdi generate defaults to YAML; a recognized output filename extension selects ...",
+      "severity": "info",
+      "summary": "cdi generate rejects invalid formats, modes, or naming strategies and propagates generation and save errors."
+    },
+    {
+      "code": "FACT-36",
+      "evidence": "source-fact=FACT-36; technical-issue=TECH-007; source-locator=api/config/v1/config.go:216-235; normalized-source-locator=api/config/v1/config.go:216; source-locator=api/config/v1/config.go:247-272; normalized-source-locator=api/config/v1/config.go:247; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:287; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:287; uncertainty=Host PATH contents and executable availability were not checked.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:6",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was not executed; this is an accepted-value declaration, not a support-policy decision.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): cdi generate defaults to YAML; a recognized output filename extension selects ...",
+      "severity": "info",
+      "summary": "CDI generation resolves a relative or omitted CDI-hook executable path by searching for the executable and falling back to a default path."
+    },
+    {
+      "code": "FACT-37",
+      "evidence": "source-fact=FACT-37; technical-issue=TECH-007; source-locator=cmd/nvidia-ctk/cdi/generate/config.go:73-90; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/config.go:73; source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:155-163; normalized-source-locator=cmd/nvidia-ctk/cdi/generate/generate.go:155; uncertainty=Value-source precedence and host configuration were not exercised.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:7",
+      "line": 44,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): cdi generate validates --mode against auto, csv, gdrcopy, gds, imex, management, mig-caps, mofed, nvml, nvswitch, and wsl.\nQualification: Validation was not executed; this is an accepted-value declaration, not a support-policy decision.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): cdi generate defaults to YAML; a recognized output filename extension selects ...",
+      "severity": "info",
+      "summary": "For cdi generate, driver-root can come from the nvidia-container-cli.root toolkit configuration value when the flag's other value sources do not supply it."
+    },
+    {
+      "code": "FACT-32",
+      "evidence": "source-fact=FACT-32; technical-issue=TECH-008; source-locator=cmd/nvidia-ctk/main.go:100-105; normalized-source-locator=cmd/nvidia-ctk/main.go:100; uncertainty=Process exit status was not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "cmd/nvidia-ctk/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-32 (omitted): If the top-level CLI run returns an error, main logs it and exits with status 1.\nQualification: Process exit status was not observed.",
+      "severity": "info",
+      "summary": "If the top-level CLI run returns an error, main logs it and exits with status 1."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:5f753928032f7440a7b85d8c970819c76916019cc1fd4cf05dc0fb1f26c22141",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-12:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-metadata-omitted:FACT-12:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-metadata-omitted:FACT-18:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-24:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-24:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-6:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-39:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-unavailable:F-3",
+      "review-finding-location-unavailable:F-4",
+      "review-finding-location-unavailable:F-5",
+      "review-findings-coverage-unverified:verify-technical-accuracy:cmd/nvidia-ctk/README.md",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands or tests were executed, so runtime outputs, filesystem changes, and installed-environment behavior remain unobserved.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands or tests were executed, so runtime outputs, filesystem changes, and installed-environment behavior remain unobserved.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No documentation candidate was inspected or compared in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No documentation candidate was inspected or compared in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of inspected repository source, not proof that every material source fact was found; host-reported repository discovery is incomplete.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of inspected repository source, not proof that every material source fact was found; host-reported repository discovery is incomplete.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:cmd/nvidia-ctk/README.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

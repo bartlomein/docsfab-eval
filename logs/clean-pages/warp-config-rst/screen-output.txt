@@ -1,0 +1,161 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run dfc39d4b-4b95-4183-897b-45428d1b8d7b: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run dfc39d4b-4b95-4183-897b-45428d1b8d7b: succeeded
+
+VERDICT
+  review-documentation dfc39d4b
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show dfc39d4b-4b95-4183-897b-45428d1b8d7b --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/dfc39d4b-4b95-4183-897b-45428d1b8d7b.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: dfc39d4b-4b95-4183-897b-45428d1b8d7b
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 3b471a9a2136447a4d1dd19fd4c4b6aafddba445
+  Exit code: 0
+  Duration: 4m 24s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+REVIEW FINDINGS
+  Availability: partial (50)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:dce1c1f82c39d5ef62dfbbbbc36add0eb9eb30ec6f29fe25bee3764be6fdc23a
+  [warning] FACT-1 at docs/api_reference/warp_config.rst:12: The declared mode values are "release" and "debug"; optimization_level accepts an integer level from 0 through 3 or None.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-1; technical-issue=TECH-001; source-locator=warp/config.py:64-85; normalized-source-locator=warp/config.py:64; uncertainty=Declared values were inspected; invalid-value handling was not tested.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-1 (omitted): The declared mode values are "release" and "debug"; optimization_level accepts an integer level from 0 through 3 or None.
+Qualification: Declared values were inspected; invalid-value handling was not tested.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...
+  [warning] FACT-2 at docs/api_reference/warp_config.rst:12: Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, although some changes must precede initialization to take effect.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:2; origin: agent
+  Evidence: source-fact=FACT-2; technical-issue=TECH-001; source-locator=warp/__init__.py:439-453; normalized-source-locator=warp/__init__.py:439; source-locator=warp/config.py:16-26; normalized-source-locator=warp/config.py:16; uncertainty=The source was inspected, but assignments were not executed; the timing requirement varies by setting.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-1 (omitted): The declared mode values are "release" and "debug"; optimization_level accepts an integer level from 0 through 3 or None.
+Qualification: Declared values were inspected; invalid-value handling was not tested.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...
+  [warning] FACT-3 at docs/api_reference/warp_config.rst:12: cuda_output declares None, "ptx", and "cubin" as its choices; ptx_target_arch declares an optional integer architecture version.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:3; origin: agent
+  Evidence: source-fact=FACT-3; technical-issue=TECH-001; source-locator=warp/config.py:123-134; normalized-source-locator=warp/config.py:123; uncertainty=The declarations were inspected, but no CUDA configuration was executed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-1 (omitted): The declared mode values are "release" and "debug"; optimization_level accepts an integer level from 0 through 3 or None.
+Qualification: Declared values were inspected; invalid-value handling was not tested.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...
+  [warning] FACT-4 at docs/api_reference/warp_config.rst:12: load_module_max_workers accepts None or an integer setting; force_load consults it when its max_workers argument is None.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:4; origin: agent
+  Evidence: source-fact=FACT-4; technical-issue=TECH-001; source-locator=warp/_src/context.py:7055-7060; normalized-source-locator=warp/_src/context.py:7055; source-locator=warp/config.py:209-215; normalized-source-locator=warp/config.py:209; uncertainty=The declarations and branch were inspected, but parallel loading was not executed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-1 (omitted): The declared mode values are "release" and "debug"; optimization_level accepts an integer level from 0 through 3 or None.
+Qualification: Declared values were inspected; invalid-value handling was not tested.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...
+  [warning] FACT-5 at docs/api_reference/warp_config.rst:12: set_module_options accepts a dictionary of key-value options and applies it to the specified module, or to the caller's module when module is None.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:5; origin: agent
+  Evidence: source-fact=FACT-5; technical-issue=TECH-001; source-locator=warp/_src/context.py:7404-7425; normalized-source-locator=warp/_src/context.py:7404; uncertainty=The call path was inspected, not executed; arbitrary option-key validation is not established by this span.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-1 (omitted): The declared mode values are "release" and "debug"; optimization_level accepts an integer level from 0 through 3 or None.
+Qualification: Declared values were inspected; invalid-value handling was not tested.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...
+  Findings shown: 5 of 50 (severity, then id); 45 more: docsfab runs show dfc39d4b-4b95-4183-897b-45428d1b8d7b --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, builds, tests, CUDA operations, or filesystem writes were executed. Installed-package behavior, device capabilities, destinations, and deployment support remain unverified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, builds, tests, CUDA operations, or filesystem writes were executed. Installed-package behavior, device capabilities, destinations, and deployment support remain unverified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository text and navigation discovery was reported incomplete; the documentation candidate was not inspected in inventory-only mode.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository text and navigation discovery was reported incomplete; the documentation candidate was not inspected in inventory-only mode.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded inspection of configuration declarations and selected consuming paths, not proof that every configuration behavior or source file was discovered.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded inspection of configuration declarations and selected consuming paths, not proof that every configuration behavior or source file was discovered.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:docs/api_reference/warp_config.rst
+  Limitation: review-finding-fact-source-partial: 162
+  Limitation: review-finding-location-partial: 14
+  Limitation: review-findings-duplicate: 47
+  Limitation: per-item codes counted above are listed by docsfab runs show dfc39d4b-4b95-4183-897b-45428d1b8d7b --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/dfc39d4b-4b95-4183-897b-45428d1b8d7b/
+  Limitation: Repository discovery is incomplete (text, navigation; 126 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 41 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: approved product model, declared audience/outcomes/risk/environment and locked reader-impact baseline not supplied.
+  Limitation: rendered Sphinx reference, generated stubs, link/navigation checks, deterministic execution, accessibility and policy assessment not supplied; native checks unavailable and RST template unmapped.
+  Limitation: independent human and agent audience attempts did not run; no task-effectiveness, mental-model, friction, or parity result.
+  Limitation: No commands, builds, tests, CUDA operations, or filesystem writes were executed. Installed-package behavior, device capabilities, destinations, and deployment support remain unverified.
+  Limitation: Repository text and navigation discovery was reported incomplete; the documentation candidate was not inspected in inventory-only mode.
+  Limitation: This is a bounded inspection of configuration declarations and selected consuming paths, not proof that every configuration behavior or source file was discovered.
+  Limitation: The six-dimension fact inventory is bounded-not-proven, not an exhaustive source comparison.
+  Limitation: Reviewed 1 of 70 tracked Markdown pages in the repository, not the whole documentation set; approved target is RST; other pages are out of scope.
+  Limitation: No approved product reference model, declared audience, environment, outcomes, outcome/risk classifications, or rendered delivery surface were supplied; target metadata labels inferred context rather than approved declarations.
+  Limitation: No independent audience attempts ran, so separate human and agent outcomes are empty.
+  Limitation: Rendered Sphinx build, autosummary stubs, navigation, accessibility, and delivery integrity remain unverified; native checks unavailable; RST template unmapped.
+  Limitation: Repository discovery incomplete (text and navigation, 126 recorded gaps); source-level toctree does not prove delivered navigation.
+  Limitation: No applicable localization, privacy/security, legal/support policy review or representative human-agent parity assessment.
+  Limitation: Experimental docsfab-documentation-quality v0.1 is not release-gate eligible.
+  Limitation: No single content-type rubric covers a Python configuration-module reference: staged api-reference-v0.1 requires HTTP endpoints, authentication, requests, and responses; score unavailable.
+  Review findings: partial (50)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:dce1c1f82c39d5ef62dfbbbbc36add0eb9eb30ec6f29fe25bee3764be6fdc23a
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/dfc39d4b-4b95-4183-897b-45428d1b8d7b/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/dfc39d4b-4b95-4183-897b-45428d1b8d7b/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

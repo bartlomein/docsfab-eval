@@ -1,0 +1,1399 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/README.md:54",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/run_aiperf.py:134",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/run_aiperf.py:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/tests/test_run_aiperf.py:353",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/configure-rails/colang/colang-1/tutorials/8-tracing/1_tracing_quickstart.ipynb:106",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/configure-rails/guardrail-catalog/community/polygraf.mdx:13",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/getting-started/installation-guide.mdx:60",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/integration/langchain/agent-middleware.mdx:49",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/integration/langchain/langgraph-integration.mdx:42",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/list-models.mdx:88",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/overview.mdx:37",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/run-guardrails-server.mdx:165",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-python-apis/overview.mdx:40",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/configs/llm/hf_pipeline_llama2/config.py:62",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/configs/nemoguards_cache/README.md:216",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/gliner_pii_detection_nim.ipynb:531",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/eval/check.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/clavata/request.py:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/gliner/actions.py:87",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/hf_classifier/backends.py:81",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/jailbreak_detection/actions.py:171",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/polygraf/actions.py:210",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/trend_micro/rail_config.py:63",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/llm/frameworks/default.py:126",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/rails/llm/llmrails.py:539",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_model_engine.py:353",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_model_engine.py:494",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_rail_guard.py:187",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/http/test_instrumentation.py:77",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/http/test_instrumentation.py:78",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/integrations/langchain/llm/models/test_langchain_initialization_methods.py:56",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/integrations/langchain/llm/test_langchain_integration.py:273",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/_helpers.py:208",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/record_fixtures.py:173",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/record_fixtures.py:173",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_client_config.py:263",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_errors.py:94",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_openai_compatible_live.py:982",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_openai_compatible_live.py:982",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/models/test_instrumented.py:145",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/clients/test_openai_chat.py:30",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/clients/test_openai_embeddings.py:24",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/conftest.py:46",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/server/test_error_handling.py:93",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/test_cassette_sanitization.py:145",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/utils.py:20",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_clavata.py:148",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_embeddings_providers_mock.py:164",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_gliner.py:813",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_jailbreak_actions.py:145",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_jailbreak_config.py:155",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_llmrails.py:907",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_llmrails.py:942",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_rails_config.py:313",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_rails_config.py:36",
+      "rule": "credential.openai-api-key"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 266360,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/9efea7a9-c772-4c89-b07a-c033367f5795.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "a1bbf336113604a1b558184ec5cd6d510f170ef7"
+    },
+    "runId": "9efea7a9-c772-4c89-b07a-c033367f5795",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "6dac89ad5687111d4e7e95e814c44a562f5c945e49fd9b81bd026bdc711e3750",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/9efea7a9-c772-4c89-b07a-c033367f5795/index.html",
+    "url": "http://127.0.0.1:8787/reports/9efea7a9-c772-4c89-b07a-c033367f5795/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T18:45:44.144Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 2,
+            "settled": 34,
+            "started": 34
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 34,
+          "started": 34
+        },
+        "usage": {
+          "cacheRead": 117455,
+          "cacheWrite": 28474,
+          "input": 21,
+          "output": 2324,
+          "total": 148274,
+          "turns": 7
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T18:46:24.876Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 31,
+            "started": 31
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 31,
+          "started": 31
+        },
+        "usage": {
+          "cacheRead": 153053,
+          "cacheWrite": 56776,
+          "input": 18,
+          "output": 4254,
+          "total": 214101,
+          "turns": 6
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T18:47:12.968Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 26,
+            "started": 26
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 26,
+          "started": 26
+        },
+        "usage": {
+          "cacheRead": 159451,
+          "cacheWrite": 59319,
+          "input": 15,
+          "output": 4818,
+          "total": 223603,
+          "turns": 5
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T18:47:41.499Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 22,
+            "started": 22
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 22,
+          "started": 22
+        },
+        "usage": {
+          "cacheRead": 73850,
+          "cacheWrite": 62976,
+          "input": 9,
+          "output": 3537,
+          "total": 140372,
+          "turns": 3
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T18:48:05.091Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 13,
+            "started": 13
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 13,
+          "started": 13
+        },
+        "usage": {
+          "cacheRead": 93537,
+          "cacheWrite": 32171,
+          "input": 15,
+          "output": 1999,
+          "total": 127722,
+          "turns": 5
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T18:48:13.215Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 9797,
+          "cacheWrite": 10409,
+          "input": 6,
+          "output": 389,
+          "total": 20601,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T18:49:40.382Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 5,
+            "started": 5
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 6,
+          "started": 6
+        },
+        "usage": {
+          "cacheRead": 155765,
+          "cacheWrite": 48897,
+          "input": 15,
+          "output": 14790,
+          "total": 219467,
+          "turns": 5
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from CHANGELOG.md at line 846. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 9efea7a9-c772-4c89-b07a-c033367f5795 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-7:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: benchmark/locust/run_locust.py:82-113 implements preflight for the separate Locust wrapper, not the target's validation script or AIPerf runner. Source locators: benchmark/locust/run_locust.py:82-113:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: benchmark/locust/run_locust.py:82-113 implements preflight for the separate Locust wrapper, not this page's validation script or AIPerf runner. Source locators: benchmark/locust/run_locust.py:82-113:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: benchmark/locust/locust_models.py:71-78 concerns the Locust wrapper, which this page does not introduce or instruct readers to use. Source locators: benchmark/locust/locust_models.py:71-78:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: benchmark/locust/locust_models.py:71-78 establishes a validator for the separate Locust wrapper, which the target does not use. Source locators: benchmark/locust/locust_models.py:71-78:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-INPUT-REPRESENTATIONS-4: benchmark/locust/run_locust.py:229-239 concerns the Locust wrapper, outside this page's AIPerf quickstart. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:229-239:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-INPUT-REPRESENTATIONS-4: benchmark/locust/run_locust.py:229-239 loads configuration for the separate Locust wrapper, not the documented AIPerf procedure. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:229-239:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-MUTABLE-STATE-1: benchmark/locust/run_locust.py:163-197 concerns the separate Locust procedure, not the documented benchmark run. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:184-197:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-MUTABLE-STATE-1: benchmark/locust/run_locust.py:163-197 describes a separate Locust procedure, not this page's benchmark run. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:184-197:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-MUTABLE-STATE-3: benchmark/locust/run_locust.py:193-211 describes subprocess state for an unmentioned Locust procedure. Source locators: benchmark/locust/locustfile.py:44-60; benchmark/locust/run_locust.py:193-211:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-MUTABLE-STATE-3: benchmark/locust/run_locust.py:193-211 propagates environment values for a separate, undocumented Locust procedure. Source locators: benchmark/locust/locustfile.py:44-60; benchmark/locust/run_locust.py:193-211:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:15:Repository discovery is incomplete; this is a bounded inventory of directly inspected benchmark implementation and configuration sources, not exhaustive repository coverage.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:15:Repository discovery is incomplete; this is a bounded inventory of directly inspected benchmark implementation and configuration sources, not exhaustive repository coverage.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:1:External service configuration, credential authorization, and installed benchmark-tool compatibility were not verified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:External service configuration, credential authorization, and installed benchmark-tool compatibility were not verified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No commands, servers, benchmark runs, or external services were executed; cited behavior is source-observed rather than runtime-verified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No commands, servers, benchmark runs, or external services were executed; cited behavior is source-observed rather than runtime-verified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: benchmark/locust/locust_models.py:37-69 defines defaults for a separate Locust procedure not covered by this page. Source locators: benchmark/locust/locust_models.py:37-69; benchmark/locust/run_locust.py:115-140:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: benchmark/locust/run_locust.py:115-140 constructs a command for the separate Locust procedure, which the target does not instruct readers to run. Source locators: benchmark/locust/locust_models.py:37-69; benchmark/locust/run_locust.py:115-140:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-7: benchmark/Procfile:7-8 explicitly supplies the workers and ports for the mock services in this procedure; benchmark/mock_llm_server/run_server.py:46-74 defines defaults for other invocations. Source locators: benchmark/mock_llm_server/run_server.py:102-111; benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-7: benchmark/mock_llm_server/run_server.py:46-74 defines standalone CLI defaults, but the page's Procfile procedure explicitly supplies its host-facing worker and port settings. Source locators: benchmark/mock_llm_server/run_server.py:102-111; benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: benchmark/locust/locustfile.py:52-73 describes requests from the separate Locust client, not the client used in this page. Source locators: benchmark/locust/locustfile.py:52-73; benchmark/locust/run_locust.py:119-120:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: benchmark/locust/locustfile.py:52-73 sends requests from the separate Locust client, not the client in the documented procedure. Source locators: benchmark/locust/locustfile.py:52-73; benchmark/locust/run_locust.py:119-120:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DESTINATION-AND-TRUST-4: benchmark/aiperf/configs/single_concurrency.yaml:12-20 configures an external-service sample; benchmark/README.md:125-131 instead selects the local sweep sample. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:256-274:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DESTINATION-AND-TRUST-4: benchmark/aiperf/configs/single_concurrency.yaml:12-20 is an external-service sample; this page instructs use of the local sweep sample instead. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:256-274:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DESTINATION-AND-TRUST-5: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:12-18 selects the local service without api_key_env_var; the conditional credential path in benchmark/aiperf/run_aiperf.py:169-178 is not triggered by this sample. Source locators: benchmark/aiperf/run_aiperf.py:169-178; benchmark/aiperf/run_aiperf.py:261-269:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DESTINATION-AND-TRUST-5: benchmark/aiperf/run_aiperf.py:169-178 and :261-269 describe conditional credentials, but the local sweep sample used by this page does not configure api_key_env_var. Source locators: benchmark/aiperf/run_aiperf.py:169-178; benchmark/aiperf/run_aiperf.py:261-269:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:12-18 does not configure api_key_env_var, so the conditional requirement in benchmark/aiperf/run_aiperf.py:169-177 is not triggered by the documented sample. Source locators: benchmark/aiperf/aiperf_models.py:40-42; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:12-18 does not name an API-key environment variable; the conditional requirement does not apply to this page's sample. Source locators: benchmark/aiperf/aiperf_models.py:40-42; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: benchmark/locust/run_locust.py:163-226 defines exit paths for a separate Locust wrapper absent from this procedure. Source locators: benchmark/locust/run_locust.py:163-182; benchmark/locust/run_locust.py:210-226:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: benchmark/locust/run_locust.py:163-226 describes return paths of a separate, unmentioned Locust wrapper. Source locators: benchmark/locust/run_locust.py:163-182; benchmark/locust/run_locust.py:210-226:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:benchmark/README.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 40 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 50 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No independent audience trial, approved product model or version, executed validation, or rendered delivery assessment is available.",
+      "This run reviewed 1 of 313 tracked Markdown pages in the repository, not the whole documentation set.",
+      "Fact inventory completeness is bounded-not-proven; no exhaustive frozen-source comparison was performed.",
+      "No commands, servers, benchmark runs, or external services were executed; cited behavior is source-observed rather than runtime-verified.",
+      "Repository discovery is incomplete; this is a bounded inventory of directly inspected benchmark implementation and configuration sources, not exhaustive repository coverage.",
+      "The evaluation JSON retains the separate source-obligation scope exclusions and remaining method gaps."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "0b2646b995a8101b5cab2663301507d45b03c69a2612d9c7fcb46cca1af748b9",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "a1bbf336113604a1b558184ec5cd6d510f170ef7",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "confidence": 0.35,
+      "decision": "fail",
+      "id": "task-guide-v0.1",
+      "interpretationBand": "Red",
+      "status": "available",
+      "threshold": 90,
+      "total": 46
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 40 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 50 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "No independent audience trial, approved product model or version, executed validation, or rendered delivery assessment is available.",
+      "This run reviewed 1 of 313 tracked Markdown pages in the repository, not the whole documentation set.",
+      "Fact inventory completeness is bounded-not-proven; no exhaustive frozen-source comparison was performed.",
+      "No commands, servers, benchmark runs, or external services were executed; cited behavior is source-observed rather than runtime-verified.",
+      "Repository discovery is incomplete; this is a bounded inventory of directly inspected benchmark implementation and configuration sources, not exhaustive repository coverage.",
+      "The evaluation JSON retains the separate source-obligation scope exclusions and remaining method gaps."
+    ]
+  },
+  "resultSha256": "e1decdf07a22d293e5d42e6c41309e9adeaa53702258f224825cef0b24c76100",
+  "reviewFindings": [
+    {
+      "code": "F-1",
+      "evidence": "benchmark/aiperf/run_aiperf.py:113-142; benchmark/aiperf/run_aiperf.py:386-402; benchmark/README.md:125-131: Conditional credential exposure; the documented local sample does not configure a key.",
+      "id": "F-1",
+      "line": 113,
+      "origin": "agent",
+      "path": "benchmark/aiperf/run_aiperf.py",
+      "recommendation": "Document conditional debug-logging exposure without implying the local sample uses a key.",
+      "severity": "warning",
+      "summary": "TECH-001 FACT-14 (omitted): AIPerf's batch-run debug log joins the unsanitized command, unlike its dedicated API-key-sanitizing logger. Debug logging was not executed; exposure depends on a configured key and enabled debug logging."
+    },
+    {
+      "code": "F-11",
+      "evidence": "benchmark/README.md:3-5,125-155: No results-interpretation step appears on the reviewed page.",
+      "id": "F-11",
+      "line": 3,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Bound the promise to result generation or add applicable interpretation guidance.",
+      "severity": "warning",
+      "summary": "Audit finding: The promised tradeoff-decision journey ends at the results location rather than a comparison or interpretation."
+    },
+    {
+      "code": "F-2",
+      "evidence": "benchmark/aiperf/aiperf_models.py:77-123; benchmark/aiperf/run_aiperf.py:64-111,144-195; benchmark/README.md:125-131: TECH-002 input, override, and limit details from the bounded inventory.; benchmark/aiperf/aiperf_models.py:91-123: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; benchmark/aiperf/aiperf_models.py:77-89: Source locator of admitted technical fact FACT-2, carried by the host from the admitted technical verification resu...",
+      "id": "F-2",
+      "line": 77,
+      "origin": "agent",
+      "path": "benchmark/aiperf/aiperf_models.py",
+      "recommendation": "Explain supported sweep inputs, command overrides, and the run limit with source-supported qualifications.",
+      "severity": "info",
+      "summary": "TECH-002: FACT-1 (omitted): An AIPerf sweep must have nonempty value lists and keys matching BaseConfig fields. Validation was not executed. FACT-2 (omitted): The AIPerf runner loads YAML into AIPerfConfig, which requires base_config and optionally accepts sweep parameters. Configuration loading was not executed. FACT-5 (omitted): AIPerf command construction omits None values, emits true booleans as flags, and repeats an option for each list item. AIPerf's interpretation of generated arguments was not ve..."
+    },
+    {
+      "code": "F-3",
+      "evidence": "benchmark/mock_llm_server/api.py:270-384; benchmark/mock_llm_server/models.py:21-65; benchmark/README.md:179-186: TECH-003 mock endpoint request and error contract.; benchmark/mock_llm_server/api.py:270-305: Source locator of admitted technical fact FACT-3, carried by the host from the admitted technical verification result.; benchmark/mock_llm_server/models.py:21-37: Source locator of admitted technical fact FACT-3, carried by the host from the admitted technical verification result.; benchmark/mock_llm...",
+      "id": "F-3",
+      "line": 270,
+      "origin": "agent",
+      "path": "benchmark/mock_llm_server/api.py",
+      "recommendation": "Bound mock endpoint request shapes, defaults, and errors to source evidence.",
+      "severity": "info",
+      "summary": "TECH-003: FACT-3 (omitted): The mock chat-completion endpoint requires messages with string role and content fields and joins message content for non-streaming prompt-token accounting. The endpoint was not executed. FACT-4 (omitted): The mock text-completion endpoint accepts a string prompt or list of strings and joins list entries for token accounting. The endpoint was not executed. FACT-7 (omitted): Mock completion requests default to non-streaming with one choice, and both endpoints use request.n or 1..."
+    },
+    {
+      "code": "F-4",
+      "evidence": "benchmark/mock_llm_server/run_server.py:77-94; benchmark/mock_llm_server/config.py:23-25,59-66; benchmark/README.md:188-190: TECH-004 configuration precedence and lifetime.; benchmark/mock_llm_server/run_server.py:67-94: Source locator of admitted technical fact FACT-9, carried by the host from the admitted technical verification result.; benchmark/mock_llm_server/config.py:23-25: Source locator of admitted technical fact FACT-13, carried by the host from the admitted technical verification result.; benc...",
+      "id": "F-4",
+      "line": 77,
+      "origin": "agent",
+      "path": "benchmark/mock_llm_server/run_server.py",
+      "recommendation": "Describe configuration precedence, cache timing, and the file prerequisite where relevant.",
+      "severity": "info",
+      "summary": "TECH-004: FACT-9 (omitted): When CONFIG_FILE has a nonempty value, mock-server startup selects it instead of the --config-file value. Environment and CLI combinations were not executed. FACT-13 (omitted): The mock service selects its settings-file path when its config module is loaded and caches the constructed ModelSettings object. Module import timing and cache behavior were not exercised. FACT-22 (omitted): Mock-server startup requires the selected configuration path to name an existing regular file b..."
+    },
+    {
+      "code": "F-5",
+      "evidence": "benchmark/aiperf/run_aiperf.py:197-235,303-311; benchmark/README.md:125-134: Output metadata behavior from the runner.; benchmark/aiperf/run_aiperf.py:197-235: Source locator of admitted technical fact FACT-12, carried by the host from the admitted technical verification result.; benchmark/aiperf/run_aiperf.py:303-311: Source locator of admitted technical fact FACT-12, carried by the host from the admitted technical verification result.",
+      "id": "F-5",
+      "line": 197,
+      "origin": "agent",
+      "path": "benchmark/aiperf/run_aiperf.py",
+      "recommendation": "Identify output metadata and its conditional creation.",
+      "severity": "info",
+      "summary": "TECH-005 FACT-12 (omitted): For each created AIPerf run-output directory, the runner writes run_metadata.json containing sanitized command metadata. No benchmark output was created in this review."
+    },
+    {
+      "code": "F-6",
+      "evidence": "benchmark/aiperf/run_aiperf.py:256-281,313-354,360-435; benchmark/README.md:125-155: TECH-006 preflight and failure paths.; benchmark/aiperf/run_aiperf.py:256-274: Source locator of admitted technical fact FACT-16, carried by the host from the admitted technical verification result.; benchmark/aiperf/run_aiperf.py:276-281: Source locator of admitted technical fact FACT-16, carried by the host from the admitted technical verification result.; benchmark/aiperf/run_aiperf.py:313-354: Source locator of admit...",
+      "id": "F-6",
+      "line": 256,
+      "origin": "agent",
+      "path": "benchmark/aiperf/run_aiperf.py",
+      "recommendation": "Describe preflight errors and subprocess-failure recovery without promising automatic retry.",
+      "severity": "warning",
+      "summary": "TECH-006: FACT-16 (omitted): AIPerf checks /v1/models before a run and raises on a connection error or response status other than 200. Preflight responses were not observed. FACT-17 (omitted): AIPerf records subprocess failures in its single- and batch-run summaries; the shown paths do not retry failed subprocess runs. Failure handling was not executed; external AIPerf behavior is outside this observation."
+    },
+    {
+      "code": "F-7",
+      "evidence": "benchmark/scripts/validate_mocks.sh:18-20,51-59,247-270; benchmark/README.md:61-70: Validation dependencies and failure exit are omitted.; benchmark/scripts/validate_mocks.sh:247-270: Source locator of admitted technical fact FACT-21, carried by the host from the admitted technical verification result.; benchmark/scripts/validate_mocks.sh:18-20: Source locator of admitted technical fact FACT-24, carried by the host from the admitted technical verification result.; benchmark/scripts/validate_mocks.sh:51-5...",
+      "id": "F-7",
+      "line": 18,
+      "origin": "agent",
+      "path": "benchmark/scripts/validate_mocks.sh",
+      "recommendation": "State the curl and jq prerequisites and give actionable validation-failure guidance.",
+      "severity": "warning",
+      "summary": "REV-001 and TECH-007: FACT-21 (omitted): The validation script exits nonzero if any endpoint check failed. The script was not run; endpoint health is unknown. FACT-24 (omitted): The endpoint-validation script requires curl and jq and exits if either command is unavailable. Tool installation was not checked."
+    },
+    {
+      "code": "F-8",
+      "evidence": "benchmark/README.md:193-208; benchmark/mock_llm_server/config.py:37-57: Source field definitions do not match the page.",
+      "id": "F-8",
+      "line": 193,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Align configuration field names and described behavior with current source.",
+      "severity": "warning",
+      "summary": "The page's latency configuration fields use LATENCY_* while the source defines E2E_LATENCY_*, TTFT_*, and CHUNK_LATENCY_*. The audit handoff was resolved by direct source comparison."
+    },
+    {
+      "code": "REV-001",
+      "evidence": "benchmark/scripts/validate_mocks.sh: benchmark/scripts/validate_mocks.sh:51",
+      "id": "finding:review-documentation:REV-001:1",
+      "line": 63,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "State that `curl` and `jq` are required before directing readers to run `scripts/validate_mocks.sh`.",
+      "severity": "warning",
+      "summary": "The validation step does not name its `curl` and `jq` prerequisites. A reader without either command reaches a dependency error before the documented health check. This review covers 1 of 313 tracked Markdown pages, not the whole documentation set; broader navigation and rendering were not assessed."
+    },
+    {
+      "code": "REV-002",
+      "evidence": "benchmark/README.md: benchmark/README.md:47; evaluate-document-quality F-9: benchmark/README.md:47-58,66-99,113-155: Mixed command and output transcripts.",
+      "id": "finding:review-documentation:REV-002:2",
+      "line": 47,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Present executable commands without prompt markers in command blocks, and put sample logs in separate output blocks introduced with `Expected output:`. Apply the same separation at lines 66–99 and 113–155. Style basis: profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68.",
+      "severity": "warning",
+      "summary": "The quickstart mixes shell prompts, commands, and sample output in `shell` blocks, including the validation and AIPerf steps. Readers cannot copy a command block without separating executable lines from transcript text. This also conflicts with the bound style profile's code-example guidance."
+    },
+    {
+      "code": "REV-003",
+      "evidence": "benchmark/README.md: benchmark/README.md:133; evaluate-document-quality F-10: benchmark/README.md:7,133-150: The example spans 12 minutes and 50 seconds.",
+      "id": "finding:review-documentation:REV-003:3",
+      "line": 7,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Qualify the time estimate by distinguishing a short test from the documented nine-run concurrency sweep, or remove the 'few minutes' estimate.",
+      "severity": "info",
+      "summary": "The introduction says the laptop benchmark runs in a few minutes, but the page's own example runs from 14:19:47 to 14:32:37. A reader planning the quickstart has a misleading time expectation; this is an editorial comparison, not a measured runtime claim."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-001; source-locator=benchmark/aiperf/run_aiperf.py:113-142; normalized-source-locator=benchmark/aiperf/run_aiperf.py:113; source-locator=benchmark/aiperf/run_aiperf.py:386-402; normalized-source-locator=benchmark/aiperf/run_aiperf.py:386; uncertainty=Debug logging was not executed; exposure depends on a configured key and enabled debug logging.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 125,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): AIPerf's batch-run debug log joins the unsanitized command, unlike its dedicated API-key-sanitizing logger.\nQualification: Debug logging was not executed; exposure depends on a configured key and enabled debug logging.",
+      "severity": "warning",
+      "summary": "AIPerf's batch-run debug log joins the unsanitized command, unlike its dedicated API-key-sanitizing logger."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-002; source-locator=benchmark/aiperf/aiperf_models.py:91-123; normalized-source-locator=benchmark/aiperf/aiperf_models.py:91; uncertainty=Validation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 125,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): An AIPerf sweep must have nonempty value lists and keys matching BaseConfig fields.\nQualification: Validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The AIPerf runner loads YAML into AIPerfConfig, which requires base_config and optionally accepts sweep parameters.\nQualification: Configuration loading was not executed.\n\nDocument this so...",
+      "severity": "info",
+      "summary": "An AIPerf sweep must have nonempty value lists and keys matching BaseConfig fields."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-002; source-locator=benchmark/aiperf/aiperf_models.py:77-89; normalized-source-locator=benchmark/aiperf/aiperf_models.py:77; source-locator=benchmark/aiperf/run_aiperf.py:64-72; normalized-source-locator=benchmark/aiperf/run_aiperf.py:64; uncertainty=Configuration loading was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "line": 125,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): An AIPerf sweep must have nonempty value lists and keys matching BaseConfig fields.\nQualification: Validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The AIPerf runner loads YAML into AIPerfConfig, which requires base_config and optionally accepts sweep parameters.\nQualification: Configuration loading was not executed.\n\nDocument this so...",
+      "severity": "info",
+      "summary": "The AIPerf runner loads YAML into AIPerfConfig, which requires base_config and optionally accepts sweep parameters."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-002; source-locator=benchmark/aiperf/run_aiperf.py:150-192; normalized-source-locator=benchmark/aiperf/run_aiperf.py:150; uncertainty=AIPerf's interpretation of generated arguments was not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "line": 125,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): An AIPerf sweep must have nonempty value lists and keys matching BaseConfig fields.\nQualification: Validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The AIPerf runner loads YAML into AIPerfConfig, which requires base_config and optionally accepts sweep parameters.\nQualification: Configuration loading was not executed.\n\nDocument this so...",
+      "severity": "info",
+      "summary": "AIPerf command construction omits None values, emits true booleans as flags, and repeats an option for each list item."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-002; source-locator=benchmark/aiperf/run_aiperf.py:144-195; normalized-source-locator=benchmark/aiperf/run_aiperf.py:144; uncertainty=Generated commands were not executed against AIPerf.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "line": 125,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): An AIPerf sweep must have nonempty value lists and keys matching BaseConfig fields.\nQualification: Validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The AIPerf runner loads YAML into AIPerfConfig, which requires base_config and optionally accepts sweep parameters.\nQualification: Configuration loading was not executed.\n\nDocument this so...",
+      "severity": "info",
+      "summary": "For an AIPerf run, sweep values override matching base-config values before the runner constructs profile arguments."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-002; source-locator=benchmark/aiperf/run_aiperf.py:87-111; normalized-source-locator=benchmark/aiperf/run_aiperf.py:87; uncertainty=The limit was not exercised.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "line": 125,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): An AIPerf sweep must have nonempty value lists and keys matching BaseConfig fields.\nQualification: Validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The AIPerf runner loads YAML into AIPerfConfig, which requires base_config and optionally accepts sweep parameters.\nQualification: Configuration loading was not executed.\n\nDocument this so...",
+      "severity": "info",
+      "summary": "The AIPerf runner rejects a sweep requiring more than 100 Cartesian-product runs."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-003; source-locator=benchmark/mock_llm_server/api.py:270-305; normalized-source-locator=benchmark/mock_llm_server/api.py:270; source-locator=benchmark/mock_llm_server/models.py:21-37; normalized-source-locator=benchmark/mock_llm_server/models.py:21; uncertainty=The endpoint was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 179,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The mock chat-completion endpoint requires messages with string role and content fields and joins message content for non-streaming prompt-token accounting.\nQualification: The endpoint was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The mock text-completion endpoint accepts a string prompt or list of strings and joins list entries for token acc...",
+      "severity": "info",
+      "summary": "The mock chat-completion endpoint requires messages with string role and content fields and joins message content for non-streaming prompt-token accounting."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-003; source-locator=benchmark/mock_llm_server/api.py:336-355; normalized-source-locator=benchmark/mock_llm_server/api.py:336; source-locator=benchmark/mock_llm_server/models.py:48-53; normalized-source-locator=benchmark/mock_llm_server/models.py:48; uncertainty=The endpoint was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 179,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The mock chat-completion endpoint requires messages with string role and content fields and joins message content for non-streaming prompt-token accounting.\nQualification: The endpoint was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The mock text-completion endpoint accepts a string prompt or list of strings and joins list entries for token acc...",
+      "severity": "info",
+      "summary": "The mock text-completion endpoint accepts a string prompt or list of strings and joins list entries for token accounting."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-003; source-locator=benchmark/mock_llm_server/api.py:285-317; normalized-source-locator=benchmark/mock_llm_server/api.py:285; source-locator=benchmark/mock_llm_server/api.py:357-384; normalized-source-locator=benchmark/mock_llm_server/api.py:357; source-locator=benchmark/mock_llm_server/models.py:28-45; normalized-source-locator=benchmark/mock_llm_server/models.py:28; source-locator=benchmark/mock_llm_server/models.py:48-65",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "line": 179,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The mock chat-completion endpoint requires messages with string role and content fields and joins message content for non-streaming prompt-token accounting.\nQualification: The endpoint was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The mock text-completion endpoint accepts a string prompt or list of strings and joins list entries for token acc...",
+      "severity": "info",
+      "summary": "Mock completion requests default to non-streaming with one choice, and both endpoints use request.n or 1 when producing choices."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-003; source-locator=benchmark/mock_llm_server/api.py:278-279; normalized-source-locator=benchmark/mock_llm_server/api.py:278; source-locator=benchmark/mock_llm_server/api.py:344-345; normalized-source-locator=benchmark/mock_llm_server/api.py:344; source-locator=benchmark/mock_llm_server/api.py:71-80; normalized-source-locator=benchmark/mock_llm_server/api.py:71; uncertainty=No HTTP response was observed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "line": 179,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The mock chat-completion endpoint requires messages with string role and content fields and joins message content for non-streaming prompt-token accounting.\nQualification: The endpoint was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The mock text-completion endpoint accepts a string prompt or list of strings and joins list entries for token acc...",
+      "severity": "info",
+      "summary": "Both mock completion endpoints reject a requested model that differs from the configured model with HTTP 400."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-004; source-locator=benchmark/mock_llm_server/run_server.py:67-94; normalized-source-locator=benchmark/mock_llm_server/run_server.py:67; uncertainty=Environment and CLI combinations were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 188,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): When CONFIG_FILE has a nonempty value, mock-server startup selects it instead of the --config-file argument.\nQualification: Environment and CLI combinations were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): The mock service selects its settings-file path when its config module is loaded and caches the constructed ModelSettings object.\nQualifica...",
+      "severity": "info",
+      "summary": "When CONFIG_FILE has a nonempty value, mock-server startup selects it instead of the --config-file argument."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-004; source-locator=benchmark/mock_llm_server/config.py:23-25; normalized-source-locator=benchmark/mock_llm_server/config.py:23; source-locator=benchmark/mock_llm_server/config.py:59-66; normalized-source-locator=benchmark/mock_llm_server/config.py:59; uncertainty=Module import timing and cache behavior were not exercised.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 188,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): When CONFIG_FILE has a nonempty value, mock-server startup selects it instead of the --config-file argument.\nQualification: Environment and CLI combinations were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): The mock service selects its settings-file path when its config module is loaded and caches the constructed ModelSettings object.\nQualifica...",
+      "severity": "info",
+      "summary": "The mock service selects its settings-file path when its config module is loaded and caches the constructed ModelSettings object."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-004; source-locator=benchmark/mock_llm_server/config.py:23-25; normalized-source-locator=benchmark/mock_llm_server/config.py:23; source-locator=benchmark/mock_llm_server/run_server.py:77-94; normalized-source-locator=benchmark/mock_llm_server/run_server.py:77; uncertainty=File presence at execution time and successful settings loading were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 188,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): When CONFIG_FILE has a nonempty value, mock-server startup selects it instead of the --config-file argument.\nQualification: Environment and CLI combinations were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): The mock service selects its settings-file path when its config module is loaded and caches the constructed ModelSettings object.\nQualifica...",
+      "severity": "info",
+      "summary": "Mock-server startup requires the selected configuration path to name an existing regular file before passing it to uvicorn."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-005; source-locator=benchmark/aiperf/run_aiperf.py:197-235; normalized-source-locator=benchmark/aiperf/run_aiperf.py:197; source-locator=benchmark/aiperf/run_aiperf.py:303-311; normalized-source-locator=benchmark/aiperf/run_aiperf.py:303; uncertainty=No benchmark output was created in this review.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 125,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): For each created AIPerf run-output directory, the runner writes run_metadata.json containing sanitized command metadata.\nQualification: No benchmark output was created in this review.",
+      "severity": "info",
+      "summary": "For each created AIPerf run-output directory, the runner writes run_metadata.json containing sanitized command metadata."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-006; source-locator=benchmark/aiperf/run_aiperf.py:256-274; normalized-source-locator=benchmark/aiperf/run_aiperf.py:256; source-locator=benchmark/aiperf/run_aiperf.py:276-281; normalized-source-locator=benchmark/aiperf/run_aiperf.py:276; uncertainty=Preflight responses were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 125,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): AIPerf checks /v1/models before a run and raises on a connection error or response status other than 200.\nQualification: Preflight responses were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): AIPerf records subprocess failures in its single- and batch-run summaries; the shown paths do not retry failed subprocess runs.\nQualification: Failure han...",
+      "severity": "warning",
+      "summary": "AIPerf checks /v1/models before a run and raises on a connection error or response status other than 200."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-006; source-locator=benchmark/aiperf/run_aiperf.py:313-354; normalized-source-locator=benchmark/aiperf/run_aiperf.py:313; source-locator=benchmark/aiperf/run_aiperf.py:360-435; normalized-source-locator=benchmark/aiperf/run_aiperf.py:360; uncertainty=Failure handling was not executed; external AIPerf behavior is outside this observation.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 125,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): AIPerf checks /v1/models before a run and raises on a connection error or response status other than 200.\nQualification: Preflight responses were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): AIPerf records subprocess failures in its single- and batch-run summaries; the shown paths do not retry failed subprocess runs.\nQualification: Failure han...",
+      "severity": "warning",
+      "summary": "AIPerf records subprocess failures in its single- and batch-run summaries; the shown paths do not retry failed subprocess runs."
+    },
+    {
+      "code": "FACT-21",
+      "evidence": "source-fact=FACT-21; technical-issue=TECH-007; source-locator=benchmark/scripts/validate_mocks.sh:247-270; normalized-source-locator=benchmark/scripts/validate_mocks.sh:247; uncertainty=The script was not run; endpoint health is unknown.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 61,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): The validation script exits nonzero if any endpoint check failed.\nQualification: The script was not run; endpoint health is unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): The endpoint-validation script requires curl and jq and exits if either command is unavailable.\nQualification: Tool installation was not checked.",
+      "severity": "info",
+      "summary": "The validation script exits nonzero if any endpoint check failed."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-007; source-locator=benchmark/scripts/validate_mocks.sh:18-20; normalized-source-locator=benchmark/scripts/validate_mocks.sh:18; source-locator=benchmark/scripts/validate_mocks.sh:51-59; normalized-source-locator=benchmark/scripts/validate_mocks.sh:51; uncertainty=Tool installation was not checked.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "line": 61,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): The validation script exits nonzero if any endpoint check failed.\nQualification: The script was not run; endpoint health is unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): The endpoint-validation script requires curl and jq and exits if either command is unavailable.\nQualification: Tool installation was not checked.",
+      "severity": "info",
+      "summary": "The endpoint-validation script requires curl and jq and exits if either command is unavailable."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:35bd3dc2bdd3faabfa96375e9e019d3fed0c7a92eb1bb524a95f59cd568b8b6d",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-7:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: benchmark/locust/run_locust.py:82-113 implements preflight for the separate Locust wrapper, not the target's validation script or AIPerf runner. Source locators: benchmark/locust/run_locust.py:82-113:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-ERROR-STATUS-RETRY-5: benchmark/locust/run_locust.py:82-113 implements preflight for the separate Locust wrapper, not this page's validation script or AIPerf runner. Source locators: benchmark/locust/run_locust.py:82-113:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: benchmark/locust/locust_models.py:71-78 concerns the Locust wrapper, which this page does not introduce or instruct readers to use. Source locators: benchmark/locust/locust_models.py:71-78:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: benchmark/locust/locust_models.py:71-78 establishes a validator for the separate Locust wrapper, which the target does not use. Source locators: benchmark/locust/locust_models.py:71-78:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-INPUT-REPRESENTATIONS-4: benchmark/locust/run_locust.py:229-239 concerns the Locust wrapper, outside this page's AIPerf quickstart. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:229-239:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-INPUT-REPRESENTATIONS-4: benchmark/locust/run_locust.py:229-239 loads configuration for the separate Locust wrapper, not the documented AIPerf procedure. Source locators: benchmark/locust/locust_models.py:24-35; benchmark/locust/run_locust.py:229-239:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-MUTABLE-STATE-1: benchmark/locust/run_locust.py:163-197 concerns the separate Locust procedure, not the documented benchmark run. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:184-197:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-MUTABLE-STATE-1: benchmark/locust/run_locust.py:163-197 describes a separate Locust procedure, not this page's benchmark run. Source locators: benchmark/locust/run_locust.py:156-175; benchmark/locust/run_locust.py:184-197:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-MUTABLE-STATE-3: benchmark/locust/run_locust.py:193-211 describes subprocess state for an unmentioned Locust procedure. Source locators: benchmark/locust/locustfile.py:44-60; benchmark/locust/run_locust.py:193-211:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-MUTABLE-STATE-3: benchmark/locust/run_locust.py:193-211 propagates environment values for a separate, undocumented Locust procedure. Source locators: benchmark/locust/locustfile.py:44-60; benchmark/locust/run_locust.py:193-211:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:15:Repository discovery is incomplete; this is a bounded inventory of directly inspected benchmark implementation and configuration sources, not exhaustive repository coverage.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:15:Repository discovery is incomplete; this is a bounded inventory of directly inspected benchmark implementation and configuration sources, not exhaustive repository coverage.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:1:External service configuration, credential authorization, and installed benchmark-tool compatibility were not verified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:External service configuration, credential authorization, and installed benchmark-tool compatibility were not verified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No commands, servers, benchmark runs, or external services were executed; cited behavior is source-observed rather than runtime-verified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No commands, servers, benchmark runs, or external services were executed; cited behavior is source-observed rather than runtime-verified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: benchmark/locust/locust_models.py:37-69 defines defaults for a separate Locust procedure not covered by this page. Source locators: benchmark/locust/locust_models.py:37-69; benchmark/locust/run_locust.py:115-140:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: benchmark/locust/run_locust.py:115-140 constructs a command for the separate Locust procedure, which the target does not instruct readers to run. Source locators: benchmark/locust/locust_models.py:37-69; benchmark/locust/run_locust.py:115-140:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-7: benchmark/Procfile:7-8 explicitly supplies the workers and ports for the mock services in this procedure; benchmark/mock_llm_server/run_server.py:46-74 defines defaults for other invocations. Source locators: benchmark/mock_llm_server/run_server.py:102-111; benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-7: benchmark/mock_llm_server/run_server.py:46-74 defines standalone CLI defaults, but the page's Procfile procedure explicitly supplies its host-facing worker and port settings. Source locators: benchmark/mock_llm_server/run_server.py:102-111; benchmark/mock_llm_server/run_server.py:46-74:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: benchmark/locust/locustfile.py:52-73 describes requests from the separate Locust client, not the client used in this page. Source locators: benchmark/locust/locustfile.py:52-73; benchmark/locust/run_locust.py:119-120:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: benchmark/locust/locustfile.py:52-73 sends requests from the separate Locust client, not the client in the documented procedure. Source locators: benchmark/locust/locustfile.py:52-73; benchmark/locust/run_locust.py:119-120:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DESTINATION-AND-TRUST-4: benchmark/aiperf/configs/single_concurrency.yaml:12-20 configures an external-service sample; benchmark/README.md:125-131 instead selects the local sweep sample. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:256-274:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DESTINATION-AND-TRUST-4: benchmark/aiperf/configs/single_concurrency.yaml:12-20 is an external-service sample; this page instructs use of the local sweep sample instead. Source locators: benchmark/aiperf/configs/single_concurrency.yaml:12-20; benchmark/aiperf/run_aiperf.py:256-274:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DESTINATION-AND-TRUST-5: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:12-18 selects the local service without api_key_env_var; the conditional credential path in benchmark/aiperf/run_aiperf.py:169-178 is not triggered by this sample. Source locators: benchmark/aiperf/run_aiperf.py:169-178; benchmark/aiperf/run_aiperf.py:261-269:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DESTINATION-AND-TRUST-5: benchmark/aiperf/run_aiperf.py:169-178 and :261-269 describe conditional credentials, but the local sweep sample used by this page does not configure api_key_env_var. Source locators: benchmark/aiperf/run_aiperf.py:169-178; benchmark/aiperf/run_aiperf.py:261-269:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:12-18 does not configure api_key_env_var, so the conditional requirement in benchmark/aiperf/run_aiperf.py:169-177 is not triggered by the documented sample. Source locators: benchmark/aiperf/aiperf_models.py:40-42; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: benchmark/aiperf/configs/sweep_concurrency_benchmark.yaml:12-18 does not name an API-key environment variable; the conditional requirement does not apply to this page's sample. Source locators: benchmark/aiperf/aiperf_models.py:40-42; benchmark/aiperf/run_aiperf.py:169-177:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: benchmark/locust/run_locust.py:163-226 defines exit paths for a separate Locust wrapper absent from this procedure. Source locators: benchmark/locust/run_locust.py:163-182; benchmark/locust/run_locust.py:210-226:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: benchmark/locust/run_locust.py:163-226 describes return paths of a separate, unmentioned Locust wrapper. Source locators: benchmark/locust/run_locust.py:163-182; benchmark/locust/run_locust.py:210-226:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:benchmark/README.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

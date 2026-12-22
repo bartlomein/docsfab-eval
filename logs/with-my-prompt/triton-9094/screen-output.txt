@@ -1,0 +1,145 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251: succeeded
+
+VERDICT
+  review-documentation 3555b3c5
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-tool-evidence-limited, audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: python/openai/README.md
+  Constraint: evidence-only
+  Constraint: stop-before-mutation
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 362 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: da445ac77dc98b5523acbb786760496586a57fae
+  Exit code: 0
+  Duration: 8m 31s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-tool-evidence-limited
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited,audit-tool-evidence-limited
+  Product outcome evidence: step:audit-documentation,step:evaluate-document-quality
+
+LIMITATIONS
+  repository-inventory-invalid-text-input: 10 tracked files were left out of the repository text index because they are not UTF-8 text, for example "qa/L0_model_config/autofill_noplatform/onnx/bad_input_dims/1/model.onnx", "qa/L0_model_config/autofill_noplatform/onnx/bad_max_batch_size/1/model.onnx", "qa/L0_model_config/autofill_noplatform/onnx/bad_output_dims/1/model.onnx"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.
+  content-index-incomplete: Broken internal anchor from .github/PULL_REQUEST_TEMPLATE/pull_request_template_external_contrib.md at line 5. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 6 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (43)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:bdbdd252b30d88daaf0cd9d16846b0744e697a1d8ceba161e0d9566dab945274
+  [warning] F-1 at python/openai/README.md:921: DOC-002 TECH-001 TECH-009 FACT-6: README:921-926 names embedding as a restriction group; source instead includes POST /v1/embeddings in inference and recognizes no embedding group. Uncertainty: api_restriction.py:32-45 inspected; restrictions were not exercised. FACT-7: method-and-path-prefix matching is omitted. Uncertainty: api_restriction.py:162-180 inspected; requests were not executed.
+  Identity: F-1; origin: agent
+  Evidence: python/openai/README.md:921-926; python/openai/openai_frontend/frontend/fastapi/middleware/api_restriction.py:32-45; python/openai/openai_frontend/frontend/fastapi/middleware/api_restriction.py:162-180: Endpoint mapping and implemented restriction matching.
+  Recommendation: State the recognized groups, embedding membership, and method-and-path-prefix matching accurately.
+  [warning] F-2 at python/openai/README.md:942: DOC-001 TECH-002 FACT-4: README:944,957-958,961 quotes all three option values as one shell argument; main.py requires three separate values. Uncertainty: main.py:202-209 inspected; CLI examples were not executed.
+  Identity: F-2; origin: agent
+  Evidence: python/openai/README.md:942-961; python/openai/openai_frontend/main.py:202-209: Each occurrence uses one quoted operand, while the parser declares nargs=3.; python/openai/openai_frontend/frontend/fastapi/middleware/api_restriction.py:69-94: Source locator of admitted technical fact FACT-4, carried by the host from the admitted technical verification result.
+  Recommendation: Provide the API list, header name, and header value as separate arguments in each example.
+  [warning] F-3 at python/openai/README.md:519: TECH-003 FACT-44: README:519-520 says the other vLLM examples work for TRT-LLM by changing MODEL; the TRT-LLM embedding converter raises ClientError rather than constructing an embedding request. Uncertainty: triton.py:272-278 and triton_engine.py:433-447 inspected; no deployed backend was exercised.
+  Identity: F-3; origin: agent
+  Evidence: python/openai/README.md:519-520; python/openai/openai_frontend/engine/utils/triton.py:252-278; python/openai/openai_frontend/engine/triton_engine.py:433-447: The converter's implemented error contradicts unconditional portability of the embedding example.
+  Recommendation: Exclude TRT-LLM embeddings from the model-switch instruction.
+  [warning] F-4 at python/openai/README.md:691: TECH-004 FACT-23: README:691-692 describes the streaming parser limit as a byte limit; the truncation branch compares Python text lengths, not encoded byte counts. Uncertainty: triton_engine.py:724-761 inspected; no stream was executed.
+  Identity: F-4; origin: agent
+  Evidence: python/openai/README.md:691-692; python/openai/openai_frontend/engine/triton_engine.py:741-760: The implementation compares len(previous_text)+len(delta_text) with the configured limit.; python/openai/openai_frontend/engine/triton_engine.py:731-761: Source locator of admitted technical fact FACT-23, carried by the host from the admitted technical verification result.; python/openai/openai_frontend/engine/triton_engine.py:809-826: Source locator of admitted technical fact FACT-23, carried by the host from...
+  Recommendation: Describe the effective character-count enforcement rather than claiming byte-count enforcement.
+  [warning] DOC-001 at python/openai/README.md:944: The endpoint-restriction examples on lines 944, 957–958, and 961 quote all three option values as one shell argument. The parser requires three separate arguments, so readers cannot use those examples as written. This read-only review covered 1 of 125 tracked Markdown pages, not the whole documentation set; no command was executed.
+  Identity: finding:review-documentation:DOC-001:1; origin: agent
+  Evidence: python/openai/openai_frontend/main.py: python/openai/openai_frontend/main.py:203-209
+  Recommendation: Show each restriction with the API group, header name, and header value passed as separate arguments; preserve the distinct single-group and multiple-group examples.
+  Findings shown: 5 of 43 (severity, then id); 38 more: docsfab runs show 3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected python/openai implementation and dependency declarations; repository discovery is incomplete, and not all potential source facts are proven discovered.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected python/openai implementation and dependency declarations; repository discovery is incomplete, and not all potential source facts are proven discovered.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, HTTP requests, browser integrations, backend inference, or external configuration were executed or verified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, HTTP requests, browser integrations, backend inference, or external configuration were executed or verified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected or compared in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected or compared in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:python/openai/README.md
+  Limitation: review-finding-fact-metadata-omitted: 27
+  Limitation: review-finding-fact-source-partial: 104
+  Limitation: review-finding-location-partial: 18
+  Limitation: review-finding-location-unavailable: 9
+  Limitation: review-findings-duplicate: 25
+  Limitation: per-item codes counted above are listed by docsfab runs show 3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 69 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 59 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No independent human or agent outcome trial, executed example, rendered-page assessment, or comprehensive approved product-version model was supplied.
+  Limitation: Inventory is bounded to inspected python/openai implementation and dependency declarations; repository discovery is incomplete, and not all potential source facts are proven discovered.
+  Limitation: No commands, HTTP requests, browser integrations, backend inference, or external configuration were executed or verified.
+  Limitation: The documentation candidate was not inspected or compared in this inventory-only phase.
+  Limitation: This evaluation reviewed 1 of 125 tracked Markdown pages, not the whole documentation set; the inventory-only phase was separate from the supplied technical and editorial reviews.
+  Limitation: Repository discovery has 69 recorded gaps and a blocked navigation probe; the documentation-set schema label does not expand actual review coverage.
+  Limitation: No approved audience profile, frozen scenarios, independent participants, or verified human or agent outcome attempts were supplied.
+  Limitation: No authoritative declared product version or approved versioned product reference model beyond the bounded repository source was supplied.
+  Limitation: No supported native documentation checks, rendered links, accessibility checks, or deterministic runtime check results were supplied.
+  Limitation: No applicable CLI-reference rubric covers the command, option, argument, and exit-status contract; this mixed README cannot safely receive a single rubric score. quality-score.json and the rubric score are unavailable, not passed.
+  Limitation: No localization requirements, legal or support-policy determination, human-agent representation comparison, or longitudinal evidence were supplied.
+  Review findings: partial (43)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:bdbdd252b30d88daaf0cd9d16846b0744e697a1d8ceba161e0d9566dab945274
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/3555b3c5-f0f9-4b42-9c7e-b8e3ad6dd251/quality-report.md
+
+SCAN
+  Repository scan: 6 finding(s); effective advisory.
+exit=0

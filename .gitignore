@@ -1,0 +1,4 @@
+secrets.env
+targets/
+runs*/
+.DS_Store

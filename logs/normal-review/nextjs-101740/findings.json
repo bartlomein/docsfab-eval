@@ -1,0 +1,659 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/02-guides/authentication-with-cache-components.mdx:72",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/02-guides/authentication.mdx:325",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/02-guides/authentication.mdx:554",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/02-guides/data-security.mdx:42",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/02-guides/draft-mode.mdx:32",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/02-guides/environment-variables.mdx:37",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/02-guides/environment-variables.mdx:53",
+      "rule": "credential.private-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/02-guides/preventing-flash-before-hydration.mdx:343",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/03-api-reference/03-file-conventions/route.mdx:164",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/03-api-reference/04-functions/next-request.mdx:21",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/01-app/03-api-reference/04-functions/next-response.mdx:23",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/02-pages/02-guides/draft-mode.mdx:54",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/02-pages/02-guides/preview-mode.mdx:90",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "errors/blocking-prerender-metadata-runtime.mdx:130",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "errors/middleware-upgrade-guide.mdx:177",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "evals/next-upgrade/apps/member-dashboard/behavior.spec.ts:17",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/api-routes-apollo-server-and-client-auth/lib/auth-cookies.ts:8",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/auth/.env.example:3",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-builder-io/builder/post/first-one.json:239",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-builder-io/builder/post/second.json:1249",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-contentful/README.md:231",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-contentful/app/api/revalidate/route.ts:6",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-cosmic/README.md:119",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-datocms/README.md:168",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-graphcms/README.md:8",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-kontent-ai/README.md:188",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-payload/.env.example:12",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-plasmic/README.md:114",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-prepr/README.md:10",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-storyblok/README.md:197",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-takeshape/README.md:170",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-umbraco-heartcore/README.md:8",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-umbraco/README.md:124",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-umbraco/README.md:85",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/cms-webiny/README.md:119",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/prisma-postgres/README.md:148",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-ably/README.md:58",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-algolia-react-instantsearch/components/Search.tsx:27",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-apivideo/pages/videos/index.tsx:58",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-firebase/vercel.json:4",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-iron-session-cache-components/app/login/actions.ts:14",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-iron-session-cache-components/lib/session.ts:12",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-magic/lib/auth-cookies.js:8",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-passport-and-next-connect/lib/session.js:9",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-passport/lib/auth-cookies.js:8",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-react-md-typescript/components/Layout/Layout.tsx:35",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/with-temporal/pages/index.tsx:14",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next-codemod/transforms/__testfixtures__/next-async-request-api-dynamic-apis/async-api-23.input.tsx:3",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next-codemod/transforms/__testfixtures__/next-async-request-api-dynamic-apis/async-api-23.output.tsx:3",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next-codemod/transforms/lib/async-request-api/next-async-dynamic-api.ts:234",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next-playwright/README.md:101",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next-playwright/src/index.ts:30",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next-routing/src/__tests__/captures.test.ts:248",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next-routing/src/__tests__/conditions.test.ts:74",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next-routing/src/__tests__/i18n-resolve-routes.test.ts:133",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next-routing/src/__tests__/middleware.test.ts:375",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next/src/client/components/app-router-headers.ts:31",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next/src/compiled/@edge-runtime/primitives/fetch.js:16038",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next/src/compiled/@edge-runtime/primitives/load.js:16038",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next/src/compiled/@edge-runtime/primitives/url.js.text.js:1",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next/src/compiled/@vercel/blob/index.cjs:8",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next/src/compiled/edge-runtime/index.js:1",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next/src/compiled/edge-runtime/index.js:1",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next/src/compiled/node-html-parser/index.js:1",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/next/src/experimental/testing/server/utils.ts:26",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/development/app-dir/instant-navs-devtools/instant-navs-devtools.test.ts:31",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/actions-allowed-origins/opaque-origin/app/sandboxed/page.js:6",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/actions/app-action.test.ts:1221",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/actions/app/header/ui.js:22",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/app-basepath-custom-server/custom-server/server.js:23",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/app-middleware/app-middleware.test.ts:190",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/app-routes/app-custom-routes.test.ts:672",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/app-static/app-static.test.ts:461",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/app-static/app/variable-revalidate/cookie/page.js:8",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/cache-components-errors/dev-cache-bypass.test.ts:14",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/cache-components/app/routes/immediate-cookies/route.ts:12",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/cache-components/cache-components.draft-mode.test.ts:42",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/cache-components/cache-components.routes.test.ts:279",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/draft-mode-middleware/app/api/draft/route.ts:5",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/draft-mode-middleware/draft-mode-middleware.test.ts:14",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/dynamic-data/dynamic-data.test.ts:17",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/metadata-streaming-cache-components/app/fully-dynamic/page.tsx:19",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/metadata-streaming/app/dynamic-api/page.tsx:21",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/next-after-app/app/nodejs/[id]/setting-cookies/page.js:24",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/next-after-app/index.test.ts:215",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/next-after-pages/index.test.ts:30",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/pages-router-app-not-found/pages-router-app-not-found.test.ts:15",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/ppr-metadata-blocking/app/fully-dynamic/page.tsx:20",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/segment-cache/prefetch-runtime/prefetch-runtime.test.ts:474",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/sub-shell-generation-middleware/sub-shell-generation-middleware.test.ts:149",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/use-cache-private/app/cookies/page.tsx:21",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/app-dir/use-cache-private/use-cache-private.test.ts:126",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/custom-routes/custom-routes.test.ts:959",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/draft-mode/draft-mode.test.ts:80",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/getserversideprops-preview/getserversideprops-preview.test.ts:90",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/i18n-support/shared.ts:198",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/middleware-custom-matchers/test/index.test.ts:87",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/prerender-preview/prerender-preview.test.ts:142",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/e2e/routing-server/router/conditional-routes/conditional-routes.test.ts:29",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/production/app-dir/empty-shell-redirect-resume/empty-shell-redirect-resume.test.ts:20",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/production/app-dir/instant-navigation-resume/instant-navigation-resume.test.ts:29",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/production/standalone-mode/required-server-files/required-server-files-i18n.test.ts:171",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/unit/app-dir/native-route-runtime/native-route-runtime.test.ts:92",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "turbopack/crates/turbopack-ecmascript/tests/benches/jsonwebtoken.js:1",
+      "rule": "credential.assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 79830,
+    "exitCode": 1,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/58418559-1eeb-49d3-b466-dea6643e471f.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "e242b0c38d59595776d08ce626e04a8934c09eb2"
+    },
+    "runId": "58418559-1eeb-49d3-b466-dea6643e471f",
+    "status": "failed",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "class": "operator-input",
+      "code": "source-authority-path-refused",
+      "layer": "workflow",
+      "scope": "run"
+    },
+    {
+      "class": "operator-input",
+      "code": "source-authority-path-refused",
+      "layer": "workflow",
+      "scope": "step",
+      "stepId": "derive-source-obligations"
+    }
+  ],
+  "htmlReport": null,
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:22:44.373Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 29,
+            "started": 29
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 29,
+          "started": 29
+        },
+        "usage": {
+          "cacheRead": 99541,
+          "cacheWrite": 27413,
+          "input": 18,
+          "output": 2349,
+          "total": 129321,
+          "turns": 6
+        }
+      },
+      "stepId": "audit-documentation"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "repository-inventory-content-index-incomplete",
+    "repository-inventory-entry-redacted",
+    "repository-inventory-unsupported-document-format",
+    "repository-inventory-unsupported-text-format",
+    "repository-inventory-max-entries-bound: 33698 exceeds repository.inventoryMaxEntries = 20000 count. Raise DOCSFAB_REPOSITORY_INVENTORY_MAX_ENTRIES to at least the tracked entry count to inventory the whole tree, or narrow the repository. A tree past the workspace export's ceiling also needs DOCSFAB_REPOSITORY_WORKSPACE_EXPORT_MAX_TREE_ENTRIES raised. Follow the named remediation.",
+    "context-local-packet-input-share-basis-points-bound: step \"audit-documentation\" context packet measured 2307 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"derive-source-obligations\" context packet measured 2307 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window."
+  ],
+  "nextSteps": [
+    "docsfab runs show 58418559-1eeb-49d3-b466-dea6643e471f --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Inspect the saved run for the failing step and coded rejection. Do not retry unchanged inference from this output."
+  ],
+  "product": {
+    "disposition": null,
+    "findings": [],
+    "limitations": [
+      "structured-product-outcome-unavailable",
+      "planner-diagnostic-unavailable",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": null,
+  "resultSha256": "1d3caa86c3292fefaf454bdb85ad2218b87771cd29f661f6eb7833beeb13a82c",
+  "reviewFindings": [],
+  "reviewFindingsProjection": {
+    "artifactLocator": null,
+    "availability": "unavailable",
+    "limitations": [],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

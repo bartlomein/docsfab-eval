@@ -1,0 +1,915 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "deploy/aws/README.md:147",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "deploy/gcp/README.md:185",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "deploy/k8s-onprem/README.md:151",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "deploy/oci/README.md:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/customization_guide/build.md:231",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "python/openai/README.md:721",
+      "rule": "credential.assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 474993,
+    "exitCode": 1,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/c52368d4-2749-4485-99c2-41da24c5e0c9.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "da445ac77dc98b5523acbb786760496586a57fae"
+    },
+    "runId": "c52368d4-2749-4485-99c2-41da24c5e0c9",
+    "status": "failed",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "run"
+    },
+    {
+      "attempt": 1,
+      "class": "contract-shape",
+      "code": "malformed-json",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "step",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 1,
+      "class": "model-content",
+      "code": "technical-trace-missing-unverified-dimension-limitation",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "class": "contract-shape",
+      "code": "evaluation-schema-enum",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 4,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "htmlReport": null,
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:15:48.117Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 8,
+            "started": 8
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 8,
+          "started": 8
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 237050,
+          "output": 2825,
+          "total": 239875,
+          "turns": 9
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:16:25.799Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 25060,
+          "output": 3315,
+          "total": 28375,
+          "turns": 1
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:18:10.978Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 29,
+          "started": 29
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 28,
+            "started": 28
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 28,
+          "started": 28
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 1521513,
+          "output": 21838,
+          "total": 1543351,
+          "turns": 29
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:18:28.153Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 3,
+            "settled": 8,
+            "started": 8
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 8,
+          "started": 8
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 204814,
+          "output": 1988,
+          "total": 206802,
+          "turns": 9
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 4,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:23:17.984Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 2,
+            "started": 2
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 2,
+          "started": 2
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 197765,
+          "output": 38226,
+          "total": 235991,
+          "turns": 4
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "repository-inventory-invalid-text-input: 10 tracked files were left out of the repository text index because they are not UTF-8 text, for example \"qa/L0_model_config/autofill_noplatform/onnx/bad_input_dims/1/model.onnx\", \"qa/L0_model_config/autofill_noplatform/onnx/bad_max_batch_size/1/model.onnx\", \"qa/L0_model_config/autofill_noplatform/onnx/bad_output_dims/1/model.onnx\"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.",
+    "content-index-incomplete: Broken internal anchor from .github/PULL_REQUEST_TEMPLATE/pull_request_template_external_contrib.md at line 5. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.",
+    "context-local-packet-input-share-basis-points-bound: step \"audit-documentation\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"derive-source-obligations\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"lint-documentation\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"provisional-technical-verification\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"verify-technical-accuracy\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"review-documentation\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"test-audience-understanding\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"evaluate-document-quality\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window."
+  ],
+  "nextSteps": [
+    "docsfab runs show c52368d4-2749-4485-99c2-41da24c5e0c9 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "The bounded malformed-response correction policy ended. Inspect admitted attempt evidence and correct the stage producer or response contract before starting a new run."
+  ],
+  "product": {
+    "disposition": null,
+    "findings": [],
+    "limitations": [
+      "structured-product-outcome-unavailable",
+      "planner-diagnostic-unavailable",
+      "review-findings-coverage-unverified:verify-technical-accuracy:python/openai/README.md",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:python/openai/README.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": null,
+  "resultSha256": "89a123f2e3303393bf52a6563dc7253f521091df21379d6ba8057ed6418567f7",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 0,
+        "parseOffset": 0,
+        "redactions": 0,
+        "replyChars": 69,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 69,
+            "role": "head",
+            "start": 0,
+            "text": "<tool>\n<parameter name=\"path\">python</parameter>\n</tool>\n</tool_call>"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-token",
+          "offset": 0,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 69,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "malformed-json",
+        "location": "$response"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 1,
+        "physicalRequests": 1,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "technical-trace-missing-unverified-dimension-limitation",
+        "location": "$.limitations"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-cut-answer",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 3,
+        "physicalRequests": 3,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 32605,
+        "parseOffset": 24467,
+        "redactions": 0,
+        "replyChars": 34141,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\n  \"evaluation\": {\n    \"target\": {\n      \"documentation_families\": [\n        \"get-started\",\n        \"conceptual\"\n      ],\n      \"documentation_family_evidence\": [\n        {\n          \"family\": \"get-started\",\n          \"paths\": [\n            \"python/openai/README.md\"\n          ],\n          \"method\": \"manual-reviewed\",\n          \"evidence_locator\": \"python/openai/README.md\",\n          \"rationale\": \"Contains prerequisites and step-by-step procedures for getting started.\"\n        },\n        {\n          \"family"
+          },
+          {
+            "end": 24723,
+            "role": "parse-position",
+            "start": 24211,
+            "text": " technical instructions; should be omitted per style guide.\"\n          }\n        ],\n        \"acceptance_condition\": \"Remove 'please'.\"\n      },\n      {\n        \"severity\": \"minor\",\n        \"dimension_id\": \"editorial-style\",\n        \"description\": \"The word\n        {\n          \"severity\": \"minor\",\n          \"dimension_id\": \"editorial-style\",\n          \"description\": \"The word 'see' is used; should be replaced with 'refer to' per style guide.\",\n          \"evidence\": [\n            {\n              \"evidence_cla"
+          },
+          {
+            "end": 34141,
+            "role": "tail",
+            "start": 33629,
+            "text": "rity: No admitted implementation sources were provided for technical verification, so boundary clarity cannot be confirmed.\",\n        \"Technical dimension grounding-authority: No admitted implementation sources were provided for technical verification, so grounding authority cannot be confirmed.\",\n        \"Technical dimension delivery-integrity: No admitted implementation sources were provided for technical verification, so delivery integrity cannot be confirmed.\"\n      ]\n    }\n  },\n  \"qualityScore\": null\n}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unescaped-control",
+          "offset": 24467,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 34141,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "quality-envelope-json",
+        "location": "$.evaluation"
+      },
+      "retriesRemaining": 1,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 5,
+        "physicalRequests": 5,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "evaluation-schema-enum",
+        "location": "$.constraints.global_and_localization_readiness.applicability"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 4,
+      "conditionRetryability": "eligible",
+      "decisionToken": "exhausted",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 4,
+        "physicalRequests": 4,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "text-truncated",
+        "location": "$response"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "exhausted",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "STYL-001",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:37",
+      "id": "finding:review-documentation:STYL-001:1",
+      "line": 32,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Add a complete sentence before the list, e.g., 'Before you begin, ensure you have the following:'.",
+      "severity": "info",
+      "summary": "The list of prerequisites is not preceded by a complete sentence, making it harder for readers to understand the purpose of the list."
+    },
+    {
+      "code": "STYL-002",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:20",
+      "id": "finding:review-documentation:STYL-002:2",
+      "line": 33,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Spell out 'HF_TOKEN' as 'Hugging Face token (HF_TOKEN)' on first use, then use the abbreviation thereafter.",
+      "severity": "info",
+      "summary": "The abbreviation 'HF_TOKEN' is used without being spelled out on first use, which may confuse readers unfamiliar with the term."
+    },
+    {
+      "code": "STYL-003",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:21",
+      "id": "finding:review-documentation:STYL-003:3",
+      "line": 41,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'etc.' with 'and so on'.",
+      "severity": "info",
+      "summary": "The Latinism 'etc.' appears in prose; should be replaced with 'and so on' per style guide."
+    },
+    {
+      "code": "STYL-004",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:21",
+      "id": "finding:review-documentation:STYL-004:4",
+      "line": 350,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'etc.' with 'and so on'.",
+      "severity": "info",
+      "summary": "The Latinism 'etc.' appears in prose; should be replaced with 'and so on' per style guide."
+    },
+    {
+      "code": "STYL-005",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:21",
+      "id": "finding:review-documentation:STYL-005:5",
+      "line": 440,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'etc.' with 'and so on'.",
+      "severity": "info",
+      "summary": "The Latinism 'etc.' appears in prose; should be replaced with 'and so on' per style guide."
+    },
+    {
+      "code": "STYL-006",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:25",
+      "id": "finding:review-documentation:STYL-006:6",
+      "line": 676,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Remove 'please'.",
+      "severity": "info",
+      "summary": "The word 'please' appears in technical instructions; should be omitted per style guide."
+    },
+    {
+      "code": "STYL-007",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:25",
+      "id": "finding:review-documentation:STYL-007:7",
+      "line": 788,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Remove 'please'.",
+      "severity": "info",
+      "summary": "The word 'please' appears in technical instructions; should be omitted per style guide."
+    },
+    {
+      "code": "STYL-008",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYL-008:8",
+      "line": 164,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'see' with 'refer to'.",
+      "severity": "info",
+      "summary": "The word 'see' is used; should be replaced with 'refer to' per style guide."
+    },
+    {
+      "code": "STYL-009",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYL-009:9",
+      "line": 296,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'see' with 'refer to'.",
+      "severity": "info",
+      "summary": "The word 'see' is used; should be replaced with 'refer to' per style guide."
+    },
+    {
+      "code": "STYL-010",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYL-010:10",
+      "line": 301,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'see' with 'refer to'.",
+      "severity": "info",
+      "summary": "The word 'see' is used; should be replaced with 'refer to' per style guide."
+    },
+    {
+      "code": "STYL-011",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYL-011:11",
+      "line": 539,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'see' with 'refer to'.",
+      "severity": "info",
+      "summary": "The word 'see' is used; should be replaced with 'refer to' per style guide."
+    },
+    {
+      "code": "STYL-012",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYL-012:12",
+      "line": 542,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'see' with 'refer to'.",
+      "severity": "info",
+      "summary": "The word 'see' is used; should be replaced with 'refer to' per style guide."
+    },
+    {
+      "code": "STYL-013",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYL-013:13",
+      "line": 564,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'see' with 'refer to'.",
+      "severity": "info",
+      "summary": "The word 'see' is used; should be replaced with 'refer to' per style guide."
+    },
+    {
+      "code": "STYL-014",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:24",
+      "id": "finding:review-documentation:STYL-014:14",
+      "line": 614,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'once' with 'after'.",
+      "severity": "info",
+      "summary": "The word 'once' is used for time; should be replaced with 'after' per style guide."
+    },
+    {
+      "code": "STYL-015",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYL-015:15",
+      "line": 240,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'may' with 'can'.",
+      "severity": "info",
+      "summary": "The word 'may' is used for possibility; should be replaced with 'can' per style guide."
+    },
+    {
+      "code": "STYL-016",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYL-016:16",
+      "line": 570,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Replace 'may' with 'can'.",
+      "severity": "info",
+      "summary": "The word 'may' is used for possibility; should be replaced with 'can' per style guide."
+    },
+    {
+      "code": "STYL-017",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:14",
+      "id": "finding:review-documentation:STYL-017:17",
+      "line": 238,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Split the sentence into two or more shorter sentences.",
+      "severity": "info",
+      "summary": "The sentence exceeds 30 words, reducing readability."
+    },
+    {
+      "code": "STYL-018",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:37",
+      "id": "finding:review-documentation:STYL-018:18",
+      "line": 45,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Add an output block introduced by 'Expected output:' after the command block.",
+      "severity": "info",
+      "summary": "The command block is not followed by an output block with an 'Expected output:' introduction."
+    },
+    {
+      "code": "STYL-019",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:36",
+      "id": "finding:review-documentation:STYL-019:19",
+      "line": 63,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Add a language tag (e.g., 'json') to the output block.",
+      "severity": "info",
+      "summary": "The output block lacks a language tag; should use appropriate tag such as 'json' or 'console'."
+    },
+    {
+      "code": "STYL-020",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:37",
+      "id": "finding:review-documentation:STYL-020:20",
+      "line": 83,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Add an output block introduced by 'Expected output:' after the command block.",
+      "severity": "info",
+      "summary": "The command block is not followed by an output block with an 'Expected output:' introduction."
+    },
+    {
+      "code": "STYL-021",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:36",
+      "id": "finding:review-documentation:STYL-021:21",
+      "line": 94,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Add a language tag (e.g., 'json') to the output block.",
+      "severity": "info",
+      "summary": "The output block lacks a language tag; should use appropriate tag such as 'json' or 'console'."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": null,
+    "availability": "partial",
+    "limitations": [
+      "review-findings-coverage-unverified:verify-technical-accuracy:python/openai/README.md",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:python/openai/README.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

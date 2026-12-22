@@ -1,0 +1,1 @@
+I found no contradictions. `docs/api_reference/warp_config.rst` contains only a module directive and a list of configuration names; every listed name is defined in `warp/config.py`. The page itself states no defaults, values, commands, paths, or examples to check.

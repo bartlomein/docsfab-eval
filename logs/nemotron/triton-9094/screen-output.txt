@@ -1,0 +1,163 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run c52368d4-2749-4485-99c2-41da24c5e0c9: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: failed
+  run c52368d4-2749-4485-99c2-41da24c5e0c9: failed
+
+VERDICT
+  review-documentation c52368d4
+    execution failed
+
+NEXT
+  docsfab runs show c52368d4-2749-4485-99c2-41da24c5e0c9 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: The bounded malformed-response correction policy ended. Inspect admitted attempt evidence and correct the stage producer or response contract before starting a new run.
+  Why: docsfab why c52368d4-2749-4485-99c2-41da24c5e0c9 --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/c52368d4-2749-4485-99c2-41da24c5e0c9.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: c52368d4-2749-4485-99c2-41da24c5e0c9
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: da445ac77dc98b5523acbb786760496586a57fae
+  Exit code: 1
+  Duration: 7m 54s
+
+PRODUCT
+  Product disposition: unavailable
+  Product limitation: structured-product-outcome-unavailable
+  Product limitation: planner-diagnostic-unavailable
+  Planner diagnostic: unavailable
+
+LIMITATIONS
+  repository-inventory-invalid-text-input: 10 tracked files were left out of the repository text index because they are not UTF-8 text, for example "qa/L0_model_config/autofill_noplatform/onnx/bad_input_dims/1/model.onnx", "qa/L0_model_config/autofill_noplatform/onnx/bad_max_batch_size/1/model.onnx", "qa/L0_model_config/autofill_noplatform/onnx/bad_output_dims/1/model.onnx"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.
+  content-index-incomplete: Broken internal anchor from .github/PULL_REQUEST_TEMPLATE/pull_request_template_external_contrib.md at line 5. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  credential-like-content: 6 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show c52368d4-2749-4485-99c2-41da24c5e0c9` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (21)
+  Projector: docsfab-review-findings-v2
+  Artifact: none; source: admitted run-step summaries
+  [info] STYL-001 at python/openai/README.md:32: The list of prerequisites is not preceded by a complete sentence, making it harder for readers to understand the purpose of the list.
+  Identity: finding:review-documentation:STYL-001:1; origin: agent
+  Evidence: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:37
+  Recommendation: Add a complete sentence before the list, e.g., 'Before you begin, ensure you have the following:'.
+  [info] STYL-002 at python/openai/README.md:33: The abbreviation 'HF_TOKEN' is used without being spelled out on first use, which may confuse readers unfamiliar with the term.
+  Identity: finding:review-documentation:STYL-002:2; origin: agent
+  Evidence: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:20
+  Recommendation: Spell out 'HF_TOKEN' as 'Hugging Face token (HF_TOKEN)' on first use, then use the abbreviation thereafter.
+  [info] STYL-003 at python/openai/README.md:41: The Latinism 'etc.' appears in prose; should be replaced with 'and so on' per style guide.
+  Identity: finding:review-documentation:STYL-003:3; origin: agent
+  Evidence: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:21
+  Recommendation: Replace 'etc.' with 'and so on'.
+  [info] STYL-004 at python/openai/README.md:350: The Latinism 'etc.' appears in prose; should be replaced with 'and so on' per style guide.
+  Identity: finding:review-documentation:STYL-004:4; origin: agent
+  Evidence: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:21
+  Recommendation: Replace 'etc.' with 'and so on'.
+  [info] STYL-005 at python/openai/README.md:440: The Latinism 'etc.' appears in prose; should be replaced with 'and so on' per style guide.
+  Identity: finding:review-documentation:STYL-005:5; origin: agent
+  Evidence: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:21
+  Recommendation: Replace 'etc.' with 'and so on'.
+  Findings shown: 5 of 21 (severity, then id); 16 more: docsfab runs show c52368d4-2749-4485-99c2-41da24c5e0c9 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:python/openai/README.md
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:defaults-and-overrides:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:defaults-and-overrides:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:destination-and-trust:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:destination-and-trust:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:environment-prerequisite:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:environment-prerequisite:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:error-status-retry:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:error-status-retry:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:input-representations:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:input-representations:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:mutable-state:No admitted implementation sources were provided for inspection.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:mutable-state:No admitted implementation sources were provided for inspection.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:python/openai/README.md
+
+QUALITY
+  Quality: unavailable/not projected
+  Report: no retained evaluator report
+  Rejected by text-truncated at $response.
+  Review findings: partial (21)
+  Review findings projector: docsfab-review-findings-v2
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: unavailable
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+
+SCAN
+  Repository scan: 6 finding(s); effective advisory.
+
+FAILURE
+  Run c52368d4-2749-4485-99c2-41da24c5e0c9 failed at step evaluate-document-quality.
+  Failure class: bound (layer inference, code output-limit-reached).
+  Rejected by text-truncated at $response.
+  Output allowance 16384; observed output tokens 38226; finish reason length.
+  Model telemetry: finish reason length; output 16384 of 16384 allowed tokens; provider latency 98472 ms.
+  Step evaluate-document-quality condition eligible, retryable true, retry decision exhausted on attempt 4 (the retry allowance was already spent); retries remaining 0; physical 4 across 4 governed turns.
+  Model request failed [malformed-response; retryable=true]: Provider turn failed: provider-failed: text-truncated: step evaluate-document-quality answer cut at the 16,384-token output limit (finish_reason=length) after 86,303 characters, last turn consumed 16,384 output tokens; partial text retained, not accepted as complete. Shorten the answer or raise maxOutputTokens.. The answer was cut at the output limit and completed by a continuation before the host refused it.
+
+DIAGNOSIS
+  Run c52368d4-2749-4485-99c2-41da24c5e0c9 failed at step evaluate-document-quality: output limit (output-allowance-reached).
+  Model: operator-configured-openai-compatible nvidia/nemotron-3-super-120b-a12b; workflow review-documentation; created 2026-12-21T21:15:22.361Z.
+  Source evidence: 6 technical dimension(s) of the source-obligation ledger are unverified, every one of them; docsfab runs show names each dimension's reason, including any locator the host removed.
+  What: Step evaluate-document-quality attempt 4 of 4: malformed-response, rejected by text-truncated at $response (answer path text-final, not-recorded).
+  Why: The reply stopped at the output allowance: finish reason length, 16384 of 16384 output tokens; rejected by text-truncated at $response.
+  Owner: output limit. The reply reached the output allowance the request was sent with.
+  Next: Raise the output allowance (maxOutputTokens) of this model's profile, or use a model whose answer to this step fits it. A rerun with the same allowance stops at the same limit.
+    Command: docsfab profile inspect
+  Evidence: outcome=malformed-response rejectionCode=text-truncated rejectedReplyParseCode=unavailable finishReason=length outputTokens=16384 outputAllowance=16384 providerErrorClass=unavailable httpStatus=unavailable retryDecision=exhausted rejectionLocation=$response attemptOutputTokens=38226 continuations=1
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where runId=c52368d4-2749-4485-99c2-41da24c5e0c9 --where stepId=evaluate-document-quality --group-by attempt,outcome,rejectionCode,rejectedReplyParseCode,finishReason,outputTokens,outputAllowance,providerErrorClass,httpStatus,answerRecordAdmittedRowCount,answerRecordReleasedRowCount,answerRecordRemainingKeyCount,answerRecordRefusalEventCount,answerRecordComplete,answerRecordCheckpointSequence,answerRecordLogicalRunId,answerRecordSourceRunId,answerRecordSourceAttemptHighWater
+  Recurrence: 2 of the 5 most recent runs of operator-configured-openai-compatible nvidia/nemotron-3-super-120b-a12b had this signature at evaluate-document-quality; first seen 2026-12-21T20:28:41.794Z in run e1bcd7c5-d4ec-4901-bd73-6bd9dae99565, DocsFab revision 7c7c950a370e7f3dc718cf36aa6b0cc30c6d0aa0.
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where provider=operator-configured-openai-compatible --where model=nvidia/nemotron-3-super-120b-a12b --where stepId=evaluate-document-quality --where outcome=malformed-response --where finishReason=length --where rejectionCode=text-truncated --group-by runId
+    Of: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where provider=operator-configured-openai-compatible --where model=nvidia/nemotron-3-super-120b-a12b
+  Also: step derive-source-obligations attempt 1: contract shape (reply-not-json); the step later succeeded. The reply was not JSON where JSON was required: its text did not start or continue as JSON, as when prose or reasoning text precedes the JSON. Rejected by malformed-json at $response; last turn 36 of 16384 output tokens, finish reason stop.
+  Also: step evaluate-document-quality attempt 1: model content (reply-content-rejected); the step did not recover from it. The reply was well formed, but the step's rule technical-trace-missing-unverified-dimension-limitation rejected its content at $.limitations.
+  Also: step evaluate-document-quality attempts 2, 3: output limit (reply-continued-over-allowance); the step did not recover from it. The answer was cut at the output limit and continued 1 time: the attempt produced 20479 output tokens against a per-request allowance of 16384, and the stitched reply was still refused by evaluation-schema-enum at $.constraints.global_and_localization_readiness.applicability. The last turn alone, which finishReason and outputTokens describe, produced 2360 tokens.
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where runId=c52368d4-2749-4485-99c2-41da24c5e0c9 --group-by stepId,attempt,outcome,rejectionCode,rejectedReplyParseCode,finishReason,outputTokens,outputAllowance,providerErrorClass,httpStatus
+  Source: this run's saved record, projected the way the run index stores it.
+  Full answer: docsfab why c52368d4-2749-4485-99c2-41da24c5e0c9 --state-dir /home/eval/.config/docsfab/.docsfab/runs (add --json for the docsfab-why envelope)
+exit=1

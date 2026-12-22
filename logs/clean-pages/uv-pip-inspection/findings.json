@@ -1,0 +1,1424 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/cache.rs:374",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/credentials.rs:33",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/lib.rs:1",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/middleware.rs:2538",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/pyx.rs:93",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/store.rs:152",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-cli/src/lib.rs:6473",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-client/src/httpcache/mod.rs:1075",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/README.md:28",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/credential.rs:36",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/lib.rs:399",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/mock.rs:272",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/mock.rs:58",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/secret_service.rs:533",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/windows.rs:143",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/tests/basic.rs:119",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/tests/basic.rs:85",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/tests/threading.rs:29",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/commands/auth/login.rs:28",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/commands/auth/login.rs:76",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/commands/publish.rs:39",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/commands/publish.rs:644",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/settings.rs:5081",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/tests/pip_install/pip_install.rs:3080",
+      "rule": "credential.github-token"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/registries-test.py:126",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/packages/keyring_test_plugin/keyrings/test_keyring.py:29",
+      "rule": "credential.assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 241471,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/12db8f5a-061f-483e-9650-c5ac9fa71c39.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "8afd62105cf46e7251f56645253e15cfcd1da678"
+    },
+    "runId": "12db8f5a-061f-483e-9650-c5ac9fa71c39",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "31f6bfe6a2bca3240f6269f7537e6e94407daf15d6a330f106a4db003edb7354",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/12db8f5a-061f-483e-9650-c5ac9fa71c39/index.html",
+    "url": "http://127.0.0.1:8787/reports/12db8f5a-061f-483e-9650-c5ac9fa71c39/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:15:36.537Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 23,
+            "started": 23
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 23,
+          "started": 23
+        },
+        "usage": {
+          "cacheRead": 64046,
+          "cacheWrite": 17818,
+          "input": 18,
+          "output": 1952,
+          "total": 83834,
+          "turns": 6
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:16:26.799Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 8,
+          "started": 8
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 33,
+            "started": 33
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 33,
+          "started": 33
+        },
+        "usage": {
+          "cacheRead": 239920,
+          "cacheWrite": 52021,
+          "input": 24,
+          "output": 4633,
+          "total": 296598,
+          "turns": 8
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:16:57.794Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 19,
+            "started": 19
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 19,
+          "started": 19
+        },
+        "usage": {
+          "cacheRead": 155838,
+          "cacheWrite": 48440,
+          "input": 15,
+          "output": 2997,
+          "total": 207290,
+          "turns": 5
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:17:20.301Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 18,
+            "started": 18
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 18,
+          "started": 18
+        },
+        "usage": {
+          "cacheRead": 76975,
+          "cacheWrite": 56479,
+          "input": 9,
+          "output": 2753,
+          "total": 136216,
+          "turns": 3
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:17:48.088Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 12,
+            "started": 12
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 12,
+          "started": 12
+        },
+        "usage": {
+          "cacheRead": 42067,
+          "cacheWrite": 19584,
+          "input": 12,
+          "output": 2187,
+          "total": 63850,
+          "turns": 4
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:17:55.275Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 8269,
+          "cacheWrite": 8558,
+          "input": 6,
+          "output": 367,
+          "total": 17200,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:19:12.367Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 4,
+            "started": 4
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 5,
+          "started": 5
+        },
+        "usage": {
+          "cacheRead": 72365,
+          "cacheWrite": 44979,
+          "input": 9,
+          "output": 12729,
+          "total": 130082,
+          "turns": 3
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal target from changelogs/0.4.x.md at line 364. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.",
+    "context-local-packet-input-share-basis-points-bound: step \"audit-documentation\" context packet measured 4617 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"derive-source-obligations\" context packet measured 4617 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"lint-documentation\" context packet measured 4617 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"provisional-technical-verification\" context packet measured 4617 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"verify-technical-accuracy\" context packet measured 4617 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"review-documentation\" context packet measured 4617 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"test-audience-understanding\" context packet measured 4617 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"evaluate-document-quality\" context packet measured 4617 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window."
+  ],
+  "nextSteps": [
+    "docsfab runs show 12db8f5a-061f-483e-9650-c5ac9fa71c39 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-tool-evidence-limited, audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-tool-evidence-limited",
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "audit-tool-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-19:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-27:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected repository source at revision 8afd62105cf46e7251f56645253e15cfcd1da678; incomplete repository discovery prevents an exhaustive-source claim.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected repository source at revision 8afd62105cf46e7251f56645253e15cfcd1da678; incomplete repository discovery prevents an exhaustive-source claim.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No command, test, filesystem example, or external registry interaction was executed.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No command, test, filesystem example, or external registry interaction was executed.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/pip/inspection.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 130 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 44 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No executed commands or deterministic functional, Markdown, or delivered-surface checks; lint reported native checks unavailable.",
+      "No declared audience, accepted product model, product version, outcome criteria, or real reader/agent attempt; constraints and rendered accessibility unassessed.",
+      "Inventory is bounded to inspected repository source at revision 8afd62105cf46e7251f56645253e15cfcd1da678; incomplete repository discovery prevents an exhaustive-source claim.",
+      "No command, test, filesystem example, or external registry interaction was executed.",
+      "Reviewed 1 of 197 tracked Markdown pages, not the whole documentation set; 130 recorded discovery gaps and blocked navigation probe limit broader coverage.",
+      "No declared product version, versioned product reference model, approved product evidence revision, audience, outcome oracle, or representative environment was supplied.",
+      "No rendered delivery surface, native checks, deterministic Markdown signals, or independently verified human or agent task outcomes are available.",
+      "No CLI-reference rubric covering commands, options, arguments, and exit statuses is staged; API-reference rubric requires endpoints, authentication, and HTTP responses, and task-guide weights are not interchangeable.",
+      "Accessibility, localization applicability, safety/privacy, and legal/support constraints were not independently reviewed."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "a1a5f4ac26088a8e3a81a56184f49638504b2638031c07b3248a49f470b90404",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "8afd62105cf46e7251f56645253e15cfcd1da678",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 130 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 44 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "No executed commands or deterministic functional, Markdown, or delivered-surface checks; lint reported native checks unavailable.",
+      "No declared audience, accepted product model, product version, outcome criteria, or real reader/agent attempt; constraints and rendered accessibility unassessed.",
+      "Inventory is bounded to inspected repository source at revision 8afd62105cf46e7251f56645253e15cfcd1da678; incomplete repository discovery prevents an exhaustive-source claim.",
+      "No command, test, filesystem example, or external registry interaction was executed.",
+      "Reviewed 1 of 197 tracked Markdown pages, not the whole documentation set; 130 recorded discovery gaps and blocked navigation probe limit broader coverage.",
+      "No declared product version, versioned product reference model, approved product evidence revision, audience, outcome oracle, or representative environment was supplied.",
+      "No rendered delivery surface, native checks, deterministic Markdown signals, or independently verified human or agent task outcomes are available.",
+      "No CLI-reference rubric covering commands, options, arguments, and exit statuses is staged; API-reference rubric requires endpoints, authentication, and HTTP responses, and task-guide weights are not interchangeable.",
+      "Accessibility, localization applicability, safety/privacy, and legal/support constraints were not independently reviewed."
+    ]
+  },
+  "resultSha256": "3d10955afe0469619fe617b035f85c22b5235ac62dc79fdb3c5ed62fc0031882",
+  "reviewFindings": [
+    {
+      "code": "F-1",
+      "evidence": "docs/pip/inspection.md:3-21; crates/uv/src/commands/pip/list.rs:71-99; crates/uv/src/commands/pip/show.rs:57-72; crates/uv/src/settings.rs:3933-3967; crates/uv-cli/src/lib.rs:91-101: TECH-001 source-versus-page comparison; implementation range includes filters and environment application.; crates/uv-cli/src/lib.rs:2592-2607: Source locator of admitted technical fact FACT-2, carried by the host from the admitted technical verification result.; crates/uv/src/commands/pip/list.rs:93-99: Source locator of ad...",
+      "id": "F-1",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Reconcile FACT-2, FACT-3, FACT-5, FACT-10, FACT-11, FACT-13 and TECH-001 against declared CLI-reference scope; document material behavior and verify representative executions.",
+      "severity": "warning",
+      "summary": "TECH-001: FACT-2 editable/exclusion filters (Source inspected; command not executed.); FACT-3 target/prefix selectors (Source inspected; directory behavior not executed.); FACT-5 columns/freeze formats (crates/uv-cli/src/lib.rs:91-101 was inspected; these formats were not executed.); FACT-10 default columns (CLI declaration inspected; parsing not executed.); FACT-11 discovered-environment fallback and target priority (Source inspected; environment discovery not executed.); FACT-13 default includes editab..."
+    },
+    {
+      "code": "F-2",
+      "evidence": "docs/pip/inspection.md:3-21; crates/uv/src/commands/pip/list.rs:58-61; crates/uv/src/commands/pip/list.rs:101-176; crates/uv/src/commands/pip/latest.rs:125-147; crates/uv/src/commands/pip/latest.rs:187-201: TECH-002 source branches for outdated fetch, filter, and error behavior; no remote execution.; crates/uv/src/commands/pip/list.rs:101-102: Source locator of admitted technical fact FACT-14, carried by the host from the admitted technical verification result.; crates/uv/src/commands/pip/list.rs:164-176...",
+      "id": "F-2",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Reconcile TECH-002 and FACT-14, FACT-15, FACT-19, FACT-21, FACT-23, FACT-28; specify conditions, remote boundary and failures without claiming observed network or cache writes.",
+      "severity": "warning",
+      "summary": "TECH-002: FACT-14 outdated-only fetching/filtering (Source inspected; command not executed.); FACT-15 refresh-configured cache and fetched latest results (Refresh configuration is visible; actual cache writes and fetches were not observed.); FACT-19 configured registry, index and find-links lookup (No registry request or configured destination was observed; deployed index and credential configuration remain unknown.); FACT-21 selected lookup errors produce no archives, others propagate (Source inspected;..."
+    },
+    {
+      "code": "F-3",
+      "evidence": "docs/pip/inspection.md:23-31; crates/uv/src/commands/pip/show.rs:37-47; crates/uv/src/commands/pip/show.rs:83-112; crates/uv/src/commands/pip/show.rs:215-223: TECH-003 retained show behavior from implementation, not execution.; crates/uv-cli/src/lib.rs:2739-2754: Source locator of admitted technical fact FACT-7, carried by the host from the admitted technical verification result.; crates/uv/src/commands/pip/show.rs:83-95: Source locator of admitted technical fact FACT-7, carried by the host from the admi...",
+      "id": "F-3",
+      "line": 23,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Reconcile TECH-003 and FACT-7, FACT-8, FACT-16, FACT-18, FACT-24, FACT-25, FACT-29; clarify --files, local input handling, and missing-name outcomes where in scope.",
+      "severity": "info",
+      "summary": "TECH-003: FACT-7 sorted/deduplicated names (crates/uv/src/commands/pip/show.rs:83-95 was inspected; the command was not executed.); FACT-8 --files requests entries (crates/uv/src/commands/pip/show.rs:215-223 was inspected; RECORD parsing was not executed.); FACT-16 local vector transition (Local transition inspected; command not executed.); FACT-18 local RECORD read (Source inspected; filesystem contents and file access not observed.); FACT-24 not-found warning/failure if none found (Source inspected; mi..."
+    },
+    {
+      "code": "F-4",
+      "evidence": "docs/pip/inspection.md:33-42; crates/uv/src/commands/pip/check.rs:58-97; crates/uv/src/commands/pip/mod.rs:21-79: TECH-004 check diagnostic behavior and exit status are in implementation.; crates/uv-cli/src/lib.rs:2710-2735: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; crates/uv/src/commands/pip/check.rs:58-66: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; c...",
+      "id": "F-4",
+      "line": 33,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Reconcile TECH-004 and FACT-1, FACT-12, FACT-22; document overrides, defaults and diagnostic status conditional on execution verification.",
+      "severity": "warning",
+      "summary": "TECH-004: FACT-1 Python-version/platform overrides for diagnostic markers/tags (Source inspected; no override combination executed.); FACT-12 default interpreter markers/tags (Source inspected; diagnostics not executed.); FACT-22 empty diagnostics success versus nonempty failure (Source inspected; neither outcome executed.)."
+    },
+    {
+      "code": "F-5",
+      "evidence": "docs/pip/inspection.md:3-42; crates/uv/src/commands/pip/list.rs:294-311; crates/uv/src/commands/pip/show.rs:226-239: TECH-005 warnings versus exit outcomes.; crates/uv-cli/src/lib.rs:2619-2625: Source locator of admitted technical fact FACT-9, carried by the host from the admitted technical verification result.; crates/uv-cli/src/lib.rs:2744-2750: Source locator of admitted technical fact FACT-9, carried by the host from the admitted technical verification result.; crates/uv/src/commands/pip/list.rs:294-...",
+      "id": "F-5",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Reconcile TECH-005 and FACT-9, FACT-20; distinguish warnings from status without claiming executed behavior.",
+      "severity": "info",
+      "summary": "TECH-005: FACT-9 conditional strict warnings for list/show (Source inspected; no strict-mode command executed.); FACT-20 warning then success absent earlier error (Source inspected; warnings and errors not executed.)."
+    },
+    {
+      "code": "F-6",
+      "evidence": "docs/pip/inspection.md:1-42; crates/uv/src/commands/pip/list.rs:63-69; crates/uv/src/commands/pip/show.rs:49-55; crates/uv/src/commands/pip/check.rs:32-38; crates/uv-python/src/discovery.rs:2516-2525: TECH-006 implementation paths show environment discovery as a prerequisite.; crates/uv-cli/src/lib.rs:2630-2658: Source locator of admitted technical fact FACT-26, carried by the host from the admitted technical verification result.; crates/uv-cli/src/lib.rs:2756-2784: Source locator of admitted technical f...",
+      "id": "F-6",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Reconcile TECH-006 and FACT-26, FACT-27; identify discovery prerequisites and environment-selection guidance without asserting a particular reader environment.",
+      "severity": "warning",
+      "summary": "TECH-006: FACT-26 --system disables virtual-environment discovery for list/show, otherwise system discovery permitted (Declaration and preference mapping inspected; discovery order in a particular environment was not executed.); FACT-27 all three commands need successful environment discovery (Source inspected; available interpreters in a user's environment are unknown.)."
+    },
+    {
+      "code": "ED-001",
+      "evidence": "docs/pip/inspection.md: docs/pip/inspection.md:1; evaluate-document-quality F-7: docs/pip/inspection.md:1-28; review-documentation ED-001, ED-003, ED-004; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Direct headings, introduction and prompt syntax; no observed copy failure.",
+      "id": "finding:review-documentation:ED-001:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Include uv in the page title and use title case for the page and section headings.",
+      "severity": "info",
+      "summary": "The title does not name uv, and the headings use sentence case rather than the title case required by profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68. This can make the page less identifiable when viewed apart from its navigation. This focused review covered 1 of 197 tracked Markdown pages, not the whole documentation set."
+    },
+    {
+      "code": "ED-002",
+      "evidence": "docs/pip/inspection.md: docs/pip/inspection.md:1-3; evaluate-document-quality F-8: docs/pip/inspection.md:1-5; docs/pip/index.md:10-16; docs/pip/environments.md:134-149; review-documentation ED-002: Bounded source navigation; rendered graph unavailable.",
+      "id": "finding:review-documentation:ED-002:2",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Add a brief opening paragraph that names uv, explains the page's purpose, and ends with the required link to docs/pip/index.md.",
+      "severity": "info",
+      "summary": "The page goes directly from its title to a task heading. A reader arriving here without navigation context gets no introduction identifying uv or route back to the parent page. The review-documentation guide requires the first paragraph to name the product and end with a link to the parent page."
+    },
+    {
+      "code": "ED-003",
+      "evidence": "docs/pip/inspection.md: docs/pip/inspection.md:7-8; evaluate-document-quality F-7: docs/pip/inspection.md:1-28; review-documentation ED-001, ED-003, ED-004; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Direct headings, introduction and prompt syntax; no observed copy failure.",
+      "id": "finding:review-documentation:ED-003:3",
+      "line": 7,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Remove the prompt markers from the command blocks while preserving the commands themselves.",
+      "severity": "info",
+      "summary": "All five command blocks include a `$` shell prompt. A reader copying a command must remove it first; the review-documentation guide explicitly calls for command blocks without prompt markers."
+    },
+    {
+      "code": "ED-004",
+      "evidence": "docs/pip/inspection.md: docs/pip/inspection.md:25; evaluate-document-quality F-7: docs/pip/inspection.md:1-28; review-documentation ED-001, ED-003, ED-004; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Direct headings, introduction and prompt syntax; no observed copy failure.",
+      "id": "finding:review-documentation:ED-004:4",
+      "line": 25,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Introduce the `numpy` command with a complete sentence using “for example.”",
+      "severity": "info",
+      "summary": "The example lead-in uses “e.g.” and is a sentence fragment. Profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68 calls for plain-English “for example” and complete-sentence introductions to code examples."
+    },
+    {
+      "code": "ED-005",
+      "evidence": "docs/pip/inspection.md: docs/pip/inspection.md:27-31; evaluate-document-quality F-9: docs/pip/inspection.md:23-31; crates/uv-cli/src/lib.rs:2739-2754; review-documentation ED-005: Page assertion and CLI declaration compared; no run.",
+      "id": "finding:review-documentation:ED-005:5",
+      "line": 31,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Show an example of inspecting multiple named packages, subject to technical verification of the command.",
+      "severity": "info",
+      "summary": "The page says readers can inspect multiple packages at once but provides no command showing how to supply multiple package names. A reader using that option must infer the syntax."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-001; source-locator=crates/uv-cli/src/lib.rs:2592-2607; normalized-source-locator=crates/uv-cli/src/lib.rs:2592; source-locator=crates/uv/src/commands/pip/list.rs:93-99; normalized-source-locator=crates/uv/src/commands/pip/list.rs:93; uncertainty=Source inspected; command not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): `uv pip list` accepts editable-only, exclude-editable, and named-package exclusions; the implementation filters installed distributions by editability and excluded name, then sorts by name and version.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): `uv pip list` and `uv pip show` accept mutually exclusive t...",
+      "severity": "warning",
+      "summary": "`uv pip list` accepts editable-only, exclude-editable, and named-package exclusions; the implementation filters installed distributions by editability and excluded name, then sorts by name and version."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-001; source-locator=crates/uv-cli/src/lib.rs:2663-2669; normalized-source-locator=crates/uv-cli/src/lib.rs:2663; source-locator=crates/uv-cli/src/lib.rs:2789-2795; normalized-source-locator=crates/uv-cli/src/lib.rs:2789; source-locator=crates/uv/src/commands/pip/list.rs:71-86; normalized-source-locator=crates/uv/src/commands/pip/list.rs:71; source-locator=crates/uv/src/commands/pip/show.rs:57-72; normalized-source-locator=crates/uv/src/commands/pip/show.rs:57",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): `uv pip list` accepts editable-only, exclude-editable, and named-package exclusions; the implementation filters installed distributions by editability and excluded name, then sorts by name and version.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): `uv pip list` and `uv pip show` accept mutually exclusive t...",
+      "severity": "warning",
+      "summary": "`uv pip list` and `uv pip show` accept mutually exclusive target and prefix directory options and apply the selected directory to the discovered environment."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-001; source-locator=crates/uv-cli/src/lib.rs:91-101; normalized-source-locator=crates/uv-cli/src/lib.rs:91; source-locator=crates/uv/src/commands/pip/list.rs:178-203; normalized-source-locator=crates/uv/src/commands/pip/list.rs:178; source-locator=crates/uv/src/commands/pip/list.rs:204-291; normalized-source-locator=crates/uv/src/commands/pip/list.rs:204; uncertainty=crates/uv-cli/src/lib.rs:91-101 was inspected; these list formats were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): `uv pip list` accepts editable-only, exclude-editable, and named-package exclusions; the implementation filters installed distributions by editability and excluded name, then sorts by name and version.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): `uv pip list` and `uv pip show` accept mutually exclusive t...",
+      "severity": "warning",
+      "summary": "`uv pip list` also accepts columns and freeze as output formats."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-001; source-locator=crates/uv-cli/src/lib.rs:2605-2607; normalized-source-locator=crates/uv-cli/src/lib.rs:2605; source-locator=crates/uv-cli/src/lib.rs:91-101; normalized-source-locator=crates/uv-cli/src/lib.rs:91; uncertainty=CLI declaration inspected; parsing not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): `uv pip list` accepts editable-only, exclude-editable, and named-package exclusions; the implementation filters installed distributions by editability and excluded name, then sorts by name and version.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): `uv pip list` and `uv pip show` accept mutually exclusive t...",
+      "severity": "warning",
+      "summary": "The default `uv pip list` output format is columns."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-001; source-locator=crates/uv/src/commands/pip/list.rs:71-86; normalized-source-locator=crates/uv/src/commands/pip/list.rs:71; source-locator=crates/uv/src/commands/pip/show.rs:57-72; normalized-source-locator=crates/uv/src/commands/pip/show.rs:57; uncertainty=Source inspected; environment discovery not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:5",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): `uv pip list` accepts editable-only, exclude-editable, and named-package exclusions; the implementation filters installed distributions by editability and excluded name, then sorts by name and version.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): `uv pip list` and `uv pip show` accept mutually exclusive t...",
+      "severity": "warning",
+      "summary": "When neither target nor prefix is provided, `uv pip list` and `uv pip show` retain the environment found by Python discovery; the target branch precedes the prefix branch."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-001; source-locator=crates/uv/src/commands/pip/list.rs:93-99; normalized-source-locator=crates/uv/src/commands/pip/list.rs:93; source-locator=crates/uv/src/settings.rs:3933-3967; normalized-source-locator=crates/uv/src/settings.rs:3933; uncertainty=Settings and filter inspected; command not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:6",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): `uv pip list` accepts editable-only, exclude-editable, and named-package exclusions; the implementation filters installed distributions by editability and excluded name, then sorts by name and version.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): `uv pip list` and `uv pip show` accept mutually exclusive t...",
+      "severity": "warning",
+      "summary": "Without an editable filter, `uv pip list` includes both editable and non-editable installed distributions; the two editable-filter options select opposite filter values."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-002; source-locator=crates/uv/src/commands/pip/list.rs:101-102; normalized-source-locator=crates/uv/src/commands/pip/list.rs:101; source-locator=crates/uv/src/commands/pip/list.rs:164-176; normalized-source-locator=crates/uv/src/commands/pip/list.rs:164; source-locator=crates/uv/src/settings.rs:3933-3955; normalized-source-locator=crates/uv/src/settings.rs:3933; uncertainty=Source inspected; command not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): `uv pip list` does not fetch latest versions or remove up-to-date packages unless outdated mode is enabled.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): For a nonempty outdated listing, the registry client is built with a cache clone configured for refresh, and fetched latest-version results are collect...",
+      "severity": "warning",
+      "summary": "`uv pip list` does not fetch latest versions or remove up-to-date packages unless outdated mode is enabled."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-002; source-locator=crates/uv/src/commands/pip/list.rs:101-117; normalized-source-locator=crates/uv/src/commands/pip/list.rs:101; source-locator=crates/uv/src/commands/pip/list.rs:139-176; normalized-source-locator=crates/uv/src/commands/pip/list.rs:139; uncertainty=Refresh configuration is visible; actual cache writes and fetches were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): `uv pip list` does not fetch latest versions or remove up-to-date packages unless outdated mode is enabled.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): For a nonempty outdated listing, the registry client is built with a cache clone configured for refresh, and fetched latest-version results are collect...",
+      "severity": "warning",
+      "summary": "For a nonempty outdated listing, the registry client is built with a cache clone configured for refresh, and fetched latest-version results are collected before outdated packages are selected."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-002; source-locator=crates/uv/src/commands/pip/latest.rs:125-147; normalized-source-locator=crates/uv/src/commands/pip/latest.rs:125; source-locator=crates/uv/src/commands/pip/latest.rs:187-201; normalized-source-locator=crates/uv/src/commands/pip/latest.rs:187; source-locator=crates/uv/src/commands/pip/list.rs:101-117; normalized-source-locator=crates/uv/src/commands/pip/list.rs:101; source-locator=crates/uv/src/commands/pip/list.rs:126-156",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): `uv pip list` does not fetch latest versions or remove up-to-date packages unless outdated mode is enabled.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): For a nonempty outdated listing, the registry client is built with a cache clone configured for refresh, and fetched latest-version results are collect...",
+      "severity": "warning",
+      "summary": "With outdated mode and nonempty results, `uv pip list` requests latest-package information through a configured registry client, including its index and find-links lookup paths."
+    },
+    {
+      "code": "FACT-21",
+      "evidence": "source-fact=FACT-21; technical-issue=TECH-002; source-locator=crates/uv/src/commands/pip/latest.rs:125-147; normalized-source-locator=crates/uv/src/commands/pip/latest.rs:125; source-locator=crates/uv/src/commands/pip/list.rs:139-156; normalized-source-locator=crates/uv/src/commands/pip/list.rs:139; uncertainty=Source inspected; no registry failures or retry behavior observed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): `uv pip list` does not fetch latest versions or remove up-to-date packages unless outdated mode is enabled.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): For a nonempty outdated listing, the registry client is built with a cache clone configured for refresh, and fetched latest-version results are collect...",
+      "severity": "warning",
+      "summary": "In outdated lookup, remote-package-not-found, no-index, and offline errors yield no archives for that lookup; other registry errors propagate to the list operation."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-002; source-locator=crates/uv/src/commands/pip/list.rs:58-61; normalized-source-locator=crates/uv/src/commands/pip/list.rs:58; uncertainty=Source inspected; exit behavior not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): `uv pip list` does not fetch latest versions or remove up-to-date packages unless outdated mode is enabled.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): For a nonempty outdated listing, the registry client is built with a cache clone configured for refresh, and fetched latest-version results are collect...",
+      "severity": "warning",
+      "summary": "`uv pip list --outdated --format freeze` is rejected with an error before environment discovery."
+    },
+    {
+      "code": "FACT-28",
+      "evidence": "source-fact=FACT-28; technical-issue=TECH-002; source-locator=crates/uv/src/commands/pip/latest.rs:125-147; normalized-source-locator=crates/uv/src/commands/pip/latest.rs:125; source-locator=crates/uv/src/commands/pip/latest.rs:187-201; normalized-source-locator=crates/uv/src/commands/pip/latest.rs:187; source-locator=crates/uv/src/commands/pip/list.rs:101-117; normalized-source-locator=crates/uv/src/commands/pip/list.rs:101; uncertainty=No configured index, network access, or external service was verified.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): `uv pip list` does not fetch latest versions or remove up-to-date packages unless outdated mode is enabled.\nQualification: Source inspected; command not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): For a nonempty outdated listing, the registry client is built with a cache clone configured for refresh, and fetched latest-version results are collect...",
+      "severity": "warning",
+      "summary": "Obtaining latest-version information in a nonempty outdated listing depends conditionally on usable configured registry or find-links data; no-index and offline lookup errors do not supply archives."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-003; source-locator=crates/uv-cli/src/lib.rs:2739-2754; normalized-source-locator=crates/uv-cli/src/lib.rs:2739; source-locator=crates/uv/src/commands/pip/show.rs:215-223; normalized-source-locator=crates/uv/src/commands/pip/show.rs:215; source-locator=crates/uv/src/commands/pip/show.rs:83-95; normalized-source-locator=crates/uv/src/commands/pip/show.rs:83; uncertainty=crates/uv/src/commands/pip/show.rs:83-95 was inspected; the command was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 23,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): `uv pip show` sorts and deduplicates requested package names before lookup.\nQualification: crates/uv/src/commands/pip/show.rs:83-95 was inspected; the command was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): `uv pip show --files` requests installed-file entries.\nQualification: crates/uv/src/commands/pip/show.rs:215-223 was inspected; RECORD pars...",
+      "severity": "info",
+      "summary": "`uv pip show` sorts and deduplicates requested package names before lookup."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-003; source-locator=crates/uv-cli/src/lib.rs:2739-2754; normalized-source-locator=crates/uv-cli/src/lib.rs:2739; source-locator=crates/uv/src/commands/pip/show.rs:215-223; normalized-source-locator=crates/uv/src/commands/pip/show.rs:215; source-locator=crates/uv/src/commands/pip/show.rs:83-95; normalized-source-locator=crates/uv/src/commands/pip/show.rs:83; uncertainty=crates/uv/src/commands/pip/show.rs:215-223 was inspected; RECORD parsing was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 23,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): `uv pip show` sorts and deduplicates requested package names before lookup.\nQualification: crates/uv/src/commands/pip/show.rs:83-95 was inspected; the command was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): `uv pip show --files` requests installed-file entries.\nQualification: crates/uv/src/commands/pip/show.rs:215-223 was inspected; RECORD pars...",
+      "severity": "info",
+      "summary": "`uv pip show --files` requests installed-file entries."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-003; source-locator=crates/uv/src/commands/pip/show.rs:83-95; normalized-source-locator=crates/uv/src/commands/pip/show.rs:83; uncertainty=Local transition inspected; command not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "line": 23,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): `uv pip show` sorts and deduplicates requested package names before lookup.\nQualification: crates/uv/src/commands/pip/show.rs:83-95 was inspected; the command was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): `uv pip show --files` requests installed-file entries.\nQualification: crates/uv/src/commands/pip/show.rs:215-223 was inspected; RECORD pars...",
+      "severity": "info",
+      "summary": "`uv pip show` sorts and deduplicates its local requested-name vector before looking up installed distributions."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-003; source-locator=crates/uv/src/commands/pip/show.rs:215-223; normalized-source-locator=crates/uv/src/commands/pip/show.rs:215; uncertainty=Source inspected; filesystem contents and file access not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "line": 23,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): `uv pip show` sorts and deduplicates requested package names before lookup.\nQualification: crates/uv/src/commands/pip/show.rs:83-95 was inspected; the command was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): `uv pip show --files` requests installed-file entries.\nQualification: crates/uv/src/commands/pip/show.rs:215-223 was inspected; RECORD pars...",
+      "severity": "info",
+      "summary": "With `--files`, `uv pip show` opens each displayed distribution's local `RECORD` file and prints parsed entry paths."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-003; source-locator=crates/uv/src/commands/pip/show.rs:87-112; normalized-source-locator=crates/uv/src/commands/pip/show.rs:87; uncertainty=Source inspected; missing-package cases not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:5",
+      "line": 23,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): `uv pip show` sorts and deduplicates requested package names before lookup.\nQualification: crates/uv/src/commands/pip/show.rs:83-95 was inspected; the command was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): `uv pip show --files` requests installed-file entries.\nQualification: crates/uv/src/commands/pip/show.rs:215-223 was inspected; RECORD pars...",
+      "severity": "info",
+      "summary": "`uv pip show` warns about requested packages not found and returns failure if no requested distribution was found."
+    },
+    {
+      "code": "FACT-25",
+      "evidence": "source-fact=FACT-25; technical-issue=TECH-003; source-locator=crates/uv/src/commands/pip/show.rs:37-47; normalized-source-locator=crates/uv/src/commands/pip/show.rs:37; uncertainty=Source inspected; command not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:6",
+      "line": 23,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): `uv pip show` sorts and deduplicates requested package names before lookup.\nQualification: crates/uv/src/commands/pip/show.rs:83-95 was inspected; the command was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): `uv pip show --files` requests installed-file entries.\nQualification: crates/uv/src/commands/pip/show.rs:215-223 was inspected; RECORD pars...",
+      "severity": "info",
+      "summary": "`uv pip show` with no package names prints a warning and returns failure."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-003; source-locator=crates/uv/src/commands/pip/show.rs:215-223; normalized-source-locator=crates/uv/src/commands/pip/show.rs:215; uncertainty=Source inspected; availability of any distribution's RECORD file is unknown.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:7",
+      "line": 23,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): `uv pip show` sorts and deduplicates requested package names before lookup.\nQualification: crates/uv/src/commands/pip/show.rs:83-95 was inspected; the command was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): `uv pip show --files` requests installed-file entries.\nQualification: crates/uv/src/commands/pip/show.rs:215-223 was inspected; RECORD pars...",
+      "severity": "info",
+      "summary": "Showing installed files with `--files` requires the selected distribution's `RECORD` file to open and parse successfully."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-004; source-locator=crates/uv-cli/src/lib.rs:2710-2735; normalized-source-locator=crates/uv-cli/src/lib.rs:2710; source-locator=crates/uv/src/commands/pip/check.rs:58-66; normalized-source-locator=crates/uv/src/commands/pip/check.rs:58; source-locator=crates/uv/src/commands/pip/mod.rs:21-79; normalized-source-locator=crates/uv/src/commands/pip/mod.rs:21; uncertainty=Source inspected; no override combination executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 33,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): `uv pip check` accepts Python-version and platform overrides for the markers and tags used in diagnostics.\nQualification: Source inspected; no override combination executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): Without Python-version or platform overrides, `uv pip check` derives diagnostic markers and tags from the discovered interpreter.\nQualificati...",
+      "severity": "warning",
+      "summary": "`uv pip check` accepts Python-version and platform overrides for the markers and tags used in diagnostics."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-004; source-locator=crates/uv/src/commands/pip/check.rs:58-66; normalized-source-locator=crates/uv/src/commands/pip/check.rs:58; source-locator=crates/uv/src/commands/pip/mod.rs:21-79; normalized-source-locator=crates/uv/src/commands/pip/mod.rs:21; uncertainty=Source inspected; diagnostics not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 33,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): `uv pip check` accepts Python-version and platform overrides for the markers and tags used in diagnostics.\nQualification: Source inspected; no override combination executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): Without Python-version or platform overrides, `uv pip check` derives diagnostic markers and tags from the discovered interpreter.\nQualificati...",
+      "severity": "warning",
+      "summary": "Without Python-version or platform overrides, `uv pip check` derives diagnostic markers and tags from the discovered interpreter."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-004; source-locator=crates/uv/src/commands/pip/check.rs:62-97; normalized-source-locator=crates/uv/src/commands/pip/check.rs:62; uncertainty=Source inspected; neither outcome executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 33,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): `uv pip check` accepts Python-version and platform overrides for the markers and tags used in diagnostics.\nQualification: Source inspected; no override combination executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): Without Python-version or platform overrides, `uv pip check` derives diagnostic markers and tags from the discovered interpreter.\nQualificati...",
+      "severity": "warning",
+      "summary": "`uv pip check` returns success when diagnostics are empty and failure after reporting diagnostics when they are nonempty."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-005; source-locator=crates/uv-cli/src/lib.rs:2619-2625; normalized-source-locator=crates/uv-cli/src/lib.rs:2619; source-locator=crates/uv-cli/src/lib.rs:2744-2750; normalized-source-locator=crates/uv-cli/src/lib.rs:2744; source-locator=crates/uv/src/commands/pip/list.rs:294-309; normalized-source-locator=crates/uv/src/commands/pip/list.rs:294; source-locator=crates/uv/src/commands/pip/show.rs:226-237; normalized-source-locator=crates/uv/src/commands/pip/show.rs:226",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): Strict mode conditionally emits installed-package diagnostic warnings for `uv pip list` and `uv pip show`.\nQualification: Source inspected; no strict-mode command executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): After emitting strict-mode diagnostic warnings, `uv pip list` and `uv pip show` return success unless an earlier fallible operation errors.\nQu...",
+      "severity": "info",
+      "summary": "Strict mode conditionally emits installed-package diagnostic warnings for `uv pip list` and `uv pip show`."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-005; source-locator=crates/uv/src/commands/pip/list.rs:294-311; normalized-source-locator=crates/uv/src/commands/pip/list.rs:294; source-locator=crates/uv/src/commands/pip/show.rs:226-239; normalized-source-locator=crates/uv/src/commands/pip/show.rs:226; uncertainty=Source inspected; warnings and errors not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "line": 3,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): Strict mode conditionally emits installed-package diagnostic warnings for `uv pip list` and `uv pip show`.\nQualification: Source inspected; no strict-mode command executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): After emitting strict-mode diagnostic warnings, `uv pip list` and `uv pip show` return success unless an earlier fallible operation errors.\nQu...",
+      "severity": "info",
+      "summary": "After emitting strict-mode diagnostic warnings, `uv pip list` and `uv pip show` return success unless an earlier fallible operation errors."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-006; source-locator=crates/uv-cli/src/lib.rs:2630-2658; normalized-source-locator=crates/uv-cli/src/lib.rs:2630; source-locator=crates/uv-cli/src/lib.rs:2756-2784; normalized-source-locator=crates/uv-cli/src/lib.rs:2756; source-locator=crates/uv-python/src/discovery.rs:2516-2525; normalized-source-locator=crates/uv-python/src/discovery.rs:2516; uncertainty=Declaration and preference mapping inspected; discovery order in a particular environment was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): For list and show, `--system` disables virtual-environment discovery; without it, these immutable inspection operations permit discovery of a system environment.\nQualification: Declaration and preference mapping inspected; discovery order in a particular environment was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): List, show, and check require...",
+      "severity": "warning",
+      "summary": "For list and show, `--system` disables virtual-environment discovery; without it, these immutable inspection operations permit discovery of a system environment."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-006; source-locator=crates/uv-python/src/environment.rs:146-163; normalized-source-locator=crates/uv-python/src/environment.rs:146; source-locator=crates/uv/src/commands/pip/check.rs:32-38; normalized-source-locator=crates/uv/src/commands/pip/check.rs:32; source-locator=crates/uv/src/commands/pip/list.rs:63-69; normalized-source-locator=crates/uv/src/commands/pip/list.rs:63; source-locator=crates/uv/src/commands/pip/show.rs:49-55",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/pip/inspection.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): For list and show, `--system` disables virtual-environment discovery; without it, these immutable inspection operations permit discovery of a system environment.\nQualification: Declaration and preference mapping inspected; discovery order in a particular environment was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): List, show, and check require...",
+      "severity": "warning",
+      "summary": "List, show, and check require Python environment discovery to succeed before inspecting installed packages."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:4f51b2f863dcd502da4404686bcb1f74a76616a03c5e48b1dc9e74dd8123bec0",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-19:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-27:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected repository source at revision 8afd62105cf46e7251f56645253e15cfcd1da678; incomplete repository discovery prevents an exhaustive-source claim.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected repository source at revision 8afd62105cf46e7251f56645253e15cfcd1da678; incomplete repository discovery prevents an exhaustive-source claim.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No command, test, filesystem example, or external registry interaction was executed.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No command, test, filesystem example, or external registry interaction was executed.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/pip/inspection.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

@@ -1,0 +1,142 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 93d4675e-50d7-40e8-84ed-2b4e80daf009: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 93d4675e-50d7-40e8-84ed-2b4e80daf009: succeeded
+
+VERDICT
+  review-documentation 93d4675e
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 93d4675e-50d7-40e8-84ed-2b4e80daf009 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/93d4675e-50d7-40e8-84ed-2b4e80daf009.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 93d4675e-50d7-40e8-84ed-2b4e80daf009
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: a75ec05099604ce960163301f17a9681bad57d67
+  Exit code: 0
+  Duration: 4m 57s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from docs/cudf/source/cudf/data-types.md at line 8. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+
+REVIEW FINDINGS
+  Availability: partial (32)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:e7b279e6dc6b6bb6a6bdd8561b550221fad597ad2901d9baaeaf67f28ced7970
+  [warning] REV-001 at CONTRIBUTING.md:26: A documentation-only contributor is sent directly to the conda subsection, which assumes the reader is already in the cloned repository. The clone and directory steps appear earlier, outside that linked subsection, so a reader following this path can miss a prerequisite. This focused run reviewed 1 of 347 tracked Markdown pages, not the whole documentation set; rendered navigation was not assessed.
+  Identity: finding:review-documentation:REV-001:1; origin: agent
+  Evidence: CONTRIBUTING.md: CONTRIBUTING.md:106-125; evaluate-document-quality F-9: CONTRIBUTING.md:22-53; CONTRIBUTING.md:106-125: Direct source-level route comparison; REV-001 source locator CONTRIBUTING.md:106-125.
+  Recommendation: Make the documentation-only path include or directly link to the repository clone and directory steps before the conda-environment steps.
+  [warning] FACT-5 at CONTRIBUTING.md:148: For the libcudf CMake invocation, INSTALL_PREFIX takes precedence over PREFIX, which takes precedence over CONDA_PREFIX.
+  Identity: finding:verify-technical-accuracy:TECH-003:3:fact:1; origin: agent
+  Evidence: source-fact=FACT-5; technical-issue=TECH-003; source-locator=build.sh:235-250; normalized-source-locator=build.sh:235; source-locator=build.sh:94-98; normalized-source-locator=build.sh:94; uncertainty=build.sh:97 and build.sh:235-236 were inspected, not executed; the outcome when no prefix is set is unverified.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (conflicting): For the libcudf CMake invocation, INSTALL_PREFIX takes precedence over PREFIX, which takes precedence over CONDA_PREFIX.
+Qualification: build.sh:97 and build.sh:235-236 were inspected, not executed; the outcome when no prefix is set is unverified.
+  [warning] FACT-27 at CONTRIBUTING.md:150: To proceed past CUDA version detection, the build script needs either a nonempty RAPIDS_CUDA_VERSION or nvcc output from which its expression extracts a version.
+  Identity: finding:verify-technical-accuracy:TECH-004:4:fact:1; origin: agent
+  Evidence: source-fact=FACT-27; technical-issue=TECH-004; source-locator=build.sh:68-72; normalized-source-locator=build.sh:68; uncertainty=Tool availability and the detected version in any contributor environment are unknown.; evaluate-document-quality F-2: CONTRIBUTING.md:150-151; build.sh:68-72: Version-detection and exit branch require RAPIDS_CUDA_VERSION or nvcc output.
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-27 (conflicting): To proceed past CUDA version detection, the build script needs either a nonempty RAPIDS_CUDA_VERSION or nvcc output from which its expression extracts a version.
+Qualification: Tool availability and the detected version in any contributor environment are unknown.
+  [info] F-5 at CONTRIBUTING.md:169: mutable-state: TECH-006 FACT-14 clean removes contents of listed build directories and specified Python artifacts. Uncertainty: Deletion was not executed; the exact filesystem contents and resulting removals are unknown. TECH-009 FACT-15 cudf_polars_quent selects newest generated stub and copies it to cudf_polars_quent.pyi. Uncertainty: Generation and copying were not executed; availability of a generated stub is unknown.
+  Identity: F-5; origin: agent
+  Evidence: CONTRIBUTING.md:169-175; build.sh:192-208; build.sh:351-373: Script mutation branches inspected but not exercised.
+  Recommendation: Clarify contributor-relevant destructive and generated-file effects and test the paths before claiming outcomes.
+  [info] REV-002 at CONTRIBUTING.md:235: The debugging heading and introduction name `cuda-memcheck`, but the corresponding example uses `compute-sanitizer`. Readers looking for the tool demonstrated by the example cannot identify it from the heading.
+  Identity: finding:review-documentation:REV-002:2; origin: agent
+  Evidence: CONTRIBUTING.md: CONTRIBUTING.md:235-247; evaluate-document-quality F-10: CONTRIBUTING.md:235-247: Heading and example tool names differ.
+  Recommendation: Align the heading and introductory prose with the tool named in the example, without changing the literal command on editorial grounds.
+  Findings shown: 5 of 32 (severity, then id); 27 more: docsfab runs show 93d4675e-50d7-40e8-84ed-2b4e80daf009 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:CONTRIBUTING.md
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Rejected source obligation OBL-DESTINATION-AND-TRUST-1: build.sh:87-92 and build.sh:293-312 configure CUDA-related pip settings and invoke pip install, but pass no nightly-wheel extra-index URL; the proposed statement is contradicted by the inspected calls. Source locators: build.sh:293-312; build.sh:87-92:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Repository source and configuration observations do not establish a contributor's installed environment, remote content, or successful CI behavior.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository source and configuration observations do not establish a contributor's installed environment, remote content, or successful CI behavior.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected, and no commands, builds, tests, downloads, or external services were executed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected, and no commands, builds, tests, downloads, or external services were executed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded inventory of directly inspected repository scripts, configuration, and contribution templates, not an exhaustive inventory of the repository or every claim relevant to CONTRIBUTING.md; discovery has recorded gaps.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:4:This is a bounded inventory of directly inspected repository scripts, configuration, and contribution templates, not an exhaustive inventory of the repository or every claim relevant to CONTRIBUTING.md; discovery has recorded gaps.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:CONTRIBUTING.md
+  Limitation: review-finding-fact-source-partial: 76
+  Limitation: review-finding-location-partial: 27
+  Limitation: review-findings-duplicate: 21
+  Limitation: per-item codes counted above are listed by docsfab runs show 93d4675e-50d7-40e8-84ed-2b4e80daf009 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: insufficient-evidence
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 0
+  Report: http://127.0.0.1:8787/reports/93d4675e-50d7-40e8-84ed-2b4e80daf009/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 388 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 53 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile caps decisions at insufficient-evidence while it remains experimental.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No approved product reference model, product version, declared outcomes, or installed-environment verification; Ubuntu and compiler/GPU support assertions remain unverified (`CONTRIBUTING.md:81-101`; `verify-technical-accuracy:coverage`).
+  Limitation: No clean human or agent task attempts; audience prerequisite check is not an outcome (`test-audience-understanding`).
+  Limitation: Deterministic lint, source delivery, rendered navigation, link, build, accessibility, security, and legal reviews unavailable (`lint-documentation`; `audit-documentation`).
+  Limitation: Repository source and configuration observations do not establish a contributor's installed environment, remote content, or successful CI behavior.
+  Limitation: The documentation candidate was not inspected, and no commands, builds, tests, downloads, or external services were executed.
+  Limitation: This is a bounded inventory of directly inspected repository scripts, configuration, and contribution templates, not an exhaustive inventory of the repository or every claim relevant to CONTRIBUTING.md; discovery has recorded gaps.
+  Limitation: Reviewed 1 of 347 tracked Markdown pages, not the whole documentation set; 388 recorded discovery gaps prevent exhaustive coverage.
+  Limitation: No declared product version, approved versioned reference model, selected runtime conditions or explicit reader outcomes were supplied; page-inferred values are not declarations.
+  Limitation: No human or agent attempts ran; no rendered/accessibility, security/privacy, legal/support, localization, or longitudinal evaluation was supplied.
+  Limitation: No single rubric matches this mixed contributor guide as an evidenced single content type; a task-guide rubric cannot be assumed for the entire page. Score unavailable; quality-score.json unavailable, not passed.
+  Review findings: partial (32)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:e7b279e6dc6b6bb6a6bdd8561b550221fad597ad2901d9baaeaf67f28ced7970
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/93d4675e-50d7-40e8-84ed-2b4e80daf009/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/93d4675e-50d7-40e8-84ed-2b4e80daf009/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

@@ -1,0 +1,808 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-documenso/selftest.py:100",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-public/replay/prefetch_gate.py:120",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-public/replay/verdicts.py:209",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-public/selftest.py:346",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmark-twenty/oko-server.py:20",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/compare-codex.test.mjs:128",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/smoke-release.py:143",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/test-cache.py:58",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/test_benchmark_observability.py:91",
+      "rule": "credential.github-token"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/main.rs:384",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/ranking.rs:190",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/ranking_tests.rs:114",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/cli.rs:480",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/cli.rs:492",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/fixtures/httpx/httpx/_auth.py:165",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/fixtures/httpx/tests/test_auth.py:109",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/fixtures/httpx/tests/test_auth.py:150",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/mcp.rs:515",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/setup.rs:142",
+      "rule": "credential.metadata-assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": {
+      "digest": "97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48",
+      "kind": "editorial-decision",
+      "repositoryContentDigest": "234abd7bb55017497ca6e2bc6e033d229b8da17e52b90b1142737c22db18a608",
+      "repositoryRevision": "849c3913ddcb31f9c8e7b6739662a13f68b8183f",
+      "schemaVersion": 3
+    },
+    "decision": "update",
+    "evidenceRefs": [
+      {
+        "digest": "5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c",
+        "kind": "context-packet",
+        "repositoryContentDigest": "234abd7bb55017497ca6e2bc6e033d229b8da17e52b90b1142737c22db18a608",
+        "repositoryRevision": "849c3913ddcb31f9c8e7b6739662a13f68b8183f",
+        "schemaVersion": 1
+      },
+      {
+        "digest": "97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48",
+        "kind": "editorial-decision",
+        "repositoryContentDigest": "234abd7bb55017497ca6e2bc6e033d229b8da17e52b90b1142737c22db18a608",
+        "repositoryRevision": "849c3913ddcb31f9c8e7b6739662a13f68b8183f",
+        "schemaVersion": 3
+      }
+    ],
+    "limitations": [
+      "audience-exercise-not-run",
+      "bounded-technical-scope",
+      "commands-not-run",
+      "incomplete-repository-discovery",
+      "navigation-probe-blocked",
+      "navigation-validation-not-run",
+      "no-audience-attempt",
+      "rendered-output-not-assessed",
+      "unexecuted-repository-checks",
+      "unknown-reader-context-comparison",
+      "unverified-delivery"
+    ],
+    "outcome": "executed-update",
+    "state": "validated",
+    "validatedReference": {
+      "digest": "c96ab969071faf4b26a17d32a7850d4f7e3b1ac6cfea7f0ec416fa455116f8de",
+      "kind": "editorial-decision",
+      "repositoryContentDigest": "234abd7bb55017497ca6e2bc6e033d229b8da17e52b90b1142737c22db18a608",
+      "repositoryRevision": "849c3913ddcb31f9c8e7b6739662a13f68b8183f",
+      "schemaVersion": 3
+    }
+  },
+  "execution": {
+    "docChangeDelta": {
+      "deltaSha256": "f3137a3d74fd1f26358a3a5f979370b0c0259ce65001e354f309160b69db7a74",
+      "kind": "docsfab-doc-change-delta",
+      "repositoryIdentitySha256": "ddc5e473a09bd156b4eb7c426367aa59c37909a35241b49fbfa0631b9b532a39",
+      "repositoryRevision": "849c3913ddcb31f9c8e7b6739662a13f68b8183f",
+      "sourceLedgerSha256": "35e1f26891c2f4b7204bb9870e97ffa79a0833ed9d3315d321b6368e32a0b85c",
+      "sourceRunRecordSha256": "fe11544c70043d28fbcf156be6791cf58d9200138ed7c10c680c49a99a2dc5fe",
+      "status": "projected",
+      "summary": {
+        "added": 0,
+        "entries": [
+          {
+            "codes": [
+              "coverage.changed",
+              "workspace-snapshot.changed"
+            ],
+            "displayLifecycle": null,
+            "labels": [
+              "gap.history"
+            ],
+            "section": "modified",
+            "stableId": "search-finding:a19c80893fd99f12aa8cd0335bddd47f"
+          }
+        ],
+        "modified": 1,
+        "removed": 0
+      },
+      "trackerMutation": "not-authorized"
+    },
+    "durationMs": 287550,
+    "exitCode": 0,
+    "patchPath": "/home/eval/.config/docsfab/.docsfab/patches/15842627-0391-4895-9438-f2a02a948b45.patch",
+    "patchSha256": "99813c431e7b47a0223af19a9dbd8f0127d01a6fd3fe9d178e858cbd58495c0f",
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/15842627-0391-4895-9438-f2a02a948b45.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "849c3913ddcb31f9c8e7b6739662a13f68b8183f"
+    },
+    "runId": "15842627-0391-4895-9438-f2a02a948b45",
+    "status": "succeeded",
+    "workflow": "update-documentation"
+  },
+  "failures": [
+    {
+      "attempt": 1,
+      "class": "model-content",
+      "code": "technical-trace-missing-inventory-limitation",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "htmlReport": null,
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:47:34.280Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 28,
+            "started": 28
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 28,
+          "started": 28
+        },
+        "usage": {
+          "cacheRead": 124976,
+          "cacheWrite": 37752,
+          "input": 18,
+          "output": 1936,
+          "total": 164682,
+          "turns": 6
+        }
+      },
+      "stepId": "plan-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:48:26.107Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 12,
+            "started": 12
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 12,
+          "started": 12
+        },
+        "usage": {
+          "cacheRead": 44396,
+          "cacheWrite": 43188,
+          "input": 9,
+          "output": 4269,
+          "total": 91862,
+          "turns": 3
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:48:44.260Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 6,
+            "started": 6
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 19,
+            "started": 19
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 25,
+          "started": 25
+        },
+        "usage": {
+          "cacheRead": 153633,
+          "cacheWrite": 37419,
+          "input": 18,
+          "output": 1508,
+          "total": 192578,
+          "turns": 6
+        }
+      },
+      "stepId": "write-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:49:38.711Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 21,
+            "started": 21
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 21,
+          "started": 21
+        },
+        "usage": {
+          "cacheRead": 225303,
+          "cacheWrite": 58016,
+          "input": 18,
+          "output": 3995,
+          "total": 287332,
+          "turns": 6
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:49:49.216Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 9,
+            "started": 9
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 9,
+          "started": 9
+        },
+        "usage": {
+          "cacheRead": 27359,
+          "cacheWrite": 26404,
+          "input": 9,
+          "output": 736,
+          "total": 54508,
+          "turns": 3
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:49:57.703Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 5984,
+          "input": 3,
+          "output": 937,
+          "total": 6924,
+          "turns": 1
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:51:18.077Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 5,
+            "started": 5
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 5,
+          "started": 5
+        },
+        "usage": {
+          "cacheRead": 23097,
+          "cacheWrite": 34615,
+          "input": 6,
+          "output": 5807,
+          "total": 63525,
+          "turns": 2
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "repository-inventory-text-max-file-bytes-bound: 19855220 exceeds repository.inventoryTextMaxFileBytes = 8388608 bytes. Raise DOCSFAB_REPOSITORY_INVENTORY_TEXT_MAX_FILE_BYTES, or repository.inventoryTextMaxFileBytes in the host limits file, above the observed size of the largest left-out file (at most 536870887 bytes), then rerun the same command. Follow the named remediation. 5 tracked files were left out of the repository text index; the inventory records each by path.",
+    "content-index-incomplete: Broken internal target from README.md at line 102. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 15842627-0391-4895-9438-f2a02a948b45 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audience-exercise-not-run, bounded-technical-scope, commands-not-run, incomplete-repository-discovery, navigation-probe-blocked, navigation-validation-not-run, no-audience-attempt, rendered-output-not-assessed, unexecuted-repository-checks, unknown-reader-context-comparison, unverified-delivery (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request. The retained local patch does not resolve the wall; review it before any publish."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audience-exercise-not-run",
+      "bounded-technical-scope",
+      "commands-not-run",
+      "experimental-quality-profile",
+      "incomplete-repository-discovery",
+      "insufficient-evidence",
+      "navigation-probe-blocked",
+      "navigation-validation-not-run",
+      "no-audience-attempt",
+      "rendered-output-not-assessed",
+      "unexecuted-repository-checks",
+      "unknown-reader-context-comparison",
+      "unverified-delivery"
+    ],
+    "limitations": [
+      "audience-exercise-not-run",
+      "bounded-technical-scope",
+      "commands-not-run",
+      "experimental-quality-profile",
+      "incomplete-repository-discovery",
+      "insufficient-evidence",
+      "navigation-probe-blocked",
+      "navigation-validation-not-run",
+      "no-audience-attempt",
+      "rendered-output-not-assessed",
+      "unexecuted-repository-checks",
+      "unknown-reader-context-comparison",
+      "unverified-delivery",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:The inspected source diff establishes the rename in src/update.rs and tests/upgrade.rs; the inventory is bounded to its reader-facing effect, not every behavior proposed by the broader source-obligation ledger.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:The integration test source invokes the compiled oko binary against a local stand-in server (tests/upgrade.rs:18-20,66-103,158-169,304-316,356-357), but no tests, Cargo checks, or live-service requests were executed.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The reported navigation-graph observation probe was blocked; this technical comparison does not validate navigation or rendered delivery.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:evaluate-document-quality",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/configuration.md",
+      "template-conformance-unmapped:no-template-signal:docs/privacy.md"
+    ],
+    "openDecisions": []
+  },
+  "publication": {
+    "checkedRoot": "/home/eval/.config/docsfab/.docsfab/receipts",
+    "code": "run-delivery-not-recorded",
+    "status": "absent"
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "insufficient-evidence",
+    "hardGateFailures": [],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (text, navigation; 8 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 20 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No admitted human or agent audience attempt, task outcome, or longitudinal observation.",
+      "No executed repository-required checks, rendered delivery check, complete navigation probe, or release-version confirmation.",
+      "No single rubric covers this mixed configuration reference, upgrade guidance, and privacy disclosure set. The task-guide rubric cannot be applied to the whole set; the API-reference rubric describes HTTP endpoints. `quality-score.json` and a rubric score are unavailable, not passed.",
+      "The inspected source diff establishes the rename in src/update.rs and tests/upgrade.rs; the inventory is bounded to its reader-facing effect, not every behavior proposed by the broader source-obligation ledger.",
+      "The integration test source invokes the compiled oko binary against a local stand-in server (tests/upgrade.rs:18-20,66-103,158-169,304-316,356-357), but no tests, Cargo checks, or live-service requests were executed.",
+      "The reported navigation-graph observation probe was blocked; this technical comparison does not validate navigation or rendered delivery.",
+      "FACT-001 through FACT-004 are a bounded six-dimension technical inventory, not proof that every material source fact was discovered; there are no linked technical issue IDs.",
+      "The independent technical and editorial reviews report no issues, but their verification is limited to their declared scope.",
+      "No immutable delivered candidate, authoritative versioned model for all claims, representative audience scenario, or admitted human or agent outcome was established in the audience prerequisite check.",
+      "The ReaderContextV1 source comparison is unknown; the plan's stated comparison and inspected current source support the scoped rename but do not validate an exact delivered-version comparison.",
+      "Repository discovery is incomplete, including the blocked navigation probe; other affected pages and complete delivery coverage remain unverified.",
+      "The filename-based installation template audit failed, while configuration and privacy were unmapped; applicability of its missing-heading requirements is unresolved.",
+      "No supported native documentation check or executed repository-required validation result was supplied."
+    ],
+    "patchSha256": "99813c431e7b47a0223af19a9dbd8f0127d01a6fd3fe9d178e858cbd58495c0f",
+    "reportLocator": {
+      "digestSha256": "26eee3cee84017c0d7f4be67eabf7fc29cd0e5108f9ecc1d2a38b204f628aa74",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "849c3913ddcb31f9c8e7b6739662a13f68b8183f",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "decisionPolicyField": "experimental_profile_maximum_decision",
+          "decisionPolicyValue": "insufficient-evidence",
+          "kind": "profile-decision-policy",
+          "profileId": "docsfab-documentation-quality",
+          "profileStatus": "experimental",
+          "profileVersion": "v0.1",
+          "releaseGateEligible": false
+        },
+        "limitation": "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+        "reason": "experimental-profile-ceiling"
+      },
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (text, navigation; 8 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 20 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "No admitted human or agent audience attempt, task outcome, or longitudinal observation.",
+      "No executed repository-required checks, rendered delivery check, complete navigation probe, or release-version confirmation.",
+      "No single rubric covers this mixed configuration reference, upgrade guidance, and privacy disclosure set. The task-guide rubric cannot be applied to the whole set; the API-reference rubric describes HTTP endpoints. `quality-score.json` and a rubric score are unavailable, not passed.",
+      "The inspected source diff establishes the rename in src/update.rs and tests/upgrade.rs; the inventory is bounded to its reader-facing effect, not every behavior proposed by the broader source-obligation ledger.",
+      "The integration test source invokes the compiled oko binary against a local stand-in server (tests/upgrade.rs:18-20,66-103,158-169,304-316,356-357), but no tests, Cargo checks, or live-service requests were executed.",
+      "The reported navigation-graph observation probe was blocked; this technical comparison does not validate navigation or rendered delivery.",
+      "FACT-001 through FACT-004 are a bounded six-dimension technical inventory, not proof that every material source fact was discovered; there are no linked technical issue IDs.",
+      "The independent technical and editorial reviews report no issues, but their verification is limited to their declared scope.",
+      "No immutable delivered candidate, authoritative versioned model for all claims, representative audience scenario, or admitted human or agent outcome was established in the audience prerequisite check.",
+      "The ReaderContextV1 source comparison is unknown; the plan's stated comparison and inspected current source support the scoped rename but do not validate an exact delivered-version comparison.",
+      "Repository discovery is incomplete, including the blocked navigation probe; other affected pages and complete delivery coverage remain unverified.",
+      "The filename-based installation template audit failed, while configuration and privacy were unmapped; applicability of its missing-heading requirements is unresolved.",
+      "No supported native documentation check or executed repository-required validation result was supplied."
+    ]
+  },
+  "resultSha256": "c93fa369b5d96a098e073928ebb61476ffe0a61a1bfe8f860b0ef45dd1bf7dae",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 3,
+        "physicalRequests": 3,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "technical-trace-missing-inventory-limitation",
+        "location": "$.limitations"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "template:missing-required-heading",
+      "evidence": "Template installation-gfm mapped by filename (installation); rule expects h2:(Install(ation)? )?Verification.",
+      "id": "template-audit:481668b4b3225bb9ac8e2e2f18d4182a43e78637a458fe3551173ad8ba67827e",
+      "origin": "deterministic",
+      "path": "docs/installation.md",
+      "recommendation": "Add the section, or rename the existing section heading to match the template.",
+      "severity": "error",
+      "summary": "Missing a required H2 heading matching \"(Install(ation)? )?Verification\" for template installation-gfm."
+    },
+    {
+      "code": "template:missing-required-heading",
+      "evidence": "Template installation-gfm mapped by filename (installation); rule expects h2:Install(ation)? Methods?.",
+      "id": "template-audit:c2077c48ed159046509d64112a7772e0c837465a16e208feb538dad46e4aa79a",
+      "origin": "deterministic",
+      "path": "docs/installation.md",
+      "recommendation": "Add the section, or rename the existing section heading to match the template.",
+      "severity": "error",
+      "summary": "Missing a required H2 heading matching \"Install(ation)? Methods?\" for template installation-gfm."
+    },
+    {
+      "code": "template:missing-required-heading",
+      "evidence": "Template installation-gfm mapped by filename (installation); rule expects h2:Prerequisites.",
+      "id": "template-audit:ddb9a96483b00f496c152bac364177041d215fbe24ed989115477684e2378f82",
+      "origin": "deterministic",
+      "path": "docs/installation.md",
+      "recommendation": "Add the section, or rename the existing section heading to match the template.",
+      "severity": "error",
+      "summary": "Missing a required H2 heading matching \"Prerequisites\" for template installation-gfm."
+    }
+  ],
+  "schemaVersion": 1
+}

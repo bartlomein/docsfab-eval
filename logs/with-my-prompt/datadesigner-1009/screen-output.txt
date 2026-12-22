@@ -1,0 +1,147 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 44195806-bc00-473b-b7df-16d570d8b6e1: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 44195806-bc00-473b-b7df-16d570d8b6e1: succeeded
+
+VERDICT
+  review-documentation 44195806
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 44195806-bc00-473b-b7df-16d570d8b6e1 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/44195806-bc00-473b-b7df-16d570d8b6e1.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Target: architecture/models.md · write · named
+  Constraint: evidence-only
+  Constraint: non-publication
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 549 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 44195806-bc00-473b-b7df-16d570d8b6e1
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: fb18489fcab47259b055b83a29e8ac8081fbb992
+  Exit code: 0
+  Duration: 7m 17s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from .agents/README.md at line 28. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 22 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 44195806-bc00-473b-b7df-16d570d8b6e1` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (43)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:e53ccaf225c0ebbcac438df4946af75d0f274bc4075ef68fb99bf82956be4a52
+  [warning] F-2 at architecture/models.md:49: TECH-001: architecture/models.md:49-50 names nonexistent facade image_generation/aimage_generation methods and presents embeddings as embeddings/aembeddings. FACT-3: generate_image/agenerate_image accept a prompt and optional multimodal context, select image request behavior, and return base64 image data when present. The branches in facade.py:671-722 and facade.py:875-910 were inspected, not executed against an endpoint. FACT-4: an empty image list raises ImageGenerationError. The empty-response branch ...
+  Identity: F-2; origin: agent
+  Evidence: architecture/models.md:49-50; packages/data-designer-engine/src/data_designer/engine/models/facade.py:601-633; packages/data-designer-engine/src/data_designer/engine/models/facade.py:671-722; packages/data-designer-engine/src/data_designer/engine/models/facade.py:875-910: FACT-3, FACT-4, and FACT-5 are linked to TECH-001; method bodies establish names, image return and error branches, and embedding count handling.; packages/data-designer-engine/src/data_designer/engine/models/facade.py:601-627: Source lo...
+  Recommendation: Use the implemented facade method names and distinguish successful image and embedding results from their error paths.
+  [warning] F-3 at architecture/models.md:65: TECH-002 and MOD-003: architecture/models.md:65,73 says the generator calls completion() with a prompt and receives parsed results. The inspected LLM completion generator calls generate(), which handles parsing; completion() takes ChatMessage inputs and returns ChatCompletionResponse. FACT-2: ModelFacade.completion converts ChatMessage inputs to dictionaries, builds a ChatCompletionRequest from recognized fields, and returns the client's ChatCompletionResponse. Source inspected; no client call was executed.
+  Identity: F-3; origin: agent
+  Evidence: architecture/models.md:65,73; packages/data-designer-engine/src/data_designer/engine/column_generators/generators/llm_completion.py:63-71; packages/data-designer-engine/src/data_designer/engine/models/facade.py:230-259; packages/data-designer-engine/src/data_designer/engine/models/facade.py:829-854: FACT-2 is linked to TECH-002; the generator's implemented call establishes MOD-003.
+  Recommendation: Describe generate() as the generator call and parsing boundary, and completion() as the message-based response call.
+  [warning] F-4 at architecture/models.md:59: TECH-003: architecture/models.md:59 claims tracking on every successful or failed request. FACT-18: unless skip_usage_tracking is true, completion records success when a response was assigned and failure otherwise; available response token usage is added on success. Usage branches inspected; no request was executed.
+  Identity: F-4; origin: agent
+  Evidence: architecture/models.md:59; packages/data-designer-engine/src/data_designer/engine/models/facade.py:230-265; packages/data-designer-engine/src/data_designer/engine/models/facade.py:912-930: FACT-18 is linked to TECH-003; completion's finally branch checks skip_usage_tracking.
+  Recommendation: Qualify usage tracking with the opt-out and verified success and failure branches.
+  [warning] F-5 at architecture/models.md:33: TECH-004 and MOD-002: architecture/models.md:33,75 suggests that sync 429 responses can transparently retry at transport level in the described request-admission path. FACT-7: the factory instead passes zero transport retries when request_admission is supplied; without it, the supplied retry configuration is passed through. The construction branch at factory.py:20-21 and factory.py:71-86 was inspected; no 429 response or retry was observed. FACT-6: when inference_parameters.timeout is None, client constr...
+  Identity: F-5; origin: agent
+  Evidence: architecture/models.md:33,75; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:20-21; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71-118: FACT-6 and FACT-7 are linked to TECH-004; the factory's implemented retry-selection branch establishes the standard-path qualification.; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71-86: Source locator of admitted technical fact FACT-6, carried by the host from th...
+  Recommendation: Distinguish the sync transport switch from effective factory retry configuration and state the timeout default accurately.
+  [warning] MOD-001 at architecture/models.md:42: The page says `ThrottleManager` controls startup ramping when `rampup_seconds` is configured. The current controller is `AdaptiveRequestAdmissionController` and uses `startup_ramp_seconds`; `rampup_seconds` is a deprecated compatibility field. Readers could look for the wrong component or configure the obsolete field. This focused run reviewed 1 of 184 tracked Markdown pages, not the whole documentation set.
+  Identity: finding:review-documentation:MOD-001:1; origin: agent
+  Evidence: repository-source: packages/data-designer-engine/src/data_designer/engine/models/request_admission/controller.py:640; evaluate-document-quality F-1: architecture/models.md:42; packages/data-designer-engine/src/data_designer/engine/models/request_admission/controller.py:640-691: State creation and ramp calculation use startup_ramp_seconds.
+  Recommendation: Name the current controller and `startup_ramp_seconds`, and identify `rampup_seconds` only as a deprecated compatibility field if it remains relevant.
+  Findings shown: 5 of 43 (severity, then id); 38 more: docsfab runs show 44195806-bc00-473b-b7df-16d570d8b6e1 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:architecture/models.md
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Commands and external provider integrations were not executed; observations describe inspected source operations, not deployed behavior or provider support.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Commands and external provider integrations were not executed; observations describe inspected source operations, not deployed behavior or provider support.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this source-derived inventory is bounded to the inspected model implementation and configuration paths and does not prove every relevant source fact was found.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this source-derived inventory is bounded to the inspected model implementation and configuration paths and does not prove every relevant source fact was found.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:architecture/models.md
+  Limitation: review-finding-fact-metadata-omitted: 47
+  Limitation: review-finding-fact-source-partial: 99
+  Limitation: review-finding-location-partial: 18
+  Limitation: review-findings-duplicate: 25
+  Limitation: per-item codes counted above are listed by docsfab runs show 44195806-bc00-473b-b7df-16d570d8b6e1 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: insufficient-evidence
+  Confidence: 0
+  Score: 40/100 (Red; threshold 90)
+  Hard-gate failures: 0
+  Report: http://127.0.0.1:8787/reports/44195806-bc00-473b-b7df-16d570d8b6e1/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 137 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 53 host-owned metadata fields and derived 10 rule-derived fields; counts only.
+  Limitation: The selected quality profile caps decisions at insufficient-evidence while it remains experimental.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No completed human or agent understanding attempt establishes mental-model transfer, task effectiveness, or representation parity.
+  Limitation: No deterministic execution, rendered delivery check, or provider request establishes functional behavior or delivery integrity.
+  Limitation: No approved deployed-product version, legal/support assessment, or localization and accessibility review was supplied.
+  Limitation: Commands and external provider integrations were not executed; observations describe inspected source operations, not deployed behavior or provider support.
+  Limitation: Repository discovery is incomplete; this source-derived inventory is bounded to the inspected model implementation and configuration paths and does not prove every relevant source fact was found.
+  Limitation: The documentation candidate was not inspected in inventory-only mode.
+  Limitation: This run reviewed 1 of 184 tracked Markdown pages in the repository, not the whole documentation set.
+  Limitation: Host-observed structure, text, navigation, and metadata discovery has 137 gaps; the focused review does not establish exhaustive repository navigation coverage.
+  Limitation: The audience-understanding step ran no participant attempt and lacked a frozen scenario, representative participant, and run authority; human and agent outcomes remain unavailable.
+  Limitation: No deterministic documentation check, rendered delivery check, or provider execution was supplied; functional validity and delivery integrity remain unassessed.
+  Limitation: A deployed product version and deployment environment were not established; the comparison is revision-bound to inspected repository source.
+  Limitation: The bounded six-dimension fact inventory is not proof that every material source fact was discovered; no independent exhaustive frozen-source comparison was performed.
+  Limitation: Legal, support, localization, accessibility, and representation-parity evidence was not supplied.
+  Review findings: partial (43)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:e53ccaf225c0ebbcac438df4946af75d0f274bc4075ef68fb99bf82956be4a52
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/44195806-bc00-473b-b7df-16d570d8b6e1/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/44195806-bc00-473b-b7df-16d570d8b6e1/quality-report.md
+
+SCAN
+  Repository scan: 22 finding(s); effective advisory.
+exit=0

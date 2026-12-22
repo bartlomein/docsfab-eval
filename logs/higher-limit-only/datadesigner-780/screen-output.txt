@@ -1,0 +1,148 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 2e20a454-6692-48b9-814f-74f3f387c140: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 2e20a454-6692-48b9-814f-74f3f387c140: succeeded
+
+VERDICT
+  review-documentation 2e20a454
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 2e20a454-6692-48b9-814f-74f3f387c140 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/2e20a454-6692-48b9-814f-74f3f387c140.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 2e20a454-6692-48b9-814f-74f3f387c140
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 7e3cc1829fc04e6b0b2a6d82d0f28109f9c2eea2
+  Exit code: 0
+  Duration: 4m 44s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from .agents/README.md at line 28. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 13531 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 13531 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 13531 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 13531 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 13531 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 13531 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 13531 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 13531 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  credential-like-content: 20 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 2e20a454-6692-48b9-814f-74f3f387c140` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (37)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:0eda206f198a94a57b01ec382c04f59b6df05fa9b0fd39ee56056888c6be5cb1
+  [warning] F-3 at architecture/engine.md:31: TECH-003: FACT-2 seed-reader names appended after collision check (The compilation path was inspected but not executed.); FACT-15 config.columns mutated in place (The compilation path was inspected but not executed.); FACT-22 seed collision raises InvalidConfigError (The collision branch was not executed.); FACT-23 ERROR-level violation raises InvalidConfigError (Validation outcomes were not executed.).
+  Identity: F-3; origin: agent
+  Evidence: architecture/engine.md:31; packages/data-designer-engine/src/data_designer/engine/compiler.py:19-43; packages/data-designer-engine/src/data_designer/engine/compiler.py:75-88: TECH-003 FACT-2 FACT-15 FACT-22 FACT-23; input, mutation, and error boundaries absent.; packages/data-designer-engine/src/data_designer/engine/compiler.py:19-23: Source locator of admitted technical fact FACT-2, carried by the host from the admitted technical verification result.; packages/data-designer-engine/src/data_designer/engi...
+  Recommendation: Explain seed enrichment, in-place mutation, and error boundaries with source-qualified behavior.
+  [warning] F-6 at architecture/engine.md:62: TECH-006: FACT-6 default ASYNC client mode and new RunConfig for false-valued run_config (Resource-provider creation was inspected but not executed.); FACT-16 final dataset directory under artifact path and name (Filesystem writes and the resulting path were not observed.); FACT-17 checkpoint and incremental metadata per finalized group, callback only for non-null final path (Checkpoint persistence and callback invocation were not executed.); FACT-27 artifact_path must already be an existing directory (N...
+  Identity: F-6; origin: agent
+  Evidence: architecture/engine.md:62-72; packages/data-designer-engine/src/data_designer/engine/resources/resource_provider.py:123-163; packages/data-designer-engine/src/data_designer/engine/dataset_builders/dataset_builder.py:346-373; packages/data-designer-engine/src/data_designer/engine/dataset_builders/dataset_builder.py:797-808; packages/data-designer-engine/src/data_designer/engine/storage/artifact_storage.py:48-123: TECH-006 FACT-6 FACT-16 FACT-17 FACT-27 omitted destination and prerequisite details.; packag...
+  Recommendation: Clarify prerequisites, default resource mode, artifact destination and checkpoint side effects; verify source.
+  [warning] F-7 at architecture/engine.md:68: TECH-007: FACT-3 build(record count) returns final dataset path including post-processed resume (The build and resume paths were inspected but not executed.); FACT-4 build_preview(record count) returns preview DataFrame or empty DataFrame (The preview path was inspected but not executed.); FACT-10 save_multimedia_to_disk defaults true and false selects DataFrame media storage for images (Media storage behavior was inspected but not executed.); FACT-9 IF_POSSIBLE selects fresh run if incompatible/absent a...
+  Identity: F-7; origin: agent
+  Evidence: architecture/engine.md:68-72; packages/data-designer-engine/src/data_designer/engine/dataset_builders/dataset_builder.py:243-373; packages/data-designer-engine/src/data_designer/engine/dataset_builders/dataset_builder.py:532-592; packages/data-designer-engine/src/data_designer/engine/dataset_builders/dataset_builder.py:857-874: TECH-007 FACT-3 FACT-4 FACT-9 FACT-10 FACT-11 FACT-20 FACT-25 missing return, default, mutable-state, and failure boundaries.; packages/data-designer-engine/src/data_designer/engi...
+  Recommendation: Describe build/preview return values and consequential defaults and resume/partial-result boundaries, retaining qualifications.
+  [warning] F-9 at architecture/engine.md:78: TECH-009: FACT-18 model aliases cause generation probes unless health checks skipped (External destinations, authorization, service responses, and deployment support were not verified; the configured model endpoints would need external confirmation.); FACT-19 MCP tool aliases cause registry health check (External MCP destinations, authorization, responses, and deployment support were not verified; the configured tool providers would need external confirmation.); FACT-21 model probe 180-second timeout can...
+  Identity: F-9; origin: agent
+  Evidence: architecture/engine.md:78; packages/data-designer-engine/src/data_designer/engine/readiness.py:77-125; packages/data-designer-engine/src/data_designer/engine/models/registry.py:290-334; packages/data-designer-engine/src/data_designer/engine/dataset_builders/dataset_builder.py:277-283,532-538: TECH-009 FACT-18 FACT-19 FACT-21 FACT-26 FACT-28 FACT-29 external trust and readiness boundaries absent.; packages/data-designer-engine/src/data_designer/engine/readiness.py:77-106: Source locator of admitted techni...
+  Recommendation: Explain conditional health probes, missing-registry and timeout behavior, and require external owner confirmation for deployed endpoints and authorization.
+  [warning] FACT-14 at architecture/engine.md:33: When no sampler or seed-dataset column exists, compilation inserts a drop-marked UUID sampler named _internal_row_id at the beginning of config.columns.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-14; technical-issue=TECH-001; source-locator=packages/data-designer-engine/src/data_designer/engine/compiler.py:46-72; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/compiler.py:46; uncertainty=The fallback branch was inspected but not executed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-14 (conflicting): When no sampler or seed-dataset column exists, compilation inserts a drop-marked UUID sampler named _internal_row_id at the beginning of config.columns.
+Qualification: The fallback branch was inspected but not executed.
+  Findings shown: 5 of 37 (severity, then id); 32 more: docsfab runs show 2e20a454-6692-48b9-814f-74f3f387c140 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:architecture/engine.md
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No commands or external-service probes were authorized or run; obligations describe inspected source paths, not observed execution or deployed support.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands or external-service probes were authorized or run; obligations describe inspected source paths, not observed execution or deployed support.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The inventory is bounded to the inspected engine implementation paths; repository discovery is incomplete, so additional material source behavior may remain unidentified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The inventory is bounded to the inspected engine implementation paths; repository discovery is incomplete, so additional material source behavior may remain unidentified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:architecture/engine.md
+  Limitation: review-finding-fact-metadata-omitted: 34
+  Limitation: review-finding-fact-source-partial: 86
+  Limitation: review-finding-location-partial: 13
+  Limitation: review-findings-duplicate: 28
+  Limitation: per-item codes counted above are listed by docsfab runs show 2e20a454-6692-48b9-814f-74f3f387c140 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: 35/100 (Red; threshold 90)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/2e20a454-6692-48b9-814f-74f3f387c140/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 82 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 56 host-owned metadata fields and derived 10 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No human or agent outcome attempt, delivered page, deterministic conformance, or approved product-model revision.
+  Limitation: No commands or external-service probes were authorized or run; obligations describe inspected source paths, not observed execution or deployed support.
+  Limitation: The documentation candidate was not inspected in this inventory-only phase.
+  Limitation: The inventory is bounded to the inspected engine implementation paths; repository discovery is incomplete, so additional material source behavior may remain unidentified.
+  Limitation: This run reviewed 1 of 167 tracked Markdown pages in the repository, not the whole documentation set.
+  Limitation: Product version, approved product reference model, delivered surface, and audience acceptance criteria were not supplied; inferred target context is not approval.
+  Limitation: No independent human or agent audience attempts ran; neither population has outcome evidence.
+  Limitation: Native documentation checks were unavailable; template audit mapped 0 of 1 pages; no rendered or delivery validation.
+  Limitation: Host-reported discovery remains incomplete with 82 recorded gaps; no exhaustive repository coverage claimed.
+  Limitation: Generator-base implementation and sync/async bridge are outside admitted technical verification.
+  Review findings: partial (37)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:0eda206f198a94a57b01ec382c04f59b6df05fa9b0fd39ee56056888c6be5cb1
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/2e20a454-6692-48b9-814f-74f3f387c140/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/2e20a454-6692-48b9-814f-74f3f387c140/quality-report.md
+
+SCAN
+  Repository scan: 20 finding(s); effective advisory.
+exit=0

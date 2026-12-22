@@ -1,0 +1,133 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 2d9935cf-c2f8-48b9-a01f-3530c4e36658: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 2d9935cf-c2f8-48b9-a01f-3530c4e36658: succeeded
+
+VERDICT
+  review-documentation 2d9935cf
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 2d9935cf-c2f8-48b9-a01f-3530c4e36658 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/2d9935cf-c2f8-48b9-a01f-3530c4e36658.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 2d9935cf-c2f8-48b9-a01f-3530c4e36658
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 16f0764b5f4ff64b2516f805bc96307a1034a834
+  Exit code: 0
+  Duration: 4m 17s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+REVIEW FINDINGS
+  Availability: partial (26)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:624c49e32fb9b35f76df44d9e312507494ab7a648014ba6454e757e4cd48652d
+  [warning] F-2 at doc/en/historical-notes.rst:4: Audit finding: entry from Further topics does not connect dated support statements to current deprecations; delivery impact not observed.
+  Identity: F-2; origin: agent
+  Evidence: doc/en/historical-notes.rst:4-5,135-139,189,245-246; doc/en/contents.rst:85-100: Page is labeled historical, but later present and future tense guidance remains unbounded.
+  Recommendation: Confirm intended historical-use outcome and verify on the delivered page that readers can distinguish dated guidance and reach current deprecations.
+  [warning] HIST-002 at doc/en/historical-notes.rst:135: The statement that the `pytest_funcarg__` prefix 'will remain supported' conflicts with the repository's deprecation page, which marks it removed in 4.0. The same historical page says at line 189 that another marking syntax is merely planned for removal in 4.0, while the deprecation page marks that syntax removed in 4.0. Readers consulting old code cannot reliably distinguish historical support from current guidance.
+  Identity: finding:review-documentation:HIST-002:2; origin: agent
+  Evidence: pytest-deprecations: doc/en/deprecations.rst:1142-1197; evaluate-document-quality F-1: doc/en/historical-notes.rst:135-139,186-189; doc/en/deprecations.rst:1142-1197: Editorial HIST-002 conflict; versionremoved directives and future-tense historical claims.
+  Recommendation: Bound both statements to their historical versions, state the removal status reflected in the deprecation page, and point readers to its replacement guidance.
+  [info] F-10 at pyproject.toml:8: TECH-001, environment-prerequisite: FACT-14: Package metadata declares both pytest and py.test scripts as pointing to pytest:console_main. Declared entry points were inspected; installed or published artifacts were not inspected. FACT-15: The package metadata declares requires-python as >=3.10. This is a metadata declaration, not an executed installation or an independently approved historical support policy. These current metadata facts are not established as required historical-page content.
+  Identity: F-10; origin: agent
+  Evidence: pyproject.toml:8-27,72-73; src/pytest/__init__.py:12-19; doc/en/historical-notes.rst:1-5: FACT-14 FACT-15 linked TECH-001; declarations only.; pyproject.toml:72-73: Source locator of admitted technical fact FACT-14, carried by the host from the admitted technical verification result.; pyproject.toml:8-27: Source locator of admitted technical fact FACT-15, carried by the host from the admitted technical verification result.
+  Recommendation: Determine FACT-14 and FACT-15 relevance against historical scope and verify artifacts or policy before requiring inclusion.
+  [info] F-5 at src/_pytest/config/__init__.py:172: TECH-001, input-representations, bounded current-source inventory, not proven required historical coverage: FACT-1: For a supplied plugins sequence, _prepareconfig passes string entries to consider_pluginarg and other entries to pluginmanager.register. Source inspected; plugin behavior after those calls was not executed or established. FACT-2: When main receives a path-like args value, _prepareconfig converts it to a one-element list containing its filesystem representation. Source inspected; this path w...
+  Identity: F-5; origin: agent
+  Evidence: src/_pytest/config/__init__.py:172-174,342-365; doc/en/historical-notes.rst:1-5: FACT-1 FACT-2 FACT-3 linked to TECH-001; current implementation, not historical scope proof.; src/_pytest/config/__init__.py:172-174: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; src/_pytest/config/__init__.py:354-365: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; src/_pytest/co...
+  Recommendation: Determine whether FACT-1, FACT-2, and FACT-3 belong in historical-note scope against an approved model before treating omissions as document defects.
+  [info] F-6 at src/_pytest/config/__init__.py:172: TECH-001, defaults-and-overrides: FACT-4: If main receives no args value, it uses sys.argv[1:]; a supplied args value takes precedence. Source inspected; no invocation was executed. FACT-5: When new_args is a Sequence containing --version exactly once, main writes the version line to stdout and returns ExitCode.OK before preparing configuration, even if other arguments are present. src/_pytest/config/__init__.py:185-189 was inspected; this path was not executed. These current facts are absent from the hi...
+  Identity: F-6; origin: agent
+  Evidence: src/_pytest/config/__init__.py:172-189; doc/en/historical-notes.rst:1-5: FACT-4 FACT-5 linked TECH-001 current source paths.; src/_pytest/config/__init__.py:185-189: Source locator of admitted technical fact FACT-5, carried by the host from the admitted technical verification result.
+  Recommendation: Verify historical-page relevance of FACT-4 and FACT-5 against the approved scope before requesting coverage.
+  Findings shown: 5 of 26 (severity, then id); 21 more: docsfab runs show 2d9935cf-c2f8-48b9-a01f-3530c4e36658 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:doc/en/historical-notes.rst
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Repository discovery is incomplete, and no commands, tests, installed artifacts, or historical releases were examined.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Repository discovery is incomplete, and no commands, tests, installed artifacts, or historical releases were examined.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:This bounded inventory describes inspected current-revision sources; the historical dates, earlier implementations, and version-specific claims relevant to the target are not established by them.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:This bounded inventory describes inspected current-revision sources; the historical dates, earlier implementations, and version-specific claims relevant to the target are not established by them.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:doc/en/historical-notes.rst
+  Limitation: review-finding-fact-source-partial: 40
+  Limitation: review-finding-location-partial: 10
+  Limitation: review-findings-duplicate: 15
+  Limitation: per-item codes counted above are listed by docsfab runs show 2d9935cf-c2f8-48b9-a01f-3530c4e36658 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/2d9935cf-c2f8-48b9-a01f-3530c4e36658/
+  Limitation: Repository discovery is incomplete (text, navigation; 296 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 47 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Approved versioned historical reference model, evidence revision, historical implementations, support policy, reader acceptance criteria, rendered delivery, and human and agent task attempts unavailable.
+  Limitation: Repository discovery is incomplete, and no commands, tests, installed artifacts, or historical releases were examined.
+  Limitation: This bounded inventory describes inspected current-revision sources; the historical dates, earlier implementations, and version-specific claims relevant to the target are not established by them.
+  Limitation: The technical fact inventory is bounded-not-proven; complete six-dimension accounting does not prove factual completeness.
+  Limitation: This run reviewed 1 of 291 tracked Markdown pages in the repository, not the whole documentation set; the approved target is an RST page.
+  Limitation: Host recorded 296 discovery gaps, including blocked navigation; observed toctree entry is not exhaustive discovery.
+  Limitation: No approved historical product model, evidence revision, declared product version, or historical release test is supplied.
+  Limitation: No rendered delivery, usable native RST check, link validation, or source delivery receipt; lint reports unsupported-format template mapping.
+  Limitation: No declared representative audience, frozen scenario oracle, or human or agent attempt ran.
+  Limitation: STYLE-001's claimed overview-link/title rule could not be verified from the review skill in this evaluation; keep as unverified question, not a confirmed style defect.
+  Limitation: No outcome, longitudinal evidence, specialist accessibility, global, safety, policy, or representation-parity review.
+  Limitation: No single staged rubric covers a historical-notes/release-notes page; concept, task, and HTTP API rubric weights cannot substitute.
+  Review findings: partial (26)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:624c49e32fb9b35f76df44d9e312507494ab7a648014ba6454e757e4cd48652d
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/2d9935cf-c2f8-48b9-a01f-3530c4e36658/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/2d9935cf-c2f8-48b9-a01f-3530c4e36658/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

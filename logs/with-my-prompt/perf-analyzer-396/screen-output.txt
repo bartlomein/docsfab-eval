@@ -1,0 +1,140 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run bb878714-b284-485d-976a-9883be5cfd9e: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run bb878714-b284-485d-976a-9883be5cfd9e: succeeded
+
+VERDICT
+  review-documentation bb878714
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show bb878714-b284-485d-976a-9883be5cfd9e --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/bb878714-b284-485d-976a-9883be5cfd9e.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: genai-perf/README.md
+  Constraint: evidence-only
+  Constraint: non-publication
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 270 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: bb878714-b284-485d-976a-9883be5cfd9e
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: b060a8f93699e8b80e4bd04ab60941dcc1c12793
+  Exit code: 0
+  Duration: 12m 37s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from docs/benchmarking.md at line 105. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+
+REVIEW FINDINGS
+  Availability: partial (30)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:abb6a52237d3cfa582baafe10b41a7585814d0e3ff2b1f17f1e42c9f77a95a2c
+  [warning] F-1 at genai-perf/README.md:724: TECH-001 FACT-19: README:724 --H conflicts with registered -H / --header. Argument parsing was not executed.
+  Identity: F-1; origin: agent
+  Evidence: genai-perf/README.md:724; genai-perf/genai_perf/parser.py:439-445: Incorrect flag.; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:362-368: Source locator of admitted technical fact FACT-19, carried by the host from the admitted technical verification result.; genai-perf/genai_perf/config/input/create_config.py:259-260: Source locator of admitted technical fact FACT-19, carried by the host from the admitted technical verification result.
+  Recommendation: Use -H or --header.
+  [warning] F-18 at genai-perf/README.md:82: TECH-018 FACT-30 omitted: non-checkpointed run needs configured Perf Analyzer executable, default perf_analyzer. Executable presence and an actual run were not verified.
+  Identity: F-18; origin: agent
+  Evidence: genai-perf/README.md:82-108; genai-perf/genai_perf/subcommand/subcommand.py:81-97: Prerequisite omitted.; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:239-245: Source locator of admitted technical fact FACT-30, carried by the host from the admitted technical verification result.; genai-perf/genai_perf/config/input/config_defaults.py:80-85: Source locator of admitted technical fact FACT-30, carried by the host from the admitted technical verification result.
+  Recommendation: Explain executable prerequisite.
+  [warning] F-3 at genai-perf/README.md:211: TECH-003 TECH-004 FACT-22 FACT-23: README:214 example uses 8002, unlike 9400 fallback for falsey configured URLs; unreachable URLs skipped. Collector setup was inspected; no metrics endpoint was contacted. Reachability and external exporter availability were not verified.
+  Identity: F-3; origin: agent
+  Evidence: genai-perf/README.md:211-246; genai-perf/genai_perf/subcommand/subcommand.py:196-217: Example inconsistency, not proof of generated template value.; genai-perf/genai_perf/constants.py:27-30: Source locator of admitted technical fact FACT-22, carried by the host from the admitted technical verification result.
+  Recommendation: Verify generated template, reconcile sample, explain fallback and reachability.
+  [warning] F-4 at genai-perf/README.md:507: TECH-003 TECH-004 FACT-22 FACT-23 FACT-31: README:507-509 overstates automatic GPU collection: falsey metrics URL list falls back to 9400, unreachable URLs are skipped and telemetry conditionally requires a reachable endpoint. Collector setup was inspected; no metrics endpoint was contacted. Reachability and external exporter availability were not verified. Exporter configuration and endpoint reachability were not verified.
+  Identity: F-4; origin: agent
+  Evidence: genai-perf/README.md:507-509; genai-perf/genai_perf/subcommand/subcommand.py:196-217: Conditional collection.
+  Recommendation: Qualify exporter availability and URL reachability.
+  [warning] F-5 at genai-perf/README.md:775: TECH-005 FACT-11: README:775-779 fixed default 10 differs from non-payload effective count: explicit measurement number or max(10, twice selected concurrency). Command generation not executed.
+  Identity: F-5; origin: agent
+  Evidence: genai-perf/README.md:775-779; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:380-414: Effective generated value differs.; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:256-272: Source locator of admitted technical fact FACT-11, carried by the host from the admitted technical verification result.; genai-perf/genai_perf/config/input/config_defaults.py:80-95: Source locator of admitted technical fact FACT-11, carried by the host from the admitted technical verification result.
+  Recommendation: Distinguish baseline and effective count.
+  Findings shown: 5 of 30 (severity, then id); 25 more: docsfab runs show bb878714-b284-485d-976a-9883be5cfd9e --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, external services, package installations, or generated artifacts were executed or observed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, external services, package installations, or generated artifacts were executed or observed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery was reported incomplete; uninspected implementations, examples, and integrations remain unverified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery was reported incomplete; uninspected implementations, examples, and integrations remain unverified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded inspection of selected implementation paths, not an exhaustive inventory of every claim on the target page.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded inspection of selected implementation paths, not an exhaustive inventory of every claim on the target page.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:genai-perf/README.md
+  Limitation: review-finding-fact-metadata-omitted: 20
+  Limitation: review-finding-fact-source-partial: 74
+  Limitation: review-finding-location-partial: 33
+  Limitation: review-findings-duplicate: 18
+  Limitation: per-item codes counted above are listed by docsfab runs show bb878714-b284-485d-976a-9883be5cfd9e --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/bb878714-b284-485d-976a-9883be5cfd9e/
+  Limitation: Repository discovery is incomplete (text, navigation; 10 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 80 host-owned metadata fields and derived 8 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Human/agent reader outcomes, delivery checks, product version, security/legal/accessibility review and a matching CLI rubric unavailable.
+  Limitation: No commands, external services, package installations, or generated artifacts were executed or observed.
+  Limitation: Repository discovery was reported incomplete; uninspected implementations, examples, and integrations remain unverified.
+  Limitation: This is a bounded inspection of selected implementation paths, not an exhaustive inventory of every claim on the target page.
+  Limitation: Six applicable fact dimensions remain bounded-not-proven, not exhaustive coverage.
+  Limitation: This run reviewed 1 of 27 tracked Markdown pages in the repository, not the whole documentation set.
+  Limitation: No native documentation checks available; template classified unmapped.
+  Limitation: No human or agent outcome attempts ran.
+  Limitation: Representative audience, scenarios, product release version and delivered rendering unavailable.
+  Limitation: CLI-reference rubric covering command, option, argument and exit-status contracts unavailable; API-reference-v0.1 requires HTTP endpoints/authentication/responses.
+  Review findings: partial (30)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:abb6a52237d3cfa582baafe10b41a7585814d0e3ff2b1f17f1e42c9f77a95a2c
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/bb878714-b284-485d-976a-9883be5cfd9e/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/bb878714-b284-485d-976a-9883be5cfd9e/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

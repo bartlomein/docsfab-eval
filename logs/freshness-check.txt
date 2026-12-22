@@ -1,0 +1,4 @@
+DocsFab commit: 7c7c950
+$ python3 packages/knowledge/skills/converge-documentation/scripts/check_freshness.py check
+error: cannot read JSON /opt/docsfab/.docsfab/reference-model/freshness.json: [Errno 2] No such file or directory: '/opt/docsfab/.docsfab/reference-model/freshness.json'
+exit code: 2

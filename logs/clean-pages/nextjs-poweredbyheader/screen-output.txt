@@ -1,0 +1,91 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run d9277bc4-4a73-409e-86f6-981c5a95a998: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: failed
+  run d9277bc4-4a73-409e-86f6-981c5a95a998: failed
+
+VERDICT
+  review-documentation d9277bc4
+    execution failed
+
+NEXT
+  docsfab runs show d9277bc4-4a73-409e-86f6-981c5a95a998 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Inspect the saved run for the failing step and coded rejection. Do not retry unchanged inference from this output.
+  Why: docsfab why d9277bc4-4a73-409e-86f6-981c5a95a998 --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/d9277bc4-4a73-409e-86f6-981c5a95a998.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: d9277bc4-4a73-409e-86f6-981c5a95a998
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: e242b0c38d59595776d08ce626e04a8934c09eb2
+  Exit code: 1
+  Duration: 1m 14s
+
+PRODUCT
+  Product disposition: unavailable
+  Product limitation: structured-product-outcome-unavailable
+  Product limitation: planner-diagnostic-unavailable
+  Planner diagnostic: unavailable
+
+LIMITATIONS
+  repository-inventory-content-index-incomplete
+  repository-inventory-entry-redacted
+  repository-inventory-unsupported-document-format
+  repository-inventory-unsupported-text-format
+  repository-inventory-max-entries-bound: 33698 exceeds repository.inventoryMaxEntries = 20000 count. Raise DOCSFAB_REPOSITORY_INVENTORY_MAX_ENTRIES to at least the tracked entry count to inventory the whole tree, or narrow the repository. A tree past the workspace export's ceiling also needs DOCSFAB_REPOSITORY_WORKSPACE_EXPORT_MAX_TREE_ENTRIES raised. Follow the named remediation.
+  credential-like-content: 100 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show d9277bc4-4a73-409e-86f6-981c5a95a998` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: unavailable (0)
+  Projector: docsfab-review-findings-v2
+  Artifact: none; source: admitted run-step summaries
+
+QUALITY
+  Quality: unavailable/not projected
+  Report: no retained evaluator report
+  Review findings: unavailable (0)
+  Review findings projector: docsfab-review-findings-v2
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: unavailable
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+
+SCAN
+  Repository scan: 104 finding(s); effective advisory.
+
+FAILURE
+  Run d9277bc4-4a73-409e-86f6-981c5a95a998 failed at step derive-source-obligations.
+  Failure class: operator-input (layer workflow, code source-authority-path-refused).
+  Tracked path "test/e2e/app-dir/test-template/{{ toFileName name }}/app/layout.tsx" cannot enter the original source authority: it uses { or } outside a whole-segment {name} placeholder. Rename it or stop tracking it, commit the change, and rerun the same command.
+
+DIAGNOSIS
+  Run d9277bc4-4a73-409e-86f6-981c5a95a998 failed at step derive-source-obligations: operator configuration (operator-input-refused).
+  Model: operator-configured-openai-compatible openai/gpt-6-sol; workflow review-documentation; created 2026-12-21T19:29:07.537Z.
+  What: Step derive-source-obligations failed without a recorded inference attempt.
+  Why: Step derive-source-obligations recorded failure class operator-input at layer workflow (code source-authority-path-refused).
+  Owner: operator configuration. The configured endpoint, credential, model, or request settings kept the request from being served, including a model the provider has retired. Rerunning unchanged cannot clear it.
+  Next: Correct the request, configuration, credential, or limit the saved run names, then rerun.
+  Evidence: outcome=failed failureClass=operator-input failureLayer=workflow rejectionSource=unavailable rejectionCode=unavailable
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where rowKind=step --where runId=d9277bc4-4a73-409e-86f6-981c5a95a998 --where stepId=derive-source-obligations --group-by outcome,rejectionSource,rejectionCode,rejectionLocation,failureClass,failureLayer
+  Limitation: recurrence-model-unavailable: The attempt recorded no provider or model, so recurrence is not reported; it would pool unrelated runs.
+  Source: this run's saved record, projected the way the run index stores it.
+  Full answer: docsfab why d9277bc4-4a73-409e-86f6-981c5a95a998 --state-dir /home/eval/.config/docsfab/.docsfab/runs (add --json for the docsfab-why envelope)
+exit=1

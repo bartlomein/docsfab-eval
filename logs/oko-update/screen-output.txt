@@ -1,0 +1,163 @@
+PREFLIGHT
+  change source: two-dot range to 849c3913ddcb31f9c8e7b6739662a13f68b8183f, 1 commit(s), 2 changed path(s)
+  checking project configuration
+  using default documentation roots; retaining a local result without project setup
+  running update-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 15842627-0391-4895-9438-f2a02a948b45: running
+  step plan-documentation: running
+  artifact context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c (input)
+  step plan-documentation: succeeded
+  step derive-source-obligations: running
+  artifact context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c (input)
+  artifact editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48 (input)
+  step derive-source-obligations: succeeded
+  step write-documentation: running
+  artifact context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c (input)
+  artifact editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48 (input)
+  step write-documentation: succeeded
+  step lint-documentation: running
+  artifact context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c (input)
+  artifact editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48 (input)
+  step lint-documentation: succeeded
+  step verify-technical-accuracy: running
+  artifact context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c (input)
+  artifact editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48 (input)
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  artifact context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c (input)
+  artifact editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48 (input)
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  artifact context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c (input)
+  artifact editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48 (input)
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  artifact context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c (input)
+  artifact editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48 (input)
+  step evaluate-document-quality: succeeded
+  run 15842627-0391-4895-9438-f2a02a948b45: succeeded
+
+VERDICT
+  update-documentation 15842627
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 15842627-0391-4895-9438-f2a02a948b45 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audience-exercise-not-run, bounded-technical-scope, commands-not-run, incomplete-repository-discovery, navigation-probe-blocked, navigation-validation-not-run, no-audience-attempt, rendered-output-not-assessed, unexecuted-repository-checks, unknown-reader-context-comparison, unverified-delivery (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request. The retained local patch does not resolve the wall; review it before any publish.
+
+PATCH
+  docs/configuration.md  +1/-1
+  docs/installation.md  +1/-1
+  docs/privacy.md  +1/-1
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/15842627-0391-4895-9438-f2a02a948b45.json
+  Patch: /home/eval/.config/docsfab/.docsfab/patches/15842627-0391-4895-9438-f2a02a948b45.patch
+  Patch digest: 99813c431e7b47a0223af19a9dbd8f0127d01a6fd3fe9d178e858cbd58495c0f
+
+INTENT
+  Admission: advisory (request-intent-target-missing)
+  Advisory: The request asks to write documentation but names no page. An update or a restructure records the reading as advisory, and the workflow chooses the pages.
+  Operation: update
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 218 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 15842627-0391-4895-9438-f2a02a948b45
+  Workflow: update-documentation
+  Repository: /work/repo
+  Revision: 849c3913ddcb31f9c8e7b6739662a13f68b8183f
+  Exit code: 0
+  Duration: 4m 47s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Product findings: audience-exercise-not-run,bounded-technical-scope,commands-not-run,experimental-quality-profile,incomplete-repository-discovery,insufficient-evidence,navigation-probe-blocked,navigation-validation-not-run,no-audience-attempt,rendered-output-not-assessed,unexecuted-repository-checks,unknown-reader-context-comparison,unverified-delivery
+  Product outcome evidence: artifact:derive-source-obligations:input:context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c,artifact:derive-source-obligations:input:editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48,artifact:evaluate-document-quality:input:context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c,artifact:evaluate-document-quality:input:editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48,artifact:evaluate-document-quality:output:editorial-decision:c96ab969071faf4b26a17d32a7850d4f7e3b1ac6cfea7f0ec416fa455116f8de,artifact:lint-documentation:input:context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c,artifact:lint-documentation:input:editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48,artifact:plan-documentation:input:context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c,artifact:plan-documentation:output:editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48,artifact:review-documentation:input:context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c,artifact:review-documentation:input:editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48,artifact:test-audience-understanding:input:context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c,artifact:test-audience-understanding:input:editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48,artifact:verify-technical-accuracy:input:context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c,artifact:verify-technical-accuracy:input:editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48,artifact:write-documentation:input:context-packet:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c,artifact:write-documentation:input:editorial-decision:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48,step:derive-source-obligations,step:evaluate-document-quality,step:lint-documentation,step:plan-documentation,step:review-documentation,step:test-audience-understanding,step:verify-technical-accuracy,step:write-documentation
+
+LIMITATIONS
+  repository-inventory-text-max-file-bytes-bound: 19855220 exceeds repository.inventoryTextMaxFileBytes = 8388608 bytes. Raise DOCSFAB_REPOSITORY_INVENTORY_TEXT_MAX_FILE_BYTES, or repository.inventoryTextMaxFileBytes in the host limits file, above the observed size of the largest left-out file (at most 536870887 bytes), then rerun the same command. Follow the named remediation. 5 tracked files were left out of the repository text index; the inventory records each by path.
+  content-index-incomplete: Broken internal target from README.md at line 102. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 17 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 15842627-0391-4895-9438-f2a02a948b45` lists each path, line, and rule.
+
+EDITORIAL
+  Editorial outcome: executed-update
+  Decision: update
+  Candidate evidence: artifact-digest:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48
+  Validated evidence: artifact-digest:c96ab969071faf4b26a17d32a7850d4f7e3b1ac6cfea7f0ec416fa455116f8de
+  Supporting evidence: context-packet:artifact-digest:5e1bfe30aa41204a196c72966160db469b8b0dab8e0941167ec1d25c0508765c
+  Supporting evidence: editorial-decision:artifact-digest:97db65d65d9f5e96130fbbf87d40450c94997903dce4c25d42feec449120fb48
+  Limitation: audience-exercise-not-run
+  Limitation: bounded-technical-scope
+  Limitation: commands-not-run
+  Limitation: incomplete-repository-discovery
+  Limitation: navigation-probe-blocked
+  Limitation: navigation-validation-not-run
+  Limitation: no-audience-attempt
+  Limitation: rendered-output-not-assessed
+  Limitation: unexecuted-repository-checks
+  Limitation: unknown-reader-context-comparison
+  Limitation: unverified-delivery
+
+REVIEW FINDINGS
+  Availability: partial (3)
+  Projector: docsfab-review-findings-v2
+  Artifact: none; source: admitted run-step summaries
+  [error] template:missing-required-heading at docs/installation.md: Missing a required H2 heading matching "(Install(ation)? )?Verification" for template installation-gfm.
+  Identity: template-audit:481668b4b3225bb9ac8e2e2f18d4182a43e78637a458fe3551173ad8ba67827e; origin: deterministic
+  Evidence: Template installation-gfm mapped by filename (installation); rule expects h2:(Install(ation)? )?Verification.
+  Recommendation: Add the section, or rename the existing section heading to match the template.
+  [error] template:missing-required-heading at docs/installation.md: Missing a required H2 heading matching "Install(ation)? Methods?" for template installation-gfm.
+  Identity: template-audit:c2077c48ed159046509d64112a7772e0c837465a16e208feb538dad46e4aa79a; origin: deterministic
+  Evidence: Template installation-gfm mapped by filename (installation); rule expects h2:Install(ation)? Methods?.
+  Recommendation: Add the section, or rename the existing section heading to match the template.
+  [error] template:missing-required-heading at docs/installation.md: Missing a required H2 heading matching "Prerequisites" for template installation-gfm.
+  Identity: template-audit:ddb9a96483b00f496c152bac364177041d215fbe24ed989115477684e2378f82; origin: deterministic
+  Evidence: Template installation-gfm mapped by filename (installation); rule expects h2:Prerequisites.
+  Recommendation: Add the section, or rename the existing section heading to match the template.
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:The inspected source diff establishes the rename in src/update.rs and tests/upgrade.rs; the inventory is bounded to its reader-facing effect, not every behavior proposed by the broader source-obligation ledger.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:The integration test source invokes the compiled oko binary against a local stand-in server (tests/upgrade.rs:18-20,66-103,158-169,304-316,356-357), but no tests, Cargo checks, or live-service requests were executed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The reported navigation-graph observation probe was blocked; this technical comparison does not validate navigation or rendered delivery.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:evaluate-document-quality
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/configuration.md
+  Limitation: template-conformance-unmapped:no-template-signal:docs/privacy.md
+
+QUALITY
+  Decision: insufficient-evidence
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 0
+  Report: artifact-digest:26eee3cee84017c0d7f4be67eabf7fc29cd0e5108f9ecc1d2a38b204f628aa74
+  Limitation: Repository discovery is incomplete (text, navigation; 8 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 20 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile caps decisions at insufficient-evidence while it remains experimental.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No admitted human or agent audience attempt, task outcome, or longitudinal observation.
+  Limitation: No executed repository-required checks, rendered delivery check, complete navigation probe, or release-version confirmation.
+  Limitation: No single rubric covers this mixed configuration reference, upgrade guidance, and privacy disclosure set. The task-guide rubric cannot be applied to the whole set; the API-reference rubric describes HTTP endpoints. `quality-score.json` and a rubric score are unavailable, not passed.
+  Limitation: The inspected source diff establishes the rename in src/update.rs and tests/upgrade.rs; the inventory is bounded to its reader-facing effect, not every behavior proposed by the broader source-obligation ledger.
+  Limitation: The integration test source invokes the compiled oko binary against a local stand-in server (tests/upgrade.rs:18-20,66-103,158-169,304-316,356-357), but no tests, Cargo checks, or live-service requests were executed.
+  Limitation: The reported navigation-graph observation probe was blocked; this technical comparison does not validate navigation or rendered delivery.
+  Limitation: FACT-001 through FACT-004 are a bounded six-dimension technical inventory, not proof that every material source fact was discovered; there are no linked technical issue IDs.
+  Limitation: The independent technical and editorial reviews report no issues, but their verification is limited to their declared scope.
+  Limitation: No immutable delivered candidate, authoritative versioned model for all claims, representative audience scenario, or admitted human or agent outcome was established in the audience prerequisite check.
+  Limitation: The ReaderContextV1 source comparison is unknown; the plan's stated comparison and inspected current source support the scoped rename but do not validate an exact delivered-version comparison.
+  Limitation: Repository discovery is incomplete, including the blocked navigation probe; other affected pages and complete delivery coverage remain unverified.
+  Limitation: The filename-based installation template audit failed, while configuration and privacy were unmapped; applicability of its missing-heading requirements is unresolved.
+  Limitation: No supported native documentation check or executed repository-required validation result was supplied.
+  Review findings: partial (3)
+  Review findings projector: docsfab-review-findings-v2
+
+SCAN
+  Repository scan: 37 finding(s); effective advisory.
+exit=0

@@ -1,0 +1,8 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+Review target selection failed: a named page is not a recognized regular documentation file at the selected revision. Use repository-relative Markdown paths or --context-path for one page.
+code: operator-error
+failure class: unknown (layer cli)
+Next action: Correct the reported condition, then retry the command.
+exit=1

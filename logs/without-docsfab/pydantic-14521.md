@@ -1,0 +1,9 @@
+I found these contradictions in `pydantic/config.py`:
+
+| Page line | What the page says | What the code does | Code evidence |
+|---|---|---|---|
+| 274 | The assignment `user.name = 123` is marked `(1)`, meaning validation happens there. | With `validate_assignment` unset, that assignment is **not** validated. The page’s own explanation labels this case `(2)`. | `pydantic/_internal/_config.py` (`validate_assignment=False`); `pydantic/main.py` (assignment handlers) |
+| 656, 658 | A field matching a protected string prefix or regex is “disallowed.” | A match without a collision with an existing member produces a **warning**; the field is allowed. An actual member collision raises an error. | `pydantic/_internal/_fields.py`, `_check_protected_namespaces` |
+| 658 | Protected-namespace regexes match the *entire* field name. | The check uses `Pattern.match()`, not `fullmatch()`. For example, a pattern `dog` also matches the start of `dog_name`. | `pydantic/_internal/_fields.py`, `_check_protected_namespaces` |
+| 711–717 | The second protected-namespace example gives the printed warning text, including quotes around `re.compile(...)` and trailing backticks on the suggested configurations. | The warning formats the compiled pattern with `{protected_namespace!r}`, without those surrounding quotes. Neither suggested configuration has a trailing backtick. Each warning also contains a blank line before its suggestion. | `pydantic/_internal/_fields.py`, `_check_protected_namespaces` |
+| 935–940 | Bare `repr(...)` calls are shown producing `"42"` and `"42.13"`. | Run as the shown Python script, those calls print **nothing**. Moreover, `repr` of the converted strings contains single quotes—for example, `repr('42')` is `"'42'"`, not `"42"`. | `pydantic-core/src/input/input_python.rs` (number-to-string coercion); `pydantic/config.py` (the example’s bare calls) |

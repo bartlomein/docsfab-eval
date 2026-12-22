@@ -1,0 +1,148 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run c36e40f2-0dca-406c-8b64-a753b6012409: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run c36e40f2-0dca-406c-8b64-a753b6012409: succeeded
+
+VERDICT
+  review-documentation c36e40f2
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show c36e40f2-0dca-406c-8b64-a753b6012409 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/c36e40f2-0dca-406c-8b64-a753b6012409.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: c36e40f2-0dca-406c-8b64-a753b6012409
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 5c15cbe3cb3d184e6651e768e41a481e59f345f5
+  Exit code: 0
+  Duration: 6m 22s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  repository-inventory-invalid-text-input: 1 tracked file was left out of the repository text index because it is not UTF-8 text, for example "tests/vendor/sigs.k8s.io/kustomize/kyaml/openapi/kubernetesapi/v1_21_2/swagger.pb"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.
+  content-index-incomplete: Broken internal anchor from README.md at line 37. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 5073 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 5073 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 5073 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 5073 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 5073 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 5073 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 5073 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 5073 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  credential-like-content: 13 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show c36e40f2-0dca-406c-8b64-a753b6012409` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (37)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:770f48229cf14e107ddf655d18ed464c68360f224b86e4cf5896ab84daebfb59
+  [warning] ED-001 at README.md:36: The table of contents presents Advanced Topics as a destination without a link or matching heading, and its Using CDI entry points to a fragment rather than the existing docs/cdi.md page. Readers cannot reliably navigate to that topic. This focused review covered 1 of 302 tracked Markdown pages, not the whole documentation set; repository-wide navigation remains unverified.
+  Identity: finding:review-documentation:ED-001:1; origin: agent
+  Evidence: README.md: README.md:35-43; evaluate-document-quality F-14: README.md:35-43; docs/cdi.md: ED-001 source-level navigation; rendered delivery unverified.
+  Recommendation: Make the Advanced Topics grouping correspond to an actual section or clearly label it as a grouping, and link Using CDI to docs/cdi.md.
+  [warning] ED-003 at README.md:826: The per-node labeling example displays a dash in –-overwrite that differs from the two-hyphen --overwrite flag used by the next example. A reader copying the first command cannot use it as the intended flag; this is a static text comparison, not an executed command.
+  Identity: finding:review-documentation:ED-003:3; origin: agent
+  Evidence: README.md: README.md:825-837; evaluate-document-quality F-16: README.md:825-837: ED-003 command comparison.
+  Recommendation: Use the same literal --overwrite flag spelling as the subsequent example.
+  [warning] ED-004 at README.md:830: The node-label example selects t4-config, but the preceding setup creates only config0 and config1. The page later says an unknown label value skips reconfiguration, so readers following these examples cannot achieve the illustrated per-node change.
+  Identity: finding:review-documentation:ED-004:4; origin: agent
+  Evidence: README.md: README.md:819-844; evaluate-document-quality F-17: README.md:770-844: ED-004 setup and example differ.
+  Recommendation: Use a configuration name created by the preceding example, or show readers how to create t4-config before selecting it.
+  [warning] ED-005 at README.md:1005: The standalone GPU Feature Discovery installation command disables the device plugin but does not enable GPU Feature Discovery. The page instructs readers to set gfd.enabled=true in the earlier deployment example, and the checked-in chart defaults gfd.enabled to false. Readers following the standalone command cannot obtain the stated component as written; no deployment was run for this review.
+  Identity: finding:review-documentation:ED-005:5; origin: agent
+  Evidence: deployments/helm/nvidia-device-plugin/values.yaml: deployments/helm/nvidia-device-plugin/values.yaml:109-111; evaluate-document-quality F-18: README.md:1000-1011; deployments/helm/nvidia-device-plugin/values.yaml:103-111: ED-005 missing required enablement.
+  Recommendation: Include the required GPU Feature Discovery enablement value in the standalone command and distinguish it from the device-plugin disablement value.
+  [warning] FACT-38 at README.md:650: Chart metadata declares chart version and app version 0.19.0.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-38; technical-issue=TECH-001; source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1-15; normalized-source-locator=deployments/helm/nvidia-device-plugin/Chart.yaml:1; uncertainty=These are local chart metadata declarations; no release repository or installed chart was inspected.; evaluate-document-quality F-1: README.md:650-676; deployments/helm/nvidia-device-plugin/Chart.yaml:1-15: TECH-001 FACT-39 version contrast, not proof of latest release.
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-38 (conflicting): Chart metadata declares chart version and app version 0.19.0.
+Qualification: These are local chart metadata declarations; no release repository or installed chart was inspected.
+  Findings shown: 5 of 37 (severity, then id); 32 more: docsfab runs show c36e40f2-0dca-406c-8b64-a753b6012409 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:README.md
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation and chart spans; incomplete repository discovery and unexamined paths prevent a completeness claim.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded to the inspected repository implementation and chart spans; incomplete repository discovery and unexamined paths prevent a completeness claim.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, tests, chart render, Kubernetes deployment, GPU, kubelet, CDI consumer, or MPS daemon were executed or observed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, tests, chart render, Kubernetes deployment, GPU, kubelet, CDI consumer, or MPS daemon were executed or observed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:No external configuration or owner-approved support policy was supplied; source declarations do not establish deployed behavior or supported environments.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:No external configuration or owner-approved support policy was supplied; source declarations do not establish deployed behavior or supported environments.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:README.md
+  Limitation: review-finding-fact-source-partial: 100
+  Limitation: review-finding-location-partial: 31
+  Limitation: review-findings-duplicate: 29
+  Limitation: per-item codes counted above are listed by docsfab runs show c36e40f2-0dca-406c-8b64-a753b6012409 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 2
+  Report: http://127.0.0.1:8787/reports/c36e40f2-0dca-406c-8b64-a753b6012409/
+  Limitation: Repository discovery is incomplete (structure, text, navigation; 20 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 71 host-owned metadata fields and derived 10 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Approved product version and external release, driver/toolkit compatibility, rendered delivery, deterministic checks, representative human and agent journeys, and support/security/accessibility assessment.
+  Limitation: Inventory is bounded to the inspected repository implementation and chart spans; incomplete repository discovery and unexamined paths prevent a completeness claim.
+  Limitation: No commands, tests, chart render, Kubernetes deployment, GPU, kubelet, CDI consumer, or MPS daemon were executed or observed.
+  Limitation: No external configuration or owner-approved support policy was supplied; source declarations do not establish deployed behavior or supported environments.
+  Limitation: Reviewed 1 of 302 tracked Markdown pages (README.md), not the whole documentation set; 20 discovery gaps remain.
+  Limitation: No approved published release/version boundary or external driver/toolkit compatibility evidence; README.md:71-78 and Chart.yaml:1-15.
+  Limitation: No native documentation checks executed; lint-documentation reports unavailable and README template unmapped.
+  Limitation: No representative human or agent attempts, locked reader-impact baseline, or outcome/longitudinal observations; test-audience-understanding did not run a participant.
+  Limitation: No rendered delivery, accessibility, global, security/privacy, legal/support, or human–agent parity assessment.
+  Limitation: No unambiguous rubric for mixed overview, quick start, configuration/CLI reference, and Helm procedures in README.md; score unavailable. The API-reference rubric requires HTTP endpoint/authentication/response, not CLI options or exit status.
+  Review findings: partial (37)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:770f48229cf14e107ddf655d18ed464c68360f224b86e4cf5896ab84daebfb59
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/c36e40f2-0dca-406c-8b64-a753b6012409/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/c36e40f2-0dca-406c-8b64-a753b6012409/quality-report.md
+
+SCAN
+  Repository scan: 14 finding(s); effective advisory.
+exit=0

@@ -1,0 +1,12 @@
+I found these contradictions in `source/isaaclab/isaaclab/actuators/actuator_pd.py`:
+
+| Page line | What the page says | What the code does instead |
+|---|---|---|
+| 49–50 | `ImplicitActuator` “does not implement any functionality and should not be used.” | `compute()` calculates and clips approximate effort, and the articulation instantiates and uses this class. See `actuator_pd.py:115–140` and `source/isaaclab/isaaclab/assets/articulation/articulation.py:1669–1700, 1816–1838`. |
+| 155 | Ideal PD torque uses **current minus desired** position and velocity. | It uses **desired minus current** for both errors. See `actuator_pd.py:188–191`. |
+| 165–171 | Ideal PD’s maximum torque is a motor maximum multiplied by a configured gear ratio. | The clip uses `effort_limit` directly; there is no gear-ratio parameter in this model. See `actuator_pd.py:192–193` and `source/isaaclab/isaaclab/actuators/actuator_base.py:364`. |
+| 214 | `saturation_effort` is the maximum torque **produced** at zero speed. | At zero speed, output is also capped by `effort_limit`. If that limit is lower, the motor cannot produce `saturation_effort`. See `actuator_pd.py:296–301`. |
+| 216–218 | The continuous-torque limit is a maximum that can be output “for a short period.” | The model applies `effort_limit` on every computation; it has no timer or short-duration allowance. See `actuator_pd.py:294–302`. |
+| 227–230, 239–243 | The displayed torque-speed equations, using instantaneous joint velocity, determine the applied torque. | Before evaluating them, the implementation clamps joint velocity to `±velocity_limit × (1 + effort_limit / saturation_effort)`. The displayed equations therefore do **not** describe the result outside that range. See `actuator_pd.py:267, 294–302`. |
+| 232–236 | The DC motor derives joint speed and torque limits from motor values using a gear ratio read from configuration. | It uses `velocity_limit`, `saturation_effort`, and `effort_limit` directly, with no gear-ratio conversion. See `actuator_pd.py:263–267, 296–300` and `source/isaaclab/isaaclab/actuators/actuator_cfg.py` (`DCMotorCfg`). |
+| 312–313 | A buffered “actuation value” is ultimately applied after the delay. | The buffers delay **position, velocity, and effort commands**; PD torque is calculated afterward using the *current* joint state. The computed actuation torque itself is not buffered. See `actuator_pd.py:362–367, 188–193`. |

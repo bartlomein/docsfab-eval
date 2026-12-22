@@ -1,0 +1,1534 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/components/auth/mcp-auth/mcp-auth-token-storage.md:125",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/components/auth/mcp-auth/mcp-service-account-auth.md:129",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/components/auth/mcp-auth/mcp-service-account-auth.md:209",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/extend/custom-components/custom-functions/per-user-functions.md:160",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/A2A/math_assistant_a2a/README.md:163",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/MCP/service_account_auth_mcp/README.md:86",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/MCP/simple_calculator_mcp/README.md:163",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/a365_example/scripts/get_a365_token.py:72",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/deploy/docker-compose.memmachine.yml:26",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/deploy/docker-compose.mysql.yml:25",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/finetuning/dpo_tic_tac_toe/README.md:122",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/auto_wrapper/langchain_deep_research/langgraph_deep_research.ipynb:122",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/haystack_deep_research_agent/README.md:50",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/nat_autogen_demo/README.md:92",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/nat_autogen_demo/src/nat_autogen_demo/configs/config.yml:45",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/strands_demo/bedrock_agentcore/README.md:577",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/front_ends/per_user_workflow/README.md:91",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/front_ends/simple_auth/tests/test_simple_auth.py:106",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/front_ends/simple_auth/tests/test_simple_auth.py:123",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/memory/memmachine/configuration.yml:53",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/memory/redis/tests/test_memory_redis.py:37",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/adding_tools_to_agents.ipynb:102",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/adding_tools_to_agents.ipynb:892",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/bringing_your_own_agent.ipynb:806",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/bringing_your_own_agent.ipynb:97",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/eval_atif_custom_evaluator.ipynb:65",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/eval_atif_standalone.ipynb:59",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/eval_harbor_atif_interop.ipynb:71",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/getting_started_with_nat.ipynb:99",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/hello_world.ipynb:71",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/mcp_setup_and_integration.ipynb:108",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/multi_agent_orchestration.ipynb:1153",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/multi_agent_orchestration.ipynb:122",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/observability_evaluation_and_profiling.ipynb:110",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/observability_evaluation_and_profiling.ipynb:1123",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/optimize_model_selection.ipynb:118",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/object_store/user_report/configs/config_mysql.yml:29",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a2a/tests/auth/test_credential_service.py:205",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a2a/tests/server/test_oauth_middleware.py:165",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a2a/tests/server/test_oauth_middleware.py:260",
+      "rule": "credential.jwt"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/front_end/register.py:54",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/front_end/worker.py:112",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/front_end/worker.py:184",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/tooling/register.py:327",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/tooling/service.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/tooling/tooling_config.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/front_end/test_integration.py:146",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/front_end/test_integration.py:633",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/front_end/test_registration.py:63",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/tooling/test_auth_integration.py:139",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/tooling/test_registration.py:108",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_adk/src/nat/plugins/adk/llm.py:257",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_adk/tests/test_adk_llm.py:37",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/src/nat/plugins/agno/tools/serp_api_tool.py:66",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/test_llm_agno.py:108",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/test_llm_agno.py:198",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/tools/test_serp_api_tool.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_autogen/tests/test_callback_handler_integration.py:393",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_autogen/tests/test_llm_autogen.py:1078",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_autogen/tests/test_llm_autogen.py:517",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/authentication/credential_validator/bearer_token_validator.py:77",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/authentication/http_basic_auth/http_basic_auth_provider.py:65",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/authentication/oauth2/oauth2_resource_server_config.py:128",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/data_models/authentication.py:64",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/data_models/user_info.py:174",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/websocket.py:105",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/retriever/nemo_retriever/retriever.py:64",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/runtime/user_manager.py:101",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/runtime/user_manager.py:123",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/authentication/test_oauth_resource_server_config.py:258",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/builder/test_component_utils.py:168",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/cli/cli_utils/test_config_override.py:138",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/data_models/test_common.py:473",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/auth_flow_handlers/mock_oauth2_server.py:129",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/auth_flow_handlers/test_oauth_security_tests.py:575",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/fastapi/test_streaming_session_context.py:73",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/test_message_validator.py:60",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/observability/processor/redaction/test_span_header_redaction_processor.py:401",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/runtime/test_user_manager.py:1468",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/runtime/test_user_manager.py:534",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/server/test_unified_api_server.py:577",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_crewai/src/nat/plugins/crewai/llm.py:85",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_data_flywheel/src/nat/plugins/data_flywheel/observability/register.py:53",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_fastmcp/src/nat/plugins/fastmcp/server/tool_converter.py:230",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_fastmcp/tests/server/test_per_user_workflow.py:482",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_fastmcp/tests/server/test_per_user_workflow.py:491",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_langchain/src/nat/plugins/langchain/tools/exa_internet_search.py:66",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_langchain/src/nat/plugins/langchain/tools/exa_internet_search.py:81",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/auth/auth_provider.py:451",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/auth/service_account/token_client.py:55",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/cli/commands.py:239",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/server/introspection_token_verifier.py:59",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/server/tool_converter.py:178",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_auth_flow_handler.py:32",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_auth_provider.py:57",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_service_account.py:40",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_token_storage.py:51",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/server/test_per_user_workflow.py:437",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/server/test_per_user_workflow.py:446",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/server/test_resource_bound_verifier.py:208",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:44",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/src/nat/plugins/opentelemetry/register.py:120",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/src/nat/plugins/opentelemetry/register.py:234",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/tests/observability/test_otlp_span_redaction_adapter_exporter.py:1252",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/tests/observability/test_otlp_span_redaction_adapter_exporter.py:1289",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_phoenix/src/nat/plugins/phoenix/register.py:39",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_rag/src/nat/plugins/rag/client.py:141",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_rag/tests/test_tools.py:160",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_semantic_kernel/src/nat/plugins/semantic_kernel/llm.py:149",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_strands/src/nat/plugins/strands/llm.py:184",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_strands/tests/test_strands_llm.py:200",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_test/src/nat/test/plugin.py:806",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test_data/docker-compose.services.yml:31",
+      "rule": "credential.metadata-assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 445661,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/95dfa4ba-5619-4c10-aaba-b608eee05c3c.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "0772a531b8d4b9b35f38bbc764d7a743fc46198a"
+    },
+    "runId": "95dfa4ba-5619-4c10-aaba-b608eee05c3c",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "e0af3d3dd7b0e3d7cb88b9ada8a44a10c55015526c42a57cada03104edd17b4c",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/95dfa4ba-5619-4c10-aaba-b608eee05c3c/index.html",
+    "url": "http://127.0.0.1:8787/reports/95dfa4ba-5619-4c10-aaba-b608eee05c3c/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:42:37.432Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 3,
+            "settled": 33,
+            "started": 33
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 33,
+          "started": 33
+        },
+        "usage": {
+          "cacheRead": 121993,
+          "cacheWrite": 30102,
+          "input": 21,
+          "output": 2452,
+          "total": 154568,
+          "turns": 7
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:44:29.440Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 13,
+          "started": 13
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 46,
+            "started": 46
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 46,
+          "started": 46
+        },
+        "usage": {
+          "cacheRead": 528720,
+          "cacheWrite": 53342,
+          "input": 39,
+          "output": 4689,
+          "total": 586790,
+          "turns": 13
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:46:24.363Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 8,
+          "started": 8
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 27,
+            "started": 27
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 27,
+          "started": 27
+        },
+        "usage": {
+          "cacheRead": 333548,
+          "cacheWrite": 57518,
+          "input": 24,
+          "output": 5084,
+          "total": 396174,
+          "turns": 8
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:47:07.454Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 21,
+            "started": 21
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 21,
+          "started": 21
+        },
+        "usage": {
+          "cacheRead": 131844,
+          "cacheWrite": 62998,
+          "input": 12,
+          "output": 4115,
+          "total": 198969,
+          "turns": 4
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:47:39.857Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 28,
+            "started": 28
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 28,
+          "started": 28
+        },
+        "usage": {
+          "cacheRead": 188814,
+          "cacheWrite": 45818,
+          "input": 21,
+          "output": 2340,
+          "total": 236993,
+          "turns": 7
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:47:54.935Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 11700,
+          "cacheWrite": 12391,
+          "input": 6,
+          "output": 434,
+          "total": 24531,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:49:16.608Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 5,
+            "started": 5
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 6,
+          "started": 6
+        },
+        "usage": {
+          "cacheRead": 70071,
+          "cacheWrite": 45518,
+          "input": 9,
+          "output": 14722,
+          "total": 130320,
+          "turns": 3
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from examples/frameworks/nat_autogen_demo/README.md at line 87. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 95dfa4ba-5619-4c10-aaba-b608eee05c3c --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-tool-evidence-limited, audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-tool-evidence-limited",
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "audit-tool-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-18:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-22:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-29:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-4:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-metadata-omitted:FACT-5:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/source/build-workflows/object-store.md",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: object_store.py:32-52,214-227 describes optional CLI group registration; the page makes no contradictory CLI-registration claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:214-227; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-52:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: object_store.py:92-108,159-171 describes CLI delete failures; the page makes no contradictory CLI-delete claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:159-171; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:92-108:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-ERROR-STATUS-RETRY-2: s3_object_store.py:95-124 specifies S3's conditional put and error translation; the page's duplicate-put description does not contradict it. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:95-124:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-ERROR-STATUS-RETRY-3: static.py:59-111 specifies HTTP error and delete statuses; the page does not state contradictory statuses. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-111:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The CLI declarations at object_store.py:113-119,146-150,180-222 concern commands the page does not describe; their absence is not a contradiction under this request. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:113-119; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:146-150; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:180-222:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:15:Rejected source obligation OBL-MUTABLE-STATE-1: object_store.py:128-140 describes CLI directory traversal; the page makes no contradictory CLI-upload claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:128-140:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:16:Rejected source obligation OBL-MUTABLE-STATE-2: s3_object_store.py:59-93 describes S3 lifecycle operations; the page makes no contradictory lifecycle claim. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-93:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:17:Repository discovery is incomplete; this is a bounded inspection of the cited implementation sources, not an exhaustive source inventory.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:18:The inspected CLI names a Redis plugin module, but this inventory does not establish that a Redis object-store implementation is available or installed.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, backend integrations, or HTTP requests were executed; source observations do not establish deployed behavior.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, backend integrations, or HTTP requests were executed; source observations do not establish deployed behavior.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: object_store.py:45-52 describes CLI option handling, but the page makes no contradictory CLI-default claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:45-52:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this is a bounded inspection of the cited implementation sources, not an exhaustive source inventory.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: mysql/object_store.py:27-58 declares optional defaults; the page's explicit MySQL values do not contradict them. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/object_store.py:27-58:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The inspected CLI names a Redis plugin module, but this inventory does not establish that a Redis object-store implementation is available or installed.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: s3/object_store.py:27-41 declares optional defaults; the page's explicit S3 values do not contradict them. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/object_store.py:27-41:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DESTINATION-AND-TRUST-1: object_store.py:55-81 describes CLI-upload metadata and transfer; the page makes no contradictory CLI-transfer claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:55-81:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: mysql_object_store.py:36-52,54-105 describes connection and schema initialization; the page's MySQL configuration does not contradict it. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-52; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DESTINATION-AND-TRUST-4: static.py:40-70 establishes POST path normalization; the page makes no contradictory path-normalization claim. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:40-57; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-70:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: mysql_object_store.py:36-40,54-105 establishes a valid bucket-name pattern and initialization needs; the page's my-bucket value satisfies the pattern and asserts no contradictory permissions. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-40; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: s3_object_store.py:59-84 describes conditional bucket creation; the page does not contradict that operation. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-84:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/source/build-workflows/object-store.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "broken-required-example"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 166 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 26 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No approved versioned product reference model, declared product version, or representative audience scenario and oracle.",
+      "No human or agent outcome attempts, rendered delivery checks, or runnable native checks.",
+      "No commands, backend integrations, or HTTP requests were executed; source observations do not establish deployed behavior.",
+      "Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: object_store.py:45-52 describes CLI option handling, but the page makes no contradictory CLI-default claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:45-52",
+      "Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: mysql/object_store.py:27-58 declares optional defaults; the page's explicit MySQL values do not contradict them. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/object_store.py:27-58",
+      "Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: s3/object_store.py:27-41 declares optional defaults; the page's explicit S3 values do not contradict them. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/object_store.py:27-41",
+      "Rejected source obligation OBL-DESTINATION-AND-TRUST-1: object_store.py:55-81 describes CLI-upload metadata and transfer; the page makes no contradictory CLI-transfer claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:55-81",
+      "Rejected source obligation OBL-DESTINATION-AND-TRUST-2: mysql_object_store.py:36-52,54-105 describes connection and schema initialization; the page's MySQL configuration does not contradict it. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-52; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105",
+      "Rejected source obligation OBL-DESTINATION-AND-TRUST-4: static.py:40-70 establishes POST path normalization; the page makes no contradictory path-normalization claim. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:40-57; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-70",
+      "Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: mysql_object_store.py:36-40,54-105 establishes a valid bucket-name pattern and initialization needs; the page's my-bucket value satisfies the pattern and asserts no contradictory permissions. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-40; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105",
+      "Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: s3_object_store.py:59-84 describes conditional bucket creation; the page does not contradict that operation. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-84",
+      "Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: object_store.py:32-52,214-227 describes optional CLI group registration; the page makes no contradictory CLI-registration claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:214-227; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-52",
+      "Rejected source obligation OBL-ERROR-STATUS-RETRY-1: object_store.py:92-108,159-171 describes CLI delete failures; the page makes no contradictory CLI-delete claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:159-171; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:92-108",
+      "Rejected source obligation OBL-ERROR-STATUS-RETRY-2: s3_object_store.py:95-124 specifies S3's conditional put and error translation; the page's duplicate-put description does not contradict it. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:95-124",
+      "Rejected source obligation OBL-ERROR-STATUS-RETRY-3: static.py:59-111 specifies HTTP error and delete statuses; the page does not state contradictory statuses. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-111",
+      "Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The CLI declarations at object_store.py:113-119,146-150,180-222 concern commands the page does not describe; their absence is not a contradiction under this request. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:113-119; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:146-150; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:180-222",
+      "Rejected source obligation OBL-MUTABLE-STATE-1: object_store.py:128-140 describes CLI directory traversal; the page makes no contradictory CLI-upload claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:128-140",
+      "Rejected source obligation OBL-MUTABLE-STATE-2: s3_object_store.py:59-93 describes S3 lifecycle operations; the page makes no contradictory lifecycle claim. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-93",
+      "Repository discovery is incomplete; this is a bounded inspection of the cited implementation sources, not an exhaustive source inventory.",
+      "The inspected CLI names a Redis plugin module, but this inventory does not establish that a Redis object-store implementation is available or installed.",
+      "The admitted six-dimension fact inventory is bounded-not-proven; no exhaustive frozen-source comparison is established.",
+      "Reviewed 1 of 311 tracked Markdown pages, not the whole documentation set; 166 discovery gaps remain.",
+      "No approved audience profile, versioned product model, or declared product version; audience outcomes are absent.",
+      "No runnable checks or rendered delivery observations; native checks unavailable and template mapping unmapped.",
+      "The page mixes concept, procedure, and interface/HTTP reference, so no single staged content-type rubric safely covers the entire target; quality-score.json unavailable."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "44c8993f0bf7cb614f7d2bbd17fd6c9c20ceb9a0bf59bbd1f4dc2b9faee44f77",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "0772a531b8d4b9b35f38bbc764d7a743fc46198a",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 166 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 26 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "No approved versioned product reference model, declared product version, or representative audience scenario and oracle.",
+      "No human or agent outcome attempts, rendered delivery checks, or runnable native checks.",
+      "No commands, backend integrations, or HTTP requests were executed; source observations do not establish deployed behavior.",
+      "Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: object_store.py:45-52 describes CLI option handling, but the page makes no contradictory CLI-default claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:45-52",
+      "Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: mysql/object_store.py:27-58 declares optional defaults; the page's explicit MySQL values do not contradict them. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/object_store.py:27-58",
+      "Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: s3/object_store.py:27-41 declares optional defaults; the page's explicit S3 values do not contradict them. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/object_store.py:27-41",
+      "Rejected source obligation OBL-DESTINATION-AND-TRUST-1: object_store.py:55-81 describes CLI-upload metadata and transfer; the page makes no contradictory CLI-transfer claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:55-81",
+      "Rejected source obligation OBL-DESTINATION-AND-TRUST-2: mysql_object_store.py:36-52,54-105 describes connection and schema initialization; the page's MySQL configuration does not contradict it. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-52; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105",
+      "Rejected source obligation OBL-DESTINATION-AND-TRUST-4: static.py:40-70 establishes POST path normalization; the page makes no contradictory path-normalization claim. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:40-57; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-70",
+      "Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: mysql_object_store.py:36-40,54-105 establishes a valid bucket-name pattern and initialization needs; the page's my-bucket value satisfies the pattern and asserts no contradictory permissions. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-40; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105",
+      "Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: s3_object_store.py:59-84 describes conditional bucket creation; the page does not contradict that operation. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-84",
+      "Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: object_store.py:32-52,214-227 describes optional CLI group registration; the page makes no contradictory CLI-registration claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:214-227; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-52",
+      "Rejected source obligation OBL-ERROR-STATUS-RETRY-1: object_store.py:92-108,159-171 describes CLI delete failures; the page makes no contradictory CLI-delete claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:159-171; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:92-108",
+      "Rejected source obligation OBL-ERROR-STATUS-RETRY-2: s3_object_store.py:95-124 specifies S3's conditional put and error translation; the page's duplicate-put description does not contradict it. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:95-124",
+      "Rejected source obligation OBL-ERROR-STATUS-RETRY-3: static.py:59-111 specifies HTTP error and delete statuses; the page does not state contradictory statuses. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-111",
+      "Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The CLI declarations at object_store.py:113-119,146-150,180-222 concern commands the page does not describe; their absence is not a contradiction under this request. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:113-119; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:146-150; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:180-222",
+      "Rejected source obligation OBL-MUTABLE-STATE-1: object_store.py:128-140 describes CLI directory traversal; the page makes no contradictory CLI-upload claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:128-140",
+      "Rejected source obligation OBL-MUTABLE-STATE-2: s3_object_store.py:59-93 describes S3 lifecycle operations; the page makes no contradictory lifecycle claim. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-93",
+      "Repository discovery is incomplete; this is a bounded inspection of the cited implementation sources, not an exhaustive source inventory.",
+      "The inspected CLI names a Redis plugin module, but this inventory does not establish that a Redis object-store implementation is available or installed.",
+      "The admitted six-dimension fact inventory is bounded-not-proven; no exhaustive frozen-source comparison is established.",
+      "Reviewed 1 of 311 tracked Markdown pages, not the whole documentation set; 166 discovery gaps remain.",
+      "No approved audience profile, versioned product model, or declared product version; audience outcomes are absent.",
+      "No runnable checks or rendered delivery observations; native checks unavailable and template mapping unmapped.",
+      "The page mixes concept, procedure, and interface/HTTP reference, so no single staged content-type rubric safely covers the entire target; quality-score.json unavailable."
+    ]
+  },
+  "resultSha256": "9da940c17103fccb270bc0a3f4b4eb56802ee77e2537d1e30dc928608f1f94a7",
+  "reviewFindings": [
+    {
+      "code": "F-1",
+      "evidence": "docs/source/build-workflows/object-store.md:180-190; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-79,113-124: FACT-4 linked TECH-001; editorial OBJ-002. Raw body does not supply required uploaded file field; POST calls put and PUT calls upsert.; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:113-136: Source locator of admitted technical fact FACT-4, carried by the host from the admitted technical verification result.; packages/nvidia_nat_core/src/nat/front...",
+      "id": "F-1",
+      "line": 180,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Both upload examples send multipart file field to the configured frontend while preserving POST create-only and PUT upsert semantics; independently verify requests.",
+      "severity": "error",
+      "summary": "TECH-001, OBJ-002, FACT-4: page lines 182 and 190 use curl --data-binary; POST and PUT require a file UploadFile parameter and read it. Uncertainty: Handler declarations inspected at static.py:59-78; the curl requests were not executed."
+    },
+    {
+      "code": "F-2",
+      "evidence": "docs/source/build-workflows/object-store.md:159-194; packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:50-65; packages/nvidia_nat_core/src/nat/front_ends/fastapi/fastapi_front_end_config.py:236-238: FACT-11 linked TECH-001; editorial OBJ-003. S3 endpoint_url is passed to S3 client, not the FastAPI listener.; packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35-81: Source locator of admitted technical fact FACT-11, carried by the host from the admitted technical verification result.",
+      "id": "F-2",
+      "line": 159,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "All four curl requests target configured FastAPI listener, default port 8000 for shown configuration; leave 9000 as storage endpoint and verify requests.",
+      "severity": "error",
+      "summary": "TECH-001, OBJ-003, FACT-11: page lines 182, 186, 190, 194 send FastAPI /static requests to localhost:9000, configured as S3 storage endpoint; FastAPI defaults to localhost:8000. Uncertainty: S3 client construction inspected at s3_object_store.py:35-81; neither server nor curl was run."
+    },
+    {
+      "code": "F-3",
+      "evidence": "docs/source/build-workflows/object-store.md:81-87; packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:29-55,74-76: FACT-9 linked TECH-002; editorial OBJ-001. Factory yields InMemoryObjectStore without consuming config.; packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:29-55: Source locator of admitted technical fact FACT-9, carried by the host from the admitted technical verification result.",
+      "id": "F-3",
+      "line": 81,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Remove bucket_name from the in-memory example or state explicitly that it is unused; check example against configuration loading.",
+      "severity": "warning",
+      "summary": "TECH-002, OBJ-001, FACT-9: page line 86 supplies bucket_name for the in-memory store, but its config has no bucket_name field and instance dictionary has no bucket selection. Uncertainty: Configuration and implementation inspected at in_memory_object_store.py:29-55; configuration loading was not executed."
+    },
+    {
+      "code": "OBJ-001",
+      "evidence": "repository-source:in-memory-object-store: packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:29-43",
+      "id": "finding:review-documentation:OBJ-001:1",
+      "line": 86,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Remove `bucket_name` from the in-memory example or explicitly identify it as unused by that provider.",
+      "severity": "warning",
+      "summary": "The in-memory configuration sets `bucket_name: my-bucket`, implying that the setting selects a bucket. The in-memory configuration class defines no bucket setting, and the implementation stores objects by key in a single in-memory dictionary. A reader cannot use this example to configure bucket separation."
+    },
+    {
+      "code": "OBJ-002",
+      "evidence": "repository-source:static-file-routes: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-78",
+      "id": "finding:review-documentation:OBJ-002:2",
+      "line": 182,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Show file uploads using the required multipart `file` field for both PUT and POST, retaining their distinct upsert and create-only behavior.",
+      "severity": "warning",
+      "summary": "The PUT command at line 182 and POST command at line 190 send raw bytes with `--data-binary`. Both FastAPI handlers instead require an uploaded `file` parameter and read that uploaded file. Readers following either command cannot perform the documented upload as written."
+    },
+    {
+      "code": "OBJ-003",
+      "evidence": "repository-source:fastapi-front-end-config: packages/nvidia_nat_core/src/nat/front_ends/fastapi/fastapi_front_end_config.py:236-238",
+      "id": "finding:review-documentation:OBJ-003:3",
+      "line": 182,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Point all four curl commands at the FastAPI front-end address and port, using port 8000 for the configuration shown; keep port 9000 only as the S3 endpoint URL.",
+      "severity": "warning",
+      "summary": "All four curl commands at lines 182, 186, 190, and 194 address port 9000, which the preceding configuration assigns to the S3-compatible storage endpoint. The configured FastAPI front end defaults to port 8000, so these commands target the storage service rather than the documented `/static/` routes. This focused review covers 1 of 311 tracked Markdown pages, not the whole documentation set."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-001; source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:113-136; normalized-source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:113; source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-78; normalized-source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 180,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-5 (conflicting): POST and PUT handlers require a file UploadFile parameter and read its contents; the page's --data-binary curl examples do not supply a file upload parameter.\nQualification: Handler signatures were inspected; the example requests were not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-19 (conflicting): The S3 store passe...",
+      "severity": "error",
+      "summary": "POST and PUT handlers require a file UploadFile parameter and read its contents; the page's --data-binary curl examples do not supply a file upload parameter."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-001; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35-81; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35; uncertainty=Client construction and route registration were inspected; neither server nor curl was run.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 180,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-5 (conflicting): POST and PUT handlers require a file UploadFile parameter and read its contents; the page's --data-binary curl examples do not supply a file upload parameter.\nQualification: Handler signatures were inspected; the example requests were not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-19 (conflicting): The S3 store passe...",
+      "severity": "error",
+      "summary": "The S3 store passes a configured endpoint_url to its S3 client; it does not set the FastAPI address, so the page's curl requests to the configured S3 endpoint port do not target the declared FastAPI static-file routes."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-001; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35-81; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35; uncertainty=Calls inspected; service responses and permissions were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "line": 180,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-5 (conflicting): POST and PUT handlers require a file UploadFile parameter and read its contents; the page's --data-binary curl examples do not supply a file upload parameter.\nQualification: Handler signatures were inspected; the example requests were not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-19 (conflicting): The S3 store passe...",
+      "severity": "error",
+      "summary": "On entry, the S3 store checks its configured bucket and attempts creation if head_bucket raises ClientError with code 404."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-002; source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:29-55; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:29; uncertainty=Configuration and implementation were inspected; configuration loading was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 81,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-15 (conflicting): InMemoryObjectStoreConfig declares no bucket_name field and InMemoryObjectStore stores items in its instance dictionary; the example's bucket_name does not select an in-memory bucket.\nQualification: Configuration and implementation were inspected; configuration loading was not executed.",
+      "severity": "info",
+      "summary": "InMemoryObjectStoreConfig declares no bucket_name field and InMemoryObjectStore stores items in its instance dictionary; the example's bucket_name does not select an in-memory bucket."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-003; source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:113-119; normalized-source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:113; source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:146-150; normalized-source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:146",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 76,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The object-store CLI defines upload with one existing local directory argument and delete with one or more key arguments; its S3, MySQL, and Redis groups declare their respective options and a required bucket_name argument.\nQualification: CLI declarations inspected; command registration and invocation were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omit...",
+      "severity": "info",
+      "summary": "The object-store CLI defines upload with one existing local directory argument and delete with one or more key arguments; its S3, MySQL, and Redis groups declare their respective options and a required bucket_name argument."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-003; source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:45-52; normalized-source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:45; uncertainty=Construction path inspected; CLI was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 76,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The object-store CLI defines upload with one existing local directory argument and delete with one or more key arguments; its S3, MySQL, and Redis groups declare their respective options and a required bucket_name argument.\nQualification: CLI declarations inspected; command registration and invocation were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omit...",
+      "severity": "info",
+      "summary": "CLI configuration removes unspecified options with value None before constructing the store configuration, leaving its declared defaults in place."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-003; source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:128-140; normalized-source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:128; uncertainty=Loop inspected; filesystem traversal and uploads were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "line": 76,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The object-store CLI defines upload with one existing local directory argument and delete with one or more key arguments; its S3, MySQL, and Redis groups declare their respective options and a required bucket_name argument.\nQualification: CLI declarations inspected; command registration and invocation were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omit...",
+      "severity": "info",
+      "summary": "CLI upload recursively visits files under the supplied directory and uses each file's relative POSIX path as its object key."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-003; source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:55-81; normalized-source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:55; uncertainty=Read and upsert calls inspected; no file or remote service was accessed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:4",
+      "line": 76,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The object-store CLI defines upload with one existing local directory argument and delete with one or more key arguments; its S3, MySQL, and Redis groups declare their respective options and a required bucket_name argument.\nQualification: CLI declarations inspected; command registration and invocation were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omit...",
+      "severity": "info",
+      "summary": "CLI upload reads local file bytes and sends them to the selected store with guessed content type and metadata for filename, size, extension, and timestamp."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-003; source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:159-171; normalized-source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:159; source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:92-108; normalized-source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:92",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:5",
+      "line": 76,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The object-store CLI defines upload with one existing local directory argument and delete with one or more key arguments; its S3, MySQL, and Redis groups declare their respective options and a required bucket_name argument.\nQualification: CLI declarations inspected; command registration and invocation were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omit...",
+      "severity": "info",
+      "summary": "CLI delete continues after individual key failures, returns 1 if any failed, and the command decorator converts a nonzero return into a ClickException."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-003; source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:214-227; normalized-source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:214; source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-52; normalized-source-locator=packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:6",
+      "line": 76,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The object-store CLI defines upload with one existing local directory argument and delete with one or more key arguments; its S3, MySQL, and Redis groups declare their respective options and a required bucket_name argument.\nQualification: CLI declarations inspected; command registration and invocation were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omit...",
+      "severity": "info",
+      "summary": "The CLI adds an S3, MySQL, or Redis command group only if importing that group's configured module succeeds; ImportError skips the group."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-004; source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/object_store.py:27-58; normalized-source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/object_store.py:27; uncertainty=Declarations inspected; environment values and connection behavior were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 100,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): MySQL configuration requires bucket_name; host defaults to NAT_MYSQL_OBJECT_STORE_HOST or localhost, port to NAT_MYSQL_OBJECT_STORE_PORT or 3306, and username and password default from their corresponding NAT_MYSQL_OBJECT_STORE environment variables.\nQualification: Declarations inspected; environment values and connection behavior were not verified.\n\nDocument this source-supported behavior and preserve its qua...",
+      "severity": "info",
+      "summary": "MySQL configuration requires bucket_name; host defaults to NAT_MYSQL_OBJECT_STORE_HOST or localhost, port to NAT_MYSQL_OBJECT_STORE_PORT or 3306, and username and password default from their corresponding NAT_MYSQL_OBJECT_STORE environment variables."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-004; source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-52; normalized-source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36; source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105; normalized-source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 100,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): MySQL configuration requires bucket_name; host defaults to NAT_MYSQL_OBJECT_STORE_HOST or localhost, port to NAT_MYSQL_OBJECT_STORE_PORT or 3306, and username and password default from their corresponding NAT_MYSQL_OBJECT_STORE environment variables.\nQualification: Declarations inspected; environment values and connection behavior were not verified.\n\nDocument this source-supported behavior and preserve its qua...",
+      "severity": "info",
+      "summary": "The MySQL implementation connects using configured host, port, username, and password, and initializes a schema named bucket_<bucket_name> with object_meta and object_data tables."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-004; source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-40; normalized-source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36; source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105; normalized-source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 100,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): MySQL configuration requires bucket_name; host defaults to NAT_MYSQL_OBJECT_STORE_HOST or localhost, port to NAT_MYSQL_OBJECT_STORE_PORT or 3306, and username and password default from their corresponding NAT_MYSQL_OBJECT_STORE environment variables.\nQualification: Declarations inspected; environment values and connection behavior were not verified.\n\nDocument this source-supported behavior and preserve its qua...",
+      "severity": "info",
+      "summary": "A MySQL store requires a bucket_name matching [A-Za-z0-9_-]+ and a connection able to initialize its schema and tables."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-005; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/object_store.py:27-41; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/object_store.py:27; uncertainty=Declarations inspected; environment values and connection behavior were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 89,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): S3 configuration requires bucket_name; endpoint_url and region default to None, while access_key and secret_key defaults are read from NAT_S3_OBJECT_STORE_ACCESS_KEY and NAT_S3_OBJECT_STORE_SECRET_KEY.\nQualification: Declarations inspected; environment values and connection behavior were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): Entering the...",
+      "severity": "info",
+      "summary": "S3 configuration requires bucket_name; endpoint_url and region default to None, while access_key and secret_key defaults are read from NAT_S3_OBJECT_STORE_ACCESS_KEY and NAT_S3_OBJECT_STORE_SECRET_KEY."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-005; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-93; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59; uncertainty=Calls inspected; S3 responses and bucket creation were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "line": 89,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): S3 configuration requires bucket_name; endpoint_url and region default to None, while access_key and secret_key defaults are read from NAT_S3_OBJECT_STORE_ACCESS_KEY and NAT_S3_OBJECT_STORE_SECRET_KEY.\nQualification: Declarations inspected; environment values and connection behavior were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): Entering the...",
+      "severity": "info",
+      "summary": "Entering the S3 store opens a client and checks for a bucket, creating it only when head_bucket raises ClientError with code 404; exit clears its client and context references."
+    },
+    {
+      "code": "FACT-28",
+      "evidence": "source-fact=FACT-28; technical-issue=TECH-005; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-84; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59; uncertainty=Calls inspected; credentials, permissions, and service responses were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "line": 89,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): S3 configuration requires bucket_name; endpoint_url and region default to None, while access_key and secret_key defaults are read from NAT_S3_OBJECT_STORE_ACCESS_KEY and NAT_S3_OBJECT_STORE_SECRET_KEY.\nQualification: Declarations inspected; environment values and connection behavior were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): Entering the...",
+      "severity": "info",
+      "summary": "S3 initialization requires a client able to check the configured bucket and, on a 404 response, create it."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-006; source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-111; normalized-source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59; uncertainty=Handlers inspected; HTTP responses were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 179,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): Static-file POST maps KeyAlreadyExistsError to HTTP 409; GET and DELETE map NoSuchKeyError to HTTP 404, and successful DELETE returns status 204.\nQualification: Handlers inspected; HTTP responses were not observed.",
+      "severity": "info",
+      "summary": "Static-file POST maps KeyAlreadyExistsError to HTTP 409; GET and DELETE map NoSuchKeyError to HTTP 404, and successful DELETE returns status 204."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-007; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:95-124; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:95; uncertainty=Branch inspected; service responses were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 201,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): S3 put sends IfNoneMatch='*', translates a ClientError carrying HTTP status 412 to KeyAlreadyExistsError, and reraises other ClientErrors.\nQualification: Branch inspected; service responses were not observed.",
+      "severity": "info",
+      "summary": "S3 put sends IfNoneMatch='*', translates a ClientError carrying HTTP status 412 to KeyAlreadyExistsError, and reraises other ClientErrors."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:9e5d1d2fbfd9b1b57a04630e38449916885c1f8cdc157c0757e3ae7ac6af5bd6",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-18:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-22:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-29:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-4:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-metadata-omitted:FACT-5:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/source/build-workflows/object-store.md",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: object_store.py:32-52,214-227 describes optional CLI group registration; the page makes no contradictory CLI-registration claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:214-227; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-52:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: object_store.py:92-108,159-171 describes CLI delete failures; the page makes no contradictory CLI-delete claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:159-171; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:92-108:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-ERROR-STATUS-RETRY-2: s3_object_store.py:95-124 specifies S3's conditional put and error translation; the page's duplicate-put description does not contradict it. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:95-124:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-ERROR-STATUS-RETRY-3: static.py:59-111 specifies HTTP error and delete statuses; the page does not state contradictory statuses. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-111:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The CLI declarations at object_store.py:113-119,146-150,180-222 concern commands the page does not describe; their absence is not a contradiction under this request. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:113-119; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:146-150; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:180-222:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:15:Rejected source obligation OBL-MUTABLE-STATE-1: object_store.py:128-140 describes CLI directory traversal; the page makes no contradictory CLI-upload claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:128-140:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:16:Rejected source obligation OBL-MUTABLE-STATE-2: s3_object_store.py:59-93 describes S3 lifecycle operations; the page makes no contradictory lifecycle claim. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-93:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:17:Repository discovery is incomplete; this is a bounded inspection of the cited implementation sources, not an exhaustive source inventory.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:18:The inspected CLI names a Redis plugin module, but this inventory does not establish that a Redis object-store implementation is available or installed.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, backend integrations, or HTTP requests were executed; source observations do not establish deployed behavior.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, backend integrations, or HTTP requests were executed; source observations do not establish deployed behavior.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: object_store.py:45-52 describes CLI option handling, but the page makes no contradictory CLI-default claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:45-52:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this is a bounded inspection of the cited implementation sources, not an exhaustive source inventory.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: mysql/object_store.py:27-58 declares optional defaults; the page's explicit MySQL values do not contradict them. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/object_store.py:27-58:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The inspected CLI names a Redis plugin module, but this inventory does not establish that a Redis object-store implementation is available or installed.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: s3/object_store.py:27-41 declares optional defaults; the page's explicit S3 values do not contradict them. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/object_store.py:27-41:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DESTINATION-AND-TRUST-1: object_store.py:55-81 describes CLI-upload metadata and transfer; the page makes no contradictory CLI-transfer claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:55-81:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: mysql_object_store.py:36-52,54-105 describes connection and schema initialization; the page's MySQL configuration does not contradict it. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-52; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DESTINATION-AND-TRUST-4: static.py:40-70 establishes POST path normalization; the page makes no contradictory path-normalization claim. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:40-57; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-70:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: mysql_object_store.py:36-40,54-105 establishes a valid bucket-name pattern and initialization needs; the page's my-bucket value satisfies the pattern and asserts no contradictory permissions. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-40; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: s3_object_store.py:59-84 describes conditional bucket creation; the page does not contradict that operation. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-84:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/source/build-workflows/object-store.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

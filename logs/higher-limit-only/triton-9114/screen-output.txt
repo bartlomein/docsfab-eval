@@ -1,0 +1,157 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 123bfdfc-664b-47a5-b456-97382ba14f13: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 123bfdfc-664b-47a5-b456-97382ba14f13: succeeded
+
+VERDICT
+  review-documentation 123bfdfc
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 123bfdfc-664b-47a5-b456-97382ba14f13 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/123bfdfc-664b-47a5-b456-97382ba14f13.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 123bfdfc-664b-47a5-b456-97382ba14f13
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 45ac51335c8a510d809c45b546af4055d064af57
+  Exit code: 0
+  Duration: 4m 56s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  repository-inventory-invalid-text-input: 10 tracked files were left out of the repository text index because they are not UTF-8 text, for example "qa/L0_model_config/autofill_noplatform/onnx/bad_input_dims/1/model.onnx", "qa/L0_model_config/autofill_noplatform/onnx/bad_max_batch_size/1/model.onnx", "qa/L0_model_config/autofill_noplatform/onnx/bad_output_dims/1/model.onnx"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.
+  content-index-incomplete: Broken internal anchor from .github/PULL_REQUEST_TEMPLATE/pull_request_template_external_contrib.md at line 5. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  credential-like-content: 6 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 123bfdfc-664b-47a5-b456-97382ba14f13` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (42)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:9f7c33beaf6e0f66b476b8ab6b1ae4cf7269454eededc7e48fba8c5d907412bf
+  [warning] F-1 at docs/customization_guide/build.md:187: TECH-001: FACT-4 conflicting: repeated --docker-build-secret specs are parsed into key=value fields and only id/src/source/env/type are forwarded; Docker's acceptance of any forwarded specification was not tested. FACT-24 conflicting: apt_sources prefixes matching apt-get update RUN instructions with an optional secret mount and specified or default target; Secret availability, Docker mount behavior, and package-mirror access were not verified.
+  Identity: F-1; origin: agent
+  Evidence: docs/customization_guide/build.md:187-219; build.py:864-918; build.py:921-959; build.py:1767-1774; build.py:1900-1913: Source comparison: not all Docker secret forms are forwarded or guaranteed to mount.; build.py:2724-2743: Source locator of admitted technical fact FACT-4, carried by the host from the admitted technical verification result.; build.py:849-854: Source locator of admitted technical fact FACT-24, carried by the host from the admitted technical verification result.
+  Recommendation: Verify and accurately bound secret filtering and apt mount behavior against source; obtain security review before asserting credential safety.
+  [warning] F-3 at docs/customization_guide/build.md:358: TECH-003 FACT-16 conflicting: --dryrun creates build directory and generated scripts, but skips launching selected build script. Dry-run output and side effects were not observed. EDIT-002: adjacent non-Docker command omits --dryrun, contrary to prose.
+  Identity: F-3; origin: agent
+  Evidence: docs/customization_guide/build.md:358-364; build.py:2390-2395; build.py:3062-3065; build.py:3227-3241: Instruction/example mismatch and sourced dry-run branch.
+  Recommendation: Align inspection command with --dryrun and distinguish actual build; verify generated files and behavior.
+  [warning] EDIT-002 at docs/customization_guide/build.md:358: The non-Docker instructions tell readers to use `--dryrun` to inspect build dependencies, but the immediately following command omits that flag. Readers cannot tell which instruction to follow before installing dependencies.
+  Identity: finding:review-documentation:EDIT-002:2; origin: agent
+  Evidence: docs/customization_guide/build.md: docs/customization_guide/build.md:358-364
+  Recommendation: Make the example command match the stated dry-run dependency-inspection step; keep the later actual build command distinct.
+  [warning] FACT-4 at docs/customization_guide/build.md:187: Repeated --docker-build-secret specifications are parsed as comma-separated key=value fields; only id, src, source, env, and type fields are forwarded as docker build --secret arguments.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-4; technical-issue=TECH-001; source-locator=build.py:2724-2743; normalized-source-locator=build.py:2724; source-locator=build.py:864-918; normalized-source-locator=build.py:864; uncertainty=Docker's acceptance of any forwarded specification was not tested.
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-4 (conflicting): Repeated --docker-build-secret specifications are parsed as comma-separated key=value fields; only id, src, source, env, and type fields are forwarded as docker build --secret arguments.
+Qualification: Docker's acceptance of any forwarded specification was not tested.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-22 (conflicting)...
+  [warning] FACT-22 at docs/customization_guide/build.md:187: If an apt_sources secret is specified, generated apt-update steps receive a secret mount at its specified target or the script's default target; the generated base and final docker build commands forward filtered secret arguments.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:2; origin: agent
+  Evidence: source-fact=FACT-22; technical-issue=TECH-001; source-locator=build.py:1767-1774; normalized-source-locator=build.py:1767; source-locator=build.py:1900-1913; normalized-source-locator=build.py:1900; source-locator=build.py:849-854; normalized-source-locator=build.py:849; source-locator=build.py:921-959; normalized-source-locator=build.py:921; uncertainty=Secret availability, Docker mount behavior, and package-mirror access were not verified.
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-4 (conflicting): Repeated --docker-build-secret specifications are parsed as comma-separated key=value fields; only id, src, source, env, and type fields are forwarded as docker build --secret arguments.
+Qualification: Docker's acceptance of any forwarded specification was not tested.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-22 (conflicting)...
+  Findings shown: 5 of 42 (severity, then id); 37 more: docsfab runs show 123bfdfc-664b-47a5-b456-97382ba14f13 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: ["<unreadable-locator:16>"].:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: ["<unreadable-locator:16>"].:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No command execution was authorized or performed; generated scripts, builds, external repositories, container images, and deployment configuration remain unverified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No command execution was authorized or performed; generated scripts, builds, external repositories, container images, and deployment configuration remain unverified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation target was not inspected or compared in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation target was not inspected or compared in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:4:This is a bounded source inventory, not proof that every material build behavior was discovered; repository discovery was reported incomplete.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:4:This is a bounded source inventory, not proof that every material build behavior was discovered; repository discovery was reported incomplete.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/customization_guide/build.md
+  Limitation: review-finding-fact-source-partial: 153
+  Limitation: review-finding-location-partial: 27
+  Limitation: review-findings-duplicate: 33
+  Limitation: per-item codes counted above are listed by docsfab runs show 123bfdfc-664b-47a5-b456-97382ba14f13 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: 38/100 (Red; threshold 90)
+  Hard-gate failures: 2
+  Report: http://127.0.0.1:8787/reports/123bfdfc-664b-47a5-b456-97382ba14f13/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 69 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 62 host-owned metadata fields and derived 11 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No verified human or agent attempt, declared audience/scenario corpus, product reference model, or test environment; mental-model transfer, task success, and calibrated confidence lack outcome evidence.
+  Limitation: No executed build, rendered source/navigation/link checks, accessibility inspection, qualified security/legal review, or localization requirement.
+  Limitation: Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: ["<unreadable-locator:16>"].
+  Limitation: No command execution was authorized or performed; generated scripts, builds, external repositories, container images, and deployment configuration remain unverified.
+  Limitation: The documentation target was not inspected or compared in this inventory-only phase.
+  Limitation: This is a bounded source inventory, not proof that every material build behavior was discovered; repository discovery was reported incomplete.
+  Limitation: This run reviewed 1 of 125 tracked Markdown pages in the repository, not the whole documentation set; 69 discovery gaps remain.
+  Limitation: No separately declared audience, product version/reference model, outcome or environment acceptance criteria; target fields describe page-inferred intent only.
+  Limitation: No authorized human or agent test attempt; the audience prerequisite check stopped before evaluation.
+  Limitation: Native documentation checks unavailable and template audit unmapped; rendered navigation, links and delivery unverified.
+  Limitation: No legal/security approval, localization requirements, accessibility assessment or qualified policy assessment; credential and TLS-fallback claims require authorized review.
+  Review findings: partial (42)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:9f7c33beaf6e0f66b476b8ab6b1ae4cf7269454eededc7e48fba8c5d907412bf
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/123bfdfc-664b-47a5-b456-97382ba14f13/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/123bfdfc-664b-47a5-b456-97382ba14f13/quality-report.md
+
+SCAN
+  Repository scan: 6 finding(s); effective advisory.
+exit=0

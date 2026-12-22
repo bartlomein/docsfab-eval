@@ -1,0 +1,810 @@
+{
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 618944,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/09213e5d-cde4-40d0-8d8c-dc8430c12b83.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "9be0dc4cf2d00edade57f78468271b24f4b08137"
+    },
+    "runId": "09213e5d-cde4-40d0-8d8c-dc8430c12b83",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "attempt": 1,
+      "class": "contract-shape",
+      "code": "json-unexpected-token",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "attempt": 1,
+      "class": "contract-shape",
+      "code": "quality-envelope-report-member",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "class": "model-content",
+      "code": "evaluation-layer-residual-invalid",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "htmlReport": {
+    "digestSha256": "2bcc91b19db619e99246f558d42ad548cfe07778ca2963d1b66a782fa82da8e0",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/09213e5d-cde4-40d0-8d8c-dc8430c12b83/index.html",
+    "url": "http://127.0.0.1:8787/reports/09213e5d-cde4-40d0-8d8c-dc8430c12b83/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:51:12.200Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 3,
+            "settled": 8,
+            "started": 8
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 8,
+          "started": 8
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 132260,
+          "output": 6719,
+          "total": 138979,
+          "turns": 9
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:51:41.085Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 11,
+          "started": 11
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 10,
+            "started": 10
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 10,
+          "started": 10
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 265269,
+          "output": 5081,
+          "total": 270350,
+          "turns": 11
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:52:27.098Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 6,
+            "started": 6
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 6,
+          "started": 6
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 145079,
+          "output": 6968,
+          "total": 152047,
+          "turns": 7
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:53:24.474Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 11,
+          "started": 11
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 10,
+            "started": 10
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 10,
+          "started": 10
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 277664,
+          "output": 5386,
+          "total": 283050,
+          "turns": 11
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:53:38.260Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 10450,
+          "output": 937,
+          "total": 11387,
+          "turns": 1
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:53:48.446Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 8681,
+          "output": 1860,
+          "total": 10541,
+          "turns": 1
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 4,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:00:51.533Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 2,
+            "started": 2
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 2,
+          "started": 2
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 92023,
+          "output": 16261,
+          "total": 108284,
+          "turns": 3
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "nextSteps": [
+    "docsfab runs show 09213e5d-cde4-40d0-8d8c-dc8430c12b83 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-findings-artifact-unavailable:evaluate-document-quality:no-binding",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/domain_modules/sparse.rst",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": null,
+  "resultSha256": "356e12303b29ba040a5ad8e2e29437d92647a303876c53d5e66cd25604430343",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-unframed-reply",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 5,
+        "physicalRequests": 5,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 0,
+        "parseOffset": 0,
+        "redactions": 0,
+        "replyChars": 125,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 125,
+            "role": "head",
+            "start": 0,
+            "text": "<|tool_calls_section_begin|> <|tool_call_begin|> function=read offset=450 limit=30 path=warp/_src/sparse.py <|tool_call_end|>"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-token",
+          "offset": 0,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 125,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "json-unexpected-token",
+        "location": "$response"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 11,
+        "physicalRequests": 11,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 3,
+        "physicalRequests": 3,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 57032,
+        "parseOffset": 26716,
+        "redactions": 0,
+        "replyChars": 58568,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\n  \"evaluation\": {\n    \"target\": {\n      \"documentation_families\": [\n        \"reference\"\n      ],\n      \"documentation_family_evidence\": [\n        {\n          \"family\": \"reference\",\n          \"paths\": [\n            \"docs/domain_modules/sparse.rst\"\n          ],\n          \"method\": \"path-convention\",\n          \"evidence_locator\": \"docs/domain_modules/sparse.rst\",\n          \"rationale\": \"The file is located in the domain_modules directory, which by convention contains reference documentation for specific modu"
+          },
+          {
+            "end": 26972,
+            "role": "parse-position",
+            "start": 26460,
+            "text": "horship not available for audience understanding evaluation.\",\n      \"Human consent and retention boundary, or clean-agent execution configuration and run authority not available for audience understanding evaluation.\"\n    ]\n  },\n  \"qualityScore\": null\n}\n\n# Documentation quality evaluation report\n\n## Findings\n\n- major — Fact FACT-1 (omitted): The sparse module accepts integer parameters for dimensions, warp types for block types, and wp.DeviceLike for device specification. Qualification: The source was insp"
+          },
+          {
+            "end": 58568,
+            "role": "tail",
+            "start": 58056,
+            "text": " audience understanding evaluation.\",\n      \"Scenario corpus with prompts, oracles, acceptance criteria, misconception probes not available for audience understanding evaluation.\",\n      \"Evaluator identity and evidence of independence from documentation authorship not available for audience understanding evaluation.\",\n      \"Human consent and retention boundary, or clean-agent execution configuration and run authority not available for audience understanding evaluation.\"\n    ]\n  },\n  \"qualityScore\": null\n}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-token",
+          "offset": 26716,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 58568,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "quality-envelope-report-member",
+        "location": "$.reportMarkdown"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 4,
+        "physicalRequests": 4,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "evaluation-layer-residual-invalid",
+        "location": "$.evaluation.layers"
+      },
+      "retriesRemaining": 1,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-cut-answer",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 28502,
+        "parseOffset": 79,
+        "redactions": 0,
+        "replyChars": 29526,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\n  \"evaluation\": {\n    \"target\": {\n      \"documentation_families\": [\n        \"\n{\n      \"family\": \"reference\",\n      \"paths\": [\n        \"docs/domain_modules/sparse.rst\"\n      ],\n      \"method\": \"path-convention\",\n      \"evidence_locator\": \"docs/domain_modules/sparse.rst\",\n      \"rationale\": \"The file is located in the docs/domain_modules/ directory and describes the warp.sparse module API, matching the reference family.\"\n    }\n  ],\n  \"product_reference_model\": {\n    \"id\": \"warp\",\n    \"version\": \"unknown\"\n  "
+          },
+          {
+            "end": 29526,
+            "role": "tail",
+            "start": 29014,
+            "text": "in diagrams, language, or examples was available.\",\n      \"No evidence regarding findability within the larger documentation set was available.\",\n      \"No evidence regarding orientation or navigation aids was available.\",\n      \"No evidence regarding integration into larger workflows was available.\",\n      \"No evidence regarding how the sparse module fits into broader warp workflows was available.\",\n      \"No evidence regarding user confidence calibration was available.\"\n    ]\n  },\n  \"qualityScore\": null\n}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unescaped-control",
+          "offset": 79,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 29526,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "quality-envelope-json",
+        "location": "$.evaluation"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 4,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 3,
+        "physicalRequests": 3,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-001; source-locator=warp/_src/sparse.py:355-382; normalized-source-locator=warp/_src/sparse.py:355; uncertainty=The source was inspected and the operation was observed in the source.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/domain_modules/sparse.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): The sparse module accepts integer parameters for dimensions, warp types for block types, and wp.DeviceLike for device specification.\nQualification: The source was inspected and the operation was observed in the source.",
+      "severity": "warning",
+      "summary": "The sparse module accepts integer parameters for dimensions, warp types for block types, and wp.DeviceLike for device specification."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-002; source-locator=warp/_src/sparse.py:410-422; normalized-source-locator=warp/_src/sparse.py:410; uncertainty=The source was inspected and the operation was observed in the source.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/domain_modules/sparse.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The sparse module provides default values for certain parameters (such as device=None) that can be overridden by the caller.\nQualification: The source was inspected and the operation was observed in the source.",
+      "severity": "warning",
+      "summary": "The sparse module provides default values for certain parameters (such as device=None) that can be overridden by the caller."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-003; source-locator=warp/_src/sparse.py:507-530; normalized-source-locator=warp/_src/sparse.py:507; uncertainty=The source was inspected and the operation was observed in the source.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/domain_modules/sparse.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The sparse module validates input parameters and raises appropriate exceptions (ValueError, TypeError) for invalid input, with no automatic retry.\nQualification: The source was inspected and the operation was observed in the source.",
+      "severity": "warning",
+      "summary": "The sparse module validates input parameters and raises appropriate exceptions (ValueError, TypeError) for invalid input, with no automatic retry."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-004; source-locator=warp/_src/sparse.py:136-139; normalized-source-locator=warp/_src/sparse.py:136; uncertainty=The source was inspected and the operation was observed in the source.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/domain_modules/sparse.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The sparse module requires the warp context to be initialized and a valid device (CPU or CUDA) to be set before calling its functions.\nQualification: The source was inspected and the operation was observed in the source.",
+      "severity": "warning",
+      "summary": "The sparse module requires the warp context to be initialized and a valid device (CPU or CUDA) to be set before calling its functions."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-005; source-locator=warp/_src/sparse.py:1556-1577; normalized-source-locator=warp/_src/sparse.py:1556; uncertainty=The source was inspected and the operation was observed in the source.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/domain_modules/sparse.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The sparse module writes results to user-provided mutable matrices (or returns new ones) and may require temporary work arrays for intermediate storage.\nQualification: The source was inspected and the operation was observed in the source.",
+      "severity": "warning",
+      "summary": "The sparse module writes results to user-provided mutable matrices (or returns new ones) and may require temporary work arrays for intermediate storage."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": null,
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-findings-artifact-unavailable:evaluate-document-quality:no-binding",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/domain_modules/sparse.rst"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

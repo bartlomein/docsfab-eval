@@ -1,0 +1,140 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 96c73378-64a1-45e4-a6db-015953f82774: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 96c73378-64a1-45e4-a6db-015953f82774: succeeded
+
+VERDICT
+  review-documentation 96c73378
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 96c73378-64a1-45e4-a6db-015953f82774 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/96c73378-64a1-45e4-a6db-015953f82774.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: docs/domain_modules/sparse.rst
+  Constraint: evidence-only
+  Constraint: non-publication
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 335 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 96c73378-64a1-45e4-a6db-015953f82774
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 9be0dc4cf2d00edade57f78468271b24f4b08137
+  Exit code: 0
+  Duration: 4m 56s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+REVIEW FINDINGS
+  Availability: partial (51)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:e893ccee25b9258227f5fd01ac9ad5a92c1982b0ec31616251fd27efe952acd4
+  [warning] F-1 at docs/domain_modules/sparse.rst:21: FACT-4 TECH-001 ED-001: line 24 scalar values do not yield claimed 2x2 blocks. The example was not executed; its ellipsis does not establish concrete block values.
+  Identity: F-1; origin: agent
+  Evidence: docs/domain_modules/sparse.rst:21-33; warp/_src/sparse.py:623-655: Block type derived from values dtype or 3D trailing shape; ED-001, TECH-001.
+  Recommendation: Provide valid 2x2 block values and verify construction.
+  [warning] F-3 at docs/domain_modules/sparse.rst:65: FACT-34 TECH-002 ED-003: lines 74-88 reuse A with 2x3 blocks, overall 4x9; 2x2 conversion violates even division and assign compatibility. The examples were not executed; this follows the cited shape and conversion operations.
+  Identity: F-3; origin: agent
+  Evidence: docs/domain_modules/sparse.rst:65-88; warp/_src/sparse.py:897-950: Implementation conversion checks; TECH-002 ED-003.
+  Recommendation: Use compatible source and destination shapes for every conversion.
+  [warning] F-4 at docs/domain_modules/sparse.rst:209: FACT-20 TECH-003 ED-004: lines 209-215 pass three matrices to bsr_axpy, although it accepts x and optional mutable y, then alpha and beta; y is updated and returned. The example and addition paths were not executed. FACT-21 TECH-003: masked general-case addition retains y topology. The masked path was not executed.
+  Identity: F-4; origin: agent
+  Evidence: docs/domain_modules/sparse.rst:209-215; warp/_src/sparse.py:1556-1589,1591-1604,1626-1729: Implementation updates y and masked topology; TECH-003 ED-004.; warp/_src/sparse.py:1556-1566: Source locator of admitted technical fact FACT-20, carried by the host from the admitted technical verification result.; warp/_src/sparse.py:1591-1604: Source locator of admitted technical fact FACT-20, carried by the host from the admitted technical verification result.; warp/_src/sparse.py:1626-1729: Source locator of a...
+  Recommendation: Show two-matrix call and accurate mutable and masked semantics.
+  [warning] ED-001 at docs/domain_modules/sparse.rst:24: The example labels its values as 2×2 blocks, but supplies a one-dimensional array with scalar dtype. The constructor infers the block type from that dtype, so this creates 1×1 blocks instead. This read-only review covers 1 of 72 tracked Markdown pages, not the whole documentation set; repository discovery remains incomplete.
+  Identity: finding:review-documentation:ED-001:1; origin: agent
+  Evidence: warp/_src/sparse.py: warp/_src/sparse.py:645
+  Recommendation: Supply three 2×2 block values using a matrix-typed array or a three-dimensional scalar array.
+  [warning] ED-002 at docs/domain_modules/sparse.rst:28: The example declares two rows and two columns of blocks, while its triplets include row 2 and columns 2 and 3. The native implementation discards indices outside the declared dimensions, so readers do not get the three blocks the example depicts.
+  Identity: finding:review-documentation:ED-002:2; origin: agent
+  Evidence: warp/native/sparse.cpp: warp/native/sparse.cpp:72; evaluate-document-quality F-2: docs/domain_modules/sparse.rst:21-33; warp/native/sparse.cpp:70-77: Native invalid-index filtering and ED-002.
+  Recommendation: Make every triplet index fit the declared block dimensions, or increase those dimensions and adjust the stated matrix size.
+  Findings shown: 5 of 51 (severity, then id); 46 more: docsfab runs show 96c73378-64a1-45e4-a6db-015953f82774 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:docs/domain_modules/sparse.rst
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No commands or examples were executed; native CPU and CUDA operations and runtime outcomes were not observed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands or examples were executed; native CPU and CUDA operations and runtime outcomes were not observed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this is a bounded inventory of inspected sparse API source, not proof that every material source fact was found.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this is a bounded inventory of inspected sparse API source, not proof that every material source fact was found.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:docs/domain_modules/sparse.rst
+  Limitation: review-finding-fact-source-partial: 112
+  Limitation: review-finding-location-partial: 16
+  Limitation: review-finding-location-unavailable: 7
+  Limitation: review-findings-duplicate: 26
+  Limitation: per-item codes counted above are listed by docsfab runs show 96c73378-64a1-45e4-a6db-015953f82774 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/96c73378-64a1-45e4-a6db-015953f82774/
+  Limitation: Repository discovery is incomplete (text, navigation; 120 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 53 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No executed examples or human or agent audience attempts; no rendered build, links, or accessibility result.
+  Limitation: No authoritative versioned product model, declared product version, or independent representative audience.
+  Limitation: No commands or examples were executed; native CPU and CUDA operations and runtime outcomes were not observed.
+  Limitation: Repository discovery is incomplete; this is a bounded inventory of inspected sparse API source, not proof that every material source fact was found.
+  Limitation: The documentation candidate was not inspected in inventory-only mode.
+  Limitation: This run reviewed 1 of 72 tracked Markdown pages in the repository, not the whole documentation set; 120 discovery gaps and a blocked navigation probe remain.
+  Limitation: No authoritative versioned product reference model, declared product version, or representative audience was supplied; source-revision model is a bounded substitute, not approved authority.
+  Limitation: No rendered delivery, accessibility, global/localization, policy, privacy, or security validation was supplied.
+  Limitation: No independent human or agent audience attempt ran; mental-model, task, confidence, and parity outcomes are unverified.
+  Limitation: No unambiguous staged rubric covers this mixed domain-module explanation: API rubric requires HTTP endpoints/authentication, task rubric requires an end-to-end procedure, and concept rubric requires its own section contract. Score unavailable.
+  Limitation: The technical inventory did not admit warp.optim.linear or native filtering; their ED-005 and ED-002 findings use separately read frozen source, not the admitted sparse inventory.
+  Review findings: partial (51)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:e893ccee25b9258227f5fd01ac9ad5a92c1982b0ec31616251fd27efe952acd4
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/96c73378-64a1-45e4-a6db-015953f82774/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/96c73378-64a1-45e4-a6db-015953f82774/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

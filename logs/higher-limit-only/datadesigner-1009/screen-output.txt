@@ -1,0 +1,132 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run e046d1b2-dd4d-4d7c-9f96-162762575832: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run e046d1b2-dd4d-4d7c-9f96-162762575832: succeeded
+
+VERDICT
+  review-documentation e046d1b2
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show e046d1b2-dd4d-4d7c-9f96-162762575832 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/e046d1b2-dd4d-4d7c-9f96-162762575832.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: e046d1b2-dd4d-4d7c-9f96-162762575832
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: fb18489fcab47259b055b83a29e8ac8081fbb992
+  Exit code: 0
+  Duration: 4m 26s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from .agents/README.md at line 28. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 22 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show e046d1b2-dd4d-4d7c-9f96-162762575832` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (46)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:142c58fea02ecf551c4a63e12441d6fb3b0d8775816f575ad3dfd21763922275
+  [warning] F-1 at architecture/models.md:63: TECH-001 FACT-4: completion returns client ChatCompletionResponse after converting ChatMessage list to dictionaries, not necessarily parsed results. Neither the facade nor an endpoint was executed.
+  Identity: F-1; origin: agent
+  Evidence: architecture/models.md:63-73; packages/data-designer-engine/src/data_designer/engine/models/facade.py:230-259; packages/data-designer-engine/src/data_designer/engine/models/utils.py:83-106: Origin TECH-001; FACT-4 conflicting return contract.
+  Recommendation: Explain the completion return contract accurately, preserving unexecuted qualification.
+  [warning] F-11 at architecture/models.md:36: TECH-011 environment: FACT-34 admission direct caller must pre-register provider/model; registry flow registers during construction (Ordering was traced in source but not exercised.); FACT-35 provider registry must be nonempty with unique names and matching provider (No deployment registry or model configuration was supplied.); FACT-36 wrong sync/async mode raises before HTTP (No wrong-mode invocation was executed.); FACT-37 enabled health check probes endpoint and propagates failure (Health checks were ...
+  Identity: F-11; origin: agent
+  Evidence: architecture/models.md:36-55; verify-technical-accuracy:TECH-011: Origin TECH-011 FACT-34 FACT-35 FACT-36 FACT-37 FACT-38; host retains admitted source locators.; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:24-56: Source locator of admitted technical fact FACT-34, carried by the host from the admitted technical verification result.; packages/data-designer-engine/src/data_designer/engine/models/registry.py:363-379: Source locator of admitted technical fact FACT-34, car...
+  Recommendation: Describe conditional registration, mode, endpoint, and tool prerequisites, without claiming deployment verified.
+  [warning] F-2 at architecture/models.md:57: TECH-002 FACT-20: completion success tracking depends on response assignment unless skip_usage_tracking; tokens added when supplied. Counts were not observed in execution; this success criterion is the facade's assignment-based criterion.
+  Identity: F-2; origin: agent
+  Evidence: architecture/models.md:57-59; packages/data-designer-engine/src/data_designer/engine/models/facade.py:260-265; packages/data-designer-engine/src/data_designer/engine/models/facade.py:912-930: Origin TECH-002; FACT-20 conflicts with every-request tracking claim.
+  Recommendation: Qualify conditional request and token accounting.
+  [warning] F-3 at architecture/models.md:9: TECH-003 FACT-31: request admission disables adapter transport retries; ModelRequestExecutor uses its RetryConfig for attempts and delays. No request or retry timing was observed.
+  Identity: F-3; origin: agent
+  Evidence: architecture/models.md:9-16,63-75; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:74-76; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:110-120; packages/data-designer-engine/src/data_designer/engine/models/clients/model_request_executor.py:217-245: Origin TECH-003; FACT-31 contradicts unconditional transport-retry flow.
+  Recommendation: Distinguish transport retries without admission from executor retries with admission in diagram and prose.
+  [warning] F-4 at architecture/models.md:23: TECH-004 input representations: FACT-1 Anthropic supports chat but embedding/image methods raise unsupported-capability errors (No external model capability or deployed endpoint was verified.); FACT-2 diffusion image prompts use images/generations, other message requests chat/completions (Model-name classification and endpoint support were not exercised.); FACT-3 config selects chat/embedding/image inference params (Source inspected; configuration construction was not executed.); FACT-5 generate builds u...
+  Identity: F-4; origin: agent
+  Evidence: architecture/models.md:23-51; verify-technical-accuracy:TECH-004: Origin TECH-004, FACT-1 FACT-2 FACT-3 FACT-5 FACT-6; source locators retained by host fact trace.; packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/anthropic.py:61-68: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/anthropic.py:96-106: Source locator of admitte...
+  Recommendation: Explain modality and request-shape boundaries without asserting endpoint capabilities.
+  Findings shown: 5 of 46 (severity, then id); 41 more: docsfab runs show e046d1b2-dd4d-4d7c-9f96-162762575832 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded by the inspected implementation sources and frozen review subject; incomplete repository discovery does not establish exhaustive source-fact coverage.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded by the inspected implementation sources and frozen review subject; incomplete repository discovery does not establish exhaustive source-fact coverage.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands or external model services were executed, and no deployment configuration or owner-approved support policy was supplied.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands or external model services were executed, and no deployment configuration or owner-approved support policy was supplied.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:architecture/models.md
+  Limitation: review-finding-fact-metadata-omitted: 65
+  Limitation: review-finding-fact-source-partial: 128
+  Limitation: review-finding-location-partial: 26
+  Limitation: review-findings-duplicate: 32
+  Limitation: per-item codes counted above are listed by docsfab runs show e046d1b2-dd4d-4d7c-9f96-162762575832 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: 43/100 (Red; threshold 90)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/e046d1b2-dd4d-4d7c-9f96-162762575832/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 137 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 62 host-owned metadata fields and derived 10 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Approved versioned product model, declared product version and outcomes, rendered delivery, audience test oracles, and security/support owner evidence unavailable.
+  Limitation: No human or agent attempts, functional executions, deterministic delivery checks, or longitudinal observations.
+  Limitation: Inventory is bounded by the inspected implementation sources and frozen review subject; incomplete repository discovery does not establish exhaustive source-fact coverage.
+  Limitation: No commands or external model services were executed, and no deployment configuration or owner-approved support policy was supplied.
+  Limitation: This run reviewed 1 of 184 tracked Markdown pages in the repository, not the whole documentation set; discovery reports 137 gaps.
+  Limitation: No approved versioned product reference model, declared product version, verified delivery surface, reader context, audience or outcome oracle was supplied.
+  Limitation: No native documentation checks, rendered delivery audit, or independent audience attempt; human and agent outcome lists will be empty.
+  Limitation: Experimental profile is not release-gate eligible; evaluator independence from authors was not established.
+  Review findings: partial (46)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:142c58fea02ecf551c4a63e12441d6fb3b0d8775816f575ad3dfd21763922275
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/e046d1b2-dd4d-4d7c-9f96-162762575832/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/e046d1b2-dd4d-4d7c-9f96-162762575832/quality-report.md
+
+SCAN
+  Repository scan: 22 finding(s); effective advisory.
+exit=0

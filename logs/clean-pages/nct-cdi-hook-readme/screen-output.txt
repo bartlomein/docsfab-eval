@@ -1,0 +1,137 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run b0e5d07e-671e-45e9-961b-0f9dc8477b90: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run b0e5d07e-671e-45e9-961b-0f9dc8477b90: succeeded
+
+VERDICT
+  review-documentation b0e5d07e
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show b0e5d07e-671e-45e9-961b-0f9dc8477b90 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/b0e5d07e-671e-45e9-961b-0f9dc8477b90.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: b0e5d07e-671e-45e9-961b-0f9dc8477b90
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: f18b57912a20e967c5f045475f512191d24ef821
+  Exit code: 0
+  Duration: 4m 37s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from tests/vendor/github.com/go-logr/logr/CONTRIBUTING.md at line 16. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 3 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show b0e5d07e-671e-45e9-961b-0f9dc8477b90` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (48)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:1f63b5c795864adbb2b502f331d5fff5ab653b36293810e2d6075c25a08d8f44
+  [warning] F-1 at cmd/nvidia-cdi-hook/README.md:13: TECH-001 at README:13. FACT-3: CDI generation also accepts JSON output, contrary to the page's unconditional YAML-file description. Generator output was not produced. FACT-4: CDI generation rejects format values other than JSON or YAML. Format validation was not executed. FACT-11: Unless format is explicitly set, CDI generation infers JSON from a .json output filename and YAML from .yaml or .yml. CLI parsing and generation were not executed. FACT-12: An explicitly set format is retained even when it diff...
+  Identity: F-1; origin: agent
+  Evidence: cmd/nvidia-cdi-hook/README.md:13; cmd/nvidia-ctk/cdi/generate/generate.go:266-296; cmd/nvidia-ctk/cdi/generate/generate.go:316-361: TECH-001; FACT-3, FACT-4, FACT-11, FACT-12, FACT-25, FACT-26; code and page at frozen revision.; cmd/nvidia-ctk/cdi/generate/generate.go:110-128: Source locator of admitted technical fact FACT-3, carried by the host from the admitted technical verification result.; cmd/nvidia-ctk/cdi/generate/generate.go:266-273: Source locator of admitted technical fact FACT-3, carried by t...
+  Recommendation: Qualify default YAML, JSON and explicit format, output extension inference and override, stdout versus save, then source-check the corrected text.
+  [warning] F-3 at cmd/nvidia-cdi-hook/README.md:29: TECH-003 at README:29. FACT-9: create-symlinks accepts repeated --link values in target::link form, rejects values that do not split into exactly two parts, and skips duplicate values after successful processing. The command was not executed. FACT-20: On Linux, create-symlinks leaves an already matching link unchanged; otherwise it creates a temporary symlink within the container-root-resolved parent and renames it to the requested link name. Filesystem effects and concurrent changes were not observed. F...
+  Identity: F-3; origin: agent
+  Evidence: cmd/nvidia-cdi-hook/README.md:29; cmd/nvidia-cdi-hook/create-symlinks/create-symlinks.go:61-151; cmd/nvidia-cdi-hook/create-symlinks/container-root_linux.go:32-68; internal/oci/state.go:66-92: TECH-003; FACT-9, FACT-20, FACT-30.; cmd/nvidia-cdi-hook/create-symlinks/create-symlinks.go:61-74: Source locator of admitted technical fact FACT-9, carried by the host from the admitted technical verification result.; cmd/nvidia-cdi-hook/create-symlinks/create-symlinks.go:91-108: Source locator of admitted technic...
+  Recommendation: Describe link syntax, duplicate/unchanged behavior and OCI-root resolution, with Linux and runtime qualifications.
+  [warning] F-5 at cmd/nvidia-cdi-hook/README.md:31: TECH-005 at README:31. FACT-17: enable-cuda-compat defaults its container compatibility directory to /usr/local/cuda/compat and does nothing when neither host version is supplied. No container compatibility libraries were inspected. FACT-22: When a compatible directory is selected, enable-cuda-compat creates a new 00-compat-*.conf file under the container's /etc/ld.so.conf.d containing that directory; absent a selected directory it creates no such file. Directory selection and file creation were not exec...
+  Identity: F-5; origin: agent
+  Evidence: cmd/nvidia-cdi-hook/README.md:31; cmd/nvidia-cdi-hook/cudacompat/cudacompat.go:89-289; cmd/nvidia-cdi-hook/cudacompat/container-root_linux.go:99-130: TECH-005; FACT-17, FACT-22, FACT-35, FACT-36, FACT-40.; cmd/nvidia-cdi-hook/cudacompat/cudacompat.go:112-143: Source locator of admitted technical fact FACT-17, carried by the host from the admitted technical verification result.; cmd/nvidia-cdi-hook/cudacompat/cudacompat.go:89-105: Source locator of admitted technical fact FACT-17, carried by the host from...
+  Recommendation: Document compatibility-directory default, version-selection prerequisites, skip and error branches, and conditional config-file side effect.
+  [warning] F-6 at cmd/nvidia-cdi-hook/README.md:32: TECH-006 at README:32. FACT-19: While scanning host NVIDIA params, the hook changes a 'ModifyDeviceFiles: 1' line to 'ModifyDeviceFiles: 0' and returns replacement contents if a change was required and scanning completes; encountering 'ModifyDeviceFiles: 0' returns no replacement contents immediately. Host params and line ordering were not inspected in a running environment. FACT-21: On Linux, the disable-device-node-modification hook proceeds to mount a modified params file in the container only when re...
+  Identity: F-6; origin: agent
+  Evidence: cmd/nvidia-cdi-hook/README.md:32; cmd/nvidia-cdi-hook/disable-device-node-modification/disable-device-node-modification.go:74-149; cmd/nvidia-cdi-hook/disable-device-node-modification/params_linux.go:34-71; cmd/nvidia-cdi-hook/disable-device-node-modification/params_other.go:1-28: TECH-006; FACT-19, FACT-21, FACT-29, FACT-39.; cmd/nvidia-cdi-hook/disable-device-node-modification/disable-device-node-modification.go:102-149: Source locator of admitted technical fact FACT-19, carried by the host from the ad...
+  Recommendation: Qualify host-file read, conditional container-file mount, no-change branch, Linux privileges and unsupported non-Linux implementation.
+  [warning] F-7 at cmd/nvidia-cdi-hook/README.md:33: TECH-007 at README:33. FACT-23: When selected GPU minors produce a nonzero mask, update-application-profile writes a temporary profile containing EGLVisibleDGPUDevices and renames it to etc/nvidia/nvidia-application-profiles-rc.d/10-container.conf. No container filesystem was changed or inspected. FACT-28: On Linux, update-application-profile selects minor numbers only from character-device entries in the container's /dev whose names match nvidia followed by digits. Actual device entries were not inspect...
+  Identity: F-7; origin: agent
+  Evidence: cmd/nvidia-cdi-hook/README.md:33; cmd/nvidia-cdi-hook/update-application-profile/update-application-profile.go:109-190; cmd/nvidia-cdi-hook/update-application-profile/minors_linux.go:35-87: TECH-007; FACT-23, FACT-28, FACT-37.; cmd/nvidia-cdi-hook/update-application-profile/update-application-profile.go:109-147: Source locator of admitted technical fact FACT-23, carried by the host from the admitted technical verification result.; cmd/nvidia-cdi-hook/update-application-profile/update-application-profile....
+  Recommendation: Explain Linux device-minor selection, conditional profile write and warning-only versus returned errors.
+  Findings shown: 5 of 48 (severity, then id); 43 more: docsfab runs show b0e5d07e-671e-45e9-961b-0f9dc8477b90 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No deployment environment, owner-approved support policy, or external runtime configuration was supplied.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No deployment environment, owner-approved support policy, or external runtime configuration was supplied.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No repository commands, hooks, CDI generation, container runtime, filesystem effects, or NVML operations were executed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No repository commands, hooks, CDI generation, container runtime, filesystem effects, or NVML operations were executed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Repository discovery is incomplete; this bounded inspection does not establish exhaustive implementation coverage.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Repository discovery is incomplete; this bounded inspection does not establish exhaustive implementation coverage.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:cmd/nvidia-cdi-hook/README.md
+  Limitation: review-finding-fact-metadata-omitted: 24
+  Limitation: review-finding-fact-source-partial: 140
+  Limitation: review-finding-location-partial: 11
+  Limitation: review-findings-duplicate: 35
+  Limitation: per-item codes counted above are listed by docsfab runs show b0e5d07e-671e-45e9-961b-0f9dc8477b90 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/b0e5d07e-671e-45e9-961b-0f9dc8477b90/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 25 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 50 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Approved model/version, audience, intended outcomes, operational context, and risk boundary are not bound.
+  Limitation: Human and agent outcome attempts, rendered delivery, deterministic functional checks, and navigation checks are unavailable.
+  Limitation: No deployment environment, owner-approved support policy, or external runtime configuration was supplied.
+  Limitation: No repository commands, hooks, CDI generation, container runtime, filesystem effects, or NVML operations were executed.
+  Limitation: Repository discovery is incomplete; this bounded inspection does not establish exhaustive implementation coverage.
+  Limitation: The admitted six-dimension fact inventory is bounded-not-proven, not proof that every material source fact was found.
+  Limitation: This run reviewed 1 of 85 tracked Markdown pages in the repository, not the whole documentation set; 25 repository-discovery gaps remain.
+  Limitation: The approved product-reference model, product version, declared audience, intended outcomes, risk boundary, and delivery environment were not supplied.
+  Limitation: No human or agent attempt ran; audience understanding and task outcomes remain unmeasured.
+  Limitation: No native documentation checks, rendered-surface check, link check, or longitudinal observation was available.
+  Limitation: A CLI-reference rubric covering commands, options, arguments, and exit statuses is unavailable; the staged API-reference rubric governs HTTP endpoints, authentication, and responses, so no score is claimed.
+  Review findings: partial (48)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:1f63b5c795864adbb2b502f331d5fff5ab653b36293810e2d6075c25a08d8f44
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/b0e5d07e-671e-45e9-961b-0f9dc8477b90/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/b0e5d07e-671e-45e9-961b-0f9dc8477b90/quality-report.md
+
+SCAN
+  Repository scan: 3 finding(s); effective advisory.
+exit=0

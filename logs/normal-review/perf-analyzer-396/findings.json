@@ -1,0 +1,1904 @@
+{
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 354651,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/fd758cd2-d462-4fc7-b1a5-971e81e9bede.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "b060a8f93699e8b80e4bd04ab60941dcc1c12793"
+    },
+    "runId": "fd758cd2-d462-4fc7-b1a5-971e81e9bede",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "attempt": 1,
+      "class": "model-content",
+      "code": "judgment-fact-unlinked",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "verify-technical-accuracy"
+    }
+  ],
+  "htmlReport": {
+    "digestSha256": "16b656bdcf61eaebd0366e3cf4ecbe300ae79ac18e566d3f5cc873d36d21dd6c",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/fd758cd2-d462-4fc7-b1a5-971e81e9bede/index.html",
+    "url": "http://127.0.0.1:8787/reports/fd758cd2-d462-4fc7-b1a5-971e81e9bede/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:07:44.105Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 30,
+            "started": 30
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 30,
+          "started": 30
+        },
+        "usage": {
+          "cacheRead": 75509,
+          "cacheWrite": 24229,
+          "input": 18,
+          "output": 2461,
+          "total": 102217,
+          "turns": 6
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:08:32.052Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 45,
+            "started": 45
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 45,
+          "started": 45
+        },
+        "usage": {
+          "cacheRead": 377555,
+          "cacheWrite": 85945,
+          "input": 27,
+          "output": 5625,
+          "total": 469152,
+          "turns": 9
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:09:19.481Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 35,
+            "started": 35
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 35,
+          "started": 35
+        },
+        "usage": {
+          "cacheRead": 323565,
+          "cacheWrite": 74692,
+          "input": 21,
+          "output": 5599,
+          "total": 403877,
+          "turns": 7
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:10:51.982Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 34,
+            "started": 34
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 34,
+          "started": 34
+        },
+        "usage": {
+          "cacheRead": 431255,
+          "cacheWrite": 91332,
+          "input": 21,
+          "output": 5977,
+          "total": 528585,
+          "turns": 7
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:11:21.901Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 14,
+            "started": 14
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 14,
+          "started": 14
+        },
+        "usage": {
+          "cacheRead": 91034,
+          "cacheWrite": 35189,
+          "input": 15,
+          "output": 2531,
+          "total": 128769,
+          "turns": 5
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:11:32.160Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 7345,
+          "cacheWrite": 8015,
+          "input": 6,
+          "output": 417,
+          "total": 15783,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:13:09.710Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 2,
+            "started": 2
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 3,
+          "started": 3
+        },
+        "usage": {
+          "cacheRead": 119200,
+          "cacheWrite": 48801,
+          "input": 12,
+          "output": 16808,
+          "total": 184821,
+          "turns": 4
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from docs/benchmarking.md at line 105. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.",
+    "context-local-packet-input-share-basis-points-bound: step \"audit-documentation\" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"derive-source-obligations\" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"lint-documentation\" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"provisional-technical-verification\" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"verify-technical-accuracy\" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"review-documentation\" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"test-audience-understanding\" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"evaluate-document-quality\" context packet measured 7622 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window."
+  ],
+  "nextSteps": [
+    "docsfab runs show fd758cd2-d462-4fc7-b1a5-971e81e9bede --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-10:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-metadata-omitted:FACT-13:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-metadata-omitted:FACT-16:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-18:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-1:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-23:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-5:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:source-5:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-27:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-5:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:source-5:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-2:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-metadata-omitted:FACT-2:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-metadata-omitted:FACT-30:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-metadata-omitted:FACT-30:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-metadata-omitted:FACT-30:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-metadata-omitted:FACT-31:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-31:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-33:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-metadata-omitted:FACT-33:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-metadata-omitted:FACT-34:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-metadata-omitted:FACT-34:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-metadata-omitted:FACT-34:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-metadata-omitted:FACT-34:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-metadata-omitted:FACT-36:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-metadata-omitted:FACT-36:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-metadata-omitted:FACT-37:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-metadata-omitted:FACT-37:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-40:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-metadata-omitted:FACT-42:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-metadata-omitted:FACT-42:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-metadata-omitted:FACT-42:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-metadata-omitted:FACT-43:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-metadata-omitted:FACT-45:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-metadata-omitted:FACT-45:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-metadata-omitted:FACT-45:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-metadata-omitted:FACT-5:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-5:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-5:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-5:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-5:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-6:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-7:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-8:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-8:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-8:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-8:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-8:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:5:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:5:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-41:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-14",
+      "review-finding-location-partial:F-15",
+      "review-finding-location-partial:F-16",
+      "review-finding-location-partial:F-17",
+      "review-finding-location-partial:F-18",
+      "review-finding-location-partial:F-19",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-finding-location-partial:TECH-010",
+      "review-finding-location-partial:TECH-011",
+      "review-finding-location-partial:TECH-012",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:4",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected GenAI-Perf CLI, configuration, input, and profiling implementation; incomplete repository discovery and uninspected operations prevent a completeness claim.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected GenAI-Perf CLI, configuration, input, and profiling implementation; incomplete repository discovery and uninspected operations prevent a completeness claim.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No commands or external services were executed; observed runtime behavior, packaged contents, server responses, and integration support remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No commands or external services were executed; observed runtime behavior, packaged contents, server responses, and integration support remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:genai-perf/README.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "broken-required-example",
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (text, navigation; 10 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 74 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "Approved release/version and product model, deployed endpoint and credential-policy authority, independent command and rendering checks, and human and agent reader trials are unavailable.",
+      "Inventory is bounded to inspected GenAI-Perf CLI, configuration, input, and profiling implementation; incomplete repository discovery and uninspected operations prevent a completeness claim.",
+      "No commands or external services were executed; observed runtime behavior, packaged contents, server responses, and integration support remain unverified.",
+      "Reviewed 1 of 27 tracked Markdown pages, not the whole documentation set; discovery has ten recorded text/navigation gaps.",
+      "No declared product release, approved versioned product model, audience brief, risk policy, or verified delivery surface was provided; inferred target fields are not approvals.",
+      "No human or agent attempt ran; task success, mental-model transfer and calibrated reader confidence remain unassessed.",
+      "Repository-native lint unavailable; target template unmapped; no deterministic rendered, anchor, or link check.",
+      "Security credential policy, target-server authorization and deployment readiness need separate qualified evidence.",
+      "Required currency, terminology, visual explanation, delivery, interaction, legal, and human-agent parity evidence is missing; localization applicability unknown.",
+      "No rubric covers the CLI command, option, argument and exit-status contract: API-reference-v0.1 requires HTTP endpoints and responses, while task-guide-v0.1 does not score CLI reference. quality-score.json and rubric score unavailable; this does not constitute a scoring pass."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "cd7d1a09f075a55dd93f37c6d5d799fcde606af27715063a38acb0593d4f9877",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "b060a8f93699e8b80e4bd04ab60941dcc1c12793",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (text, navigation; 10 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 74 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "Approved release/version and product model, deployed endpoint and credential-policy authority, independent command and rendering checks, and human and agent reader trials are unavailable.",
+      "Inventory is bounded to inspected GenAI-Perf CLI, configuration, input, and profiling implementation; incomplete repository discovery and uninspected operations prevent a completeness claim.",
+      "No commands or external services were executed; observed runtime behavior, packaged contents, server responses, and integration support remain unverified.",
+      "Reviewed 1 of 27 tracked Markdown pages, not the whole documentation set; discovery has ten recorded text/navigation gaps.",
+      "No declared product release, approved versioned product model, audience brief, risk policy, or verified delivery surface was provided; inferred target fields are not approvals.",
+      "No human or agent attempt ran; task success, mental-model transfer and calibrated reader confidence remain unassessed.",
+      "Repository-native lint unavailable; target template unmapped; no deterministic rendered, anchor, or link check.",
+      "Security credential policy, target-server authorization and deployment readiness need separate qualified evidence.",
+      "Required currency, terminology, visual explanation, delivery, interaction, legal, and human-agent parity evidence is missing; localization applicability unknown.",
+      "No rubric covers the CLI command, option, argument and exit-status contract: API-reference-v0.1 requires HTTP endpoints and responses, while task-guide-v0.1 does not score CLI reference. quality-score.json and rubric score unavailable; this does not constitute a scoring pass."
+    ]
+  },
+  "resultSha256": "ff8018fa2e91133de54176cbc44a3830aa02e97294e3f35fc9dd65c4527712e2",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 5,
+        "physicalRequests": 5,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 14367,
+        "redactions": 0,
+        "replyChars": 15391,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\"verdict\":\"needs-revision\",\"coverage\":[{\"path\":\"genai-perf/README.md\",\"status\":\"verified\",\"evidence\":[\"genai-perf/genai_perf/config/generate/perf_analyzer_config.py:239-245\",\"genai-perf/genai_perf/config/generate/perf_analyzer_config.py:380-414\",\"genai-perf/genai_perf/config/input/config_command.py:199-217\",\"genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:109-130\",\"genai-perf/genai_perf/subcommand/subcommand.py:81-101\",\"genai-perf/genai_perf/subcommand/subcommand.py:196-217\",\"genai-perf/"
+          },
+          {
+            "end": 15391,
+            "role": "tail",
+            "start": 14879,
+            "text": "nd a `genai-perf` entry point.\",\"documentationDisposition\":\"documented\",\"uncertainty\":\"pyproject.toml:27-73 was inspected; installation was not verified.\"},{\"statement\":\"For profiling that runs Perf Analyzer, the constructed command uses `perf_analyzer` by default; that executable must be available in the execution environment.\",\"documentationDisposition\":\"omitted\",\"uncertainty\":\"perf_analyzer_config.py:239-245 and subcommand.py:81-101 were inspected; binary availability and version were not verified.\"}]}]}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "status": "parsed"
+        },
+        "paths": [
+          {
+            "count": 1,
+            "path": "$",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 14,
+            "minLength": 14,
+            "path": "$.verdict",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 1,
+            "minLength": 1,
+            "path": "$.coverage",
+            "type": "array"
+          },
+          {
+            "count": 1,
+            "path": "$.coverage[]",
+            "type": "object"
+          },
+          {
+            "count": 1,
+            "maxLength": 20,
+            "minLength": 20,
+            "path": "$.coverage[].path",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.coverage[].status",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.coverage[].evidence",
+            "type": "array"
+          },
+          {
+            "count": 8,
+            "maxLength": 74,
+            "minLength": 31,
+            "path": "$.coverage[].evidence[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 201,
+            "minLength": 201,
+            "path": "$.coverage[].reason",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 12,
+            "minLength": 12,
+            "path": "$.issueJudgments",
+            "type": "array"
+          },
+          {
+            "count": 12,
+            "path": "$.issueJudgments[]",
+            "type": "object"
+          },
+          {
+            "count": 12,
+            "maxLength": 8,
+            "minLength": 8,
+            "path": "$.issueJudgments[].id",
+            "type": "string"
+          },
+          {
+            "count": 12,
+            "maxLength": 5,
+            "minLength": 5,
+            "path": "$.issueJudgments[].severity",
+            "type": "string"
+          },
+          {
+            "count": 12,
+            "maxLength": 18,
+            "minLength": 12,
+            "path": "$.issueJudgments[].category",
+            "type": "string"
+          },
+          {
+            "count": 12,
+            "maxLength": 28,
+            "minLength": 24,
+            "path": "$.issueJudgments[].location",
+            "type": "string"
+          },
+          {
+            "count": 12,
+            "maxLength": 4,
+            "minLength": 1,
+            "path": "$.issueJudgments[].obligationIds",
+            "type": "array"
+          },
+          {
+            "count": 24,
+            "maxLength": 30,
+            "minLength": 19,
+            "path": "$.issueJudgments[].obligationIds[]",
+            "type": "string"
+          },
+          {
+            "count": 1,
+            "maxLength": 30,
+            "minLength": 30,
+            "path": "$.obligationJudgments",
+            "type": "array"
+          },
+          {
+            "count": 30,
+            "path": "$.obligationJudgments[]",
+            "type": "object"
+          },
+          {
+            "count": 30,
+            "maxLength": 30,
+            "minLength": 19,
+            "path": "$.obligationJudgments[].obligationId",
+            "type": "string"
+          },
+          {
+            "count": 30,
+            "maxLength": 8,
+            "minLength": 7,
+            "path": "$.obligationJudgments[].disposition",
+            "type": "string"
+          },
+          {
+            "count": 17,
+            "maxLength": 10,
+            "minLength": 7,
+            "path": "$.obligationJudgments[].documentationDisposition",
+            "type": "string"
+          },
+          {
+            "count": 13,
+            "maxLength": 181,
+            "minLength": 90,
+            "path": "$.obligationJudgments[].reason",
+            "type": "string"
+          },
+          {
+            "count": 13,
+            "maxLength": 3,
+            "minLength": 2,
+            "path": "$.obligationJudgments[].replacements",
+            "type": "array"
+          },
+          {
+            "count": 28,
+            "path": "$.obligationJudgments[].replacements[]",
+            "type": "object"
+          },
+          {
+            "count": 28,
+            "maxLength": 206,
+            "minLength": 46,
+            "path": "$.obligationJudgments[].replacements[].statement",
+            "type": "string"
+          },
+          {
+            "count": 28,
+            "maxLength": 11,
+            "minLength": 7,
+            "path": "$.obligationJudgments[].replacements[].documentationDisposition",
+            "type": "string"
+          },
+          {
+            "count": 28,
+            "maxLength": 123,
+            "minLength": 55,
+            "path": "$.obligationJudgments[].replacements[].uncertainty",
+            "type": "string"
+          }
+        ],
+        "replyChars": 15391,
+        "root": "object",
+        "schemaVersion": 1,
+        "topLevelKeyCount": 4,
+        "topLevelKeys": [
+          "verdict",
+          "coverage",
+          "issueJudgments",
+          "obligationJudgments"
+        ],
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "judgment-fact-unlinked",
+        "location": "$.issueJudgments[].obligationIds"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 7,
+        "physicalRequests": 7,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "verify-technical-accuracy"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "F-1",
+      "evidence": "genai-perf/genai_perf/config/generate/perf_analyzer_config.py:370-378; genai-perf/genai_perf/subcommand/common.py:60-104; genai-perf/genai_perf/config/input/create_config.py:42-54; genai-perf/genai_perf/config/input/create_config.py:153-164; genai-perf/README.md:576: TECH-001 source comparison; four originating input-representations facts; no CLI execution.; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:75-92: Source locator of admitted technical fact FACT-1, carried by the host from the ...",
+      "id": "F-1",
+      "line": 370,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/config/generate/perf_analyzer_config.py",
+      "recommendation": "Reconcile FACT-1, FACT-10, FACT-13, FACT-14 with CLI contract and check documented behavior independently.",
+      "severity": "warning",
+      "summary": "TECH-001 input/config contract: FACT-1 arguments after first -- forwarded to Perf Analyzer (Source inspected; downstream argument acceptance not tested.); FACT-10 bare --extra-inputs name assigned null (common.py:63-69 was inspected; parsing was not executed.); FACT-13 non-template subcommands begin with empty user configuration (create_config.py:44-53 was inspected; subcommands were not run.); FACT-14 YAML model_names comma-separated string/list and CLI list replacement (Source inspected; inputs not exe..."
+    },
+    {
+      "code": "F-10",
+      "evidence": "genai-perf/genai_perf/config/input/config_input.py:201-214; genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:93-104; genai-perf/genai_perf/config/input/config_command.py:199-217; genai-perf/README.md:729-737: TECH-010 input validation and recovery limitations.; genai-perf/genai_perf/inputs/retrievers/base_file_input_retriever.py:45-60: Source locator of admitted technical fact FACT-36, carried by the host from the admitted technical verification result.",
+      "id": "F-10",
+      "line": 201,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/config/input/config_input.py",
+      "recommendation": "Document FACT-36, FACT-37 and FACT-39 invalid cases and verify recovery instructions.",
+      "severity": "warning",
+      "summary": "TECH-010: FACT-36 missing payload file raises error (config_input.py:201-210 was inspected; invalid paths were not exercised.); FACT-37 ordinary directory without JSONL errors (file_input_retriever.py:93-104 was inspected; empty directories were not exercised.); FACT-39 payload rejects explicit concurrency/request rate/request-count mode (Source inspected; invalid combinations not executed.)."
+    },
+    {
+      "code": "F-11",
+      "evidence": "genai-perf/genai_perf/config/input/config_endpoint.py:117-162; genai-perf/README.md:630-635: TECH-011 URL validation contract.",
+      "id": "F-11",
+      "line": 117,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/config/input/config_endpoint.py",
+      "recommendation": "State FACT-38 validation constraints; verify supported URL examples.",
+      "severity": "info",
+      "summary": "TECH-011 FACT-38: configured Triton metrics URL requires HTTP(S), /metrics and explicit port (Source inspected; URL validation and endpoint reachability not executed.)."
+    },
+    {
+      "code": "F-12",
+      "evidence": "genai-perf/genai_perf/subcommand/subcommand.py:81-101; genai-perf/genai_perf/main.py:40-62; genai-perf/genai_perf/tokenizer.py:43-61; genai-perf/genai_perf/subcommand/profile.py:70-82; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:239-245; genai-perf/README.md:155-164: TECH-012 exit status, prerequisites and failure path.; genai-perf/genai_perf/config/input/config_tokenizer.py:69-79: Source locator of admitted technical fact FACT-43, carried by the host from the admitted technical verific...",
+      "id": "F-12",
+      "line": 81,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/subcommand/subcommand.py",
+      "recommendation": "Document FACT-40, FACT-41, FACT-43 and FACT-45 prerequisites and failure/exit contract; independently exercise supported conditions.",
+      "severity": "warning",
+      "summary": "TECH-012: FACT-40 Perf Analyzer check=True, telemetry cleanup and no retry on failure (Source inspected; external process failures not exercised.); FACT-41 main prints traceback/logs and returns 1 on exception, 0 on success (Source inspected; exit status not observed in execution.); FACT-43 tokenizer resolution needed for non-checkpoint profile (No local tokenizer files, network access, or remote repository were verified.); FACT-45 perf_analyzer binary needed for profiling (perf_analyzer_config.py:239-24..."
+    },
+    {
+      "code": "F-18",
+      "evidence": "genai-perf/README.md:43-46; genai-perf/README.md:946-954; audit-documentation:A1: Bounded page-link observation; intended dependency unconfirmed.",
+      "id": "F-18",
+      "line": 43,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Confirm reader journeys and check intended contextual routes.",
+      "severity": "warning",
+      "summary": "Audit A1: output and goodput mentions lack contextual route to existing guide pages; this is not an orphan-page finding."
+    },
+    {
+      "code": "F-19",
+      "evidence": "genai-perf/README.md:468-477; audit-documentation:R1: Security-sensitive wording, not policy compliance determination.",
+      "id": "F-19",
+      "line": 468,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Qualified security reviewer compares instruction with approved credential guidance.",
+      "severity": "warning",
+      "summary": "Audit R1: API key instructed directly in command; credential-handling policy and exposure are unknown, so no security violation established."
+    },
+    {
+      "code": "F-2",
+      "evidence": "genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:93-104; genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:152-176; genai-perf/README.md:729-737: TECH-002 ordinary file-input processing.; genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:67-76: Source locator of admitted technical fact FACT-2, carried by the host from the admitted technical verification result.",
+      "id": "F-2",
+      "line": 93,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py",
+      "recommendation": "Document FACT-2 and FACT-3 input and error contracts, independently verify.",
+      "severity": "warning",
+      "summary": "TECH-002: FACT-2 directory uses *.jsonl and errors if none (file_input_retriever.py:93-104 was inspected; directory retrieval was not executed.); FACT-3 JSONL text_input alternative and error when text and text_input both truthy (file_input_retriever.py:152-170 was inspected; input was not processed.)."
+    },
+    {
+      "code": "F-3",
+      "evidence": "genai-perf/README.md:374-399; genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:112-125; genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:212-225: TECH-003 parser behavior and ED-002 sample-format observation; static broken-required-example gate.; genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:109-130: Source locator of admitted technical fact FACT-6, carried by the host from the admitted technical verification result.; genai-perf/genai_perf/inputs/r...",
+      "id": "F-3",
+      "line": 374,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Present valid single-line JSONL records without comments; explain FACT-8 and independently check the sample.",
+      "severity": "warning",
+      "summary": "TECH-003 and ED-002: FACT-6 payload parser reads each nonblank line as JSON; multiline commented README sample is invalid (payload_input_retriever.py:112-125 and utils.py:88-107 were inspected; the example was not executed.); FACT-8 truthy output_length maps to max_tokens (payload_input_retriever.py:212-225 was inspected; conversion was not executed.)."
+    },
+    {
+      "code": "F-4",
+      "evidence": "genai-perf/genai_perf/config/input/create_config.py:220-232; genai-perf/genai_perf/config/input/create_config.py:363-372; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:380-414; genai-perf/genai_perf/config/input/config_perf_analyzer.py:126-135; genai-perf/README.md:775-779: TECH-004 overrides and generated measurement behavior.; genai-perf/genai_perf/config/input/config_defaults.py:80-94: Source locator of admitted technical fact FACT-18, carried by the host from the admitted technical ve...",
+      "id": "F-4",
+      "line": 220,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/config/input/create_config.py",
+      "recommendation": "Correct default and document FACT-15, FACT-18, FACT-23; test precedence and generated command.",
+      "severity": "warning",
+      "summary": "TECH-004: FACT-15 session concurrency > concurrency > request rate, interval > count (Source inspected; combinations not executed.); FACT-18 default generated request count max(10,2*concurrency), zero when absent (perf_analyzer_config.py:380-414 was inspected; no command was generated.); FACT-23 interval number defaults to 10000 (Source inspected; measurement not executed.)."
+    },
+    {
+      "code": "F-5",
+      "evidence": "genai-perf/genai_perf/config/input/config_defaults.py:67-77; genai-perf/genai_perf/config/input/config_endpoint.py:173-207; genai-perf/README.md:641-644: TECH-005 default conflict.",
+      "id": "F-5",
+      "line": 67,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/config/input/config_defaults.py",
+      "recommendation": "Make URL default source-consistent, check against supported product version.",
+      "severity": "warning",
+      "summary": "TECH-005 FACT-20: default endpoint URL localhost:8001 conflicts with README None (config_defaults.py:76 and config_endpoint.py:173-186 were inspected; no server was checked.)."
+    },
+    {
+      "code": "F-6",
+      "evidence": "genai-perf/genai_perf/config/generate/perf_analyzer_config.py:467-485; genai-perf/genai_perf/inputs/inputs.py:43-74; genai-perf/genai_perf/subcommand/profile.py:62-89; genai-perf/genai_perf/subcommand/subcommand.py:106-116; genai-perf/genai_perf/subcommand/subcommand.py:147-163; genai-perf/README.md:856-874: TECH-006 mutable state and artifact creation.; genai-perf/genai_perf/inputs/inputs.py:43-62: Source locator of admitted technical fact FACT-25, carried by the host from the admitted technical verific...",
+      "id": "F-6",
+      "line": 467,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/config/generate/perf_analyzer_config.py",
+      "recommendation": "Qualify FACT-24, FACT-25, FACT-26, FACT-34 for relevant workflows and verify with controlled runs.",
+      "severity": "info",
+      "summary": "TECH-006: FACT-24 objective options mutate stored CLI list (Source inspected; repeated command creation not executed.); FACT-25 input creation seeds random generator (Source inspected; random outputs not observed.); FACT-26 checkpoints skip inputs and profiling when run found (Source inspected; checkpoint reuse not executed.); FACT-34 generated inputs.json and export paths passed to Perf Analyzer (inputs.py:50-74, profile.py:70-82 and perf_analyzer_config.py:139-147 were inspected; files were not written.)."
+    },
+    {
+      "code": "F-7",
+      "evidence": "genai-perf/genai_perf/config/generate/perf_analyzer_config.py:276-307; genai-perf/genai_perf/config/generate/perf_analyzer_config.py:350-360; genai-perf/README.md:622-650: TECH-007 forwarding only, not server support.; genai-perf/genai_perf/config/input/create_config.py:195-206: Source locator of admitted technical fact FACT-28, carried by the host from the admitted technical verification result.; genai-perf/genai_perf/parser.py:316-326: Source locator of admitted technical fact FACT-28, carried by the h...",
+      "id": "F-7",
+      "line": 276,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/config/generate/perf_analyzer_config.py",
+      "recommendation": "State FACT-28 dependency and obtain endpoint-owner evidence before claiming deployed compatibility.",
+      "severity": "warning",
+      "summary": "TECH-007 FACT-28: configured route/dynamic gRPC method requires target-server support (perf_analyzer_config.py:276-307 and 350-360 establish arguments only; target-server routes and methods were not verified.)."
+    },
+    {
+      "code": "F-8",
+      "evidence": "genai-perf/genai_perf/config/generate/perf_analyzer_config.py:362-368; genai-perf/genai_perf/subcommand/subcommand.py:81-101; genai-perf/README.md:468-476: TECH-008 trust boundary, no server authorization evidence.; genai-perf/genai_perf/config/input/create_config.py:257-260: Source locator of admitted technical fact FACT-30, carried by the host from the admitted technical verification result.; genai-perf/genai_perf/parser.py:439-445: Source locator of admitted technical fact FACT-30, carried by the host...",
+      "id": "F-8",
+      "line": 362,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/config/generate/perf_analyzer_config.py",
+      "recommendation": "Clarify FACT-30 server dependency with endpoint evidence and obtain credential-policy review.",
+      "severity": "warning",
+      "summary": "TECH-008 FACT-30: forwarded authorization header does not prove endpoint accepts credential (perf_analyzer_config.py:362-368 establishes subprocess arguments only; endpoint authorization was not verified.)."
+    },
+    {
+      "code": "F-9",
+      "evidence": "genai-perf/genai_perf/subcommand/subcommand.py:196-217; genai-perf/README.md:505-509: TECH-009 deployment qualification differs from README placement requirement.; genai-perf/genai_perf/telemetry_data/dcgm_telemetry_data_collector.py:36-37: Source locator of admitted technical fact FACT-32, carried by the host from the admitted technical verification result.",
+      "id": "F-9",
+      "line": 196,
+      "origin": "agent",
+      "path": "genai-perf/genai_perf/subcommand/subcommand.py",
+      "recommendation": "Correct FACT-32 placement claim; state FACT-42 reachability condition without claiming external deployment tested.",
+      "severity": "warning",
+      "summary": "TECH-009: FACT-32 unreachable metrics URLs skipped, no code-imposed same-machine rule (subcommand.py:205-217 was inspected; deployment placement and reachability were not verified.); FACT-42 reachable DCGM-Exporter endpoint conditional on telemetry (Exporter deployment, reachability, and metric availability require external deployment evidence.)."
+    },
+    {
+      "code": "ED-001",
+      "evidence": "genai-perf/README.md: genai-perf/README.md:133-164; evaluate-document-quality F-13: genai-perf/README.md:133-164: ED-001 source-based editorial review; no reader attempt.",
+      "id": "finding:review-documentation:ED-001:1",
+      "line": 157,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Make the server and benchmarking container steps explicit, including the transition to the SDK container before the profiling command.",
+      "severity": "warning",
+      "summary": "The quick start enters a TensorRT-LLM container at line 142, then tells readers to run GenAI-Perf inside an SDK container without explaining when or how to switch containers. A first-time reader cannot follow the sequence as written. This focused review covered 1 of 27 tracked Markdown pages; the other pages and repository-wide navigation were not assessed."
+    },
+    {
+      "code": "ED-002",
+      "evidence": "genai-perf/README.md: genai-perf/README.md:374-399",
+      "id": "finding:review-documentation:ED-002:2",
+      "line": 380,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Present the sample in the documented JSONL format, with one valid JSON object per line and the timestamp-unit explanation outside the data block.",
+      "severity": "warning",
+      "summary": "The payload example displays each JSON object across several lines and includes an inline `#` comment, while the page describes payload input as JSONL at line 737. Readers cannot use the displayed block as a JSONL file without repairing its format. This is a static source-format finding, not an execution result."
+    },
+    {
+      "code": "ED-003",
+      "evidence": "genai-perf/README.md: genai-perf/README.md:652-714; evaluate-document-quality F-14: genai-perf/README.md:652-714; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: ED-003 source editorial review and bound logical-heading rule.",
+      "id": "finding:review-documentation:ED-003:3",
+      "line": 684,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Consolidate the repeated option into one entry while preserving its applicable endpoint qualifications, and use a logical heading level beneath the option group.",
+      "severity": "warning",
+      "summary": "The command-line reference repeats `--batch-size-text` at lines 686, 690, and 701, with differing descriptions of where it applies. Readers looking up the option cannot identify one authoritative entry. The option headings also jump from a level-three group heading to level-five headings, obscuring the lookup hierarchy."
+    },
+    {
+      "code": "ED-004",
+      "evidence": "genai-perf/README.md: genai-perf/README.md:505-560; evaluate-document-quality F-15: genai-perf/README.md:505-560; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: ED-004 heading observation under bound logical-heading rule.",
+      "id": "finding:review-documentation:ED-004:4",
+      "line": 513,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Nest the metric-group headings under GPU Telemetry without changing the metric identifiers.",
+      "severity": "info",
+      "summary": "Power, memory, temperature, and the other telemetry metric groups use the same heading level as GPU Telemetry, although the preceding sentence introduces them as its contents. Readers navigating by headings cannot identify those groups as children of GPU Telemetry."
+    },
+    {
+      "code": "ED-005",
+      "evidence": "genai-perf/README.md: genai-perf/README.md:29-39; evaluate-document-quality F-16: genai-perf/README.md:29-39; review-documentation:ED-005: ED-005 editorial guide referral question; parent route not established.",
+      "id": "finding:review-documentation:ED-005:5",
+      "line": 31,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "End the first paragraph with the guide's prescribed `For more information, refer to [<Page Title>](<link>).` sentence, linking to the applicable parent documentation page.",
+      "severity": "info",
+      "summary": "The opening paragraph ends with a metrics link rather than the parent-page referral required by the review-documentation guide. Readers do not get the prescribed route back to the documentation overview. The bound NVIDIA style profile also calls for descriptive link text; this finding concerns the missing referral, not the existing metrics link."
+    },
+    {
+      "code": "ED-006",
+      "evidence": "genai-perf/README.md: genai-perf/README.md:80-88; evaluate-document-quality F-17: genai-perf/README.md:80-88: ED-006 prerequisite order.",
+      "id": "finding:review-documentation:ED-006:6",
+      "line": 88,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "State the CUDA 12 prerequisite before the pip installation command.",
+      "severity": "info",
+      "summary": "The CUDA 12 prerequisite appears after the `pip install` command. Readers following the installation steps encounter a required prerequisite only after the step it qualifies."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-001; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:370-378; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:370; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:75-92; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:75; source-locator=genai-perf/genai_perf/parser.py:845-852; source-locator=genai-perf/genai_perf/parser.py:879-888",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 576,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Arguments after the first `--` are separated from GenAI-Perf arguments and appended to the generated Perf Analyzer argument list.\nQualification: Source inspected; downstream argument acceptance not tested.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): YAML model_names accepts a comma-separated string or a list; a supplied CLI model list replaces it.\nQualifica...",
+      "severity": "warning",
+      "summary": "Arguments after the first `--` are separated from GenAI-Perf arguments and appended to the generated Perf Analyzer argument list."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-001; source-locator=genai-perf/genai_perf/config/input/config_command.py:131-137; normalized-source-locator=genai-perf/genai_perf/config/input/config_command.py:131; source-locator=genai-perf/genai_perf/config/input/create_config.py:153-164; normalized-source-locator=genai-perf/genai_perf/config/input/create_config.py:153; uncertainty=Source inspected; inputs not exercised.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 576,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Arguments after the first `--` are separated from GenAI-Perf arguments and appended to the generated Perf Analyzer argument list.\nQualification: Source inspected; downstream argument acceptance not tested.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): YAML model_names accepts a comma-separated string or a list; a supplied CLI model list replaces it.\nQualifica...",
+      "severity": "warning",
+      "summary": "YAML model_names accepts a comma-separated string or a list; a supplied CLI model list replaces it."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-001; source-locator=genai-perf/genai_perf/config/input/create_config.py:248-255; normalized-source-locator=genai-perf/genai_perf/config/input/create_config.py:248; source-locator=genai-perf/genai_perf/parser.py:419-425; normalized-source-locator=genai-perf/genai_perf/parser.py:419; source-locator=genai-perf/genai_perf/subcommand/common.py:60-104; normalized-source-locator=genai-perf/genai_perf/subcommand/common.py:60",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "line": 576,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Arguments after the first `--` are separated from GenAI-Perf arguments and appended to the generated Perf Analyzer argument list.\nQualification: Source inspected; downstream argument acceptance not tested.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): YAML model_names accepts a comma-separated string or a list; a supplied CLI model list replaces it.\nQualifica...",
+      "severity": "warning",
+      "summary": "A bare `--extra-inputs` name without a colon is assigned a null value."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-001; source-locator=genai-perf/genai_perf/config/input/config_command.py:131-137; normalized-source-locator=genai-perf/genai_perf/config/input/config_command.py:131; source-locator=genai-perf/genai_perf/config/input/create_config.py:153-164; normalized-source-locator=genai-perf/genai_perf/config/input/create_config.py:153; uncertainty=Source inspected; inputs not exercised.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "line": 576,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Arguments after the first `--` are separated from GenAI-Perf arguments and appended to the generated Perf Analyzer argument list.\nQualification: Source inspected; downstream argument acceptance not tested.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): A bare `--extra-inputs` name without a colon is assigned a null value.\nQualification: common.py:63-69 was ins...",
+      "severity": "warning",
+      "summary": "YAML model_names accepts a comma-separated string or a list; a supplied CLI model list replaces it."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-002; source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:152-176; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:152; source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:67-76; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:67; source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:93-104",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 729,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): For nonblank ordinary JSONL lines, the retriever accepts `text_input` as an alternative to `text`, and also reads `image`; truthy `text` and `text_input` together raise an error.\nQualification: file_input_retriever.py:152-176 was inspected; input was not processed.",
+      "severity": "warning",
+      "summary": "For nonblank ordinary JSONL lines, the retriever accepts `text_input` as an alternative to `text`, and also reads `image`; truthy `text` and `text_input` together raise an error."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-002; source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:152-176; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:152; source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:67-76; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:67; source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:93-104",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "line": 729,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For ordinary directory input, the retriever reads `*.jsonl` files and raises an error if none exist.\nQualification: file_input_retriever.py:93-104 was inspected; directory retrieval was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): For nonblank ordinary JSONL lines, `text_input` is accepted instead of `text`; truthy values for both raise an error...",
+      "severity": "warning",
+      "summary": "For nonblank ordinary JSONL lines, `text_input` is accepted instead of `text`; truthy values for both raise an error."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-003; source-locator=genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:109-130; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:109; source-locator=genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:151-175; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:151",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 378,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-5 (conflicting): A payload file is parsed one nonblank line at a time as a JSON value; the README's multiline objects and inline comment are not valid lines for this parser.\nQualification: payload_input_retriever.py:112-125 was inspected; the README example was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): A truthy payload `output_length` ...",
+      "severity": "warning",
+      "summary": "A payload file is parsed one nonblank line at a time as a JSON value; the README's multiline objects and inline comment are not valid lines for this parser."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-003; source-locator=genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:109-130; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:109; source-locator=genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:151-175; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/payload_input_retriever.py:151",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 378,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-5 (conflicting): A payload file is parsed one nonblank line at a time as a JSON value; the README's multiline objects and inline comment are not valid lines for this parser.\nQualification: payload_input_retriever.py:112-125 was inspected; the README example was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): A truthy payload `output_length` ...",
+      "severity": "warning",
+      "summary": "A truthy payload `output_length` is placed in optional request data as `max_tokens`."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-004; source-locator=genai-perf/genai_perf/config/input/create_config.py:220-232; normalized-source-locator=genai-perf/genai_perf/config/input/create_config.py:220; source-locator=genai-perf/genai_perf/config/input/create_config.py:363-372; normalized-source-locator=genai-perf/genai_perf/config/input/create_config.py:363; uncertainty=Source inspected; combinations not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 829,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): CLI stimulus selection takes a supplied session concurrency before concurrency before request rate; a supplied measurement interval takes precedence over request count.\nQualification: Source inspected; combinations not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-16 (conflicting): Without a user-set measurement number, the generated request ...",
+      "severity": "warning",
+      "summary": "CLI stimulus selection takes a supplied session concurrency before concurrency before request rate; a supplied measurement interval takes precedence over request count."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-004; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:380-414; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:380; source-locator=genai-perf/genai_perf/config/input/config_defaults.py:80-94; normalized-source-locator=genai-perf/genai_perf/config/input/config_defaults.py:80; source-locator=genai-perf/genai_perf/config/input/config_perf_analyzer.py:126-135",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 829,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): CLI stimulus selection takes a supplied session concurrency before concurrency before request rate; a supplied measurement interval takes precedence over request count.\nQualification: Source inspected; combinations not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-16 (conflicting): Without a user-set measurement number, the generated request ...",
+      "severity": "warning",
+      "summary": "Without a user-set measurement number, the generated request count is the greater of 10 and twice the selected concurrency, rather than always 10."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-004; source-locator=genai-perf/genai_perf/config/input/config_defaults.py:89-94; normalized-source-locator=genai-perf/genai_perf/config/input/config_defaults.py:89; source-locator=genai-perf/genai_perf/config/input/config_perf_analyzer.py:126-135; normalized-source-locator=genai-perf/genai_perf/config/input/config_perf_analyzer.py:126; uncertainty=Source inspected; measurement not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 829,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): CLI stimulus selection takes a supplied session concurrency before concurrency before request rate; a supplied measurement interval takes precedence over request count.\nQualification: Source inspected; combinations not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-16 (conflicting): Without a user-set measurement number, the generated request ...",
+      "severity": "warning",
+      "summary": "When interval measurement is selected without a user-set number, configuration assigns 10000 as the interval number."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-005; source-locator=genai-perf/genai_perf/config/input/config_defaults.py:67-77; normalized-source-locator=genai-perf/genai_perf/config/input/config_defaults.py:67; source-locator=genai-perf/genai_perf/config/input/config_endpoint.py:173-207; normalized-source-locator=genai-perf/genai_perf/config/input/config_endpoint.py:173; uncertainty=config_defaults.py:67-77 and config_endpoint.py:173-186 were inspected; no server was checked.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 641,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-17 (conflicting): The default endpoint type is `kserve`, with Triton service kind; the default URL is `localhost:8001`, not `None` as the README's URL option states.\nQualification: config_defaults.py:67-77 and config_endpoint.py:173-186 were inspected; no server was checked.",
+      "severity": "warning",
+      "summary": "The default endpoint type is `kserve`, with Triton service kind; the default URL is `localhost:8001`, not `None` as the README's URL option states."
+    },
+    {
+      "code": "FACT-21",
+      "evidence": "source-fact=FACT-21; technical-issue=TECH-006; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:467-485; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:467; uncertainty=Source inspected; repeated command creation not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 856,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): Creating a Perf Analyzer command can replace or append objective options in the stored CLI argument list.\nQualification: Source inspected; repeated command creation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): When the run representation is found in checkpoint results, profile skips input generation and Perf Analyzer execution; otherwise it ge...",
+      "severity": "info",
+      "summary": "Creating a Perf Analyzer command can replace or append objective options in the stored CLI argument list."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-006; source-locator=genai-perf/genai_perf/subcommand/profile.py:62-89; normalized-source-locator=genai-perf/genai_perf/subcommand/profile.py:62; source-locator=genai-perf/genai_perf/subcommand/subcommand.py:106-116; normalized-source-locator=genai-perf/genai_perf/subcommand/subcommand.py:106; source-locator=genai-perf/genai_perf/subcommand/subcommand.py:147-163; normalized-source-locator=genai-perf/genai_perf/subcommand/subcommand.py:147",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 856,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): Creating a Perf Analyzer command can replace or append objective options in the stored CLI argument list.\nQualification: Source inspected; repeated command creation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): When the run representation is found in checkpoint results, profile skips input generation and Perf Analyzer execution; otherwise it ge...",
+      "severity": "info",
+      "summary": "When the run representation is found in checkpoint results, profile skips input generation and Perf Analyzer execution; otherwise it generates inputs, runs profiling, and records results."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-006; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:107-147; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:107; source-locator=genai-perf/genai_perf/config/input/config_defaults.py:166-171; normalized-source-locator=genai-perf/genai_perf/config/input/config_defaults.py:166; source-locator=genai-perf/genai_perf/inputs/inputs.py:50-74",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "line": 856,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): Creating a Perf Analyzer command can replace or append objective options in the stored CLI argument list.\nQualification: Source inspected; repeated command creation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): When the run representation is found in checkpoint results, profile skips input generation and Perf Analyzer execution; otherwise it ge...",
+      "severity": "info",
+      "summary": "Profiling writes converted input data as `inputs.json` in the run directory and passes that file and a profile-export path to Perf Analyzer."
+    },
+    {
+      "code": "FACT-34",
+      "evidence": "source-fact=FACT-34; technical-issue=TECH-006; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:107-147; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:107; source-locator=genai-perf/genai_perf/config/input/config_defaults.py:166-171; normalized-source-locator=genai-perf/genai_perf/config/input/config_defaults.py:166; source-locator=genai-perf/genai_perf/inputs/inputs.py:50-74",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "line": 856,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): Creating a Perf Analyzer command can replace or append objective options in the stored CLI argument list.\nQualification: Source inspected; repeated command creation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): Input creation seeds the process random generator from configured random_seed before retrieving and converting input data.\nQualificatio...",
+      "severity": "info",
+      "summary": "On a profile run that generates inputs, converted input data is written as `inputs.json` in the run directory; its path and a profile-export path are passed to Perf Analyzer."
+    },
+    {
+      "code": "FACT-25",
+      "evidence": "source-fact=FACT-25; technical-issue=TECH-007; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:276-307; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:276; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:350-360; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:350; source-locator=genai-perf/genai_perf/config/input/create_config.py:195-206",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 622,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): When a configured route or dynamic-gRPC method is used, the target server must provide the corresponding route or method; deployed support requires target-server evidence.\nQualification: perf_analyzer_config.py:276-307,350-360 establishes arguments only; target-server routes and methods were not verified.",
+      "severity": "warning",
+      "summary": "When a configured route or dynamic-gRPC method is used, the target server must provide the corresponding route or method; deployed support requires target-server evidence."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-008; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:362-368; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:362; source-locator=genai-perf/genai_perf/config/input/create_config.py:257-260; normalized-source-locator=genai-perf/genai_perf/config/input/create_config.py:257; source-locator=genai-perf/genai_perf/parser.py:439-445; normalized-source-locator=genai-perf/genai_perf/parser.py:439",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "line": 468,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): When using an authorization header, successful endpoint authorization depends on the target server accepting that credential; the server's requirements and acceptance need endpoint evidence.\nQualification: perf_analyzer_config.py:362-368 establishes subprocess arguments only; endpoint authorization was not verified.",
+      "severity": "warning",
+      "summary": "When using an authorization header, successful endpoint authorization depends on the target server accepting that credential; the server's requirements and acceptance need endpoint evidence."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-009; source-locator=genai-perf/genai_perf/subcommand/subcommand.py:196-217; normalized-source-locator=genai-perf/genai_perf/subcommand/subcommand.py:196; source-locator=genai-perf/genai_perf/telemetry_data/dcgm_telemetry_data_collector.py:36-37; normalized-source-locator=genai-perf/genai_perf/telemetry_data/dcgm_telemetry_data_collector.py:36; uncertainty=subcommand.py:205-217 was inspected; deployment placement and reachability were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "line": 505,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-29 (conflicting): Unreachable configured metrics URLs are skipped; the source does not require the DCGM Exporter to run on the same machine as the inference server, contrary to the README's unconditional placement requirement.\nQualification: subcommand.py:205-217 was inspected; deployment placement and reachability were not verified.\n\nDocument this source-supported behavior and preserve its qualificatio...",
+      "severity": "warning",
+      "summary": "Unreachable configured metrics URLs are skipped; the source does not require the DCGM Exporter to run on the same machine as the inference server, contrary to the README's unconditional placement requirement."
+    },
+    {
+      "code": "FACT-39",
+      "evidence": "source-fact=FACT-39; technical-issue=TECH-009; source-locator=genai-perf/genai_perf/subcommand/subcommand.py:196-217; normalized-source-locator=genai-perf/genai_perf/subcommand/subcommand.py:196; uncertainty=Exporter deployment, reachability, and metric availability require external deployment evidence.",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "line": 505,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-29 (conflicting): Unreachable configured metrics URLs are skipped; the source does not require the DCGM Exporter to run on the same machine as the inference server, contrary to the README's unconditional placement requirement.\nQualification: subcommand.py:205-217 was inspected; deployment placement and reachability were not verified.\n\nDocument this source-supported behavior and preserve its qualificatio...",
+      "severity": "warning",
+      "summary": "If GPU telemetry is needed, a reachable DCGM-Exporter metrics endpoint is a conditional prerequisite; unreachable URLs are skipped rather than supplying that telemetry."
+    },
+    {
+      "code": "FACT-33",
+      "evidence": "source-fact=FACT-33; technical-issue=TECH-010; source-locator=genai-perf/genai_perf/config/input/config_input.py:201-214; normalized-source-locator=genai-perf/genai_perf/config/input/config_input.py:201; source-locator=genai-perf/genai_perf/inputs/retrievers/base_file_input_retriever.py:45-60; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/base_file_input_retriever.py:45; source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:93-104",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "line": 729,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-33 (omitted): A payload-prefixed path must resolve to an existing file; a missing payload file raises an error.\nQualification: config_input.py:201-214 was inspected; invalid paths were not exercised.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-34 (omitted): A directory used for ordinary file input must contain a `*.jsonl` file or retrieval raises an error.\nQualification: file_input_r...",
+      "severity": "warning",
+      "summary": "A payload-prefixed path must resolve to an existing file; a missing payload file raises an error."
+    },
+    {
+      "code": "FACT-34",
+      "evidence": "source-fact=FACT-34; technical-issue=TECH-010; source-locator=genai-perf/genai_perf/config/input/config_input.py:201-214; normalized-source-locator=genai-perf/genai_perf/config/input/config_input.py:201; source-locator=genai-perf/genai_perf/inputs/retrievers/base_file_input_retriever.py:45-60; normalized-source-locator=genai-perf/genai_perf/inputs/retrievers/base_file_input_retriever.py:45; source-locator=genai-perf/genai_perf/inputs/retrievers/file_input_retriever.py:93-104",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:2",
+      "line": 729,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-33 (omitted): A payload-prefixed path must resolve to an existing file; a missing payload file raises an error.\nQualification: config_input.py:201-214 was inspected; invalid paths were not exercised.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-34 (omitted): A directory used for ordinary file input must contain a `*.jsonl` file or retrieval raises an error.\nQualification: file_input_r...",
+      "severity": "warning",
+      "summary": "A directory used for ordinary file input must contain a `*.jsonl` file or retrieval raises an error."
+    },
+    {
+      "code": "FACT-36",
+      "evidence": "source-fact=FACT-36; technical-issue=TECH-010; source-locator=genai-perf/genai_perf/config/input/config_command.py:199-217; normalized-source-locator=genai-perf/genai_perf/config/input/config_command.py:199; uncertainty=Source inspected; invalid combinations not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:3",
+      "line": 729,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-33 (omitted): A payload-prefixed path must resolve to an existing file; a missing payload file raises an error.\nQualification: config_input.py:201-214 was inspected; invalid paths were not exercised.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-34 (omitted): A directory used for ordinary file input must contain a `*.jsonl` file or retrieval raises an error.\nQualification: file_input_r...",
+      "severity": "warning",
+      "summary": "Payload input rejects explicitly configured concurrency or request-rate stimulus and explicitly selected request-count measurement mode."
+    },
+    {
+      "code": "FACT-35",
+      "evidence": "source-fact=FACT-35; technical-issue=TECH-011; source-locator=genai-perf/genai_perf/config/input/config_endpoint.py:117-162; normalized-source-locator=genai-perf/genai_perf/config/input/config_endpoint.py:117; uncertainty=Source inspected; URL validation and endpoint reachability not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "line": 630,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-35 (omitted): For Triton with configured metrics URLs, validation requires each URL to have an HTTP(S) scheme, a `/metrics` path, and an explicit port.\nQualification: Source inspected; URL validation and endpoint reachability not executed.",
+      "severity": "info",
+      "summary": "For Triton with configured metrics URLs, validation requires each URL to have an HTTP(S) scheme, a `/metrics` path, and an explicit port."
+    },
+    {
+      "code": "FACT-37",
+      "evidence": "source-fact=FACT-37; technical-issue=TECH-012; source-locator=genai-perf/genai_perf/subcommand/subcommand.py:81-101; normalized-source-locator=genai-perf/genai_perf/subcommand/subcommand.py:81; uncertainty=Source inspected; external process failures not exercised.",
+      "id": "finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "line": 155,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-37 (omitted): Profiling invokes Perf Analyzer with `check=True` and stops initialized telemetry collectors in a finally block; this path defines no retry after a subprocess failure.\nQualification: Source inspected; external process failures not exercised.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): The main entry point catches exceptions, prints a traceback, logs the ex...",
+      "severity": "warning",
+      "summary": "Profiling invokes Perf Analyzer with `check=True` and stops initialized telemetry collectors in a finally block; this path defines no retry after a subprocess failure."
+    },
+    {
+      "code": "FACT-38",
+      "evidence": "source-fact=FACT-38; technical-issue=TECH-012; source-locator=genai-perf/genai_perf/main.py:40-62; normalized-source-locator=genai-perf/genai_perf/main.py:40; uncertainty=Source inspected; exit status not observed in execution.",
+      "id": "finding:verify-technical-accuracy:TECH-012:12:fact:2",
+      "line": 155,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-37 (omitted): Profiling invokes Perf Analyzer with `check=True` and stops initialized telemetry collectors in a finally block; this path defines no retry after a subprocess failure.\nQualification: Source inspected; external process failures not exercised.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): The main entry point catches exceptions, prints a traceback, logs the ex...",
+      "severity": "warning",
+      "summary": "The main entry point catches exceptions, prints a traceback, logs the exception, and returns 1; successful completion returns 0."
+    },
+    {
+      "code": "FACT-40",
+      "evidence": "source-fact=FACT-40; technical-issue=TECH-012; source-locator=genai-perf/genai_perf/config/input/config_tokenizer.py:69-79; normalized-source-locator=genai-perf/genai_perf/config/input/config_tokenizer.py:69; source-locator=genai-perf/genai_perf/subcommand/profile.py:70-82; normalized-source-locator=genai-perf/genai_perf/subcommand/profile.py:70; source-locator=genai-perf/genai_perf/tokenizer.py:43-61; normalized-source-locator=genai-perf/genai_perf/tokenizer.py:43",
+      "id": "finding:verify-technical-accuracy:TECH-012:12:fact:3",
+      "line": 155,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-37 (omitted): Profiling invokes Perf Analyzer with `check=True` and stops initialized telemetry collectors in a finally block; this path defines no retry after a subprocess failure.\nQualification: Source inspected; external process failures not exercised.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): The main entry point catches exceptions, prints a traceback, logs the ex...",
+      "severity": "warning",
+      "summary": "On a profile run not reused from checkpoint, tokenizer creation calls `AutoTokenizer.from_pretrained` with the selected model or tokenizer name; that tokenizer must be resolvable in the execution environment."
+    },
+    {
+      "code": "FACT-42",
+      "evidence": "source-fact=FACT-42; technical-issue=TECH-012; source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:239-245; normalized-source-locator=genai-perf/genai_perf/config/generate/perf_analyzer_config.py:239; source-locator=genai-perf/genai_perf/config/input/config_defaults.py:80-85; normalized-source-locator=genai-perf/genai_perf/config/input/config_defaults.py:80; source-locator=genai-perf/genai_perf/subcommand/subcommand.py:81-101; source-locator=genai-perf/pyproject.toml:27-73",
+      "id": "finding:verify-technical-accuracy:TECH-012:12:fact:4",
+      "line": 155,
+      "origin": "agent",
+      "path": "genai-perf/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-37 (omitted): Profiling invokes Perf Analyzer with `check=True` and stops initialized telemetry collectors in a finally block; this path defines no retry after a subprocess failure.\nQualification: Source inspected; external process failures not exercised.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): The main entry point catches exceptions, prints a traceback, logs the ex...",
+      "severity": "warning",
+      "summary": "For profiling that runs Perf Analyzer, the constructed command uses `perf_analyzer` by default; that executable must be available in the execution environment."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:128d6cfeccf7395e6b4ef503850bbe020e6568bd18e84a025b510493a9a385e1",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-10:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-metadata-omitted:FACT-13:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-metadata-omitted:FACT-16:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-18:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-1:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-1:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-metadata-omitted:FACT-23:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-5:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:source-5:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-27:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-27:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-5:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:source-5:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-2:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-metadata-omitted:FACT-2:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-metadata-omitted:FACT-30:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-metadata-omitted:FACT-30:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-metadata-omitted:FACT-30:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-metadata-omitted:FACT-31:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-31:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-33:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-metadata-omitted:FACT-33:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-metadata-omitted:FACT-34:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-metadata-omitted:FACT-34:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-metadata-omitted:FACT-34:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-metadata-omitted:FACT-34:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-metadata-omitted:FACT-36:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-metadata-omitted:FACT-36:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-metadata-omitted:FACT-37:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-metadata-omitted:FACT-37:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-40:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-metadata-omitted:FACT-42:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-metadata-omitted:FACT-42:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-metadata-omitted:FACT-42:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-metadata-omitted:FACT-43:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-metadata-omitted:FACT-45:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-metadata-omitted:FACT-45:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-metadata-omitted:FACT-45:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-metadata-omitted:FACT-5:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-5:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-5:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-5:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-5:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-metadata-omitted:FACT-6:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-6:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-metadata-omitted:FACT-7:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-7:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-metadata-omitted:FACT-8:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-8:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-8:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-8:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-8:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:5:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:5:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-41:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-14",
+      "review-finding-location-partial:F-15",
+      "review-finding-location-partial:F-16",
+      "review-finding-location-partial:F-17",
+      "review-finding-location-partial:F-18",
+      "review-finding-location-partial:F-19",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-finding-location-partial:TECH-010",
+      "review-finding-location-partial:TECH-011",
+      "review-finding-location-partial:TECH-012",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:4",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected GenAI-Perf CLI, configuration, input, and profiling implementation; incomplete repository discovery and uninspected operations prevent a completeness claim.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Inventory is bounded to inspected GenAI-Perf CLI, configuration, input, and profiling implementation; incomplete repository discovery and uninspected operations prevent a completeness claim.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No commands or external services were executed; observed runtime behavior, packaged contents, server responses, and integration support remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No commands or external services were executed; observed runtime behavior, packaged contents, server responses, and integration support remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:genai-perf/README.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

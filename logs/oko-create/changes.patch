@@ -1,0 +1,40 @@
+diff --git a/docs/diagnostics.md b/docs/diagnostics.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..313bb302aa3674d6559ce21f32977ac899b24a0b
+--- /dev/null
++++ b/docs/diagnostics.md
+@@ -0,0 +1,34 @@
++# Oko Diagnostic Capture
++
++Oko can capture local diagnostic events to help you inspect search, ranking, response fitting, and session-memory decisions. For more information, refer to [Oko](../README.md).
++
++## Turn On Capture
++
++Set `OKO_DIAGNOSTICS_DIR` to a nonempty local directory in the environment of the Oko process before starting it. Leave it unset or empty to disable capture. The process must be able to create a directory and file under that destination. Oko creates a new `oko-<session>` directory there and writes `events.jsonl` inside it, rather than writing events directly into the configured directory.
++
++Choose a destination that only authorized people can access. Capture can contain complete questions, source code, and successful responses; it is not the ordinary usage log. Oko rejects a symlink at the destination boundary. On Unix, it requests mode `0700` for the new process directory and `0600` for the new file, but it does not change an existing destination's permissions. Retention is manual: old capture directories are not deleted.
++
++Run your usual Oko operation with capture enabled, then read the resulting `events.jsonl` as JSON Lines: each line is a separate JSON record. Local capture does not by itself cause a Jev provider request; transport events appear only when that operation runs.
++
++## Settings and Limits
++
++The following table lists the byte-limit environment variables. Values are unsigned decimal byte counts; a supplied value outside its range or an unreadable value makes the capture configuration invalid.
++
++| Variable | Default | Accepted range |
++| --- | --- | --- |
++| `OKO_DIAGNOSTICS_MAX_BYTES` | 128 MiB | 64 KiB to 1 GiB, inclusive |
++| `OKO_DIAGNOSTICS_EVENT_MAX_BYTES` | 8 MiB | 1 KiB to 32 MiB, inclusive |
++
++The effective event limit is also capped at the process limit minus 4,096 bytes. Pending serialized events are bounded independently by a 1,024-message channel and a 64 MiB byte budget. An oversized event or a full queue is dropped rather than clipped; capture records losses when it can. After the process byte limit is reached, capture stops accepting events and attempts a `capture.limit_reached` record marked incomplete.
++
++## What Capture Records
++
++Each record has `schema`, `session`, `sequence`, `time`, `trace`, `span`, `parentSpan`, `stage`, and `data` fields. `capture.start` includes the Oko version, process and executable identity, effective limits, and retention information. Control records have null `sequence` and correlation fields. Events for an active span use a shared `trace` and linked `span` and `parentSpan` identifiers; `.begin` and `.end` stages describe its lifecycle. An `.end` record contains duration and panic state, not proof of operation success.
++
++Captured data depends on the operation. Search diagnostics can include inputs, normalized questions, workspace paths, cache and retrieval details, and context-packet snapshots, including excerpts that ordinary responses omit. Response-fitting events can include notes, packet snapshots, and the successful response. Session-memory snapshots include previously sent excerpt and listing identities and their counters. A Jev transport-request event can include the request body, byte count, digest, and endpoint origin; backend diagnostics select configuration and scoring fields rather than storing the entire provider response. Successful MCP result diagnostics retain result content; error result text is omitted, with its serialized byte count and SHA-256 digest retained instead. Treat the capture files as sensitive even when an individual event contains only metadata.
++
++## Read Completeness and Outcomes
++
++Use `session` to group records from one process and `trace`, `span`, and `parentSpan` to follow an operation. Do not treat `sequence` as file order: it is assigned when an event is attempted, and concurrent producers can enqueue out of order. Gaps can indicate lost events. Read `stage` and `data` for outcomes: for example, `search.outcome` distinguishes a successful result from an out-of-credit or other search error, whereas a span's `.end` only marks its lifecycle.
++
++Inspect `capture.loss`, `capture.limit_reached`, and `capture.checkpoint` before treating a trace as complete. Loss records report incomplete capture and counters when the writer can emit them; the terminal limit record marks capture incomplete. A checkpoint covers events received before it, not later events or calls still running. Also check for spans without an end record. The CLI attempts a diagnostic flush on its normal completion and shown command-error exit path; flush waits at most 2 seconds to enqueue and acknowledge a checkpoint. A timeout warns on standard error instead of establishing a completed checkpoint. A disconnected writer or write failure also stops capture acceptance. Invalid settings or failure to create the capture disable it with a once-only standard-error warning; initialization does not retry within that process. A missing checkpoint, loss records, or open spans mean you cannot assume the trace is complete.

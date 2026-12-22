@@ -1,0 +1,39 @@
+diff --git a/docs/configuration.md b/docs/configuration.md
+index 667a76057d9f2cfe33e1f18c593baf330bc83cf8..4565db77a10a4e91e55cef216743060cae86425f 100644
+--- a/docs/configuration.md
++++ b/docs/configuration.md
+@@ -86,7 +86,7 @@ Set `OKO_JEV_TIMEOUT_MS` (500–10000, default 4000) to change how long an MCP
+ search waits for Jev before returning labelled keyword matches instead; see the
+ [MCP reference](mcp.md).
+ 
+-Set `OKO_NO_UPDATE_CHECK=1` to stop the daily check for a newer release and its
++Set `OKO_DISABLE_UPDATE_CHECK=1` to stop the daily check for a newer release and its
+ notice (see [upgrading](installation.md#upgrade)); CI environments and
+ `--no-jev` never check.
+ 
+diff --git a/docs/installation.md b/docs/installation.md
+index f563200e2122b992308ba330cd6f38e24647cc37..d41a84948e7bd95aa98e401afafd1004121925b2 100644
+--- a/docs/installation.md
++++ b/docs/installation.md
+@@ -146,7 +146,7 @@ same directory.
+ number, nothing else, and says when a newer one is out: after a command you
+ run in a terminal, and in Claude Code at the start of a session. A failed check
+ stays silent. There is no check in CI, with `--no-jev`, or with
+-`OKO_NO_UPDATE_CHECK=1`.
++`OKO_DISABLE_UPDATE_CHECK=1`.
+ 
+ Without `oko upgrade` (before 0.7.1, or for a manual installation): rerun the
+ install script, then run `oko setup` (with the same `--client`) in each
+diff --git a/docs/privacy.md b/docs/privacy.md
+index 3fc927f0818909bd2d44cb4b3a259e76a5d1d736..90b14665b05de1883b7d8836c9e3723dec08b3eb 100644
+--- a/docs/privacy.md
++++ b/docs/privacy.md
+@@ -10,7 +10,7 @@
+   (`oko ask --deep`) can send more snippets across several requests.
+ - **Local only:** `--no-jev` searches without any network request.
+ - **Update check:** once a day Oko asks GitHub for the latest release number,
+-  and nothing else. `--no-jev` and `OKO_NO_UPDATE_CHECK=1` turn it off.
++  and nothing else. `--no-jev` and `OKO_DISABLE_UPDATE_CHECK=1` turn it off.
+ - **Cost log:** each Jev request's time, workspace path, phase and token counts
+   are logged locally for `oko stats`, never the question or code.
+   `OKO_NO_JEV_LOG=1` turns it off.

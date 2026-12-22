@@ -1,0 +1,150 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run bd47ab96-1835-442a-95fa-1d9fa099af7a: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run bd47ab96-1835-442a-95fa-1d9fa099af7a: succeeded
+
+VERDICT
+  review-documentation bd47ab96
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show bd47ab96-1835-442a-95fa-1d9fa099af7a --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/bd47ab96-1835-442a-95fa-1d9fa099af7a.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: bd47ab96-1835-442a-95fa-1d9fa099af7a
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 16f0764b5f4ff64b2516f805bc96307a1034a834
+  Exit code: 0
+  Duration: 2m 59s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+REVIEW FINDINGS
+  Availability: partial (5)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:83e6268d19952585175d44431d631b92b19ee23a9848f664089862c9b13ea541
+  [warning] F-3 at doc/en/index.rst:11: A1: possible less-direct HTML root route; contents and deprecations also link target, so orphaning unproven.
+  Identity: F-3; origin: agent
+  Evidence: doc/en/index.rst:11-30; doc/en/contents.rst:91-101; doc/en/deprecations.rst:1449-1451: Source navigation only; no rendered check.
+  Recommendation: Inspect rendered HTML route or document placement rationale.
+  [warning] EDIT-003 at doc/en/historical-notes.rst:229: The skip-condition example tests Python version (3,3), but the explanation says pytest evaluates a condition containing (3,0). A reader cannot tell which expression the explanation is intended to describe. This is a static inconsistency, not an execution finding.
+  Identity: finding:review-documentation:EDIT-003:3; origin: agent
+  Evidence: doc/en/historical-notes.rst: doc/en/historical-notes.rst:229-234; evaluate-document-quality F-1: doc/en/historical-notes.rst:224-234: Code and explanatory expressions differ.
+  Recommendation: Make the quoted expression in the explanation match the example, or explicitly explain why it differs.
+  [warning] EDIT-004 at doc/en/historical-notes.rst:114: An undated “future major release” prediction, alongside the statement at line 189 that removal is “planned” for pytest 4.0, gives readers no way to distinguish historical plans from current guidance on a historical-notes page.
+  Identity: finding:review-documentation:EDIT-004:4; origin: agent
+  Evidence: doc/en/historical-notes.rst: doc/en/historical-notes.rst:112-115; evaluate-document-quality F-2: doc/en/historical-notes.rst:112-115,186-189: Undated future and planned removal statements.
+  Recommendation: Anchor these forward-looking statements to the version or period in which they were written, and distinguish historical plans from current behavior using verified release evidence. Do not present the plans as current without that check.
+  [info] EDIT-001 at doc/en/historical-notes.rst:1: The title omits pytest, the first sentence does not name it, and the opening paragraph lacks the required link to the parent page. A reader arriving directly has less context and no route back. This focused run reviewed 1 of 291 tracked Markdown pages in the repository, not the whole documentation set.
+  Identity: finding:review-documentation:EDIT-001:1; origin: agent
+  Evidence: doc/en/historical-notes.rst: doc/en/historical-notes.rst:1-5; evaluate-document-quality F-4: doc/en/historical-notes.rst:1-5; doc/en/contents.rst:98-99: Title and opening inspected directly; first sentence names pytest.
+  Recommendation: Apply the review guide's page-entry requirements: name pytest in the title and first sentence, and end the opening paragraph with the prescribed parent-page link. The page appears in the toctree at doc/en/contents.rst:98-99.
+  [info] EDIT-002 at doc/en/historical-notes.rst:10: Section headings such as “Marker revamp and iteration” and “Updating code” use sentence case, making the page inconsistent with the bound heading rule.
+  Identity: finding:review-documentation:EDIT-002:2; origin: agent
+  Evidence: profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: quality/profiles/nvidia-technical-documentation/style-guide.md:Use title case for headings; evaluate-document-quality F-5: doc/en/historical-notes.rst:10-11,33-34; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Heading text and bound title-case policy.
+  Recommendation: Use title case for the page's prose headings while preserving literal identifiers and references.
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:doc/en/historical-notes.rst
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: doc/en/historical-notes.rst.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: doc/en/historical-notes.rst.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; no exhaustive source coverage is established.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; no exhaustive source coverage is established.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:defaults-and-overrides:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:defaults-and-overrides:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:destination-and-trust:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:destination-and-trust:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:environment-prerequisite:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:environment-prerequisite:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:error-status-retry:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:error-status-retry:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:input-representations:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:input-representations:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-unverified:mutable-state:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-unverified:mutable-state:The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:doc/en/historical-notes.rst
+  Limitation: review-finding-location-partial: 5
+  Limitation: per-item codes counted above are listed by docsfab runs show bd47ab96-1835-442a-95fa-1d9fa099af7a --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: insufficient-evidence
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 0
+  Report: http://127.0.0.1:8787/reports/bd47ab96-1835-442a-95fa-1d9fa099af7a/
+  Limitation: Repository discovery is incomplete (text, navigation; 296 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 32 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile caps decisions at insufficient-evidence while it remains experimental.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: Approved model, historical version/outcome criteria, admitted implementation source, rendered HTML/accessibility checks, human/agent attempts, and policy review unavailable.
+  Limitation: Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: doc/en/historical-notes.rst.
+  Limitation: Repository discovery is incomplete; no exhaustive source coverage is established.
+  Limitation: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.
+  Limitation: input-representations: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.
+  Limitation: defaults-and-overrides: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.
+  Limitation: mutable-state: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.
+  Limitation: destination-and-trust: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.
+  Limitation: error-status-retry: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.
+  Limitation: environment-prerequisite: The frozen scope names a historical-notes page but does not identify its technical claims, historical version, or required reader outcomes; inspected current implementation cannot establish which behaviors are required without reading the prohibited candidate.
+  Limitation: Fact inventory completeness is bounded-not-proven, not proof of full source-fact coverage.
+  Limitation: This run reviewed 1 of 291 tracked Markdown pages in the repository, not the whole documentation set; the approved page is RST.
+  Limitation: No approved product model, historical product version, outcome brief, or rendered delivery verification was provided.
+  Limitation: No audience attempt ran; human and agent outcomes remain empty.
+  Limitation: RST template conformance unmapped; no supported native documentation checks available.
+  Limitation: Experimental profile is not release-gate eligible; no content-type rubric unambiguously covers this historical reference/migration page.
+  Limitation: Earlier EDIT-001 first-sentence allegation conflicts with doc/en/historical-notes.rst:4-5; only title and parent-link portions remain.
+  Review findings: partial (5)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:83e6268d19952585175d44431d631b92b19ee23a9848f664089862c9b13ea541
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/bd47ab96-1835-442a-95fa-1d9fa099af7a/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/bd47ab96-1835-442a-95fa-1d9fa099af7a/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

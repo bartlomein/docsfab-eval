@@ -1,0 +1,1527 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "README.md:60",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/colab_notebooks/8-generating-word-documents.ipynb:79",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/notebook_source/_README.md:45",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "fern/versions/latest/pages/concepts/mcp/mcp-providers.mdx:102",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "fern/versions/latest/pages/concepts/models/default-model-settings.mdx:132",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "fern/versions/latest/pages/concepts/models/model-providers.mdx:58",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "fern/versions/latest/pages/index.mdx:41",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer-config/src/data_designer/config/utils/visualization.py:571",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer-config/tests/config/test_default_model_settings.py:188",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer-engine/src/data_designer/engine/mcp/facade.py:237",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:72",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer-engine/tests/engine/mcp/test_mcp_io.py:1212",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer-engine/tests/engine/models/stub_secrets.json:2",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer/tests/cli/conftest.py:68",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer/tests/cli/controllers/test_mcp_provider_controller.py:231",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer/tests/cli/forms/test_mcp_provider_builder.py:268",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer/tests/cli/services/test_provider_service.py:39",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer/tests/cli/utils/test_agent_introspection_integration.py:27",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer/tests/cli/utils/test_config_loader.py:193",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/data-designer/tests/interface/test_data_designer.py:391",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmarks/benchmark_engine_v2.py:605",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/benchmarks/benchmark_mcp_io.py:205",
+      "rule": "credential.assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 437531,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/44195806-bc00-473b-b7df-16d570d8b6e1.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "fb18489fcab47259b055b83a29e8ac8081fbb992"
+    },
+    "runId": "44195806-bc00-473b-b7df-16d570d8b6e1",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "42a3aa0c801c006d9827831417a96eed2e7eacae47e6701e3d2e1e16d34332f3",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/44195806-bc00-473b-b7df-16d570d8b6e1/index.html",
+    "url": "http://127.0.0.1:8787/reports/44195806-bc00-473b-b7df-16d570d8b6e1/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:26:31.947Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 11,
+          "started": 11
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 35,
+            "started": 35
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 35,
+          "started": 35
+        },
+        "usage": {
+          "cacheRead": 406317,
+          "cacheWrite": 50896,
+          "input": 33,
+          "output": 2596,
+          "total": 459842,
+          "turns": 11
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:28:00.284Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 28,
+            "started": 28
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 28,
+          "started": 28
+        },
+        "usage": {
+          "cacheRead": 452844,
+          "cacheWrite": 92015,
+          "input": 27,
+          "output": 4322,
+          "total": 549208,
+          "turns": 9
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:28:47.997Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 21,
+            "started": 21
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 21,
+          "started": 21
+        },
+        "usage": {
+          "cacheRead": 155081,
+          "cacheWrite": 79204,
+          "input": 12,
+          "output": 4054,
+          "total": 238351,
+          "turns": 4
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:30:31.386Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 22,
+            "started": 22
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 22,
+          "started": 22
+        },
+        "usage": {
+          "cacheRead": 349371,
+          "cacheWrite": 89854,
+          "input": 18,
+          "output": 5647,
+          "total": 444890,
+          "turns": 6
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:31:37.424Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 13,
+          "started": 13
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 23,
+            "started": 23
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 23,
+          "started": 23
+        },
+        "usage": {
+          "cacheRead": 571577,
+          "cacheWrite": 57708,
+          "input": 39,
+          "output": 3216,
+          "total": 632540,
+          "turns": 13
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:32:00.430Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 26167,
+          "input": 3,
+          "output": 416,
+          "total": 26586,
+          "turns": 1
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:33:01.878Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 7,
+            "started": 7
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 7,
+          "started": 7
+        },
+        "usage": {
+          "cacheRead": 110137,
+          "cacheWrite": 60180,
+          "input": 9,
+          "output": 8671,
+          "total": 178997,
+          "turns": 3
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal target from .agents/README.md at line 28. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 44195806-bc00-473b-b7df-16d570d8b6e1 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-11:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-metadata-omitted:FACT-13:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-metadata-omitted:FACT-15:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-metadata-omitted:FACT-15:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-metadata-omitted:FACT-15:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-metadata-omitted:FACT-15:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-metadata-omitted:FACT-16:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-17:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-metadata-omitted:FACT-17:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-metadata-omitted:FACT-17:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-metadata-omitted:FACT-17:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-metadata-omitted:FACT-18:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-19:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-20:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-metadata-omitted:FACT-20:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-metadata-omitted:FACT-20:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-metadata-omitted:FACT-21:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-metadata-omitted:FACT-21:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-metadata-omitted:FACT-21:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-metadata-omitted:FACT-22:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-22:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-22:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-23:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-metadata-omitted:FACT-23:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-metadata-omitted:FACT-24:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-26:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-26:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-28:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-29:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-30:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-metadata-omitted:FACT-31:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-31:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-31:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-33:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-4:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-findings-coverage-unverified:verify-technical-accuracy:architecture/models.md",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:4",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Commands and external provider integrations were not executed; observations describe inspected source operations, not deployed behavior or provider support.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Commands and external provider integrations were not executed; observations describe inspected source operations, not deployed behavior or provider support.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this source-derived inventory is bounded to the inspected model implementation and configuration paths and does not prove every relevant source fact was found.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this source-derived inventory is bounded to the inspected model implementation and configuration paths and does not prove every relevant source fact was found.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:architecture/models.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "insufficient-evidence",
+    "hardGateFailures": [],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 137 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 53 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No completed human or agent understanding attempt establishes mental-model transfer, task effectiveness, or representation parity.",
+      "No deterministic execution, rendered delivery check, or provider request establishes functional behavior or delivery integrity.",
+      "No approved deployed-product version, legal/support assessment, or localization and accessibility review was supplied.",
+      "Commands and external provider integrations were not executed; observations describe inspected source operations, not deployed behavior or provider support.",
+      "Repository discovery is incomplete; this source-derived inventory is bounded to the inspected model implementation and configuration paths and does not prove every relevant source fact was found.",
+      "The documentation candidate was not inspected in inventory-only mode.",
+      "This run reviewed 1 of 184 tracked Markdown pages in the repository, not the whole documentation set.",
+      "Host-observed structure, text, navigation, and metadata discovery has 137 gaps; the focused review does not establish exhaustive repository navigation coverage.",
+      "The audience-understanding step ran no participant attempt and lacked a frozen scenario, representative participant, and run authority; human and agent outcomes remain unavailable.",
+      "No deterministic documentation check, rendered delivery check, or provider execution was supplied; functional validity and delivery integrity remain unassessed.",
+      "A deployed product version and deployment environment were not established; the comparison is revision-bound to inspected repository source.",
+      "The bounded six-dimension fact inventory is not proof that every material source fact was discovered; no independent exhaustive frozen-source comparison was performed.",
+      "Legal, support, localization, accessibility, and representation-parity evidence was not supplied."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "c8bdd2e01752f0a1add9883160ab8828606886c07266885dbbae5e225d6a44a6",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "fb18489fcab47259b055b83a29e8ac8081fbb992",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "decisionPolicyField": "experimental_profile_maximum_decision",
+          "decisionPolicyValue": "insufficient-evidence",
+          "kind": "profile-decision-policy",
+          "profileId": "docsfab-documentation-quality",
+          "profileStatus": "experimental",
+          "profileVersion": "v0.1",
+          "releaseGateEligible": false
+        },
+        "limitation": "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+        "reason": "experimental-profile-ceiling"
+      },
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "confidence": 0.25,
+      "decision": "fail",
+      "id": "concept-guide-v0.1",
+      "interpretationBand": "Red",
+      "status": "available",
+      "threshold": 90,
+      "total": 40
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 137 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 53 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "No completed human or agent understanding attempt establishes mental-model transfer, task effectiveness, or representation parity.",
+      "No deterministic execution, rendered delivery check, or provider request establishes functional behavior or delivery integrity.",
+      "No approved deployed-product version, legal/support assessment, or localization and accessibility review was supplied.",
+      "Commands and external provider integrations were not executed; observations describe inspected source operations, not deployed behavior or provider support.",
+      "Repository discovery is incomplete; this source-derived inventory is bounded to the inspected model implementation and configuration paths and does not prove every relevant source fact was found.",
+      "The documentation candidate was not inspected in inventory-only mode.",
+      "This run reviewed 1 of 184 tracked Markdown pages in the repository, not the whole documentation set.",
+      "Host-observed structure, text, navigation, and metadata discovery has 137 gaps; the focused review does not establish exhaustive repository navigation coverage.",
+      "The audience-understanding step ran no participant attempt and lacked a frozen scenario, representative participant, and run authority; human and agent outcomes remain unavailable.",
+      "No deterministic documentation check, rendered delivery check, or provider execution was supplied; functional validity and delivery integrity remain unassessed.",
+      "A deployed product version and deployment environment were not established; the comparison is revision-bound to inspected repository source.",
+      "The bounded six-dimension fact inventory is not proof that every material source fact was discovered; no independent exhaustive frozen-source comparison was performed.",
+      "Legal, support, localization, accessibility, and representation-parity evidence was not supplied."
+    ]
+  },
+  "resultSha256": "185f018613a9ea9a4459a82b169e82c90bc12d5d8153d7da46e8ad684406686b",
+  "reviewFindings": [
+    {
+      "code": "F-10",
+      "evidence": "architecture/models.md:46-51; packages/data-designer-engine/src/data_designer/engine/models/facade.py:306-320; packages/data-designer-engine/src/data_designer/engine/models/facade.py:436-472; packages/data-designer-engine/src/data_designer/engine/models/facade.py:612-633; packages/data-designer-engine/src/data_designer/engine/models/facade.py:818-827: FACT-25, FACT-26, and FACT-32 retain their TECH-008 linkage.",
+      "id": "F-10",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Assess the relevance of these error and prerequisite boundaries and include conditions necessary to avoid an incorrect recovery model.",
+      "severity": "info",
+      "summary": "TECH-008, failure and setup: FACT-25: mismatched synchronous embedding vector counts raise ValueError. A mismatched response was not observed. FACT-26: synchronous generate defaults to zero correction steps and restarts; ParserException leads to correction, permitted restart, or GenerationValidationFailureError. Parser-failure paths were not executed. FACT-32: tool_alias requires a configured MCPRegistry containing the alias, or lookup raises MCPConfigurationError. No MCP registry or tool integration was..."
+    },
+    {
+      "code": "F-11",
+      "evidence": "architecture/models.md:25-34; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:46-56; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71-120; packages/data-designer-engine/src/data_designer/engine/models/registry.py:363-378; packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/http_model_client.py:102-125; packages/data-designer-engine/src/data_designer/engine/secret_resolver.py:39-46: FACT-28, FACT-30, FACT-31, an...",
+      "id": "F-11",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Assess which environment and direct-caller prerequisites the page needs; qualify resolver-dependent and unexecuted paths.",
+      "severity": "info",
+      "summary": "TECH-009, environment prerequisites: FACT-28: unsupported provider_type raises DataDesignerError. The unsupported-provider branch at factory.py:98-108 was inspected, not executed. FACT-30: invoking the wrong sync or async method for a native client mode raises before the request. Mode mismatch was not executed. FACT-31: when EnvironmentResolver resolves a provider API-key reference, the named environment variable must be set to supply the key. The configured resolver and environment are unknown; no crede..."
+    },
+    {
+      "code": "F-12",
+      "evidence": "architecture/models.md:75; packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:23-38; packages/data-designer-engine/src/data_designer/engine/models/clients/model_request_executor.py:111-119; packages/data-designer-engine/src/data_designer/engine/models/clients/model_request_executor.py:217-229: FACT-23 and FACT-29 retain their TECH-010 linkage.; packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:65-85: Source locator of admitted technical fact FACT-2...",
+      "id": "F-12",
+      "line": 75,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Distinguish default transport retry status codes from eligible executor retries and excluded rate-limit and queue-timeout paths.",
+      "severity": "info",
+      "summary": "TECH-010, retries: FACT-23: RetryConfig defaults to three retries and status codes 502, 503, and 504. Defaults at retry.py:23-38 were inspected; retries were not executed. FACT-29: with request admission, ModelRequestExecutor retries eligible ProviderError failures up to max_retries plus one attempts, but not rate limits or admission queue timeouts. No retry sequence or external response was observed."
+    },
+    {
+      "code": "F-2",
+      "evidence": "architecture/models.md:49-50; packages/data-designer-engine/src/data_designer/engine/models/facade.py:601-633; packages/data-designer-engine/src/data_designer/engine/models/facade.py:671-722; packages/data-designer-engine/src/data_designer/engine/models/facade.py:875-910: FACT-3, FACT-4, and FACT-5 are linked to TECH-001; method bodies establish names, image return and error branches, and embedding count handling.; packages/data-designer-engine/src/data_designer/engine/models/facade.py:601-627: Source lo...",
+      "id": "F-2",
+      "line": 49,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Use the implemented facade method names and distinguish successful image and embedding results from their error paths.",
+      "severity": "warning",
+      "summary": "TECH-001: architecture/models.md:49-50 names nonexistent facade image_generation/aimage_generation methods and presents embeddings as embeddings/aembeddings. FACT-3: generate_image/agenerate_image accept a prompt and optional multimodal context, select image request behavior, and return base64 image data when present. The branches in facade.py:671-722 and facade.py:875-910 were inspected, not executed against an endpoint. FACT-4: an empty image list raises ImageGenerationError. The empty-response branch ..."
+    },
+    {
+      "code": "F-3",
+      "evidence": "architecture/models.md:65,73; packages/data-designer-engine/src/data_designer/engine/column_generators/generators/llm_completion.py:63-71; packages/data-designer-engine/src/data_designer/engine/models/facade.py:230-259; packages/data-designer-engine/src/data_designer/engine/models/facade.py:829-854: FACT-2 is linked to TECH-002; the generator's implemented call establishes MOD-003.",
+      "id": "F-3",
+      "line": 65,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Describe generate() as the generator call and parsing boundary, and completion() as the message-based response call.",
+      "severity": "warning",
+      "summary": "TECH-002 and MOD-003: architecture/models.md:65,73 says the generator calls completion() with a prompt and receives parsed results. The inspected LLM completion generator calls generate(), which handles parsing; completion() takes ChatMessage inputs and returns ChatCompletionResponse. FACT-2: ModelFacade.completion converts ChatMessage inputs to dictionaries, builds a ChatCompletionRequest from recognized fields, and returns the client's ChatCompletionResponse. Source inspected; no client call was executed."
+    },
+    {
+      "code": "F-4",
+      "evidence": "architecture/models.md:59; packages/data-designer-engine/src/data_designer/engine/models/facade.py:230-265; packages/data-designer-engine/src/data_designer/engine/models/facade.py:912-930: FACT-18 is linked to TECH-003; completion's finally branch checks skip_usage_tracking.",
+      "id": "F-4",
+      "line": 59,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Qualify usage tracking with the opt-out and verified success and failure branches.",
+      "severity": "warning",
+      "summary": "TECH-003: architecture/models.md:59 claims tracking on every successful or failed request. FACT-18: unless skip_usage_tracking is true, completion records success when a response was assigned and failure otherwise; available response token usage is added on success. Usage branches inspected; no request was executed."
+    },
+    {
+      "code": "F-5",
+      "evidence": "architecture/models.md:33,75; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:20-21; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71-118: FACT-6 and FACT-7 are linked to TECH-004; the factory's implemented retry-selection branch establishes the standard-path qualification.; packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71-86: Source locator of admitted technical fact FACT-6, carried by the host from th...",
+      "id": "F-5",
+      "line": 33,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Distinguish the sync transport switch from effective factory retry configuration and state the timeout default accurately.",
+      "severity": "warning",
+      "summary": "TECH-004 and MOD-002: architecture/models.md:33,75 suggests that sync 429 responses can transparently retry at transport level in the described request-admission path. FACT-7: the factory instead passes zero transport retries when request_admission is supplied; without it, the supplied retry configuration is passed through. The construction branch at factory.py:20-21 and factory.py:71-86 was inspected; no 429 response or retry was observed. FACT-6: when inference_parameters.timeout is None, client constr..."
+    },
+    {
+      "code": "F-7",
+      "evidence": "architecture/models.md:46-50; packages/data-designer-engine/src/data_designer/engine/models/facade.py:192-226; packages/data-designer-engine/src/data_designer/engine/models/clients/types.py:160-183; packages/data-designer-config/src/data_designer/config/models.py:639-703: FACT-1, FACT-8, and FACT-10 through FACT-14 retain their TECH-005 linkage; the admitted inventory supplies each fact's additional source locator.; packages/data-designer-config/src/data_designer/config/models.py:639-678: Source locator ...",
+      "id": "F-7",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Assess which configuration and precedence boundaries are necessary for this conceptual page; document those selected without presenting unexecuted behavior as tested.",
+      "severity": "info",
+      "summary": "TECH-005, input and defaults: FACT-1: ModelConfig converts raw inference dictionaries by generation type or embedding-specific fields. Source inspected; configuration validation was not executed. FACT-8: call kwargs override inference kwargs. The merge at facade.py:199-207 was inspected; no request was executed. FACT-10: provider extra_headers override matching call headers. The header merge at facade.py:210-211 was inspected; no request was executed. FACT-11: ModelConfig defaults to ChatCompletionInfere..."
+    },
+    {
+      "code": "F-8",
+      "evidence": "architecture/models.md:53-55; packages/data-designer-engine/src/data_designer/engine/models/registry.py:95-114; packages/data-designer-engine/src/data_designer/engine/models/registry.py:360-378; packages/data-designer-engine/src/data_designer/engine/models/facade.py:413-428; packages/data-designer-engine/src/data_designer/engine/models/facade.py:455-480: FACT-15 and FACT-17 retain their TECH-006 linkage.",
+      "id": "F-8",
+      "line": 53,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Judge the relevance of alias replacement and restart state to the declared conceptual scope, and state any included behavior with its conditions.",
+      "severity": "info",
+      "summary": "TECH-006, mutable state: FACT-15: registering model configurations replaces matching alias configuration entries. Registration at registry.py:95-103 and registry.py:360-361 was inspected, not executed. FACT-17: synchronous generate updates a restart checkpoint after tool calls and restores it on a permitted restart after exhausted correction attempts. Tool calls, parser failures, and restarts were not executed."
+    },
+    {
+      "code": "F-9",
+      "evidence": "architecture/models.md:25-34; packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/http_model_client.py:176-193; packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/openai_compatible.py:64-150; packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/anthropic.py:74-144: FACT-19 through FACT-22 retain their TECH-007 linkage; no external provider behavior is asserted.; packages/data-designer-config/src/data_designer/config/models.p...",
+      "id": "F-9",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Assess whether destination and authentication boundaries belong here, and distinguish inspected routing from verified deployment or provider policy.",
+      "severity": "info",
+      "summary": "TECH-007, destination and trust: FACT-19: requests POST payload and headers to a configured provider endpoint plus adapter route. No endpoint or deployment configuration was verified and no data was sent in this review. FACT-20: Anthropic uses /messages for an endpoint ending in /v1 and /v1/messages otherwise. Endpoint handling was inspected, not exercised. FACT-21: OpenAI-compatible chat, embedding, and diffusion-image routes differ; a message-based image request uses chat completions. Routes were inspe..."
+    },
+    {
+      "code": "MOD-001",
+      "evidence": "repository-source: packages/data-designer-engine/src/data_designer/engine/models/request_admission/controller.py:640; evaluate-document-quality F-1: architecture/models.md:42; packages/data-designer-engine/src/data_designer/engine/models/request_admission/controller.py:640-691: State creation and ramp calculation use startup_ramp_seconds.",
+      "id": "finding:review-documentation:MOD-001:1",
+      "line": 42,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Name the current controller and `startup_ramp_seconds`, and identify `rampup_seconds` only as a deprecated compatibility field if it remains relevant.",
+      "severity": "warning",
+      "summary": "The page says `ThrottleManager` controls startup ramping when `rampup_seconds` is configured. The current controller is `AdaptiveRequestAdmissionController` and uses `startup_ramp_seconds`; `rampup_seconds` is a deprecated compatibility field. Readers could look for the wrong component or configure the obsolete field. This focused run reviewed 1 of 184 tracked Markdown pages, not the whole documentation set."
+    },
+    {
+      "code": "MOD-002",
+      "evidence": "repository-source: packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:73",
+      "id": "finding:review-documentation:MOD-002:2",
+      "line": 75,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Distinguish the standard request-admission path from a client created without request admission; do not attribute 429 retries in the standard path to the sync transport.",
+      "severity": "warning",
+      "summary": "The page suggests that the standard sync path can retry 429 responses transparently at the transport layer. When request admission is enabled, the client factory disables transport retries, and `ModelRequestExecutor` does not retry rate-limit errors. Readers could misdiagnose where a 429 is handled."
+    },
+    {
+      "code": "MOD-003",
+      "evidence": "repository-source: packages/data-designer-engine/src/data_designer/engine/column_generators/generators/llm_completion.py:65",
+      "id": "finding:review-documentation:MOD-003:3",
+      "line": 65,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Describe the generator-to-`generate()` call and distinguish its parsed result from the response returned by `completion()`.",
+      "severity": "warning",
+      "summary": "The data flow says a generator calls `completion()` with a prompt and later receives parsed results. The LLM completion generator calls `generate()`; `completion()` takes messages and returns a `ChatCompletionResponse`, while `generate()` handles parsing. Together with line 73, this obscures which facade method owns parsing."
+    },
+    {
+      "code": "MOD-004",
+      "evidence": "repository-source: packages/data-designer-engine/src/data_designer/engine/models/facade.py:355; evaluate-document-quality F-6: architecture/models.md:51; packages/data-designer-engine/src/data_designer/engine/models/facade.py:355-358: The facade's documented request-argument behavior explicitly distinguishes top-level tool_choice from extra_body.",
+      "id": "finding:review-documentation:MOD-004:4",
+      "line": 51,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Qualify the statement to distinguish top-level `tool_choice`, which is removed after the first tool call, from `tool_choice` inside `extra_body`.",
+      "severity": "info",
+      "summary": "The unqualified statement that a caller's `tool_choice` applies only until the first tool call misses an exception: a `tool_choice` supplied inside `extra_body` is sent unchanged on every round. Readers could incorrectly expect that setting to be cleared."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-001; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:671-722; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:671; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:875-910; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:875",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 49,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-3 (conflicting): ModelFacade.generate_image accepts a prompt and optional multimodal context, selects the diffusion request by model name, and otherwise builds a request containing chat messages; it returns the response images' base64 data as a list.\nQualification: Source inspected; neither image path nor an external endpoint was executed.\n\nCorrect the documentation to this source-supported behavior and...",
+      "severity": "warning",
+      "summary": "ModelFacade.generate_image accepts a prompt and optional multimodal context, selects the diffusion request by model name, and otherwise builds a request containing chat messages; it returns the response images' base64 data as a list."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-001; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:601-627; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:601; uncertainty=Source inspected; no embedding response was observed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 49,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-3 (conflicting): ModelFacade.generate_image accepts a prompt and optional multimodal context, selects the diffusion request by model name, and otherwise builds a request containing chat messages; it returns the response images' base64 data as a list.\nQualification: Source inspected; neither image path nor an external endpoint was executed.\n\nCorrect the documentation to this source-supported behavior and...",
+      "severity": "warning",
+      "summary": "ModelFacade.generate_text_embeddings accepts a list of input strings and returns response vectors only when their count equals the input count."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-001; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:601-627; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:601; uncertainty=Source inspected; no embedding response was observed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "line": 49,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-3 (conflicting): ModelFacade exposes generate_image and agenerate_image, not image_generation and aimage_generation; generate_image accepts a prompt and optional multimodal context, selects a diffusion request by model name or constructs chat messages, and returns a list of response images' base64 data when that list is nonempty.\nQualification: The branches in facade.py:671-722 and facade.py:875-910 wer...",
+      "severity": "warning",
+      "summary": "ModelFacade.generate_text_embeddings accepts a list of input strings and returns response vectors only when their count equals the input count."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-002; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:230-259; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:230; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:829-854; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:829; uncertainty=Source inspected; no client call was executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 73,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-2 (conflicting): ModelFacade.completion converts ChatMessage inputs to dictionaries, builds a ChatCompletionRequest from recognized fields, and returns the client's ChatCompletionResponse.\nQualification: Source inspected; no client call was executed.",
+      "severity": "warning",
+      "summary": "ModelFacade.completion converts ChatMessage inputs to dictionaries, builds a ChatCompletionRequest from recognized fields, and returns the client's ChatCompletionResponse."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-003; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:230-265; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:230; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:912-930; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:912; uncertainty=Usage branches inspected; no request was executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 59,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-14 (conflicting): Unless skip_usage_tracking is true, completion records a successful request when a response was assigned and a failed request otherwise; available response token usage is added on the success branch.\nQualification: Usage branches inspected; no request was executed.",
+      "severity": "warning",
+      "summary": "Unless skip_usage_tracking is true, completion records a successful request when a response was assigned and a failed request otherwise; available response token usage is added on the success branch."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-004; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:23-38; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:23; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:65-85; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:65",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 75,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-19 (omitted): RetryConfig defaults to three retries and status codes 502, 503, and 504; create_retry_transport can strip 429 from configured retryable codes when strip_rate_limit_codes is true.\nQualification: Transport retries were not executed; the stripping condition must not be generalized to calls that disable it.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): With req...",
+      "severity": "warning",
+      "summary": "RetryConfig defaults to three retries and status codes 502, 503, and 504; create_retry_transport can strip 429 from configured retryable codes when strip_rate_limit_codes is true."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-004; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/model_request_executor.py:111-119; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/model_request_executor.py:111; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/model_request_executor.py:217-229; uncertainty=No retry sequence or external response was observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 75,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-19 (omitted): RetryConfig defaults to three retries and status codes 502, 503, and 504; create_retry_transport can strip 429 from configured retryable codes when strip_rate_limit_codes is true.\nQualification: Transport retries were not executed; the stripping condition must not be generalized to calls that disable it.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): With req...",
+      "severity": "warning",
+      "summary": "With request admission, ModelRequestExecutor retries eligible ProviderError failures up to max_retries plus one attempts, but does not retry rate limits or request-admission queue timeouts."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-005; source-locator=packages/data-designer-config/src/data_designer/config/models.py:639-678; normalized-source-locator=packages/data-designer-config/src/data_designer/config/models.py:639; uncertainty=Source inspected; configuration validation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): ModelConfig accepts an inference-parameters object or converts a raw dictionary to image parameters for generation_type=image, embedding parameters for generation_type=embedding or the presence of encoding_format or dimensions, and chat-completion parameters otherwise.\nQualification: Source inspected; configuration validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifica...",
+      "severity": "info",
+      "summary": "ModelConfig accepts an inference-parameters object or converts a raw dictionary to image parameters for generation_type=image, embedding parameters for generation_type=embedding or the presence of encoding_format or dimensions, and chat-completion parameters otherwise."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-005; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:212-226; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:212; uncertainty=The telemetry-enabled branch was not executed; runtime telemetry configuration is unknown.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): ModelConfig accepts an inference-parameters object or converts a raw dictionary to image parameters for generation_type=image, embedding parameters for generation_type=embedding or the presence of encoding_format or dimensions, and chat-completion parameters otherwise.\nQualification: Source inspected; configuration validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifica...",
+      "severity": "info",
+      "summary": "When telemetry is enabled, the facade fills a missing X-Title header and, for the OpenRouter provider, fills missing attribution headers without replacing existing header values."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-005; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71-86; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71; uncertainty=Factory source inspected; effective network timeout was not measured.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): ModelConfig accepts an inference-parameters object or converts a raw dictionary to image parameters for generation_type=image, embedding parameters for generation_type=embedding or the presence of encoding_format or dimensions, and chat-completion parameters otherwise.\nQualification: Source inspected; configuration validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifica...",
+      "severity": "info",
+      "summary": "Client construction uses a 60-second HTTP timeout when inference_parameters.timeout is None."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-005; source-locator=packages/data-designer-config/src/data_designer/config/models.py:424-450; normalized-source-locator=packages/data-designer-config/src/data_designer/config/models.py:424; source-locator=packages/data-designer-config/src/data_designer/config/models.py:639-656; normalized-source-locator=packages/data-designer-config/src/data_designer/config/models.py:639; uncertainty=Declared defaults inspected; configuration was not instantiated.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): ModelConfig accepts an inference-parameters object or converts a raw dictionary to image parameters for generation_type=image, embedding parameters for generation_type=embedding or the presence of encoding_format or dimensions, and chat-completion parameters otherwise.\nQualification: Source inspected; configuration validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifica...",
+      "severity": "info",
+      "summary": "ModelConfig defaults to ChatCompletionInferenceParams; base inference parameters default max_parallel_requests to 4 and timeout to None."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-005; source-locator=packages/data-designer-config/src/data_designer/config/models.py:681-703; normalized-source-locator=packages/data-designer-config/src/data_designer/config/models.py:681; uncertainty=Validator source inspected; it was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): ModelConfig accepts an inference-parameters object or converts a raw dictionary to image parameters for generation_type=image, embedding parameters for generation_type=embedding or the presence of encoding_format or dimensions, and chat-completion parameters otherwise.\nQualification: Source inspected; configuration validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifica...",
+      "severity": "info",
+      "summary": "ModelProvider defaults provider_type to openai and lowercases a supplied provider_type."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-005; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/types.py:160-183; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/types.py:160; uncertainty=Transport preparation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:6",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): ModelConfig accepts an inference-parameters object or converts a raw dictionary to image parameters for generation_type=image, embedding parameters for generation_type=embedding or the presence of encoding_format or dimensions, and chat-completion parameters otherwise.\nQualification: Source inspected; configuration validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifica...",
+      "severity": "info",
+      "summary": "TransportKwargs merges extra_body over collected optional request fields, separates extra_headers from the body, and treats request timeout as a per-request override."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-005; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:192-211; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:192; uncertainty=The merge at facade.py:199-207 was inspected; no request was executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:7",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): ModelConfig accepts an inference-parameters object or converts a raw dictionary to image parameters for generation_type=image, embedding parameters for generation_type=embedding or the presence of encoding_format or dimensions, and chat-completion parameters otherwise.\nQualification: Source inspected; configuration validation was not executed.\n\nDocument this source-supported behavior and preserve its qualifica...",
+      "severity": "info",
+      "summary": "Call kwargs override inference kwargs when ModelFacade consolidates request arguments."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-006; source-locator=packages/data-designer-engine/src/data_designer/engine/models/registry.py:360-378; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/registry.py:360; source-locator=packages/data-designer-engine/src/data_designer/engine/models/registry.py:95-114; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/registry.py:95",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 53,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): Registering model configurations replaces configuration entries with matching aliases.\nQualification: Registry source inspected; registration was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): Synchronous generate updates its restart checkpoint after tool calls and restores that checkpoint when a permitted conversation restart follows exhausted ...",
+      "severity": "info",
+      "summary": "Registering model configurations replaces configuration entries with matching aliases."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-006; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:413-428; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:413; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:455-480; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:455",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 53,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): Registering model configurations replaces configuration entries with matching aliases.\nQualification: Registry source inspected; registration was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): Synchronous generate updates its restart checkpoint after tool calls and restores that checkpoint when a permitted conversation restart follows exhausted ...",
+      "severity": "info",
+      "summary": "Synchronous generate updates its restart checkpoint after tool calls and restores that checkpoint when a permitted conversation restart follows exhausted correction attempts."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-007; source-locator=packages/data-designer-config/src/data_designer/config/models.py:681-698; normalized-source-locator=packages/data-designer-config/src/data_designer/config/models.py:681; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/http_model_client.py:176-193; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/http_model_client.py:176",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): Model requests are sent by HTTP POST to the configured provider endpoint plus an adapter route, with the constructed payload and headers.\nQualification: No endpoint or deployment configuration was verified and no data was sent in this review.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): The Anthropic chat adapter posts to /messages when the configured endpo...",
+      "severity": "info",
+      "summary": "Model requests are sent by HTTP POST to the configured provider endpoint plus an adapter route, with the constructed payload and headers."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-007; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/anthropic.py:141-144; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/anthropic.py:141; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/anthropic.py:39-41; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/anthropic.py:74-90",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): Model requests are sent by HTTP POST to the configured provider endpoint plus an adapter route, with the constructed payload and headers.\nQualification: No endpoint or deployment configuration was verified and no data was sent in this review.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): The Anthropic chat adapter posts to /messages when the configured endpo...",
+      "severity": "info",
+      "summary": "The Anthropic chat adapter posts to /messages when the configured endpoint ends in /v1 and to /v1/messages otherwise."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-007; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/openai_compatible.py:112-142; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/openai_compatible.py:112; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/openai_compatible.py:42-45; uncertainty=Routes were inspected, not exercised against a provider.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): Model requests are sent by HTTP POST to the configured provider endpoint plus an adapter route, with the constructed payload and headers.\nQualification: No endpoint or deployment configuration was verified and no data was sent in this review.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): The Anthropic chat adapter posts to /messages when the configured endpo...",
+      "severity": "info",
+      "summary": "The OpenAI-compatible adapter routes chat, embedding, and diffusion-image requests to /chat/completions, /embeddings, and /images/generations respectively; a non-diffusion image request with messages uses /chat/completions."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-007; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/anthropic.py:130-139; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/anthropic.py:130; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/openai_compatible.py:144-150; uncertainty=No secret value or external authorization behavior was inspected.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:4",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): Model requests are sent by HTTP POST to the configured provider endpoint plus an adapter route, with the constructed payload and headers.\nQualification: No endpoint or deployment configuration was verified and no data was sent in this review.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): The Anthropic chat adapter posts to /messages when the configured endpo...",
+      "severity": "info",
+      "summary": "When an API-key reference resolves to a nonempty value, the OpenAI-compatible adapter supplies a Bearer Authorization header and the Anthropic adapter supplies an x-api-key header; supplied extra headers are then applied."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-008; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:612-633; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:612; uncertainty=A mismatched response was not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): Synchronous embedding generation raises ValueError when a returned vector count differs from its input count.\nQualification: A mismatched response was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): Synchronous generate defaults to zero correction steps and zero conversation restarts; on ParserException it either adds a correction message, restar...",
+      "severity": "info",
+      "summary": "Synchronous embedding generation raises ValueError when a returned vector count differs from its input count."
+    },
+    {
+      "code": "FACT-21",
+      "evidence": "source-fact=FACT-21; technical-issue=TECH-008; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:306-320; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:306; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:436-472; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:436; uncertainty=Parser-failure paths were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): Synchronous embedding generation raises ValueError when a returned vector count differs from its input count.\nQualification: A mismatched response was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): Synchronous generate defaults to zero correction steps and zero conversation restarts; on ParserException it either adds a correction message, restar...",
+      "severity": "info",
+      "summary": "Synchronous generate defaults to zero correction steps and zero conversation restarts; on ParserException it either adds a correction message, restarts if permitted, or raises GenerationValidationFailureError after the available attempts."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-008; source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:818-827; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/facade.py:818; uncertainty=No MCP registry or tool integration was exercised.",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "line": 46,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): Synchronous embedding generation raises ValueError when a returned vector count differs from its input count.\nQualification: A mismatched response was not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): Synchronous generate defaults to zero correction steps and zero conversation restarts; on ParserException it either adds a correction message, restar...",
+      "severity": "info",
+      "summary": "Using a tool_alias requires a configured MCPRegistry containing that alias; otherwise facade lookup raises MCPConfigurationError."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-009; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:20-21; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:20; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71-120; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): The client factory raises DataDesignerError for another provider_type.\nQualification: Factory source inspected; unsupported-provider routing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): A native HTTP model client operates in one configured concurrency mode; invoking a synchronous method on an async-mode client or an asynchronous method on ...",
+      "severity": "info",
+      "summary": "The client factory raises DataDesignerError for another provider_type."
+    },
+    {
+      "code": "FACT-25",
+      "evidence": "source-fact=FACT-25; technical-issue=TECH-009; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/http_model_client.py:102-125; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/http_model_client.py:102; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/adapters/http_model_client.py:38-44; uncertainty=Mode mismatch was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): The client factory raises DataDesignerError for another provider_type.\nQualification: Factory source inspected; unsupported-provider routing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): A native HTTP model client operates in one configured concurrency mode; invoking a synchronous method on an async-mode client or an asynchronous method on ...",
+      "severity": "info",
+      "summary": "A native HTTP model client operates in one configured concurrency mode; invoking a synchronous method on an async-mode client or an asynchronous method on a sync-mode client raises before making that request."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-009; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:128-132; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:128; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71-75; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:71",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:3",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): The client factory raises DataDesignerError for another provider_type.\nQualification: Factory source inspected; unsupported-provider routing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): A native HTTP model client operates in one configured concurrency mode; invoking a synchronous method on an async-mode client or an asynchronous method on ...",
+      "severity": "info",
+      "summary": "If a provider specifies an API-key reference and EnvironmentResolver is used, the named environment variable must be set for that resolver to supply the key."
+    },
+    {
+      "code": "FACT-28",
+      "evidence": "source-fact=FACT-28; technical-issue=TECH-009; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:46-56; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/factory.py:46; source-locator=packages/data-designer-engine/src/data_designer/engine/models/registry.py:363-378; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/registry.py:363",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:4",
+      "line": 25,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): The client factory raises DataDesignerError for another provider_type.\nQualification: Factory source inspected; unsupported-provider routing was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-25 (omitted): A native HTTP model client operates in one configured concurrency mode; invoking a synchronous method on an async-mode client or an asynchronous method on ...",
+      "severity": "info",
+      "summary": "When a direct caller creates a request-admission-wrapped client, its provider/model pair must be registered with the controller before its first request; the registry's facade-creation path performs that registration."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-010; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:23-38; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:23; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:65-85; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/retry.py:65",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "line": 75,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): RetryConfig defaults to three retries and retryable status codes 502, 503, and 504.\nQualification: Defaults at retry.py:23-38 were inspected; retries were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-29 (omitted): With request admission, ModelRequestExecutor retries eligible ProviderError failures up to max_retries plus one attempts, but does not retry rate...",
+      "severity": "info",
+      "summary": "RetryConfig defaults to three retries and retryable status codes 502, 503, and 504."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-010; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/model_request_executor.py:111-119; normalized-source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/model_request_executor.py:111; source-locator=packages/data-designer-engine/src/data_designer/engine/models/clients/model_request_executor.py:217-229; uncertainty=No retry sequence or external response was observed.",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:2",
+      "line": 75,
+      "origin": "agent",
+      "path": "architecture/models.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): RetryConfig defaults to three retries and retryable status codes 502, 503, and 504.\nQualification: Defaults at retry.py:23-38 were inspected; retries were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-29 (omitted): With request admission, ModelRequestExecutor retries eligible ProviderError failures up to max_retries plus one attempts, but does not retry rate...",
+      "severity": "info",
+      "summary": "With request admission, ModelRequestExecutor retries eligible ProviderError failures up to max_retries plus one attempts, but does not retry rate limits or request-admission queue timeouts."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:e53ccaf225c0ebbcac438df4946af75d0f274bc4075ef68fb99bf82956be4a52",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-11:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-metadata-omitted:FACT-13:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-metadata-omitted:FACT-15:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-metadata-omitted:FACT-15:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-metadata-omitted:FACT-15:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-metadata-omitted:FACT-15:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-metadata-omitted:FACT-16:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-17:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-metadata-omitted:FACT-17:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-metadata-omitted:FACT-17:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-metadata-omitted:FACT-17:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-metadata-omitted:FACT-18:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-18:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-metadata-omitted:FACT-19:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-19:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-metadata-omitted:FACT-20:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-metadata-omitted:FACT-20:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-metadata-omitted:FACT-20:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-metadata-omitted:FACT-21:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-metadata-omitted:FACT-21:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-metadata-omitted:FACT-21:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-metadata-omitted:FACT-22:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-22:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-22:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-23:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-metadata-omitted:FACT-23:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-metadata-omitted:FACT-24:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-26:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-26:source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-28:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-29:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-30:normalized-source-2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-metadata-omitted:FACT-31:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-31:source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-31:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-metadata-omitted:FACT-33:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-4:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-findings-coverage-unverified:verify-technical-accuracy:architecture/models.md",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:4",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Commands and external provider integrations were not executed; observations describe inspected source operations, not deployed behavior or provider support.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Commands and external provider integrations were not executed; observations describe inspected source operations, not deployed behavior or provider support.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this source-derived inventory is bounded to the inspected model implementation and configuration paths and does not prove every relevant source fact was found.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this source-derived inventory is bounded to the inspected model implementation and configuration paths and does not prove every relevant source fact was found.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The documentation candidate was not inspected in inventory-only mode.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:architecture/models.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

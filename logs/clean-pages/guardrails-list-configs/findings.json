@@ -1,0 +1,1335 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/README.md:54",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/run_aiperf.py:134",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/run_aiperf.py:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/tests/test_run_aiperf.py:353",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/configure-rails/colang/colang-1/tutorials/8-tracing/1_tracing_quickstart.ipynb:106",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/configure-rails/guardrail-catalog/community/polygraf.mdx:13",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/getting-started/installation-guide.mdx:60",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/integration/langchain/agent-middleware.mdx:49",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/integration/langchain/langgraph-integration.mdx:42",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/list-models.mdx:88",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/overview.mdx:37",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/run-guardrails-server.mdx:165",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-python-apis/overview.mdx:40",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/configs/llm/hf_pipeline_llama2/config.py:62",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/configs/nemoguards_cache/README.md:216",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/gliner_pii_detection_nim.ipynb:531",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/eval/check.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/clavata/request.py:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/gliner/actions.py:87",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/hf_classifier/backends.py:81",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/jailbreak_detection/actions.py:171",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/polygraf/actions.py:210",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/trend_micro/rail_config.py:63",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/llm/frameworks/default.py:126",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/rails/llm/llmrails.py:539",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_model_engine.py:353",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_model_engine.py:494",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_rail_guard.py:187",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/http/test_instrumentation.py:77",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/http/test_instrumentation.py:78",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/integrations/langchain/llm/models/test_langchain_initialization_methods.py:56",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/integrations/langchain/llm/test_langchain_integration.py:273",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/_helpers.py:208",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/record_fixtures.py:173",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/record_fixtures.py:173",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_client_config.py:263",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_errors.py:94",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_openai_compatible_live.py:982",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_openai_compatible_live.py:982",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/models/test_instrumented.py:145",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/clients/test_openai_chat.py:30",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/clients/test_openai_embeddings.py:24",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/conftest.py:46",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/server/test_error_handling.py:93",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/test_cassette_sanitization.py:145",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/utils.py:20",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_clavata.py:148",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_embeddings_providers_mock.py:164",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_gliner.py:813",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_jailbreak_actions.py:145",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_jailbreak_config.py:155",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_llmrails.py:907",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_llmrails.py:942",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_rails_config.py:313",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_rails_config.py:36",
+      "rule": "credential.openai-api-key"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 234641,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/6d165f85-1332-4359-b313-d42ed287cddc.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "a1bbf336113604a1b558184ec5cd6d510f170ef7"
+    },
+    "runId": "6d165f85-1332-4359-b313-d42ed287cddc",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "2a9e34ed3e796d950a4e795853421589f8a99a290531565ea76f9e061a0fafd8",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/6d165f85-1332-4359-b313-d42ed287cddc/index.html",
+    "url": "http://127.0.0.1:8787/reports/6d165f85-1332-4359-b313-d42ed287cddc/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:21:51.044Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 28,
+            "started": 28
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 28,
+          "started": 28
+        },
+        "usage": {
+          "cacheRead": 105659,
+          "cacheWrite": 32957,
+          "input": 18,
+          "output": 2124,
+          "total": 140758,
+          "turns": 6
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:22:29.905Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 29,
+            "started": 29
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 29,
+          "started": 29
+        },
+        "usage": {
+          "cacheRead": 295733,
+          "cacheWrite": 53404,
+          "input": 27,
+          "output": 3492,
+          "total": 352656,
+          "turns": 9
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:23:05.345Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 15,
+            "started": 15
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 15,
+          "started": 15
+        },
+        "usage": {
+          "cacheRead": 58103,
+          "cacheWrite": 39311,
+          "input": 9,
+          "output": 3723,
+          "total": 101146,
+          "turns": 3
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:23:41.886Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 16,
+            "started": 16
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 16,
+          "started": 16
+        },
+        "usage": {
+          "cacheRead": 166536,
+          "cacheWrite": 49342,
+          "input": 15,
+          "output": 3240,
+          "total": 219133,
+          "turns": 5
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:24:07.568Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 15,
+            "started": 15
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 15,
+          "started": 15
+        },
+        "usage": {
+          "cacheRead": 109545,
+          "cacheWrite": 28542,
+          "input": 18,
+          "output": 1809,
+          "total": 139914,
+          "turns": 6
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:24:14.159Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 11195,
+          "input": 3,
+          "output": 265,
+          "total": 11463,
+          "turns": 1
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:25:16.343Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 7,
+            "started": 7
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 7,
+          "started": 7
+        },
+        "usage": {
+          "cacheRead": 162348,
+          "cacheWrite": 47878,
+          "input": 15,
+          "output": 8289,
+          "total": 218530,
+          "turns": 5
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from CHANGELOG.md at line 846. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.",
+    "context-local-packet-input-share-basis-points-bound: step \"audit-documentation\" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"derive-source-obligations\" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"lint-documentation\" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"provisional-technical-verification\" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"verify-technical-accuracy\" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"review-documentation\" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"test-audience-understanding\" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"evaluate-document-quality\" context packet measured 3162 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window."
+  ],
+  "nextSteps": [
+    "docsfab runs show 6d165f85-1332-4359-b313-d42ed287cddc --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-20:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-metadata-omitted:FACT-20:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:9",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands, HTTP examples, tests, builds, installed-package checks, or deployed-environment checks were executed. The inspected tests call the public FastAPI app through TestClient but their assertions are source-observed, not test results.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, HTTP examples, tests, builds, installed-package checks, or deployed-environment checks were executed. The inspected tests call the public FastAPI app through TestClient but their assertions are source-observed, not test results.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No external browser standard or deployed CORS configuration was inspected.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No external browser standard or deployed CORS configuration was inspected.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: nemoguardrails/server/api.py:212-233 configures optional CORS middleware, but the scoped candidate uses curl and Python requests and makes no browser cross-origin claim; that conditional integration is not triggered by this page. Source locators: nemoguardrails/server/api.py:212-233:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: nemoguardrails/server/api.py:212-233 configures optional browser cross-origin behavior, but the scoped candidate uses curl and Python requests rather than a browser cross-origin request. Source locators: nemoguardrails/server/api.py:212-233:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Repository discovery was reported incomplete; this is a bounded inventory of the inspected implementation paths, not exhaustive source coverage.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Repository discovery was reported incomplete; this is a bounded inventory of the inspected implementation paths, not exhaustive source coverage.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 40 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 47 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No executed HTTP request, Python example, test, Fern build, rendered inspection, or link check establishes functional or delivery behavior.",
+      "No representative human or agent attempt establishes task success, understanding transfer, friction, or calibrated confidence.",
+      "No independently checked deployed version, concrete example-directory contents, or comprehensive cross-page comparison establishes those claims.",
+      "Accessibility, localization applicability, security/privacy, legal/support, and human–agent parity lack independent assessment.",
+      "No commands, HTTP examples, tests, builds, installed-package checks, or deployed-environment checks were executed. The inspected tests call the public FastAPI app through TestClient but their assertions are source-observed, not test results.",
+      "No external browser standard or deployed CORS configuration was inspected.",
+      "Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: nemoguardrails/server/api.py:212-233 configures optional CORS middleware, but the scoped candidate uses curl and Python requests and makes no browser cross-origin claim; that conditional integration is not triggered by this page. Source locators: nemoguardrails/server/api.py:212-233",
+      "Repository discovery was reported incomplete; this is a bounded inventory of the inspected implementation paths, not exhaustive source coverage.",
+      "The admitted six-dimension source fact inventory is bounded-not-proven, not proof of factual completeness.",
+      "This run reviewed 1 of 313 tracked Markdown pages, not the whole documentation set; discovery has 40 recorded gaps.",
+      "No separately approved versioned product reference model, product version, representative audience, or outcome specification was supplied; source comparison is revision-bound.",
+      "The concrete examples/configs/content_safety path and three illustrated directory contents were not established by the admitted sources.",
+      "Deterministic checks were unavailable or not run; no rendered-page, link, example-execution, or endpoint-call result was supplied.",
+      "No representative human or agent audience attempt ran; no scenario corpus or usable oracle was supplied.",
+      "No independent accessibility, localization, security/privacy, legal/support, or human–agent parity assessment was supplied.",
+      "The experimental profile is not release-gate eligible."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "8989a61990fc59202af53e1d324738f47cc4b3760a5944bb9c03200f323ace5b",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "a1bbf336113604a1b558184ec5cd6d510f170ef7",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "confidence": 0.25,
+      "decision": "fail",
+      "id": "api-reference-v0.1",
+      "interpretationBand": "Red",
+      "status": "available",
+      "threshold": 92,
+      "total": 50
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 40 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 47 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "No executed HTTP request, Python example, test, Fern build, rendered inspection, or link check establishes functional or delivery behavior.",
+      "No representative human or agent attempt establishes task success, understanding transfer, friction, or calibrated confidence.",
+      "No independently checked deployed version, concrete example-directory contents, or comprehensive cross-page comparison establishes those claims.",
+      "Accessibility, localization applicability, security/privacy, legal/support, and human–agent parity lack independent assessment.",
+      "No commands, HTTP examples, tests, builds, installed-package checks, or deployed-environment checks were executed. The inspected tests call the public FastAPI app through TestClient but their assertions are source-observed, not test results.",
+      "No external browser standard or deployed CORS configuration was inspected.",
+      "Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: nemoguardrails/server/api.py:212-233 configures optional CORS middleware, but the scoped candidate uses curl and Python requests and makes no browser cross-origin claim; that conditional integration is not triggered by this page. Source locators: nemoguardrails/server/api.py:212-233",
+      "Repository discovery was reported incomplete; this is a bounded inventory of the inspected implementation paths, not exhaustive source coverage.",
+      "The admitted six-dimension source fact inventory is bounded-not-proven, not proof of factual completeness.",
+      "This run reviewed 1 of 313 tracked Markdown pages, not the whole documentation set; discovery has 40 recorded gaps.",
+      "No separately approved versioned product reference model, product version, representative audience, or outcome specification was supplied; source comparison is revision-bound.",
+      "The concrete examples/configs/content_safety path and three illustrated directory contents were not established by the admitted sources.",
+      "Deterministic checks were unavailable or not run; no rendered-page, link, example-execution, or endpoint-call result was supplied.",
+      "No representative human or agent audience attempt ran; no scenario corpus or usable oracle was supplied.",
+      "No independent accessibility, localization, security/privacy, legal/support, or human–agent parity assessment was supplied.",
+      "The experimental profile is not release-gate eligible."
+    ]
+  },
+  "resultSha256": "6b12447d81d783fc6eb262ce655a162826778fbfee912d51194340ca8a84d42e",
+  "reviewFindings": [
+    {
+      "code": "F-2",
+      "evidence": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:96-97; nemoguardrails/server/api.py:141-151; nemoguardrails/server/api.py:258-273; nemoguardrails/server/api.py:332-339: The startup conditions and discovery helper support more layouts than the page names.; nemoguardrails/server/api.py:258-261: Source locator of admitted technical fact FACT-10, carried by the host from the admitted technical verification result.; nemoguardrails/server/api.py:263-273: Source locator of admitted technical fact...",
+      "id": "F-2",
+      "line": 96,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Describe the supported startup and child layouts, distinguishing single-config from multi-config results.",
+      "severity": "warning",
+      "summary": "TECH-002: FACT-10 omits root config.yaml and root config/config.yml or config/config.yaml as single-config triggers and the resulting sole root-basename ID. The startup and listing branches were inspected, not executed. FACT-22 omits eligible child config subdirectories in multi-config mode. The deployment directory layout and startup state were not verified. FACT-23 omits the additional root-file and root-config-subdirectory single-config triggers. The deployment directory layout and startup state were ..."
+    },
+    {
+      "code": "F-4",
+      "evidence": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:56-76; nemoguardrails/server/schemas/openai.py:307-318; nemoguardrails/server/schemas/openai.py:341-363; nemoguardrails/server/api.py:641-662: The example uses one config_id without explaining alternative inputs, normalization, precedence, or selected failure boundaries.; nemoguardrails/server/schemas/openai.py:310-318: Source locator of admitted technical fact FACT-1, carried by the host from the admitted technical verification result.; nemo...",
+      "id": "F-4",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Explain the material configuration-use input, default, ID-validation, and error boundaries relevant to using a listed ID; verify example behavior before claiming successful execution.",
+      "severity": "warning",
+      "summary": "TECH-004 retains distinct configuration-use boundaries: FACT-1 permits guardrails.config_ids as a list (The schema was inspected, not executed.); FACT-2 normalizes a truthy config_id when config_ids is null (The validator and request schema were inspected, not executed.); FACT-4 rejects non-null config_id and config_ids together (The validator was inspected, not executed.); FACT-5 gives nonempty request config_ids precedence over server default_config_id (The branch was inspected, not executed.); FACT-7 ..."
+    },
+    {
+      "code": "REV-001",
+      "evidence": ".docsfab-governed-assets/skills/review-documentation/SKILL.md: .docsfab-governed-assets/skills/review-documentation/SKILL.md:84; evaluate-document-quality F-9: docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:4-12; .docsfab-governed-assets/skills/review-documentation/SKILL.md:84: Page wording and the editorial review's cited title/opening rule support the reported direct-entry context gap.",
+      "id": "finding:review-documentation:REV-001:1",
+      "line": 4,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Apply the review guide’s title and opening-paragraph requirements to this page: name the NVIDIA NeMo Guardrails library in the title and first sentence, and end the opening paragraph with the prescribed link to the parent API server overview.",
+      "severity": "info",
+      "summary": "The title omits the product name, and the opening sentence does not name the product or end with a link to the parent page. A reader arriving directly lacks the required product and navigation context. This review covers 1 of 313 tracked Markdown pages, not the whole documentation set."
+    },
+    {
+      "code": "REV-002",
+      "evidence": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx: docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:32; evaluate-document-quality F-8: docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx:32-39: The standalone example begins with an unintroduced third-party import.",
+      "id": "finding:review-documentation:REV-002:2",
+      "line": 32,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "State the Python example’s `requests` prerequisite before the code block and direct readers to the existing server setup instructions for starting the server.",
+      "severity": "warning",
+      "summary": "The Python example imports `requests` without identifying it as a dependency or linking to setup instructions. A reader using this page as a standalone task cannot tell what must be installed before running the example; this is an editorial prerequisite gap, not an execution finding."
+    },
+    {
+      "code": "REV-003",
+      "evidence": "profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:37; evaluate-document-quality F-10: evidence retained in the evaluation artifact",
+      "id": "finding:review-documentation:REV-003:3",
+      "line": 14,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Add brief complete-sentence introductions before the request command, Python example, and directory tree that identify each example’s purpose without changing its literal contents.",
+      "severity": "info",
+      "summary": "The Request and Using Python headings lead directly into code blocks, while the directory tree has no sentence explaining what its example represents. Readers must infer how to use these examples. The bound NVIDIA technical-documentation profile requires complete-sentence introductions to code examples."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-001; source-locator=nemoguardrails/server/api.py:263-273; normalized-source-locator=nemoguardrails/server/api.py:263; source-locator=nemoguardrails/server/api.py:332-339; normalized-source-locator=nemoguardrails/server/api.py:332; uncertainty=The filesystem scan was inspected, not executed; directory contents were not verified.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 83,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): An eligible immediate child can also appear when config.yml or config.yaml is inside that child's config subdirectory.\nQualification: The filesystem scan was inspected, not executed; directory contents were not verified.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-14 (conflicting): An immediate child whose name begins with '.' or '_' is excluded from...",
+      "severity": "warning",
+      "summary": "An eligible immediate child can also appear when config.yml or config.yaml is inside that child's config subdirectory."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-001; source-locator=nemoguardrails/server/api.py:263-273; normalized-source-locator=nemoguardrails/server/api.py:263; source-locator=nemoguardrails/server/api.py:332-339; normalized-source-locator=nemoguardrails/server/api.py:332; uncertainty=The filtering branch was inspected, not executed; directory contents were not verified.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 83,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): An eligible immediate child can also appear when config.yml or config.yaml is inside that child's config subdirectory.\nQualification: The filesystem scan was inspected, not executed; directory contents were not verified.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-14 (conflicting): An immediate child whose name begins with '.' or '_' is excluded from...",
+      "severity": "warning",
+      "summary": "An immediate child whose name begins with '.' or '_' is excluded from the multi-config listing even if it contains a configuration file."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-002; source-locator=nemoguardrails/server/api.py:141-151; normalized-source-locator=nemoguardrails/server/api.py:141; source-locator=nemoguardrails/server/api.py:258-261; normalized-source-locator=nemoguardrails/server/api.py:258; uncertainty=The startup branches were inspected, not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 96,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): At startup, a config.yaml in the configured root, or a config.yml or config.yaml in its config subdirectory, also activates single-config mode.\nQualification: The startup branches were inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): In multi-config mode, an eligible immediate child containing config.yml or config.yaml in its config sub...",
+      "severity": "warning",
+      "summary": "At startup, a config.yaml in the configured root, or a config.yml or config.yaml in its config subdirectory, also activates single-config mode."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-002; source-locator=nemoguardrails/server/api.py:141-151; normalized-source-locator=nemoguardrails/server/api.py:141; source-locator=nemoguardrails/server/api.py:263-273; normalized-source-locator=nemoguardrails/server/api.py:263; source-locator=nemoguardrails/server/api.py:332-339; normalized-source-locator=nemoguardrails/server/api.py:332; uncertainty=The deployment directory layout and startup state were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "line": 96,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): At startup, a config.yaml in the configured root, or a config.yml or config.yaml in its config subdirectory, also activates single-config mode.\nQualification: The startup branches were inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): In multi-config mode, an eligible immediate child containing config.yml or config.yaml in its config sub...",
+      "severity": "warning",
+      "summary": "In multi-config mode, an eligible immediate child containing config.yml or config.yaml in its config subdirectory can appear as an individual ID."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-002; source-locator=nemoguardrails/server/api.py:141-151; normalized-source-locator=nemoguardrails/server/api.py:141; source-locator=nemoguardrails/server/api.py:263-273; normalized-source-locator=nemoguardrails/server/api.py:263; source-locator=nemoguardrails/server/api.py:332-339; normalized-source-locator=nemoguardrails/server/api.py:332; uncertainty=The deployment directory layout and startup state were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "line": 96,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): At startup, a config.yaml in the configured root, or a config.yml or config.yaml in its config subdirectory, also activates single-config mode.\nQualification: The startup branches were inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): In multi-config mode, an eligible immediate child containing config.yml or config.yaml in its config sub...",
+      "severity": "warning",
+      "summary": "A config.yaml at the configured root, or config.yml or config.yaml in the root's config subdirectory, triggers single-config mode at startup instead of listing children individually."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-003; source-locator=nemoguardrails/cli/__init__.py:178-193; normalized-source-locator=nemoguardrails/cli/__init__.py:178; source-locator=nemoguardrails/server/api.py:235-248; normalized-source-locator=nemoguardrails/server/api.py:235; uncertainty=Initialization and CLI branches were inspected, not executed; actual installed example contents were not checked.; evaluate-document-quality F-3: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 79,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The server starts with the packaged examples bots path as its configuration path; the CLI replaces it with the first supplied --config path, or with an existing working-directory config path when --config is absent.\nQualification: Initialization and CLI branches were inspected, not executed; actual installed example contents were not checked.\n\nDocument this source-supported behavior and preserve its qualificat...",
+      "severity": "info",
+      "summary": "The server starts with the packaged examples bots path as its configuration path; the CLI replaces it with the first supplied --config path, or with an existing working-directory config path when --config is absent."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-003; source-locator=nemoguardrails/server/api.py:263-273; normalized-source-locator=nemoguardrails/server/api.py:263; uncertainty=No filesystem changes or repeated requests were executed.; evaluate-document-quality F-3: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 79,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The server starts with the packaged examples bots path as its configuration path; the CLI replaces it with the first supplied --config path, or with an existing working-directory config path when --config is absent.\nQualification: Initialization and CLI branches were inspected, not executed; actual installed example contents were not checked.\n\nDocument this source-supported behavior and preserve its qualificat...",
+      "severity": "info",
+      "summary": "Outside single-config mode, each listing call constructs its result from os.listdir of the current rails_config_path rather than from the LLMRails instance cache."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-004; source-locator=nemoguardrails/server/schemas/openai.py:310-318; normalized-source-locator=nemoguardrails/server/schemas/openai.py:310; source-locator=nemoguardrails/server/schemas/openai.py:341-354; normalized-source-locator=nemoguardrails/server/schemas/openai.py:341; uncertainty=The schema was inspected, not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs.\nQualification: The schema was inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent.\nQualification: The validator and r...",
+      "severity": "warning",
+      "summary": "A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-004; source-locator=nemoguardrails/server/schemas/openai.py:307-318; normalized-source-locator=nemoguardrails/server/schemas/openai.py:307; source-locator=nemoguardrails/server/schemas/openai.py:341-363; normalized-source-locator=nemoguardrails/server/schemas/openai.py:341; uncertainty=The validator and request schema were inspected, not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs.\nQualification: The schema was inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent.\nQualification: The validator and r...",
+      "severity": "warning",
+      "summary": "For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-004; source-locator=nemoguardrails/server/schemas/openai.py:341-347; normalized-source-locator=nemoguardrails/server/schemas/openai.py:341; uncertainty=The validator was inspected, not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs.\nQualification: The schema was inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent.\nQualification: The validator and r...",
+      "severity": "warning",
+      "summary": "The request validator rejects supplying non-null config_id and config_ids together."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-004; source-locator=nemoguardrails/server/api.py:641-655; normalized-source-locator=nemoguardrails/server/api.py:641; uncertainty=The branch was inspected, not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs.\nQualification: The schema was inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent.\nQualification: The validator and r...",
+      "severity": "warning",
+      "summary": "A nonempty request config_ids value takes precedence over the server's default_config_id for chat completion."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-004; source-locator=nemoguardrails/cli/__init__.py:135-138; normalized-source-locator=nemoguardrails/cli/__init__.py:135; source-locator=nemoguardrails/cli/__init__.py:209-210; normalized-source-locator=nemoguardrails/cli/__init__.py:209; source-locator=nemoguardrails/server/api.py:641-652; normalized-source-locator=nemoguardrails/server/api.py:641; uncertainty=These branches were inspected, not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs.\nQualification: The schema was inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent.\nQualification: The validator and r...",
+      "severity": "warning",
+      "summary": "When a chat-completion request resolves to no config_ids, the endpoint uses the server's default_config_id if set; the CLI --default-config-id option sets that server default."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-004; source-locator=nemoguardrails/server/schemas/openai.py:310-318; normalized-source-locator=nemoguardrails/server/schemas/openai.py:310; source-locator=nemoguardrails/server/schemas/openai.py:349-354; normalized-source-locator=nemoguardrails/server/schemas/openai.py:349; uncertainty=Environment contents and request validation were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs.\nQualification: The schema was inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent.\nQualification: The validator and r...",
+      "severity": "warning",
+      "summary": "When guardrails.config_id is omitted, its schema default reads DEFAULT_CONFIG_ID from the environment."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-004; source-locator=nemoguardrails/server/api.py:462-473; normalized-source-locator=nemoguardrails/server/api.py:462; uncertainty=The validation path was inspected, not executed; this is not a claim that every filesystem boundary is secure.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs.\nQualification: The schema was inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent.\nQualification: The validator and r...",
+      "severity": "warning",
+      "summary": "When loading a selected configuration, _get_rails rejects IDs containing a slash, backslash, or '..' before calling RailsConfig.from_path."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-004; source-locator=nemoguardrails/server/api.py:451-480; normalized-source-locator=nemoguardrails/server/api.py:451; source-locator=nemoguardrails/server/api.py:654-662; normalized-source-locator=nemoguardrails/server/api.py:654; uncertainty=The error path was inspected, not executed; other exception types may take different paths.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:8",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs.\nQualification: The schema was inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent.\nQualification: The validator and r...",
+      "severity": "warning",
+      "summary": "Chat completion maps a ValueError raised while loading requested configuration IDs to HTTP 400."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-004; source-locator=nemoguardrails/server/api.py:645-652; normalized-source-locator=nemoguardrails/server/api.py:645; source-locator=nemoguardrails/server/exception_handlers.py:147-158; normalized-source-locator=nemoguardrails/server/exception_handlers.py:147; uncertainty=The error branch and HTTP handler were inspected, not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:9",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): A chat-completion request can instead supply guardrails.config_ids as a list of configuration IDs.\nQualification: The schema was inspected, not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): For a chat-completion request, guardrails.config_id is normalized into a one-element config_ids list when config_ids is absent.\nQualification: The validator and r...",
+      "severity": "warning",
+      "summary": "Chat completion raises HTTP 422 when no configuration IDs resolve and the server has no default configuration."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-005; source-locator=nemoguardrails/server/api.py:193-208; normalized-source-locator=nemoguardrails/server/api.py:193; source-locator=nemoguardrails/server/api.py:263-273; normalized-source-locator=nemoguardrails/server/api.py:263; source-locator=nemoguardrails/server/exception_handlers.py:161-164; normalized-source-locator=nemoguardrails/server/exception_handlers.py:161; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 32,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): The listing endpoint has no local filesystem-error or retry branch; the registered catch-all handler renders unexpected exceptions as HTTP 500 with 'Internal server error'.\nQualification: No filesystem failure or HTTP request was executed; middleware behavior was not independently verified.",
+      "severity": "info",
+      "summary": "The listing endpoint has no local filesystem-error or retry branch; the registered catch-all handler renders unexpected exceptions as HTTP 500 with 'Internal server error'."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-006; source-locator=nemoguardrails/cli/__init__.py:203-207; normalized-source-locator=nemoguardrails/cli/__init__.py:203; source-locator=nemoguardrails/server/api.py:251-255; normalized-source-locator=nemoguardrails/server/api.py:251; uncertainty=Mounted route accessibility was not tested.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 16,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): With a CLI --prefix, the server mounts the API application at that prefix rather than serving its declared route directly at the unprefixed root.\nQualification: Mounted route accessibility was not tested.",
+      "severity": "info",
+      "summary": "With a CLI --prefix, the server mounts the API application at that prefix rather than serving its declared route directly at the unprefixed root."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-007; source-locator=nemoguardrails/cli/__init__.py:160-171; normalized-source-locator=nemoguardrails/cli/__init__.py:160; source-locator=pyproject.toml:46-50; normalized-source-locator=pyproject.toml:46; uncertainty=Installation and dependency availability in a target environment were not verified.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): The project declares a server optional dependency extra, and the server CLI reports an installation hint for nemoguardrails[server] if its server imports raise ImportError.\nQualification: Installation and dependency availability in a target environment were not verified.",
+      "severity": "info",
+      "summary": "The project declares a server optional dependency extra, and the server CLI reports an installation hint for nemoguardrails[server] if its server imports raise ImportError."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:03c61eab8a74814faab78fbd1ec81471e33ed59342e6acc5478e732c53d74e59",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-20:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-metadata-omitted:FACT-20:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:9",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands, HTTP examples, tests, builds, installed-package checks, or deployed-environment checks were executed. The inspected tests call the public FastAPI app through TestClient but their assertions are source-observed, not test results.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, HTTP examples, tests, builds, installed-package checks, or deployed-environment checks were executed. The inspected tests call the public FastAPI app through TestClient but their assertions are source-observed, not test results.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No external browser standard or deployed CORS configuration was inspected.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No external browser standard or deployed CORS configuration was inspected.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: nemoguardrails/server/api.py:212-233 configures optional CORS middleware, but the scoped candidate uses curl and Python requests and makes no browser cross-origin claim; that conditional integration is not triggered by this page. Source locators: nemoguardrails/server/api.py:212-233:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-2: nemoguardrails/server/api.py:212-233 configures optional browser cross-origin behavior, but the scoped candidate uses curl and Python requests rather than a browser cross-origin request. Source locators: nemoguardrails/server/api.py:212-233:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Repository discovery was reported incomplete; this is a bounded inventory of the inspected implementation paths, not exhaustive source coverage.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Repository discovery was reported incomplete; this is a bounded inventory of the inspected implementation paths, not exhaustive source coverage.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/run-rails/using-fastapi-server/list-guardrail-configs.mdx"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

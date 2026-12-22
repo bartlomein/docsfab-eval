@@ -1,0 +1,189 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 95dfa4ba-5619-4c10-aaba-b608eee05c3c: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 95dfa4ba-5619-4c10-aaba-b608eee05c3c: succeeded
+
+VERDICT
+  review-documentation 95dfa4ba
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 95dfa4ba-5619-4c10-aaba-b608eee05c3c --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-tool-evidence-limited, audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/95dfa4ba-5619-4c10-aaba-b608eee05c3c.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: docs/source/build-workflows/object-store.md
+  Constraint: evidence-only
+  Constraint: stop-before-mutation
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 246 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 95dfa4ba-5619-4c10-aaba-b608eee05c3c
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 0772a531b8d4b9b35f38bbc764d7a743fc46198a
+  Exit code: 0
+  Duration: 7m 25s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-tool-evidence-limited
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited,audit-tool-evidence-limited
+  Product outcome evidence: step:audit-documentation,step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from examples/frameworks/nat_autogen_demo/README.md at line 87. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 95 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 95dfa4ba-5619-4c10-aaba-b608eee05c3c` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (24)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:9e5d1d2fbfd9b1b57a04630e38449916885c1f8cdc157c0757e3ae7ac6af5bd6
+  [error] F-1 at docs/source/build-workflows/object-store.md:180: TECH-001, OBJ-002, FACT-4: page lines 182 and 190 use curl --data-binary; POST and PUT require a file UploadFile parameter and read it. Uncertainty: Handler declarations inspected at static.py:59-78; the curl requests were not executed.
+  Identity: F-1; origin: agent
+  Evidence: docs/source/build-workflows/object-store.md:180-190; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-79,113-124: FACT-4 linked TECH-001; editorial OBJ-002. Raw body does not supply required uploaded file field; POST calls put and PUT calls upsert.; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:113-136: Source locator of admitted technical fact FACT-4, carried by the host from the admitted technical verification result.; packages/nvidia_nat_core/src/nat/front...
+  Recommendation: Both upload examples send multipart file field to the configured frontend while preserving POST create-only and PUT upsert semantics; independently verify requests.
+  [error] F-2 at docs/source/build-workflows/object-store.md:159: TECH-001, OBJ-003, FACT-11: page lines 182, 186, 190, 194 send FastAPI /static requests to localhost:9000, configured as S3 storage endpoint; FastAPI defaults to localhost:8000. Uncertainty: S3 client construction inspected at s3_object_store.py:35-81; neither server nor curl was run.
+  Identity: F-2; origin: agent
+  Evidence: docs/source/build-workflows/object-store.md:159-194; packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:50-65; packages/nvidia_nat_core/src/nat/front_ends/fastapi/fastapi_front_end_config.py:236-238: FACT-11 linked TECH-001; editorial OBJ-003. S3 endpoint_url is passed to S3 client, not the FastAPI listener.; packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35-81: Source locator of admitted technical fact FACT-11, carried by the host from the admitted technical verification result.
+  Recommendation: All four curl requests target configured FastAPI listener, default port 8000 for shown configuration; leave 9000 as storage endpoint and verify requests.
+  [error] FACT-5 at docs/source/build-workflows/object-store.md:180: POST and PUT handlers require a file UploadFile parameter and read its contents; the page's --data-binary curl examples do not supply a file upload parameter.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-5; technical-issue=TECH-001; source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:113-136; normalized-source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:113; source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-78; normalized-source-locator=packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (conflicting): POST and PUT handlers require a file UploadFile parameter and read its contents; the page's --data-binary curl examples do not supply a file upload parameter.
+Qualification: Handler signatures were inspected; the example requests were not executed.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-19 (conflicting): The S3 store passe...
+  [error] FACT-19 at docs/source/build-workflows/object-store.md:180: The S3 store passes a configured endpoint_url to its S3 client; it does not set the FastAPI address, so the page's curl requests to the configured S3 endpoint port do not target the declared FastAPI static-file routes.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:2; origin: agent
+  Evidence: source-fact=FACT-19; technical-issue=TECH-001; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35-81; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35; uncertainty=Client construction and route registration were inspected; neither server nor curl was run.
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (conflicting): POST and PUT handlers require a file UploadFile parameter and read its contents; the page's --data-binary curl examples do not supply a file upload parameter.
+Qualification: Handler signatures were inspected; the example requests were not executed.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-19 (conflicting): The S3 store passe...
+  [error] FACT-20 at docs/source/build-workflows/object-store.md:180: On entry, the S3 store checks its configured bucket and attempts creation if head_bucket raises ClientError with code 404.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:3; origin: agent
+  Evidence: source-fact=FACT-20; technical-issue=TECH-001; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35-81; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35; uncertainty=Calls inspected; service responses and permissions were not verified.
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (conflicting): POST and PUT handlers require a file UploadFile parameter and read its contents; the page's --data-binary curl examples do not supply a file upload parameter.
+Qualification: Handler signatures were inspected; the example requests were not executed.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-19 (conflicting): The S3 store passe...
+  Findings shown: 5 of 24 (severity, then id); 19 more: docsfab runs show 95dfa4ba-5619-4c10-aaba-b608eee05c3c --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:docs/source/build-workflows/object-store.md
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:10:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: object_store.py:32-52,214-227 describes optional CLI group registration; the page makes no contradictory CLI-registration claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:214-227; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-52:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:11:Rejected source obligation OBL-ERROR-STATUS-RETRY-1: object_store.py:92-108,159-171 describes CLI delete failures; the page makes no contradictory CLI-delete claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:159-171; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:92-108:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:12:Rejected source obligation OBL-ERROR-STATUS-RETRY-2: s3_object_store.py:95-124 specifies S3's conditional put and error translation; the page's duplicate-put description does not contradict it. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:95-124:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:13:Rejected source obligation OBL-ERROR-STATUS-RETRY-3: static.py:59-111 specifies HTTP error and delete statuses; the page does not state contradictory statuses. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-111:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:14:Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The CLI declarations at object_store.py:113-119,146-150,180-222 concern commands the page does not describe; their absence is not a contradiction under this request. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:113-119; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:146-150; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:180-222:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:15:Rejected source obligation OBL-MUTABLE-STATE-1: object_store.py:128-140 describes CLI directory traversal; the page makes no contradictory CLI-upload claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:128-140:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:16:Rejected source obligation OBL-MUTABLE-STATE-2: s3_object_store.py:59-93 describes S3 lifecycle operations; the page makes no contradictory lifecycle claim. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-93:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:17:Repository discovery is incomplete; this is a bounded inspection of the cited implementation sources, not an exhaustive source inventory.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:18:The inspected CLI names a Redis plugin module, but this inventory does not establish that a Redis object-store implementation is available or installed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, backend integrations, or HTTP requests were executed; source observations do not establish deployed behavior.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No commands, backend integrations, or HTTP requests were executed; source observations do not establish deployed behavior.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: object_store.py:45-52 describes CLI option handling, but the page makes no contradictory CLI-default claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:45-52:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:Repository discovery is incomplete; this is a bounded inspection of the cited implementation sources, not an exhaustive source inventory.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: mysql/object_store.py:27-58 declares optional defaults; the page's explicit MySQL values do not contradict them. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/object_store.py:27-58:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:The inspected CLI names a Redis plugin module, but this inventory does not establish that a Redis object-store implementation is available or installed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: s3/object_store.py:27-41 declares optional defaults; the page's explicit S3 values do not contradict them. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/object_store.py:27-41:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:5:Rejected source obligation OBL-DESTINATION-AND-TRUST-1: object_store.py:55-81 describes CLI-upload metadata and transfer; the page makes no contradictory CLI-transfer claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:55-81:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:6:Rejected source obligation OBL-DESTINATION-AND-TRUST-2: mysql_object_store.py:36-52,54-105 describes connection and schema initialization; the page's MySQL configuration does not contradict it. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-52; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:7:Rejected source obligation OBL-DESTINATION-AND-TRUST-4: static.py:40-70 establishes POST path normalization; the page makes no contradictory path-normalization claim. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:40-57; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-70:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:8:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: mysql_object_store.py:36-40,54-105 establishes a valid bucket-name pattern and initialization needs; the page's my-bucket value satisfies the pattern and asserts no contradictory permissions. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-40; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:9:Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: s3_object_store.py:59-84 describes conditional bucket creation; the page does not contradict that operation. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-84:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/source/build-workflows/object-store.md
+  Limitation: review-finding-fact-metadata-omitted: 9
+  Limitation: review-finding-fact-source-partial: 29
+  Limitation: review-finding-location-partial: 10
+  Limitation: review-findings-duplicate: 3
+  Limitation: per-item codes counted above are listed by docsfab runs show 95dfa4ba-5619-4c10-aaba-b608eee05c3c --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/95dfa4ba-5619-4c10-aaba-b608eee05c3c/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 166 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 26 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No approved versioned product reference model, declared product version, or representative audience scenario and oracle.
+  Limitation: No human or agent outcome attempts, rendered delivery checks, or runnable native checks.
+  Limitation: No commands, backend integrations, or HTTP requests were executed; source observations do not establish deployed behavior.
+  Limitation: Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-1: object_store.py:45-52 describes CLI option handling, but the page makes no contradictory CLI-default claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:45-52
+  Limitation: Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-2: mysql/object_store.py:27-58 declares optional defaults; the page's explicit MySQL values do not contradict them. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/object_store.py:27-58
+  Limitation: Rejected source obligation OBL-DEFAULTS-AND-OVERRIDES-3: s3/object_store.py:27-41 declares optional defaults; the page's explicit S3 values do not contradict them. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/object_store.py:27-41
+  Limitation: Rejected source obligation OBL-DESTINATION-AND-TRUST-1: object_store.py:55-81 describes CLI-upload metadata and transfer; the page makes no contradictory CLI-transfer claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:55-81
+  Limitation: Rejected source obligation OBL-DESTINATION-AND-TRUST-2: mysql_object_store.py:36-52,54-105 describes connection and schema initialization; the page's MySQL configuration does not contradict it. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-52; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105
+  Limitation: Rejected source obligation OBL-DESTINATION-AND-TRUST-4: static.py:40-70 establishes POST path normalization; the page makes no contradictory path-normalization claim. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:40-57; packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-70
+  Limitation: Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-1: mysql_object_store.py:36-40,54-105 establishes a valid bucket-name pattern and initialization needs; the page's my-bucket value satisfies the pattern and asserts no contradictory permissions. Source locators: packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-40; packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:54-105
+  Limitation: Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-3: s3_object_store.py:59-84 describes conditional bucket creation; the page does not contradict that operation. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-84
+  Limitation: Rejected source obligation OBL-ENVIRONMENT-PREREQUISITE-4: object_store.py:32-52,214-227 describes optional CLI group registration; the page makes no contradictory CLI-registration claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:214-227; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:32-52
+  Limitation: Rejected source obligation OBL-ERROR-STATUS-RETRY-1: object_store.py:92-108,159-171 describes CLI delete failures; the page makes no contradictory CLI-delete claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:159-171; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:92-108
+  Limitation: Rejected source obligation OBL-ERROR-STATUS-RETRY-2: s3_object_store.py:95-124 specifies S3's conditional put and error translation; the page's duplicate-put description does not contradict it. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:95-124
+  Limitation: Rejected source obligation OBL-ERROR-STATUS-RETRY-3: static.py:59-111 specifies HTTP error and delete statuses; the page does not state contradictory statuses. Source locators: packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/static.py:59-111
+  Limitation: Rejected source obligation OBL-INPUT-REPRESENTATIONS-3: The CLI declarations at object_store.py:113-119,146-150,180-222 concern commands the page does not describe; their absence is not a contradiction under this request. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:113-119; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:146-150; packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:180-222
+  Limitation: Rejected source obligation OBL-MUTABLE-STATE-1: object_store.py:128-140 describes CLI directory traversal; the page makes no contradictory CLI-upload claim. Source locators: packages/nvidia_nat_core/src/nat/cli/commands/object_store/object_store.py:128-140
+  Limitation: Rejected source obligation OBL-MUTABLE-STATE-2: s3_object_store.py:59-93 describes S3 lifecycle operations; the page makes no contradictory lifecycle claim. Source locators: packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:59-93
+  Limitation: Repository discovery is incomplete; this is a bounded inspection of the cited implementation sources, not an exhaustive source inventory.
+  Limitation: The inspected CLI names a Redis plugin module, but this inventory does not establish that a Redis object-store implementation is available or installed.
+  Limitation: The admitted six-dimension fact inventory is bounded-not-proven; no exhaustive frozen-source comparison is established.
+  Limitation: Reviewed 1 of 311 tracked Markdown pages, not the whole documentation set; 166 discovery gaps remain.
+  Limitation: No approved audience profile, versioned product model, or declared product version; audience outcomes are absent.
+  Limitation: No runnable checks or rendered delivery observations; native checks unavailable and template mapping unmapped.
+  Limitation: The page mixes concept, procedure, and interface/HTTP reference, so no single staged content-type rubric safely covers the entire target; quality-score.json unavailable.
+  Review findings: partial (24)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:9e5d1d2fbfd9b1b57a04630e38449916885c1f8cdc157c0757e3ae7ac6af5bd6
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/95dfa4ba-5619-4c10-aaba-b608eee05c3c/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/95dfa4ba-5619-4c10-aaba-b608eee05c3c/quality-report.md
+
+SCAN
+  Repository scan: 113 finding(s); effective advisory.
+exit=0

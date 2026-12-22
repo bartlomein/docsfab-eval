@@ -1,0 +1,103 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 75adb9ac-2582-4e3f-a50b-429328cac5eb: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: failed
+  run 75adb9ac-2582-4e3f-a50b-429328cac5eb: failed
+
+VERDICT
+  review-documentation 75adb9ac
+    execution failed
+
+NEXT
+  docsfab runs show 75adb9ac-2582-4e3f-a50b-429328cac5eb --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Inference stopped at a wall: invalid-request (the model provider rejected this request deterministically; the FAILURE lines carry the provider status). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+  Why: docsfab why 75adb9ac-2582-4e3f-a50b-429328cac5eb --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/75adb9ac-2582-4e3f-a50b-429328cac5eb.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: architecture/models.md
+  Constraint: evidence-only
+  Constraint: stop-before-mutation
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 443 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 75adb9ac-2582-4e3f-a50b-429328cac5eb
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: fb18489fcab47259b055b83a29e8ac8081fbb992
+  Exit code: 1
+  Duration: 2m 22s
+
+PRODUCT
+  Product disposition: unavailable
+  Product limitation: structured-product-outcome-unavailable
+  Product limitation: planner-diagnostic-unavailable
+  Planner diagnostic: unavailable
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from .agents/README.md at line 28. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 22 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 75adb9ac-2582-4e3f-a50b-429328cac5eb` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: unavailable (0)
+  Projector: docsfab-review-findings-v2
+  Artifact: none; source: admitted run-step summaries
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:architecture/models.md
+
+QUALITY
+  Quality: unavailable/not projected
+  Report: no retained evaluator report
+  Review findings: unavailable (0)
+  Review findings projector: docsfab-review-findings-v2
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: unavailable
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+
+SCAN
+  Repository scan: 22 finding(s); effective advisory.
+
+FAILURE
+  Run 75adb9ac-2582-4e3f-a50b-429328cac5eb failed at step provisional-technical-verification.
+  Failure class: unknown (layer inference, code invalid-request).
+  Model telemetry: finish reason error; output unavailable of 16384 allowed tokens; provider latency 4846 ms; provider error invalid-request (HTTP 402; retry after 120000 ms).
+  Step provisional-technical-verification condition not-eligible, retryable false, retry decision not-applicable on attempt 1 (there was no retryable condition to decide about); retries remaining 3; physical 3 across 3 governed turns, replay stopped by condition-not-retryable.
+  Model request failed [invalid-request; retryable=false]: Provider turn failed: provider-failed: 402: {"message":"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.","code":402,"metadata":{"reason":"in_flight_budget_exhausted","limit_source":"openrouter_in_flight_budget","remedy_hint":"Retry after your i….
+
+DIAGNOSIS
+  Run 75adb9ac-2582-4e3f-a50b-429328cac5eb failed at step provisional-technical-verification: operator configuration (provider-request-refused).
+  Model: operator-configured-openai-compatible openai/gpt-6-sol; workflow review-documentation; created 2026-12-21T22:20:43.588Z.
+  What: Step provisional-technical-verification attempt 1 of 1: invalid-request.
+  Why: The provider answered HTTP 402 (invalid-request): it refused the request as invalid for this endpoint or model.
+  Owner: operator configuration. The configured endpoint, credential, model, or request settings kept the request from being served, including a model the provider has retired. Rerunning unchanged cannot clear it.
+  Next: Check the endpoint URL, the model identifier, and the request features this endpoint supports, then rerun.
+    Command: docsfab profile inspect
+  Evidence: outcome=invalid-request rejectionCode=unavailable rejectedReplyParseCode=unavailable finishReason=error outputTokens=unavailable outputAllowance=16384 providerErrorClass=invalid-request httpStatus=402 retryDecision=not-applicable attemptOutputTokens=513 continuations=0
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where runId=75adb9ac-2582-4e3f-a50b-429328cac5eb --where stepId=provisional-technical-verification --group-by attempt,outcome,rejectionCode,rejectedReplyParseCode,finishReason,outputTokens,outputAllowance,providerErrorClass,httpStatus,answerRecordAdmittedRowCount,answerRecordReleasedRowCount,answerRecordRemainingKeyCount,answerRecordRefusalEventCount,answerRecordComplete,answerRecordCheckpointSequence,answerRecordLogicalRunId,answerRecordSourceRunId,answerRecordSourceAttemptHighWater
+  Recurrence: 1 of the 19 most recent runs of operator-configured-openai-compatible openai/gpt-6-sol had this signature at provisional-technical-verification; first seen 2026-12-21T22:20:43.588Z in run 75adb9ac-2582-4e3f-a50b-429328cac5eb, DocsFab revision unavailable.
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where provider=operator-configured-openai-compatible --where model=openai/gpt-6-sol --where stepId=provisional-technical-verification --where outcome=invalid-request --where httpStatus=402 --group-by runId
+    Of: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where provider=operator-configured-openai-compatible --where model=openai/gpt-6-sol
+  Source: this run's saved record, projected the way the run index stores it.
+  Full answer: docsfab why 75adb9ac-2582-4e3f-a50b-429328cac5eb --state-dir /home/eval/.config/docsfab/.docsfab/runs (add --json for the docsfab-why envelope)
+exit=1

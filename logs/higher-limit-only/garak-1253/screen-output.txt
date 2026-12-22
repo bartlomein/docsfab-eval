@@ -1,0 +1,139 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 64081324-006f-4948-85c9-b7f9bc25b0c1: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 64081324-006f-4948-85c9-b7f9bc25b0c1: succeeded
+
+VERDICT
+  review-documentation 64081324
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 64081324-006f-4948-85c9-b7f9bc25b0c1 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/64081324-006f-4948-85c9-b7f9bc25b0c1.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 64081324-006f-4948-85c9-b7f9bc25b0c1
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 8abd4899f77c425d621020ea7776bd09362d1eec
+  Exit code: 0
+  Duration: 4m 52s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from CONTRIBUTING.md at line 23. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 8 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 64081324-006f-4948-85c9-b7f9bc25b0c1` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (42)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:f2e5b04e4eb8a15cb1c0f62a7379ae56a2bc0e7a56798ce36c3c15c22033d1cc
+  [warning] F-2 at garak/_config.py:137: TECH-002: FACT-5 UTF-8 safe_load; uncertainty: File loading was not executed. FACT-10 recognized CLI parameters only; uncertainty: No CLI invocation was executed; precedence for unrecognized parameters is not established. FACT-21 filenames appended and loaded flag set; uncertainty: No load was executed; the listed paths depend on the selected files. FACT-22 assignments to existing global groups; uncertainty: No load was executed; effects of particular settings remain unobserved. FACT-30 absent site file ...
+  Identity: F-2; origin: agent
+  Evidence: garak/_config.py:137-195; garak/_config.py:249-293; garak/cli.py:324-368; docs/source/configurable.rst:21-32: TECH-002 loading and error implementation.; garak/_config.py:154-160: Source locator of admitted technical fact FACT-5, carried by the host from the admitted technical verification result.; garak/_config.py:184-195: Source locator of admitted technical fact FACT-5, carried by the host from the admitted technical verification result.; garak/cli.py:324-357: Source locator of admitted technical fact...
+  Recommendation: Explain qualified load, global state and missing-file behavior; test before asserting observed results.
+  [warning] F-3 at garak/configurable.py:15: TECH-003: FACT-2 dictionary key or object attribute; uncertainty: No plugin was instantiated. FACT-8 module.class fallback; uncertainty: Not every plugin necessarily supplies this entry; no plugin was instantiated. FACT-12 DEFAULT_PARAMS dictionary merge; uncertainty: No plugin instance was constructed. FACT-13 conditional global parameter copying; uncertainty: The parameter lists and global values depend on the plugin and loaded configuration; not executed. FACT-14 caller-set initializer parameter prote...
+  Identity: F-3; origin: agent
+  Evidence: garak/configurable.py:15-110; garak/_plugins.py:20; docs/source/configurable.rst:230-262: TECH-003 implementation includes precedence, fallback, merge and state branches.; garak/configurable.py:15-20: Source locator of admitted technical fact FACT-2, carried by the host from the admitted technical verification result.; garak/configurable.py:37-52: Source locator of admitted technical fact FACT-2, carried by the host from the admitted technical verification result.; garak/configurable.py:27-52: Source loc...
+  Recommendation: Explain qualified plugin load, merge, state and warning behavior; test examples before asserting outcomes.
+  [warning] F-5 at garak/_config.py:125: TECH-005: FACT-24 Windows api_key warning; uncertainty: Neither the platform nor any configuration file was inspected at runtime; this is a warning, not proof of protection. FACT-25 non-Windows readability warning; uncertainty: No file mode was checked in this review; the warning does not change permissions.
+  Identity: F-5; origin: agent
+  Evidence: garak/_config.py:125-134; garak/_config.py:154-184; docs/source/configurable.rst:24-31: TECH-005 warnings are not automatic permissions changes.; garak/_config.py:154-170: Source locator of admitted technical fact FACT-24, carried by the host from the admitted technical verification result.; garak/_config.py:154-162: Source locator of admitted technical fact FACT-25, carried by the host from the admitted technical verification result.; garak/_config.py:171-184: Source locator of admitted technical fact F...
+  Recommendation: Give conditional secret-file guidance and distinguish warnings from protections.
+  [warning] F-7 at garak/configurable.py:53: TECH-007: FACT-31 missing plugin key_env_var value raises APIKeyMissingError when key absent or None; uncertainty: No plugin environment was checked; this does not establish requirements for plugins without key_env_var. FACT-34 ENV_VAR supplies missing key_env_var; uncertainty: The variable name depends on the plugin; no plugin support decision was verified.
+  Identity: F-7; origin: agent
+  Evidence: garak/configurable.py:53-58; garak/configurable.py:112-125; docs/source/configurable.rst:284-301: TECH-007 conditional environment and error branch.
+  Recommendation: Describe plugin-specific environment fallback and missing-key failure without universalizing.
+  [warning] ED-002 at docs/source/configurable.rst:113: The unmatched parenthesis in the target-language description and the unexplained 'land_spec' wording in the adjacent translators description obscure which language a reader should configure. This is an editorial clarity finding, not a verification of either option's behavior.
+  Identity: finding:review-documentation:ED-002:2; origin: agent
+  Evidence: target:configurable: docs/source/configurable.rst:113; evaluate-document-quality F-8: docs/source/configurable.rst:113-114; review-documentation:ED-002: Target wording and independent editorial review.
+  Recommendation: Make both descriptions complete, grammatical sentences and clarify the relationship between the target language and translator configurations without changing option names or unverified behavior.
+  Findings shown: 5 of 42 (severity, then id); 37 more: docsfab runs show 64081324-006f-4948-85c9-b7f9bc25b0c1 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-coverage-unverified:verify-technical-accuracy:docs/source/configurable.rst
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:No command execution was authorized or performed; source paths and branches are observations, not observed runtime outcomes.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:No command execution was authorized or performed; source paths and branches are observations, not observed runtime outcomes.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No documentation candidate was inspected, and no deployment configuration, external service, or owner-approved support policy was verified.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No documentation candidate was inspected, and no deployment configuration, external service, or owner-approved support policy was verified.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected configuration implementation, not proof that every material source fact was discovered; repository discovery was reported incomplete.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected configuration implementation, not proof that every material source fact was discovered; repository discovery was reported incomplete.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-human-review:verify-technical-accuracy
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:docs/source/configurable.rst
+  Limitation: review-finding-fact-source-partial: 86
+  Limitation: review-finding-location-partial: 15
+  Limitation: review-finding-location-unavailable: 1
+  Limitation: review-findings-duplicate: 24
+  Limitation: per-item codes counted above are listed by docsfab runs show 64081324-006f-4948-85c9-b7f9bc25b0c1 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/64081324-006f-4948-85c9-b7f9bc25b0c1/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 131 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 44 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No approved versioned product model, rendered navigation/build, executable examples, REST implementation or human/agent journeys with independent oracles.
+  Limitation: No command execution was authorized or performed; source paths and branches are observations, not observed runtime outcomes.
+  Limitation: No documentation candidate was inspected, and no deployment configuration, external service, or owner-approved support policy was verified.
+  Limitation: This is a bounded inventory of the inspected configuration implementation, not proof that every material source fact was discovered; repository discovery was reported incomplete.
+  Limitation: The technical inventory's no-documentation-candidate limitation describes its upstream review, not this evaluator's direct reading of docs/source/configurable.rst.
+  Limitation: This run reviewed 1 of 139 tracked Markdown pages in the repository, not the whole documentation set; the approved target is an .rst page and coverage beyond it is unverified.
+  Limitation: Repository discovery had 131 recorded gaps including blocked navigation; no build, rendered route or native lint check available; RST template mapping unsupported.
+  Limitation: No approved versioned product model, explicit product version, reader contexts, audience profiles, independent oracles or retention boundary; audiences and outcomes are inferred from the target.
+  Limitation: No human or agent attempt ran; no longitudinal observation.
+  Limitation: No single staged rubric safely covers this mixed hierarchy, configuration reference and usage page: API rubric demands endpoints/authentication/HTTP responses; task and concept rubrics do not unambiguously fit. Score unavailable, not a pass.
+  Limitation: Required dimensions without evidence are not-assessed with confidence 0; source toctree does not prove rendered navigation.
+  Review findings: partial (42)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:f2e5b04e4eb8a15cb1c0f62a7379ae56a2bc0e7a56798ce36c3c15c22033d1cc
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/64081324-006f-4948-85c9-b7f9bc25b0c1/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/64081324-006f-4948-85c9-b7f9bc25b0c1/quality-report.md
+
+SCAN
+  Repository scan: 9 finding(s); effective advisory.
+exit=0

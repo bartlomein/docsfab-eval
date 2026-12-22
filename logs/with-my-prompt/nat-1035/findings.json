@@ -1,0 +1,1440 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/workflows/mcp/mcp-auth-token-storage.md:129",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/deploy/docker-compose.mysql.yml:25",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/haystack_deep_research_agent/README.md:48",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/getting_started/simple_web_query/README.md:95",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/1_getting_started_with_nat.ipynb:66",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/2_bringing_your_own_agent.ipynb:67",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/2_bringing_your_own_agent.ipynb:670",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/3_adding_tools_and_agents.ipynb:841",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/3_adding_tools_and_agents.ipynb:91",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/4_observability_evaluation_and_profiling.ipynb:59",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/4_observability_evaluation_and_profiling.ipynb:972",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/object_store/user_report/configs/config_mysql.yml:29",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_adk/tests/test_adk_llm.py:40",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/test_llm.py:155",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/test_llm.py:94",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/tools/test_serp_api_tool.py:58",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:44",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/tests/observability/test_otlp_span_redaction_adapter_exporter.py:1251",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/tests/observability/test_otlp_span_redaction_adapter_exporter.py:1288",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/nat/authentication/credential_validator/bearer_token_validator.py:71",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/nat/authentication/http_basic_auth/http_basic_auth_provider.py:68",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/nat/authentication/oauth2/oauth2_resource_server_config.py:112",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/nat/data_models/authentication.py:60",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/nat/front_ends/fastapi/fastapi_front_end_plugin_worker.py:828",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/nat/front_ends/mcp/introspection_token_verifier.py:54",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "src/nat/retriever/nemo_retriever/retriever.py:64",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/nat/authentication/test_oauth_resource_server_config.py:258",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/nat/builder/test_component_utils.py:158",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/nat/front_ends/auth_flow_handlers/mock_oauth2_server.py:129",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/nat/front_ends/auth_flow_handlers/test_oauth_security_tests.py:575",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/nat/mcp/test_mcp_auth_provider.py:55",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/nat/mcp/test_mcp_token_storage.py:48",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/nat/observability/processor/redaction/test_span_header_redaction_processor.py:400",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_data/docker-compose.services.yml:70",
+      "rule": "credential.metadata-assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 459164,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/a85de241-67c8-4bc2-9c91-30cb3d204779.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "191af04f5a881e6d508619773c0b5f0932493354"
+    },
+    "runId": "a85de241-67c8-4bc2-9c91-30cb3d204779",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "c5e06c65b22c933932b21d4fabb03e8d3baea78f5c132b165b26afe2ac2b7593",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/a85de241-67c8-4bc2-9c91-30cb3d204779/index.html",
+    "url": "http://127.0.0.1:8787/reports/a85de241-67c8-4bc2-9c91-30cb3d204779/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:42:25.653Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 40,
+            "started": 40
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 40,
+          "started": 40
+        },
+        "usage": {
+          "cacheRead": 107549,
+          "cacheWrite": 29397,
+          "input": 21,
+          "output": 2537,
+          "total": 139504,
+          "turns": 7
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:44:26.573Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 10,
+          "started": 10
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 46,
+            "started": 46
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 46,
+          "started": 46
+        },
+        "usage": {
+          "cacheRead": 284857,
+          "cacheWrite": 53758,
+          "input": 30,
+          "output": 4671,
+          "total": 343316,
+          "turns": 10
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:45:58.948Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 30,
+            "started": 30
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 30,
+          "started": 30
+        },
+        "usage": {
+          "cacheRead": 202502,
+          "cacheWrite": 55062,
+          "input": 18,
+          "output": 3739,
+          "total": 261321,
+          "turns": 6
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:46:52.289Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 30,
+            "started": 30
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 30,
+          "started": 30
+        },
+        "usage": {
+          "cacheRead": 186908,
+          "cacheWrite": 64891,
+          "input": 15,
+          "output": 4046,
+          "total": 255860,
+          "turns": 5
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:47:22.839Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 5,
+            "started": 5
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 5,
+          "started": 5
+        },
+        "usage": {
+          "cacheRead": 11033,
+          "cacheWrite": 19611,
+          "input": 6,
+          "output": 1927,
+          "total": 32577,
+          "turns": 2
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:47:29.798Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 9396,
+          "input": 3,
+          "output": 330,
+          "total": 9729,
+          "turns": 1
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:49:04.549Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 4,
+            "started": 4
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 5,
+          "started": 5
+        },
+        "usage": {
+          "cacheRead": 77193,
+          "cacheWrite": 49952,
+          "input": 9,
+          "output": 16833,
+          "total": 143987,
+          "turns": 3
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from README.md at line 104. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show a85de241-67c8-4bc2-9c91-30cb3d204779 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-10:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-metadata-omitted:FACT-10:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-metadata-omitted:FACT-21:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-metadata-omitted:FACT-22:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-22:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-23:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-26:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-29:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-29:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-29:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-29:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-14",
+      "review-finding-location-partial:F-15",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Commands, examples, and tests were not executed; external service configuration, authorization, and responses were not independently verified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Commands, examples, and tests were not executed; external service configuration, authorization, and responses were not independently verified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so other relevant source facts may remain undiscovered.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so other relevant source facts may remain undiscovered.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded source inventory, not a comparison with the documentation candidate; no documentation candidate was inspected.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded source inventory, not a comparison with the documentation candidate; no documentation candidate was inspected.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/source/extend/memory.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "broken-required-example",
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 119 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 62 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No verified human or agent task attempt, independent scenario oracle, reader-context baseline, or longitudinal outcome.",
+      "No rendered delivery, deterministic documentation validation, or accessibility and legal/policy assessment.",
+      "No confirmed product version or authoritative approved versioned product model; the repository revision is not a substitute.",
+      "Commands, examples, and tests were not executed; external service configuration, authorization, and responses were not independently verified.",
+      "Repository discovery is incomplete, so other relevant source facts may remain undiscovered.",
+      "This is a bounded source inventory, not a comparison with the documentation candidate; no documentation candidate was inspected.",
+      "The six applicable technical dimensions form a bounded-not-proven inventory, not proof of factual completeness; this evaluator inspected the approved page and selected implementation spans, not every frozen source path.",
+      "This run reviewed 1 of 161 tracked Markdown pages, not the whole documentation set; 119 discovery gaps include blocked navigation.",
+      "No independent audience task attempt or longitudinal observation; human and agent outcome lists are empty.",
+      "No repository-native documentation check, rendered delivery/accessibility review, or approved legal/policy review was available.",
+      "No authoritative versioned product reference model or confirmed product version was supplied; repository-source-bounded target model is a locator, not an approval.",
+      "Required currency-version-fidelity, delivery-integrity, audience-fit, visual-explanation, mental-model-transfer, task-effectiveness, efficiency-friction, contextualization, interaction-responsiveness, accessibility-and-inclusion, legal-policy-support, and human-agent-representation-parity remain unassessed for their respective missing evidence."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "4a0db303f7187d38aa2195712de868f824083c31a226a96415b97c34893bf6d1",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "191af04f5a881e6d508619773c0b5f0932493354",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "confidence": 0.25,
+      "decision": "fail",
+      "id": "task-guide-v0.1",
+      "interpretationBand": "Red",
+      "status": "available",
+      "threshold": 90,
+      "total": 37
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 119 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 62 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "No verified human or agent task attempt, independent scenario oracle, reader-context baseline, or longitudinal outcome.",
+      "No rendered delivery, deterministic documentation validation, or accessibility and legal/policy assessment.",
+      "No confirmed product version or authoritative approved versioned product model; the repository revision is not a substitute.",
+      "Commands, examples, and tests were not executed; external service configuration, authorization, and responses were not independently verified.",
+      "Repository discovery is incomplete, so other relevant source facts may remain undiscovered.",
+      "This is a bounded source inventory, not a comparison with the documentation candidate; no documentation candidate was inspected.",
+      "The six applicable technical dimensions form a bounded-not-proven inventory, not proof of factual completeness; this evaluator inspected the approved page and selected implementation spans, not every frozen source path.",
+      "This run reviewed 1 of 161 tracked Markdown pages, not the whole documentation set; 119 discovery gaps include blocked navigation.",
+      "No independent audience task attempt or longitudinal observation; human and agent outcome lists are empty.",
+      "No repository-native documentation check, rendered delivery/accessibility review, or approved legal/policy review was available.",
+      "No authoritative versioned product reference model or confirmed product version was supplied; repository-source-bounded target model is a locator, not an approval.",
+      "Required currency-version-fidelity, delivery-integrity, audience-fit, visual-explanation, mental-model-transfer, task-effectiveness, efficiency-friction, contextualization, interaction-responsiveness, accessibility-and-inclusion, legal-policy-support, and human-agent-representation-parity remain unassessed for their respective missing evidence."
+    ]
+  },
+  "resultSha256": "29417d9310b3dbb9b8a81ca45b70344d7f2b1ff6b4b5908070cf4e55315b806f",
+  "reviewFindings": [
+    {
+      "code": "F-10",
+      "evidence": "src/nat/builder/workflow_builder.py:797-827; docs/source/extend/memory.md:84-97: Both ValueError branches in implementation.",
+      "id": "F-10",
+      "line": 797,
+      "origin": "agent",
+      "path": "src/nat/builder/workflow_builder.py",
+      "recommendation": "Document relevant errors and recovery without asserting executed behavior.",
+      "severity": "info",
+      "summary": "TECH-007 FACT-28: builder raises ValueError for duplicate add name and unknown get name; page has no recovery instructions. Uncertainty: These paths were not executed."
+    },
+    {
+      "code": "F-11",
+      "evidence": "packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43-56; packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:31-47; packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:29-45: Factory prerequisite and failure implementation.; packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:24-30: Source locator of admitted technical fact FACT-29, carried by the host from the admitted technical verification result.; packages/nvidia_nat_redis/src/nat/plugins/redis/schema.py:111-120: S...",
+      "id": "F-11",
+      "line": 43,
+      "origin": "agent",
+      "path": "packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py",
+      "recommendation": "Document backend prerequisites without revealing credentials; independently check connectivity and authorization.",
+      "severity": "warning",
+      "summary": "TECH-008 FACT-29: Redis factory obtains embedder, requests test embedding and ensures index exists. Uncertainty: Embedder availability, Redis connectivity, and index creation were not verified. FACT-30: Mem0 factory requires MEM0_API_KEY and raises RuntimeError if absent. Uncertainty: Credential validity and external authorization were not verified. FACT-31: Zep factory requires ZEP_API_KEY and raises RuntimeError if absent. Uncertainty: Credential validity and external authorization were not verified."
+    },
+    {
+      "code": "F-12",
+      "evidence": "packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:98-105; src/nat/tool/memory_tools/delete_memory_tool.py:51-64; docs/source/extend/memory.md:243: Conflicting tool/editor call contracts under broad backend-equivalence claim.",
+      "id": "F-12",
+      "line": 98,
+      "origin": "agent",
+      "path": "packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py",
+      "recommendation": "Record product-owner decision and qualify documentation's backend promise; execute invocation to establish runtime result.",
+      "severity": "warning",
+      "summary": "TECH-009 FACT-27: delete-memory tool passes user_id; ZepEditor.remove_items requires session_id and raises ValueError without it. This is a source-observed product defect, not a completed fix or a claim that page explicitly states the wrong parameter. Uncertainty: The resulting tool invocation was not executed."
+    },
+    {
+      "code": "F-5",
+      "evidence": "src/nat/tool/memory_tools/add_memory_tool.py:66-74: Implementation assignment to MemoryItem conversation.",
+      "id": "F-5",
+      "line": 66,
+      "origin": "agent",
+      "path": "src/nat/tool/memory_tools/add_memory_tool.py",
+      "recommendation": "Explain this applicable input conversion or explicitly scope it out.",
+      "severity": "warning",
+      "summary": "TECH-004 mutable fact FACT-19: add tool synthesizes a one-message user conversation when memory is nonempty and conversation absent. Uncertainty: The tool was not executed."
+    },
+    {
+      "code": "F-6",
+      "evidence": "src/nat/tool/memory_tools/add_memory_tool.py:66-77; src/nat/tool/memory_tools/get_memory_tool.py:54-70: Conditional exception and returned string implementation.",
+      "id": "F-6",
+      "line": 66,
+      "origin": "agent",
+      "path": "src/nat/tool/memory_tools/add_memory_tool.py",
+      "recommendation": "Provide applicable failure/response and recovery guidance; test execution separately.",
+      "severity": "warning",
+      "summary": "TECH-004 failure facts: FACT-24: empty conversation and memory lead add tool to raise ToolException instead of add_items. Uncertainty: The path was not executed; its outer exception handler wraps the raised exception. FACT-25: get tool returns `Memories as a JSON:` plus JSON serialization on success and wraps exceptions as ToolException. Uncertainty: No search or serialization was executed."
+    },
+    {
+      "code": "F-7",
+      "evidence": "src/nat/data_models/retry_mixin.py:20-35; src/nat/utils/exception_handlers/automatic_retries.py:177-192: Declared retry defaults and exception handling; other admitted source locators carried by host.; packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:51-55: Source locator of admitted technical fact FACT-10, carried by the host from the admitted technical verification result.; packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:48-52: Source locator of admitted technical fact FACT...",
+      "id": "F-7",
+      "line": 20,
+      "origin": "agent",
+      "path": "src/nat/data_models/retry_mixin.py",
+      "recommendation": "Scope or document relevant defaults and retry semantics without claiming runtime tests.",
+      "severity": "info",
+      "summary": "TECH-005 defaults: FACT-9: built-in add/get/delete tool memory references default to saas_memory. Uncertainty: The tools were not constructed. FACT-10: Mem0 and Zep retries default to five attempts, 429/500/502/503/504 and Too Many Requests. Uncertainty: Retry paths were not executed. FACT-11: Mem0 host, organization, project, org_id, project_id default None. Uncertainty: Mem0 client behavior was not executed. FACT-13: Redis host localhost, database 0, port 6379, key prefix nat with embedder reference. U..."
+    },
+    {
+      "code": "F-8",
+      "evidence": "packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50-69; packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:214-228: Mutation and deletion implementation, not an observed external outcome.",
+      "id": "F-8",
+      "line": 50,
+      "origin": "agent",
+      "path": "packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py",
+      "recommendation": "Explain mutation and deletion scope with backend-specific qualification.",
+      "severity": "warning",
+      "summary": "TECH-006 mutable facts: FACT-17: Mem0Editor pops run_id from item metadata before submission. Uncertainty: The editor was not executed; downstream client behavior is unknown. FACT-18: RedisEditor.remove_items matches all prefix:memory:* keys and passes those keys to delete. Uncertainty: Redis key contents and deletion results were not observed."
+    },
+    {
+      "code": "F-9",
+      "evidence": "packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:118-187; packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:59-95; packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50-69; packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:41-58: Local send paths; external service security not established.; packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:118-134: Source locator of admitted technical fact FACT-20, carried by the host from the a...",
+      "id": "F-9",
+      "line": 118,
+      "origin": "agent",
+      "path": "packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py",
+      "recommendation": "Document applicable destinations and trust limits; obtain external owner evidence before asserting authorization or storage outcomes.",
+      "severity": "warning",
+      "summary": "TECH-006 destination facts: FACT-20: Redis search embeds query and issues a user-ID-filtered vector query. Uncertainty: Search-service results and access controls were not verified. FACT-21: Redis factory creates configured client and editor sends conversation, user ID, tags, metadata and memory to JSON storage. Uncertainty: Redis service configuration, access controls, and storage outcomes were not verified. FACT-22: Mem0 passes conversation, user ID, optional run ID, tags and metadata to client add. Un..."
+    },
+    {
+      "code": "EDIT-001",
+      "evidence": "docs/source/extend/memory.md: docs/source/extend/memory.md:18; evaluate-document-quality F-14: docs/source/extend/memory.md:18-20; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Local page and bound style profile; editorial guide assertions not independently profile-confirmed.",
+      "id": "finding:review-documentation:EDIT-001:1",
+      "line": 18,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Include NeMo Agent Toolkit in the page title.",
+      "severity": "info",
+      "summary": "This focused review covers 1 of 161 tracked Markdown pages, not the whole documentation set. The title omits the product name, so a reader encountering the page outside navigation cannot identify its product from the heading. The applicable review guide requires the product name in each page title."
+    },
+    {
+      "code": "EDIT-002",
+      "evidence": "profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: quality/profiles/nvidia-technical-documentation/style-guide.md:10; evaluate-document-quality F-14: docs/source/extend/memory.md:18-20; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Local page and bound style profile; editorial guide assertions not independently profile-confirmed.",
+      "id": "finding:review-documentation:EDIT-002:2",
+      "line": 20,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Separate the prerequisites into concise prose and end the first paragraph with the review guide’s prescribed parent-page link, or the top-level overview link if this page has no parent.",
+      "severity": "info",
+      "summary": "The opening paragraph is one long sentence that bundles three prerequisites, making the starting point harder to identify. It also ends with a tutorial reference rather than the parent-page or overview link required by the review guide. The bound product style profile prefers concise sentences."
+    },
+    {
+      "code": "EDIT-003",
+      "evidence": "docs/source/extend/memory.md: docs/source/extend/memory.md:83-85; evaluate-document-quality F-13: docs/source/extend/memory.md:83-85; docs/source/extend/memory.md:139-141; src/nat/cli/register_workflow.py:361-381: Incomplete page path and source registration mechanism.",
+      "id": "finding:review-documentation:EDIT-003:3",
+      "line": 83,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Provide a source-checked registration example that connects the shown config and editor, or explicitly identify the missing step and direct readers to a specific, relevant implementation.",
+      "severity": "warning",
+      "summary": "Step 3 tells readers to connect their editor to the builder but supplies no concrete registration step. The later skeleton again offers alternatives without showing how either connects the config to the editor. A reader cannot follow this page from the shown classes to a configured memory client; this is an editorial task-path finding, not a claim that either proposed registration mechanism works."
+    },
+    {
+      "code": "EDIT-004",
+      "evidence": "docs/source/extend/memory.md: docs/source/extend/memory.md:114-124; evaluate-document-quality F-15: docs/source/extend/memory.md:55-58; docs/source/extend/memory.md:114-124; docs/source/extend/memory.md:200-213: Two independently identifiable cross-section inconsistencies.",
+      "id": "finding:review-documentation:EDIT-004:4",
+      "line": 114,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Use consistent example field names across the procedure and skeleton, or label the skeleton as an alternative and show its corresponding configuration.",
+      "severity": "info",
+      "summary": "The second custom-memory example switches from `connection_url` and `api_key` in the numbered procedure to `url` and `token` without saying it is a different example. A reader combining the procedure and skeleton cannot tell which fields belong in one configuration."
+    },
+    {
+      "code": "EDIT-005",
+      "evidence": "docs/source/extend/memory.md: docs/source/extend/memory.md:200-213; evaluate-document-quality F-15: docs/source/extend/memory.md:55-58; docs/source/extend/memory.md:114-124; docs/source/extend/memory.md:200-213: Two independently identifiable cross-section inconsistencies.",
+      "id": "finding:review-documentation:EDIT-005:5",
+      "line": 213,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Describe the workflow using the identifiers shown in the excerpt, or show where `agent_memory` is defined if that name is necessary.",
+      "severity": "info",
+      "summary": "The explanation calls the workflow `agent_memory`, but the preceding excerpt shows a `workflow` key with `_type: react_agent` and does not introduce `agent_memory`. Readers cannot map that explanation to the displayed configuration."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-001; source-locator=src/nat/memory/models.py:77-84; normalized-source-locator=src/nat/memory/models.py:77; uncertainty=Model construction was not executed.; evaluate-document-quality F-1: docs/source/extend/memory.md:36-40; src/nat/memory/models.py:77-84: Both declaration and default assignment in model.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 36,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-2 (conflicting): MemoryItem.conversation is optional and defaults to None, rather than being a required list as shown on the page.\nQualification: Model construction was not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-3 (conflicting): MemoryItem.metadata defaults to an empty dictionary, rather than being required as the page's declarat...",
+      "severity": "warning",
+      "summary": "MemoryItem.conversation is optional and defaults to None, rather than being a required list as shown on the page."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-001; source-locator=src/nat/memory/models.py:77-84; normalized-source-locator=src/nat/memory/models.py:77; uncertainty=Model construction was not executed.; evaluate-document-quality F-1: docs/source/extend/memory.md:36-40; src/nat/memory/models.py:77-84: Both declaration and default assignment in model.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 36,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-2 (conflicting): MemoryItem.conversation is optional and defaults to None, rather than being a required list as shown on the page.\nQualification: Model construction was not executed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-3 (conflicting): MemoryItem.metadata defaults to an empty dictionary, rather than being required as the page's declarat...",
+      "severity": "warning",
+      "summary": "MemoryItem.metadata defaults to an empty dictionary, rather than being required as the page's declaration implies."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-002; source-locator=src/nat/cli/register_workflow.py:361-379; normalized-source-locator=src/nat/cli/register_workflow.py:361; uncertainty=Registration was not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 47,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-8 (conflicting): `register_memory` takes a memory config type and registers the decorated build function as a memory component.\nQualification: Registration was not executed.",
+      "severity": "warning",
+      "summary": "`register_memory` takes a memory config type and registers the decorated build function as a memory component."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-003; source-locator=src/nat/builder/workflow_builder.py:797-818; normalized-source-locator=src/nat/builder/workflow_builder.py:797; uncertainty=The builder and page examples were not executed.; evaluate-document-quality F-3: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 150,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-15 (conflicting): The builder stores the built memory instance under its configured name, and get_memory_client is asynchronous and returns that instance when awaited; the page's unawaited calls do not retrieve the instance.\nQualification: The builder and page examples were not executed.",
+      "severity": "warning",
+      "summary": "The builder stores the built memory instance under its configured name, and get_memory_client is asynchronous and returns that instance when awaited; the page's unawaited calls do not retrieve the instance."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-004; source-locator=src/nat/memory/models.py:104-112; normalized-source-locator=src/nat/memory/models.py:104; source-locator=src/nat/tool/memory_tools/delete_memory_tool.py:40-66; normalized-source-locator=src/nat/tool/memory_tools/delete_memory_tool.py:40; uncertainty=The tool and backend were not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 160,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The delete-memory tool uses DeleteMemoryInput as its input schema and passes its `user_id` value to `remove_items(user_id=user_id)`.\nQualification: The tool and backend were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The get-memory tool passes required `query`, `top_k`, and `user_id` fields from SearchMemoryInput to the memory editor's search ...",
+      "severity": "warning",
+      "summary": "The delete-memory tool uses DeleteMemoryInput as its input schema and passes its `user_id` value to `remove_items(user_id=user_id)`."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-004; source-locator=src/nat/memory/models.py:87-101; normalized-source-locator=src/nat/memory/models.py:87; source-locator=src/nat/tool/memory_tools/get_memory_tool.py:54-63; normalized-source-locator=src/nat/tool/memory_tools/get_memory_tool.py:54; uncertainty=The tool and backend were not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 160,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The delete-memory tool uses DeleteMemoryInput as its input schema and passes its `user_id` value to `remove_items(user_id=user_id)`.\nQualification: The tool and backend were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The get-memory tool passes required `query`, `top_k`, and `user_id` fields from SearchMemoryInput to the memory editor's search ...",
+      "severity": "warning",
+      "summary": "The get-memory tool passes required `query`, `top_k`, and `user_id` fields from SearchMemoryInput to the memory editor's search method."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-004; source-locator=src/nat/tool/memory_tools/add_memory_tool.py:66-74; normalized-source-locator=src/nat/tool/memory_tools/add_memory_tool.py:66; uncertainty=The tool was not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 160,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The delete-memory tool uses DeleteMemoryInput as its input schema and passes its `user_id` value to `remove_items(user_id=user_id)`.\nQualification: The tool and backend were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The get-memory tool passes required `query`, `top_k`, and `user_id` fields from SearchMemoryInput to the memory editor's search ...",
+      "severity": "warning",
+      "summary": "When an add-memory input has no conversation but has a nonempty memory string, the tool assigns a one-message user conversation to that MemoryItem before passing it to `add_items`."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-004; source-locator=src/nat/tool/memory_tools/add_memory_tool.py:66-77; normalized-source-locator=src/nat/tool/memory_tools/add_memory_tool.py:66; uncertainty=The path was not executed; its outer exception handler wraps the raised exception.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "line": 160,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The delete-memory tool uses DeleteMemoryInput as its input schema and passes its `user_id` value to `remove_items(user_id=user_id)`.\nQualification: The tool and backend were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The get-memory tool passes required `query`, `top_k`, and `user_id` fields from SearchMemoryInput to the memory editor's search ...",
+      "severity": "warning",
+      "summary": "If an add-memory input has neither a nonempty conversation nor a nonempty memory string, the tool raises a ToolException instead of calling add_items."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-004; source-locator=src/nat/tool/memory_tools/get_memory_tool.py:54-70; normalized-source-locator=src/nat/tool/memory_tools/get_memory_tool.py:54; uncertainty=No search or serialization was executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "line": 160,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The delete-memory tool uses DeleteMemoryInput as its input schema and passes its `user_id` value to `remove_items(user_id=user_id)`.\nQualification: The tool and backend were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The get-memory tool passes required `query`, `top_k`, and `user_id` fields from SearchMemoryInput to the memory editor's search ...",
+      "severity": "warning",
+      "summary": "On a successful get-memory search, the tool returns a string prefixed `Memories as a JSON:` containing JSON-serialized memory items; it wraps exceptions as ToolException."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-005; source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:51-55; normalized-source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:51; source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:48-52; normalized-source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:48; source-locator=src/nat/data_models/retry_mixin.py:20-35; uncertainty=Retry paths were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 101,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Mem0 and Zep memory configurations inherit retry fields whose declared defaults are five attempts, status codes 429, 500, 502, 503, and 504, and the error substring `Too Many Requests`; their factories pass these fields to the retry patch.\nQualification: Retry paths were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): Mem0 memory configuration de...",
+      "severity": "warning",
+      "summary": "Mem0 and Zep memory configurations inherit retry fields whose declared defaults are five attempts, status codes 429, 500, 502, 503, and 504, and the error substring `Too Many Requests`; their factories pass these fields to the retry patch."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-005; source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:23-28; normalized-source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:23; uncertainty=Mem0 client behavior was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "line": 101,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Mem0 and Zep memory configurations inherit retry fields whose declared defaults are five attempts, status codes 429, 500, 502, 503, and 504, and the error substring `Too Many Requests`; their factories pass these fields to the retry patch.\nQualification: Retry paths were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): Mem0 memory configuration de...",
+      "severity": "warning",
+      "summary": "Mem0 memory configuration declares `host`, `organization`, `project`, `org_id`, and `project_id` with None defaults."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-005; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:24-30; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:24; uncertainty=A Redis connection was not attempted.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "line": 101,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Mem0 and Zep memory configurations inherit retry fields whose declared defaults are five attempts, status codes 429, 500, 502, 503, and 504, and the error substring `Too Many Requests`; their factories pass these fields to the retry patch.\nQualification: Retry paths were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): Mem0 memory configuration de...",
+      "severity": "warning",
+      "summary": "Redis memory configuration defaults to host `localhost`, database 0, port 6379, and key prefix `nat`, while declaring an embedder reference."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-005; source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:23-26; normalized-source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:23; uncertainty=Zep client behavior was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "line": 101,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Mem0 and Zep memory configurations inherit retry fields whose declared defaults are five attempts, status codes 429, 500, 502, 503, and 504, and the error substring `Too Many Requests`; their factories pass these fields to the retry patch.\nQualification: Retry paths were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): Mem0 memory configuration de...",
+      "severity": "warning",
+      "summary": "Zep memory configuration declares `base_url`, `timeout`, and `follow_redirects` with None defaults."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-005; source-locator=src/nat/tool/memory_tools/add_memory_tool.py:30-38; normalized-source-locator=src/nat/tool/memory_tools/add_memory_tool.py:30; source-locator=src/nat/tool/memory_tools/delete_memory_tool.py:30-37; normalized-source-locator=src/nat/tool/memory_tools/delete_memory_tool.py:30; source-locator=src/nat/tool/memory_tools/get_memory_tool.py:30-38; normalized-source-locator=src/nat/tool/memory_tools/get_memory_tool.py:30",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "line": 101,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Mem0 and Zep memory configurations inherit retry fields whose declared defaults are five attempts, status codes 429, 500, 502, 503, and 504, and the error substring `Too Many Requests`; their factories pass these fields to the retry patch.\nQualification: Retry paths were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): Mem0 memory configuration de...",
+      "severity": "warning",
+      "summary": "Each built-in add, get, and delete memory tool defaults its memory reference to `saas_memory`."
+    },
+    {
+      "code": "FACT-25",
+      "evidence": "source-fact=FACT-25; technical-issue=TECH-005; source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:51-55; normalized-source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:51; source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:48-52; normalized-source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:48; source-locator=src/nat/utils/exception_handlers/automatic_retries.py:177-192",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:6",
+      "line": 101,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): Mem0 and Zep memory configurations inherit retry fields whose declared defaults are five attempts, status codes 429, 500, 502, 503, and 504, and the error substring `Too Many Requests`; their factories pass these fields to the retry patch.\nQualification: Retry paths were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): Mem0 memory configuration de...",
+      "severity": "warning",
+      "summary": "The Mem0 and Zep factories patch editor methods for retries; the async wrapper re-raises an exception when its filters do not select it or the configured final attempt fails."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-006; source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50-69; normalized-source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50; uncertainty=The editor was not executed; downstream client behavior is unknown.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 243,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): For each item submitted to Mem0Editor.add_items, the editor pops `run_id` from the item's metadata before submitting the remaining metadata to the client.\nQualification: The editor was not executed; downstream client behavior is unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): RedisEditor's remove_items obtains keys matching its configured prefix plus ...",
+      "severity": "warning",
+      "summary": "For each item submitted to Mem0Editor.add_items, the editor pops `run_id` from the item's metadata before submitting the remaining metadata to the client."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-006; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:214-228; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:214; uncertainty=Redis key contents and deletion results were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 243,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): For each item submitted to Mem0Editor.add_items, the editor pops `run_id` from the item's metadata before submitting the remaining metadata to the client.\nQualification: The editor was not executed; downstream client behavior is unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): RedisEditor's remove_items obtains keys matching its configured prefix plus ...",
+      "severity": "warning",
+      "summary": "RedisEditor's remove_items obtains keys matching its configured prefix plus `:memory:*` and, if any exist, passes all matching keys to the client's delete method."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-006; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:118-134; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:118; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:147-187; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:147; uncertainty=Search-service results and access controls were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "line": 243,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): For each item submitted to Mem0Editor.add_items, the editor pops `run_id` from the item's metadata before submitting the remaining metadata to the client.\nQualification: The editor was not executed; downstream client behavior is unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): RedisEditor's remove_items obtains keys matching its configured prefix plus ...",
+      "severity": "warning",
+      "summary": "RedisEditor.search embeds the query, constructs a user-ID-filtered vector query, and passes it to the Redis search client."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-006; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43-56; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:59-95; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/redis_editor.py:59; uncertainty=Redis service configuration, access controls, and storage outcomes were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "line": 243,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): For each item submitted to Mem0Editor.add_items, the editor pops `run_id` from the item's metadata before submitting the remaining metadata to the client.\nQualification: The editor was not executed; downstream client behavior is unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): RedisEditor's remove_items obtains keys matching its configured prefix plus ...",
+      "severity": "warning",
+      "summary": "The Redis memory factory creates a client using configured host, port, and database; RedisEditor sends each item's conversation, user ID, tags, metadata, and memory to that client's JSON storage under a prefixed key."
+    },
+    {
+      "code": "FACT-21",
+      "evidence": "source-fact=FACT-21; technical-issue=TECH-006; source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50-69; normalized-source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/mem0_editor.py:50; source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:39-49; normalized-source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:39",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "line": 243,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): For each item submitted to Mem0Editor.add_items, the editor pops `run_id` from the item's metadata before submitting the remaining metadata to the client.\nQualification: The editor was not executed; downstream client behavior is unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): RedisEditor's remove_items obtains keys matching its configured prefix plus ...",
+      "severity": "warning",
+      "summary": "When Mem0 memory is configured, its editor passes conversation content, user ID, optional run ID, tags, and metadata to the Mem0 client's add method."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-006; source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:37-46; normalized-source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:37; source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:41-58; normalized-source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:41",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:6",
+      "line": 243,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): For each item submitted to Mem0Editor.add_items, the editor pops `run_id` from the item's metadata before submitting the remaining metadata to the client.\nQualification: The editor was not executed; downstream client behavior is unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): RedisEditor's remove_items obtains keys matching its configured prefix plus ...",
+      "severity": "warning",
+      "summary": "When Zep memory is configured, its editor converts conversation entries into messages and passes them with the item user ID as a session ID to the Zep client's memory.add method."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-007; source-locator=src/nat/builder/workflow_builder.py:797-827; normalized-source-locator=src/nat/builder/workflow_builder.py:797; uncertainty=These paths were not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 84,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): The workflow builder raises ValueError for a duplicate memory name on add or an unknown memory name on get.\nQualification: These paths were not executed.",
+      "severity": "warning",
+      "summary": "The workflow builder raises ValueError for a duplicate memory name on add or an unknown memory name on get."
+    },
+    {
+      "code": "FACT-28",
+      "evidence": "source-fact=FACT-28; technical-issue=TECH-008; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:24-30; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:24; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43-56; normalized-source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/memory.py:43; source-locator=packages/nvidia_nat_redis/src/nat/plugins/redis/schema.py:111-120",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "line": 87,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-28 (omitted): When constructing Redis memory, the factory obtains the configured embedder, requests a test embedding, and uses its length while ensuring the Redis search index exists.\nQualification: Embedder availability, Redis connectivity, and index creation were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-29 (omitted): When constructing a Mem0 memory client, the fact...",
+      "severity": "warning",
+      "summary": "When constructing Redis memory, the factory obtains the configured embedder, requests a test embedding, and uses its length while ensuring the Redis search index exists."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-008; source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:31-47; normalized-source-locator=packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:31; uncertainty=Credential validity and external authorization were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "line": 87,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-28 (omitted): When constructing Redis memory, the factory obtains the configured embedder, requests a test embedding, and uses its length while ensuring the Redis search index exists.\nQualification: Embedder availability, Redis connectivity, and index creation were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-29 (omitted): When constructing a Mem0 memory client, the fact...",
+      "severity": "warning",
+      "summary": "When constructing a Mem0 memory client, the factory requires `MEM0_API_KEY` in the environment and raises RuntimeError if it is absent."
+    },
+    {
+      "code": "FACT-30",
+      "evidence": "source-fact=FACT-30; technical-issue=TECH-008; source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:29-45; normalized-source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/memory.py:29; uncertainty=Credential validity and external authorization were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "line": 87,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-28 (omitted): When constructing Redis memory, the factory obtains the configured embedder, requests a test embedding, and uses its length while ensuring the Redis search index exists.\nQualification: Embedder availability, Redis connectivity, and index creation were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-29 (omitted): When constructing a Mem0 memory client, the fact...",
+      "severity": "warning",
+      "summary": "When constructing a Zep memory client, the factory requires `ZEP_API_KEY` in the environment and raises RuntimeError if it is absent."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-009; source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:98-105; normalized-source-locator=packages/nvidia_nat_zep_cloud/src/nat/plugins/zep_cloud/zep_editor.py:98; source-locator=src/nat/tool/memory_tools/delete_memory_tool.py:51-64; normalized-source-locator=src/nat/tool/memory_tools/delete_memory_tool.py:51; uncertainty=The resulting tool invocation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "line": 243,
+      "origin": "agent",
+      "path": "docs/source/extend/memory.md",
+      "recommendation": "Document this source-observed product defect and its qualification as a limitation; request a product-owner decision; do not present a product fix as completed.\nFact FACT-26 (product-defect): The delete-memory tool passes `user_id` to remove_items, whereas ZepEditor.remove_items requires `session_id` and raises ValueError when it is absent.\nQualification: The resulting tool invocation was not executed.",
+      "severity": "warning",
+      "summary": "The delete-memory tool passes `user_id` to remove_items, whereas ZepEditor.remove_items requires `session_id` and raises ValueError when it is absent."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:f1efe54b49797237e46f9b31ee5fd363348b53ceca2a56926c6d41230b285325",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-10:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-metadata-omitted:FACT-10:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-metadata-omitted:FACT-21:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-metadata-omitted:FACT-22:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-22:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-metadata-omitted:FACT-23:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-metadata-omitted:FACT-25:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-25:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-metadata-omitted:FACT-26:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-26:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-28:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-metadata-omitted:FACT-29:normalized-source-3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-29:normalized-source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-29:source-4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-29:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-metadata-omitted:FACT-9:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-14",
+      "review-finding-location-partial:F-15",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Commands, examples, and tests were not executed; external service configuration, authorization, and responses were not independently verified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Commands, examples, and tests were not executed; external service configuration, authorization, and responses were not independently verified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so other relevant source facts may remain undiscovered.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Repository discovery is incomplete, so other relevant source facts may remain undiscovered.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded source inventory, not a comparison with the documentation candidate; no documentation candidate was inspected.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded source inventory, not a comparison with the documentation candidate; no documentation candidate was inspected.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/source/extend/memory.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

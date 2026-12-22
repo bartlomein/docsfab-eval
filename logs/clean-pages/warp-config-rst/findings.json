@@ -1,0 +1,1538 @@
+{
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 264982,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/dfc39d4b-4b95-4183-897b-45428d1b8d7b.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "3b471a9a2136447a4d1dd19fd4c4b6aafddba445"
+    },
+    "runId": "dfc39d4b-4b95-4183-897b-45428d1b8d7b",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "09beec0202166f1c66768580cdfeb975bfaf08dfc14c38b0bab47f9a548e172e",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/dfc39d4b-4b95-4183-897b-45428d1b8d7b/index.html",
+    "url": "http://127.0.0.1:8787/reports/dfc39d4b-4b95-4183-897b-45428d1b8d7b/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:23:47.516Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 2,
+            "settled": 30,
+            "started": 30
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 30,
+          "started": 30
+        },
+        "usage": {
+          "cacheRead": 60471,
+          "cacheWrite": 22590,
+          "input": 18,
+          "output": 2463,
+          "total": 85542,
+          "turns": 6
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:24:44.109Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 38,
+            "started": 38
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 38,
+          "started": 38
+        },
+        "usage": {
+          "cacheRead": 200850,
+          "cacheWrite": 42800,
+          "input": 27,
+          "output": 6317,
+          "total": 249994,
+          "turns": 9
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:25:15.896Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 24,
+            "started": 24
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 24,
+          "started": 24
+        },
+        "usage": {
+          "cacheRead": 88665,
+          "cacheWrite": 42744,
+          "input": 12,
+          "output": 4090,
+          "total": 135511,
+          "turns": 4
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:25:47.096Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 23,
+            "started": 23
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 23,
+          "started": 23
+        },
+        "usage": {
+          "cacheRead": 138713,
+          "cacheWrite": 58497,
+          "input": 12,
+          "output": 4131,
+          "total": 201353,
+          "turns": 4
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:26:12.880Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 13,
+            "started": 13
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 13,
+          "started": 13
+        },
+        "usage": {
+          "cacheRead": 96154,
+          "cacheWrite": 27986,
+          "input": 18,
+          "output": 1852,
+          "total": 126010,
+          "turns": 6
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:26:20.272Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 4560,
+          "cacheWrite": 4914,
+          "input": 6,
+          "output": 483,
+          "total": 9963,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T19:27:41.575Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 3,
+            "started": 3
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 4,
+          "started": 4
+        },
+        "usage": {
+          "cacheRead": 73411,
+          "cacheWrite": 44824,
+          "input": 9,
+          "output": 14210,
+          "total": 132454,
+          "turns": 3
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "nextSteps": [
+    "docsfab runs show dfc39d4b-4b95-4183-897b-45428d1b8d7b --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-41:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-41:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-46:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-46:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-47:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:10",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:11",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:12",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:13",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:14",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:15",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:16",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:17",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:18",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:19",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:20",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:21",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:22",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:23",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:24",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:25",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:26",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:9",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands, builds, tests, CUDA operations, or filesystem writes were executed. Installed-package behavior, device capabilities, destinations, and deployment support remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, builds, tests, CUDA operations, or filesystem writes were executed. Installed-package behavior, device capabilities, destinations, and deployment support remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository text and navigation discovery was reported incomplete; the documentation candidate was not inspected in inventory-only mode.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Repository text and navigation discovery was reported incomplete; the documentation candidate was not inspected in inventory-only mode.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inspection of configuration declarations and selected consuming paths, not proof that every configuration behavior or source file was discovered.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inspection of configuration declarations and selected consuming paths, not proof that every configuration behavior or source file was discovered.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/api_reference/warp_config.rst",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (text, navigation; 126 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 41 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "approved product model, declared audience/outcomes/risk/environment and locked reader-impact baseline not supplied.",
+      "rendered Sphinx reference, generated stubs, link/navigation checks, deterministic execution, accessibility and policy assessment not supplied; native checks unavailable and RST template unmapped.",
+      "independent human and agent audience attempts did not run; no task-effectiveness, mental-model, friction, or parity result.",
+      "No commands, builds, tests, CUDA operations, or filesystem writes were executed. Installed-package behavior, device capabilities, destinations, and deployment support remain unverified.",
+      "Repository text and navigation discovery was reported incomplete; the documentation candidate was not inspected in inventory-only mode.",
+      "This is a bounded inspection of configuration declarations and selected consuming paths, not proof that every configuration behavior or source file was discovered.",
+      "The six-dimension fact inventory is bounded-not-proven, not an exhaustive source comparison.",
+      "Reviewed 1 of 70 tracked Markdown pages in the repository, not the whole documentation set; approved target is RST; other pages are out of scope.",
+      "No approved product reference model, declared audience, environment, outcomes, outcome/risk classifications, or rendered delivery surface were supplied; target metadata labels inferred context rather than approved declarations.",
+      "No independent audience attempts ran, so separate human and agent outcomes are empty.",
+      "Rendered Sphinx build, autosummary stubs, navigation, accessibility, and delivery integrity remain unverified; native checks unavailable; RST template unmapped.",
+      "Repository discovery incomplete (text and navigation, 126 recorded gaps); source-level toctree does not prove delivered navigation.",
+      "No applicable localization, privacy/security, legal/support policy review or representative human-agent parity assessment.",
+      "Experimental docsfab-documentation-quality v0.1 is not release-gate eligible.",
+      "No single content-type rubric covers a Python configuration-module reference: staged api-reference-v0.1 requires HTTP endpoints, authentication, requests, and responses; score unavailable."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "853d45f9381f14cd92bae7a0b0343ee9dc48b6d1570f0710d9c4174a35ea0d44",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "3b471a9a2136447a4d1dd19fd4c4b6aafddba445",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "reason": "No unambiguous content-type rubric was selected from the retained evidence.",
+      "status": "unavailable"
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (text, navigation; 126 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 41 host-owned metadata fields and derived 9 rule-derived fields; counts only.",
+      "approved product model, declared audience/outcomes/risk/environment and locked reader-impact baseline not supplied.",
+      "rendered Sphinx reference, generated stubs, link/navigation checks, deterministic execution, accessibility and policy assessment not supplied; native checks unavailable and RST template unmapped.",
+      "independent human and agent audience attempts did not run; no task-effectiveness, mental-model, friction, or parity result.",
+      "No commands, builds, tests, CUDA operations, or filesystem writes were executed. Installed-package behavior, device capabilities, destinations, and deployment support remain unverified.",
+      "Repository text and navigation discovery was reported incomplete; the documentation candidate was not inspected in inventory-only mode.",
+      "This is a bounded inspection of configuration declarations and selected consuming paths, not proof that every configuration behavior or source file was discovered.",
+      "The six-dimension fact inventory is bounded-not-proven, not an exhaustive source comparison.",
+      "Reviewed 1 of 70 tracked Markdown pages in the repository, not the whole documentation set; approved target is RST; other pages are out of scope.",
+      "No approved product reference model, declared audience, environment, outcomes, outcome/risk classifications, or rendered delivery surface were supplied; target metadata labels inferred context rather than approved declarations.",
+      "No independent audience attempts ran, so separate human and agent outcomes are empty.",
+      "Rendered Sphinx build, autosummary stubs, navigation, accessibility, and delivery integrity remain unverified; native checks unavailable; RST template unmapped.",
+      "Repository discovery incomplete (text and navigation, 126 recorded gaps); source-level toctree does not prove delivered navigation.",
+      "No applicable localization, privacy/security, legal/support policy review or representative human-agent parity assessment.",
+      "Experimental docsfab-documentation-quality v0.1 is not release-gate eligible.",
+      "No single content-type rubric covers a Python configuration-module reference: staged api-reference-v0.1 requires HTTP endpoints, authentication, requests, and responses; score unavailable."
+    ]
+  },
+  "resultSha256": "7a566cef5dc0da8debc755ad703ca6c6f2972449435204e97d21f35c1b91ed49",
+  "reviewFindings": [
+    {
+      "code": "STYLE-001",
+      "evidence": "review-documentation:review-guide: .docsfab-governed-assets/skills/review-documentation/SKILL.md:84; evaluate-document-quality F-7: docs/api_reference/warp_config.rst:1-9; .docsfab-governed-assets/skills/review-documentation/SKILL.md:84: Independent editorial review STYLE-001 and STYLE-002; source title and opening directive.",
+      "id": "finding:review-documentation:STYLE-001:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Give the page a title that includes Warp while preserving `warp.config` exactly where it identifies the module.",
+      "severity": "info",
+      "summary": "The title is only the module identifier `warp.config`; it does not present the product name as a page title. This finding comes from a focused review of 1 of 70 tracked Markdown pages, not the whole documentation set; the reviewed target is an RST page."
+    },
+    {
+      "code": "STYLE-002",
+      "evidence": "review-documentation:review-guide: .docsfab-governed-assets/skills/review-documentation/SKILL.md:84; evaluate-document-quality F-7: docs/api_reference/warp_config.rst:1-9; .docsfab-governed-assets/skills/review-documentation/SKILL.md:84: Independent editorial review STYLE-001 and STYLE-002; source title and opening directive.",
+      "id": "finding:review-documentation:STYLE-002:2",
+      "line": 4,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Add an opening paragraph whose first sentence names Warp and whose final sentence links to the parent documentation page using the review guide’s prescribed wording, expressed in valid RST.",
+      "severity": "info",
+      "summary": "The page has no source-written opening paragraph before its generated module description. The module docstring begins with Warp, but its first paragraph does not end with the required link to the parent documentation page. A reader arriving directly at this reference lacks that prescribed route back."
+    },
+    {
+      "code": "STYLE-003",
+      "evidence": "profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:37; evaluate-document-quality F-8: docs/api_reference/warp_config.rst:9-16; profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: Bound style policy requires a complete introductory sentence before a list.",
+      "id": "finding:review-documentation:STYLE-003:3",
+      "line": 9,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Introduce the autosummary with a complete sentence identifying its entries as Warp global configuration settings.",
+      "severity": "info",
+      "summary": "The `API` heading leads directly into an autosummary of setting names without a sentence identifying what the list contains. A reader must infer whether these are global settings or another kind of API entry."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-001; source-locator=warp/config.py:64-85; normalized-source-locator=warp/config.py:64; uncertainty=Declared values were inspected; invalid-value handling was not tested.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): The declared mode values are \"release\" and \"debug\"; optimization_level accepts an integer level from 0 through 3 or None.\nQualification: Declared values were inspected; invalid-value handling was not tested.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...",
+      "severity": "warning",
+      "summary": "The declared mode values are \"release\" and \"debug\"; optimization_level accepts an integer level from 0 through 3 or None."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-001; source-locator=warp/__init__.py:439-453; normalized-source-locator=warp/__init__.py:439; source-locator=warp/config.py:16-26; normalized-source-locator=warp/config.py:16; uncertainty=The source was inspected, but assignments were not executed; the timing requirement varies by setting.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): The declared mode values are \"release\" and \"debug\"; optimization_level accepts an integer level from 0 through 3 or None.\nQualification: Declared values were inspected; invalid-value handling was not tested.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...",
+      "severity": "warning",
+      "summary": "Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, although some changes must precede initialization to take effect."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-001; source-locator=warp/config.py:123-134; normalized-source-locator=warp/config.py:123; uncertainty=The declarations were inspected, but no CUDA configuration was executed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): The declared mode values are \"release\" and \"debug\"; optimization_level accepts an integer level from 0 through 3 or None.\nQualification: Declared values were inspected; invalid-value handling was not tested.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...",
+      "severity": "warning",
+      "summary": "cuda_output declares None, \"ptx\", and \"cubin\" as its choices; ptx_target_arch declares an optional integer architecture version."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-001; source-locator=warp/_src/context.py:7055-7060; normalized-source-locator=warp/_src/context.py:7055; source-locator=warp/config.py:209-215; normalized-source-locator=warp/config.py:209; uncertainty=The declarations and branch were inspected, but parallel loading was not executed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): The declared mode values are \"release\" and \"debug\"; optimization_level accepts an integer level from 0 through 3 or None.\nQualification: Declared values were inspected; invalid-value handling was not tested.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...",
+      "severity": "warning",
+      "summary": "load_module_max_workers accepts None or an integer setting; force_load consults it when its max_workers argument is None."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-001; source-locator=warp/_src/context.py:7404-7425; normalized-source-locator=warp/_src/context.py:7404; uncertainty=The call path was inspected, not executed; arbitrary option-key validation is not established by this span.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:5",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): The declared mode values are \"release\" and \"debug\"; optimization_level accepts an integer level from 0 through 3 or None.\nQualification: Declared values were inspected; invalid-value handling was not tested.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Warp exposes the configuration module as warp.config; its settings can be changed by direct assignment, alth...",
+      "severity": "warning",
+      "summary": "set_module_options accepts a dictionary of key-value options and applies it to the specified module, or to the caller's module when module is None."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-002; source-locator=warp/_src/codegen.py:1338-1344; normalized-source-locator=warp/_src/codegen.py:1338; source-locator=warp/_src/context.py:2304-2314; normalized-source-locator=warp/_src/context.py:2304; source-locator=warp/config.py:136-145; normalized-source-locator=warp/config.py:136; uncertainty=The declaration and branches were inspected; generated binaries were not examined.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-002; source-locator=warp/_src/build.py:78-101; normalized-source-locator=warp/_src/build.py:78; source-locator=warp/config.py:205-207; normalized-source-locator=warp/config.py:205; uncertainty=The compiler call was inspected, not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:10",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "use_precompiled_headers defaults to True and is passed to the inspected NVRTC CUDA compilation call."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-002; source-locator=warp/_src/context.py:2808-2812; normalized-source-locator=warp/_src/context.py:2808; source-locator=warp/config.py:88-89; normalized-source-locator=warp/config.py:88; uncertainty=The logging branch was inspected, not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:11",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "verbose defaults to False and is consulted for additional module-loading detail."
+    },
+    {
+      "code": "FACT-21",
+      "evidence": "source-fact=FACT-21; technical-issue=TECH-002; source-locator=warp/_src/utils.py:46-65; normalized-source-locator=warp/_src/utils.py:46; source-locator=warp/config.py:91-92; normalized-source-locator=warp/config.py:91; uncertainty=The warning formatter was inspected, not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:12",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "verbose_warnings defaults to False; enabling it selects warning text with source-location information."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-002; source-locator=warp/config.py:100-101; normalized-source-locator=warp/config.py:100; uncertainty=The declaration was inspected; warning behavior was not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:13",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "verify_autograd_array_access defaults to False and declares warnings for array overwrites that may affect gradients."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-002; source-locator=warp/config.py:44-50; normalized-source-locator=warp/config.py:44; uncertainty=The declaration was inspected; launch behavior and cost were not measured.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:14",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "verify_cuda defaults to False and declares CUDA error checking after kernel launches, with a performance cost."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-002; source-locator=warp/config.py:36-42; normalized-source-locator=warp/config.py:36; uncertainty=The declaration was inspected; verification behavior and cost were not measured.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:15",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "verify_fp defaults to False and declares finite-value verification with a performance cost when enabled."
+    },
+    {
+      "code": "FACT-25",
+      "evidence": "source-fact=FACT-25; technical-issue=TECH-002; source-locator=warp/_src/context.py:2843-2856; normalized-source-locator=warp/_src/context.py:2843; source-locator=warp/config.py:109-110; normalized-source-locator=warp/config.py:109; uncertainty=The branch was inspected, not executed; other rebuild conditions remain independent.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:16",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "cache_kernels defaults to True; a false value makes the inspected module-loading path compile instead of using an existing cached binary."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-002; source-locator=warp/_src/context.py:2304-2315; normalized-source-locator=warp/_src/context.py:2304; source-locator=warp/config.py:154-163; normalized-source-locator=warp/config.py:154; uncertainty=Trace-file generation was not executed or inspected.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:17",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "compile_time_trace defaults to False and is copied into module options; its declared effective scope is GPU compilation with NVRTC."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-002; source-locator=warp/__init__.py:453; normalized-source-locator=warp/__init__.py:453; source-locator=warp/config.py:33-34; normalized-source-locator=warp/config.py:33; uncertainty=This identifies the inspected source revision, not a verified installed or published package.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:18",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "config.version is declared as \"1.12.0.dev0\", and warp.__version__ is assigned from config.version."
+    },
+    {
+      "code": "FACT-28",
+      "evidence": "source-fact=FACT-28; technical-issue=TECH-002; source-locator=warp/_src/context.py:2304-2315; normalized-source-locator=warp/_src/context.py:2304; source-locator=warp/config.py:165-169; normalized-source-locator=warp/config.py:165; uncertainty=Backward-pass compilation was not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:19",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "enable_backward defaults to True and is copied into module options, which can override the global setting."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-002; source-locator=warp/_src/build.py:61-64; normalized-source-locator=warp/_src/build.py:61; source-locator=warp/config.py:171-172; normalized-source-locator=warp/config.py:171; uncertainty=Neither compiler branch was executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "llvm_cuda defaults to False; when enabled, the inspected CUDA build branch calls the LLVM CUDA compiler instead of the following NVRTC branch."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-002; source-locator=warp/_src/context.py:7501-7506; normalized-source-locator=warp/_src/context.py:7501; source-locator=warp/config.py:174-178; normalized-source-locator=warp/config.py:174; uncertainty=Graph capture and driver-version detection were not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:20",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "enable_graph_capture_module_load_by_default defaults to True; graph capture consults it for force_module_load when that argument is None and the driver is not identified as version 12.3 or later."
+    },
+    {
+      "code": "FACT-30",
+      "evidence": "source-fact=FACT-30; technical-issue=TECH-002; source-locator=warp/_src/context.py:3370-3383; normalized-source-locator=warp/_src/context.py:3370; source-locator=warp/config.py:180-181; normalized-source-locator=warp/config.py:180; uncertainty=No device support query was executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:21",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "enable_mempools_at_init defaults to True; device initialization enables a CUDA memory pool only when the device reports support and the setting is enabled."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-002; source-locator=warp/_src/build.py:121-135; normalized-source-locator=warp/_src/build.py:121; source-locator=warp/config.py:193-203; normalized-source-locator=warp/config.py:193; uncertainty=CPU compilation was not executed on either architecture.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:22",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "enable_tiles_in_stack_memory defaults to None; CPU compilation selects stack memory on aarch64 and not on other architectures when it remains None, while an explicit boolean supplies the value directly."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-002; source-locator=warp/_src/context.py:3687-3699; normalized-source-locator=warp/_src/context.py:3687; source-locator=warp/config.py:130-134; normalized-source-locator=warp/config.py:130; uncertainty=The branch was inspected; actual device architecture and runtime default were not observed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:23",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "For PTX output, a configured ptx_target_arch is capped at the device architecture; without it, the selector uses the runtime default PTX architecture, also capped at the device architecture."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-002; source-locator=warp/_src/codegen.py:3153-3163; normalized-source-locator=warp/_src/codegen.py:3153; source-locator=warp/config.py:103-107; normalized-source-locator=warp/config.py:103; uncertainty=The branch was inspected; compilation time and resulting kernel behavior were not measured.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:24",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "enable_vector_component_overwrites defaults to False; the inspected code-generation branch selects assign_copy rather than assign_inplace when it is enabled."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-002; source-locator=warp/_src/build.py:141-168; normalized-source-locator=warp/_src/build.py:141; source-locator=warp/config.py:112-120; normalized-source-locator=warp/config.py:112; uncertainty=The selection path was inspected; no filesystem location was resolved in an execution environment.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:25",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "kernel_cache_dir defaults to None; cache initialization selects an explicit path first, WARP_CACHE_PATH second, and an appdirs user-cache path otherwise."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-002; source-locator=warp/_src/codegen.py:1338-1347; normalized-source-locator=warp/_src/codegen.py:1338; source-locator=warp/config.py:147-152; normalized-source-locator=warp/config.py:147; uncertainty=The conditional branch was inspected; generated output was not examined.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:26",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "line_directives defaults to True; the inspected code-generation branch requires line information and line_directives before inserting a source-line directive."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-002; source-locator=warp/_src/context.py:7055-7071; normalized-source-locator=warp/_src/context.py:7055; source-locator=warp/config.py:209-215; normalized-source-locator=warp/config.py:209; uncertainty=Worker selection was inspected, not executed; the available CPU count was not observed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "load_module_max_workers defaults to 0; an unspecified per-call worker count inherits it, whereas a configured None selects min(os.cpu_count(), 4)."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-002; source-locator=warp/_src/context.py:2304-2315; normalized-source-locator=warp/_src/context.py:2304; source-locator=warp/config.py:183-190; normalized-source-locator=warp/config.py:183; uncertainty=Loop code generation was not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "max_unroll defaults to 16 and is copied into module options, which can override the global setting."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-002; source-locator=warp/_src/context.py:2304-2314; normalized-source-locator=warp/_src/context.py:2304; source-locator=warp/_src/context.py:2623-2623; normalized-source-locator=warp/_src/context.py:2623; source-locator=warp/config.py:64-73; normalized-source-locator=warp/config.py:64; uncertainty=The selection path was inspected; no compilation was executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "mode defaults to \"release\" globally; compilation selects a non-None module mode before the global mode."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-002; source-locator=warp/_src/context.py:2624-2635; normalized-source-locator=warp/_src/context.py:2624; source-locator=warp/config.py:75-85; normalized-source-locator=warp/config.py:75; uncertainty=The selection path was inspected; optimization effects were not measured.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "optimization_level defaults to None; compilation selects a non-None module level before the global level, then uses level 3 if neither is set."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-002; source-locator=warp/_src/context.py:6690-6696; normalized-source-locator=warp/_src/context.py:6690; source-locator=warp/config.py:52-62; normalized-source-locator=warp/config.py:52; uncertainty=The print branch was inspected but not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:7",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "print_launches defaults to False; when enabled, the launch path prints the kernel key, dimensions, inputs, outputs, and device."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-002; source-locator=warp/_src/context.py:3640-3667; normalized-source-locator=warp/_src/context.py:3640; source-locator=warp/config.py:123-128; normalized-source-locator=warp/config.py:123; uncertainty=The selector was inspected; device and driver combinations were not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:8",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "When no caller CUDA output preference is supplied, the output-format selector consults config.cuda_output; unsupported CUBIN capability forces PTX, while an invalid preference falls through to automatic selection."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-002; source-locator=warp/_src/context.py:4838-4842; normalized-source-locator=warp/_src/context.py:4838; source-locator=warp/config.py:94-98; normalized-source-locator=warp/config.py:94; uncertainty=The initialization branch was inspected, not executed; this fact does not claim that errors or warnings are suppressed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:9",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): lineinfo defaults to False and is copied into module options; debug mode enables line-information-dependent code-generation handling regardless of that option.\nQualification: The declaration and branches were inspected; generated binaries were not examined.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): llvm_cuda defaults to False; when enabled, the inspected...",
+      "severity": "warning",
+      "summary": "quiet defaults to False; setting it suppresses the initialization greeting."
+    },
+    {
+      "code": "FACT-32",
+      "evidence": "source-fact=FACT-32; technical-issue=TECH-003; source-locator=warp/_src/context.py:2304-2315; normalized-source-locator=warp/_src/context.py:2304; source-locator=warp/_src/context.py:2623-2628; normalized-source-locator=warp/_src/context.py:2623; uncertainty=Module construction and later global-setting changes were not executed; this fact does not generalize fallback behavior to every option.; evaluate-document-quality F-3: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-32 (omitted): A new module copies several global defaults into its options, while mode and optimization_level remain None in those options and fall back to their global values at compilation.\nQualification: Module construction and later global-setting changes were not executed; this fact does not generalize fallback behavior to every option.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FAC...",
+      "severity": "warning",
+      "summary": "A new module copies several global defaults into its options, while mode and optimization_level remain None in those options and fall back to their global values at compilation."
+    },
+    {
+      "code": "FACT-33",
+      "evidence": "source-fact=FACT-33; technical-issue=TECH-003; source-locator=warp/_src/build.py:150-168; normalized-source-locator=warp/_src/build.py:150; source-locator=warp/_src/context.py:4832-4833; normalized-source-locator=warp/_src/context.py:4832; uncertainty=Initialization and directory creation were not executed.; evaluate-document-quality F-3: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-32 (omitted): A new module copies several global defaults into its options, while mode and optimization_level remain None in those options and fall back to their global values at compilation.\nQualification: Module construction and later global-setting changes were not executed; this fact does not generalize fallback behavior to every option.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FAC...",
+      "severity": "warning",
+      "summary": "Runtime initialization calls init_kernel_cache, which assigns the selected cache root back to warp.config.kernel_cache_dir and creates that directory."
+    },
+    {
+      "code": "FACT-34",
+      "evidence": "source-fact=FACT-34; technical-issue=TECH-003; source-locator=warp/_src/context.py:7419-7425; normalized-source-locator=warp/_src/context.py:7419; uncertainty=The transition was inspected, not executed.; evaluate-document-quality F-3: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-32 (omitted): A new module copies several global defaults into its options, while mode and optimization_level remain None in those options and fall back to their global values at compilation.\nQualification: Module construction and later global-setting changes were not executed; this fact does not generalize fallback behavior to every option.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FAC...",
+      "severity": "warning",
+      "summary": "set_module_options updates the selected module's options and marks that module modified."
+    },
+    {
+      "code": "FACT-35",
+      "evidence": "source-fact=FACT-35; technical-issue=TECH-004; source-locator=warp/_src/context.py:6690-6696; normalized-source-locator=warp/_src/context.py:6690; uncertainty=The branch was not executed; the contents of particular arguments and access to the output stream are unknown.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-35 (omitted): Enabling print_launches causes the inspected launch path to print input and output argument representations as well as launch metadata.\nQualification: The branch was not executed; the contents of particular arguments and access to the output stream are unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-36 (omitted): The declared compile_time_trace setting requests Tra...",
+      "severity": "warning",
+      "summary": "Enabling print_launches causes the inspected launch path to print input and output argument representations as well as launch metadata."
+    },
+    {
+      "code": "FACT-36",
+      "evidence": "source-fact=FACT-36; technical-issue=TECH-004; source-locator=warp/_src/context.py:2684-2702; normalized-source-locator=warp/_src/context.py:2684; source-locator=warp/config.py:154-162; normalized-source-locator=warp/config.py:154; uncertainty=No trace was generated; its actual destination, contents, and access controls were not verified.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-35 (omitted): Enabling print_launches causes the inspected launch path to print input and output argument representations as well as launch metadata.\nQualification: The branch was not executed; the contents of particular arguments and access to the output stream are unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-36 (omitted): The declared compile_time_trace setting requests Tra...",
+      "severity": "warning",
+      "summary": "The declared compile_time_trace setting requests Trace Event Format files during applicable GPU module compilation."
+    },
+    {
+      "code": "FACT-37",
+      "evidence": "source-fact=FACT-37; technical-issue=TECH-004; source-locator=warp/_src/build.py:150-168; normalized-source-locator=warp/_src/build.py:150; source-locator=warp/_src/context.py:2611-2621; normalized-source-locator=warp/_src/context.py:2611; uncertainty=No paths were resolved or written in this read-only review; permissions and trustworthiness of a selected destination are unverified.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-35 (omitted): Enabling print_launches causes the inspected launch path to print input and output argument representations as well as launch metadata.\nQualification: The branch was not executed; the contents of particular arguments and access to the output stream are unknown.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-36 (omitted): The declared compile_time_trace setting requests Tra...",
+      "severity": "warning",
+      "summary": "The selected cache root is created, and the inspected module-compilation path creates a build directory beneath either its default cache-derived output directory or a supplied output directory."
+    },
+    {
+      "code": "FACT-38",
+      "evidence": "source-fact=FACT-38; technical-issue=TECH-005; source-locator=warp/_src/context.py:2623-2636; normalized-source-locator=warp/_src/context.py:2623; uncertainty=Toolkit detection and the warning were not executed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): For a CUDA build with a toolkit version below 12.9, a selected optimization level other than 3 triggers a warning that the level has no effect.\nQualification: Toolkit detection and the warning were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-39 (omitted): The graph-capture path raises RuntimeError if verify_cuda is enabled.\nQualification: The exception bra...",
+      "severity": "warning",
+      "summary": "For a CUDA build with a toolkit version below 12.9, a selected optimization level other than 3 triggers a warning that the level has no effect."
+    },
+    {
+      "code": "FACT-39",
+      "evidence": "source-fact=FACT-39; technical-issue=TECH-005; source-locator=warp/_src/context.py:7501-7509; normalized-source-locator=warp/_src/context.py:7501; uncertainty=The exception branch was inspected, not executed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): For a CUDA build with a toolkit version below 12.9, a selected optimization level other than 3 triggers a warning that the level has no effect.\nQualification: Toolkit detection and the warning were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-39 (omitted): The graph-capture path raises RuntimeError if verify_cuda is enabled.\nQualification: The exception bra...",
+      "severity": "warning",
+      "summary": "The graph-capture path raises RuntimeError if verify_cuda is enabled."
+    },
+    {
+      "code": "FACT-40",
+      "evidence": "source-fact=FACT-40; technical-issue=TECH-005; source-locator=warp/_src/build.py:127-138; normalized-source-locator=warp/_src/build.py:127; source-locator=warp/_src/build.py:79-103; normalized-source-locator=warp/_src/build.py:79; uncertainty=No compiler branch was executed; LLVM compiler error handling beyond this wrapper is unverified.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): For a CUDA build with a toolkit version below 12.9, a selected optimization level other than 3 triggers a warning that the level has no effect.\nQualification: Toolkit detection and the warning were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-39 (omitted): The graph-capture path raises RuntimeError if verify_cuda is enabled.\nQualification: The exception bra...",
+      "severity": "warning",
+      "summary": "The inspected NVRTC CUDA and CPU compiler branches raise an exception when their respective native compiler returns a nonzero error code; the LLVM CUDA branch calls its compiler without checking a returned error code here."
+    },
+    {
+      "code": "FACT-41",
+      "evidence": "source-fact=FACT-41; technical-issue=TECH-005; source-locator=warp/_src/context.py:2843-2856; normalized-source-locator=warp/_src/context.py:2843; uncertainty=Neither branch was executed; this is a cache-selection condition, not an established retry policy after a failed build.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): For a CUDA build with a toolkit version below 12.9, a selected optimization level other than 3 triggers a warning that the level has no effect.\nQualification: Toolkit detection and the warning were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-39 (omitted): The graph-capture path raises RuntimeError if verify_cuda is enabled.\nQualification: The exception bra...",
+      "severity": "warning",
+      "summary": "The inspected module-loading path recompiles when its binary is missing, cache_kernels is false, or verify_autograd_array_access is true; otherwise it selects the cached binary."
+    },
+    {
+      "code": "FACT-42",
+      "evidence": "source-fact=FACT-42; technical-issue=TECH-005; source-locator=warp/_src/context.py:5133-5141; normalized-source-locator=warp/_src/context.py:5133; uncertainty=The device check and error branch were not executed; this does not establish that every launch calls this method.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): For a CUDA build with a toolkit version below 12.9, a selected optimization level other than 3 triggers a warning that the level has no effect.\nQualification: Toolkit detection and the warning were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-39 (omitted): The graph-capture path raises RuntimeError if verify_cuda is enabled.\nQualification: The exception bra...",
+      "severity": "warning",
+      "summary": "When verify_cuda is enabled, verify_cuda_device returns without checking a non-CUDA device and raises RuntimeError for a nonzero CUDA context-check result."
+    },
+    {
+      "code": "FACT-43",
+      "evidence": "source-fact=FACT-43; technical-issue=TECH-006; source-locator=warp/_src/context.py:3370-3383; normalized-source-locator=warp/_src/context.py:3370; source-locator=warp/config.py:180-181; normalized-source-locator=warp/config.py:180; uncertainty=No device was queried; support in a particular environment is unverified.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-43 (omitted): Automatic CUDA memory-pool enablement requires device-reported memory-pool support.\nQualification: No device was queried; support in a particular environment is unverified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-44 (omitted): For an unspecified force_module_load argument, graph-capture module-loading behavior depends on whether the detected CUDA driver is at least ...",
+      "severity": "warning",
+      "summary": "Automatic CUDA memory-pool enablement requires device-reported memory-pool support."
+    },
+    {
+      "code": "FACT-44",
+      "evidence": "source-fact=FACT-44; technical-issue=TECH-006; source-locator=warp/_src/context.py:7501-7506; normalized-source-locator=warp/_src/context.py:7501; source-locator=warp/config.py:174-178; normalized-source-locator=warp/config.py:174; uncertainty=The deployed driver version and graph-capture behavior were not observed; no deployment-support policy is established.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-43 (omitted): Automatic CUDA memory-pool enablement requires device-reported memory-pool support.\nQualification: No device was queried; support in a particular environment is unverified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-44 (omitted): For an unspecified force_module_load argument, graph-capture module-loading behavior depends on whether the detected CUDA driver is at least ...",
+      "severity": "warning",
+      "summary": "For an unspecified force_module_load argument, graph-capture module-loading behavior depends on whether the detected CUDA driver is at least version 12.3."
+    },
+    {
+      "code": "FACT-45",
+      "evidence": "source-fact=FACT-45; technical-issue=TECH-006; source-locator=warp/_src/build.py:150-168; normalized-source-locator=warp/_src/build.py:150; uncertainty=The environment variable, filesystem permissions, and resulting path were not observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-43 (omitted): Automatic CUDA memory-pool enablement requires device-reported memory-pool support.\nQualification: No device was queried; support in a particular environment is unverified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-44 (omitted): For an unspecified force_module_load argument, graph-capture module-loading behavior depends on whether the detected CUDA driver is at least ...",
+      "severity": "warning",
+      "summary": "If no explicit cache path is supplied, WARP_CACHE_PATH takes precedence over the appdirs user-cache location; the selected directory must be creatable for cache initialization to complete."
+    },
+    {
+      "code": "FACT-46",
+      "evidence": "source-fact=FACT-46; technical-issue=TECH-006; source-locator=warp/config.py:154-162; normalized-source-locator=warp/config.py:154; uncertainty=No CUDA toolkit, compiler selection, or trace generation was observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-43 (omitted): Automatic CUDA memory-pool enablement requires device-reported memory-pool support.\nQualification: No device was queried; support in a particular environment is unverified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-44 (omitted): For an unspecified force_module_load argument, graph-capture module-loading behavior depends on whether the detected CUDA driver is at least ...",
+      "severity": "warning",
+      "summary": "The declared effective condition for compile_time_trace is GPU module compilation with NVRTC on CUDA 12.8 or later."
+    },
+    {
+      "code": "FACT-47",
+      "evidence": "source-fact=FACT-47; technical-issue=TECH-006; source-locator=warp/_src/build.py:121-135; normalized-source-locator=warp/_src/build.py:121; source-locator=warp/config.py:193-203; normalized-source-locator=warp/config.py:193; uncertainty=The review did not execute compilation or observe the target machine.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "line": 12,
+      "origin": "agent",
+      "path": "docs/api_reference/warp_config.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-43 (omitted): Automatic CUDA memory-pool enablement requires device-reported memory-pool support.\nQualification: No device was queried; support in a particular environment is unverified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-44 (omitted): For an unspecified force_module_load argument, graph-capture module-loading behavior depends on whether the detected CUDA driver is at least ...",
+      "severity": "warning",
+      "summary": "The default CPU tile-memory selection depends on platform.machine() reporting aarch64."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:dce1c1f82c39d5ef62dfbbbbc36add0eb9eb30ec6f29fe25bee3764be6fdc23a",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-33:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-41:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-41:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-41",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-42:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-42",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-46:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-46:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-47:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-47:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-47",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:10",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:11",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:12",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:13",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:14",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:15",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:16",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:17",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:18",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:19",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:20",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:21",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:22",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:23",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:24",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:25",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:26",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:9",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands, builds, tests, CUDA operations, or filesystem writes were executed. Installed-package behavior, device capabilities, destinations, and deployment support remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands, builds, tests, CUDA operations, or filesystem writes were executed. Installed-package behavior, device capabilities, destinations, and deployment support remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Repository text and navigation discovery was reported incomplete; the documentation candidate was not inspected in inventory-only mode.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Repository text and navigation discovery was reported incomplete; the documentation candidate was not inspected in inventory-only mode.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inspection of configuration declarations and selected consuming paths, not proof that every configuration behavior or source file was discovered.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inspection of configuration declarations and selected consuming paths, not proof that every configuration behavior or source file was discovered.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/api_reference/warp_config.rst"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

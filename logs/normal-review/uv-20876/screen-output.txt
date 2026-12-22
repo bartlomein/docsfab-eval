@@ -1,0 +1,164 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 2e92b7d4-2c35-409e-b1a3-267ccfc4c420: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 2e92b7d4-2c35-409e-b1a3-267ccfc4c420: succeeded
+
+VERDICT
+  review-documentation 2e92b7d4
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 2e92b7d4-2c35-409e-b1a3-267ccfc4c420 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/2e92b7d4-2c35-409e-b1a3-267ccfc4c420.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 2e92b7d4-2c35-409e-b1a3-267ccfc4c420
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 8afd62105cf46e7251f56645253e15cfcd1da678
+  Exit code: 0
+  Duration: 4m 14s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from changelogs/0.4.x.md at line 364. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  context-local-packet-input-share-basis-points-bound: step "audit-documentation" context packet measured 9823 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "derive-source-obligations" context packet measured 9823 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "lint-documentation" context packet measured 9823 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "provisional-technical-verification" context packet measured 9823 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "verify-technical-accuracy" context packet measured 9823 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "review-documentation" context packet measured 9823 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "test-audience-understanding" context packet measured 9823 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  context-local-packet-input-share-basis-points-bound: step "evaluate-document-quality" context packet measured 9823 estimated tokens before the trim, over the 2051-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.
+  credential-like-content: 22 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 2e92b7d4-2c35-409e-b1a3-267ccfc4c420` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (29)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:3071f7793d8521584f99893cdbe8084e4ee9dd5d2916ccd8bc73472b75fde09a
+  [warning] F-2 at docs/concepts/projects/init.md:38: TECH-002 / FACT-7 (defaults-and-overrides): explicit Python request takes precedence over discovered .python-version; absent either, target .venv then workspace then system interpreter. Interpreter discovery and the resulting version were not executed. FACT-9: enabled pin does not always create target .python-version. init.rs:449-483 was inspected; discovery and writes were not executed. FACT-19 (mutable-state): workspace pin writes target file unless same request found at workspace root or target. Pin d...
+  Identity: F-2; origin: agent
+  Evidence: docs/concepts/projects/init.md:38-49; crates/uv/src/commands/project/init.rs:361-395,449-483,545-603,610-705: TECH-002: FACT-7, FACT-9, FACT-19, FACT-20, FACT-31 omitted Python selection, conditional pin writes and resolution prerequisites.; crates/uv/src/commands/project/init.rs:361-395: Source locator of admitted technical fact FACT-7, carried by the host from the admitted technical verification result.; crates/uv/src/commands/project/init.rs:500-505: Source locator of admitted technical fact FACT-7, c...
+  Recommendation: Qualify interpreter precedence, conditional pin writes and possible interpreter resolution/download without promising an unexecuted result.
+  [warning] DOC-003 at docs/concepts/projects/init.md:94: The run example places shell prompts, commands, and output in one block without identifying the expected output. A reader copying the block cannot readily distinguish what to run from what to expect. The same pattern recurs in the library, extension-module, and no-package run examples.
+  Identity: finding:review-documentation:DOC-003:3; origin: agent
+  Evidence: review-documentation:review-guide: .docsfab-governed-assets/skills/review-documentation/SKILL.md:101-103; evaluate-document-quality F-11: docs/concepts/projects/init.md:94-100,167-173,245-251,306-312; .docsfab-governed-assets/skills/review-documentation/SKILL.md:101-103: Commands and output share console blocks under review guide.
+  Recommendation: In the affected run examples, remove shell prompt markers, separate commands from output, and introduce output with 'Expected output:'; retain the documented command and output text.
+  [warning] FACT-7 at docs/concepts/projects/init.md:20: An explicit Python request takes precedence over a discovered .python-version request; absent either, Python requirement selection checks an existing target .venv, then a workspace requirement, then an available system interpreter.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:1; origin: agent
+  Evidence: source-fact=FACT-7; technical-issue=TECH-002; source-locator=crates/uv/src/commands/project/init.rs:361-395; normalized-source-locator=crates/uv/src/commands/project/init.rs:361; source-locator=crates/uv/src/commands/project/init.rs:500-505; normalized-source-locator=crates/uv/src/commands/project/init.rs:500; source-locator=crates/uv/src/commands/project/init.rs:610-705; normalized-source-locator=crates/uv/src/commands/project/init.rs:610
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-7 (omitted): An explicit Python request takes precedence over a discovered .python-version request; absent either, Python requirement selection checks an existing target .venv, then a workspace requirement, then an available system interpreter.
+Qualification: Interpreter discovery and the resulting version were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-9 (omitted): An...
+  [warning] FACT-9 at docs/concepts/projects/init.md:20: An enabled Python pin does not unconditionally create a target .python-version; the file-discovery checks determine whether initialization writes one.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:2; origin: agent
+  Evidence: source-fact=FACT-9; technical-issue=TECH-002; source-locator=crates/uv/src/commands/project/init.rs:449-483; normalized-source-locator=crates/uv/src/commands/project/init.rs:449; source-locator=crates/uv/src/settings.rs:573-579; normalized-source-locator=crates/uv/src/settings.rs:573; uncertainty=init.rs:449-483 was inspected; file discovery and writes were not executed.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-7 (omitted): An explicit Python request takes precedence over a discovered .python-version request; absent either, Python requirement selection checks an existing target .venv, then a workspace requirement, then an available system interpreter.
+Qualification: Interpreter discovery and the resulting version were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-9 (omitted): An...
+  [warning] FACT-19 at docs/concepts/projects/init.md:20: With a Python pin and a discovered workspace, initialization writes a target .python-version unless discovery finds the same requested version in a file at the workspace root or target.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:3; origin: agent
+  Evidence: source-fact=FACT-19; technical-issue=TECH-002; source-locator=crates/uv/src/commands/project/init.rs:449-467; normalized-source-locator=crates/uv/src/commands/project/init.rs:449; uncertainty=Pin discovery and file writes were not executed.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-7 (omitted): An explicit Python request takes precedence over a discovered .python-version request; absent either, Python requirement selection checks an existing target .venv, then a workspace requirement, then an available system interpreter.
+Qualification: Interpreter discovery and the resulting version were not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-9 (omitted): An...
+  Findings shown: 5 of 29 (severity, then id); 24 more: docsfab runs show 2e92b7d4-2c35-409e-b1a3-267ccfc4c420 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded by the inspected initialization implementation, CLI arguments, and settings resolution; incomplete repository discovery does not establish exhaustive behavior coverage.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Inventory is bounded by the inspected initialization implementation, CLI arguments, and settings resolution; incomplete repository discovery does not establish exhaustive behavior coverage.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No repository commands, generated projects, Git operations, Python discovery, downloads, or builds were executed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No repository commands, generated projects, Git operations, Python discovery, downloads, or builds were executed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Rejected source obligation OBL-ERROR-STATUS-RETRY-3: init.rs:225-248 establishes errors for the separate script initializer; the approved target documents project creation rather than script initialization. Source locators: crates/uv/src/commands/project/init.rs:225-248:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:4:Rejected source obligation OBL-INPUT-REPRESENTATIONS-2: init.rs:67-89 establishes the separate script initializer, but this target page is expressly about creating projects; script initialization is outside its subject, not a required omission on this page. Source locators: crates/uv/src/commands/project/init.rs:197-213; crates/uv/src/commands/project/init.rs:67-89:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:docs/concepts/projects/init.md
+  Limitation: review-finding-fact-metadata-omitted: 6
+  Limitation: review-finding-fact-source-partial: 69
+  Limitation: review-finding-location-partial: 24
+  Limitation: review-findings-duplicate: 20
+  Limitation: per-item codes counted above are listed by docsfab runs show 2e92b7d4-2c35-409e-b1a3-267ccfc4c420 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: 48/100 (Red; threshold 90)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/2e92b7d4-2c35-409e-b1a3-267ccfc4c420/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 130 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 53 host-owned metadata fields and derived 10 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No approved versioned product reference model or product version, declared audiences and outcomes, executable check, rendered delivery check, or participant attempt; no human or agent success evidence.
+  Limitation: Inventory is bounded by the inspected initialization implementation, CLI arguments, and settings resolution; incomplete repository discovery does not establish exhaustive behavior coverage.
+  Limitation: No repository commands, generated projects, Git operations, Python discovery, downloads, or builds were executed.
+  Limitation: Rejected source obligation OBL-ERROR-STATUS-RETRY-3: init.rs:225-248 establishes errors for the separate script initializer; the approved target documents project creation rather than script initialization. Source locators: crates/uv/src/commands/project/init.rs:225-248
+  Limitation: Rejected source obligation OBL-INPUT-REPRESENTATIONS-2: init.rs:67-89 establishes the separate script initializer, but this target page is expressly about creating projects; script initialization is outside its subject, not a required omission on this page. Source locators: crates/uv/src/commands/project/init.rs:197-213; crates/uv/src/commands/project/init.rs:67-89
+  Limitation: Reviewed 1 of 197 tracked Markdown pages, not the whole documentation set; discovery has 130 recorded gaps.
+  Limitation: No authoritative versioned product model, approved evidence revision, product version, environment, declared audiences, outcome acceptance criteria or risk boundary supplied; target classifications are explicitly inferred.
+  Limitation: No rendered delivery, deterministic native documentation checks, or representative human or agent outcome attempt; template audit unmapped (no-template-signal).
+  Limitation: No method-specific readability, tone, inclusion, or longitudinal measurements; experimental profile cannot authorize release.
+  Limitation: Parent workspace modifications and error paths are omitted; FACT-15, FACT-16, FACT-23, FACT-25 / TECH-003 support material-omission.
+  Limitation: No executed initialization or rendered delivery check.
+  Limitation: No human or agent audience exercise or declared audience criteria.
+  Limitation: Visual adequacy and mental-model transfer cannot be inferred from text alone.
+  Limitation: No observed human or agent task, navigation, interaction or confidence outcomes.
+  Limitation: Source navigation does not establish rendered usability.
+  Review findings: partial (29)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:3071f7793d8521584f99893cdbe8084e4ee9dd5d2916ccd8bc73472b75fde09a
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/2e92b7d4-2c35-409e-b1a3-267ccfc4c420/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/2e92b7d4-2c35-409e-b1a3-267ccfc4c420/quality-report.md
+
+SCAN
+  Repository scan: 26 finding(s); effective advisory.
+exit=0

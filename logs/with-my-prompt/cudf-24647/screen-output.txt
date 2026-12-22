@@ -1,0 +1,166 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 4380f1ee-fce3-4747-9286-3ec640499096: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 4380f1ee-fce3-4747-9286-3ec640499096: succeeded
+
+VERDICT
+  review-documentation 4380f1ee
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 4380f1ee-fce3-4747-9286-3ec640499096 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/4380f1ee-fce3-4747-9286-3ec640499096.json
+
+INTENT
+  Admission: admitted
+  Operation: review
+  Source: CONTRIBUTING.md
+  Constraint: evidence-only
+  Constraint: non-publication
+  Authority preference: implementation
+  Model calls: 1
+  Model tokens: 3 input, 575 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 4380f1ee-fce3-4747-9286-3ec640499096
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: a75ec05099604ce960163301f17a9681bad57d67
+  Exit code: 0
+  Duration: 9m 32s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+LIMITATIONS
+  content-index-incomplete: Broken internal target from docs/cudf/source/cudf/data-types.md at line 8. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+
+REVIEW FINDINGS
+  Availability: partial (30)
+  Projector: docsfab-review-findings-v2
+  Artifact: record:sha256:efda8c960e9b5c415e63d2c2c5a471257533f545b9f64b374494af956ddf005b
+  [warning] FACT-33 at CONTRIBUTING.md:96: The libcudf CMake project declares CMake 4.0 as its minimum required version.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-33; technical-issue=TECH-001; source-locator=cpp/CMakeLists.txt:8-8; normalized-source-locator=cpp/CMakeLists.txt:8; uncertainty=The project was not configured.; evaluate-document-quality F-1: CONTRIBUTING.md:94-96; cpp/CMakeLists.txt:8-8: The documented requirement is below the source-declared minimum. FACT-33; TECH-001. The project was not configured.
+  Recommendation: Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-33 (conflicting): The libcudf CMake project declares CMake 4.0 as its minimum required version.
+Qualification: The project was not configured.
+  [warning] FACT-11 at CONTRIBUTING.md:148: build.sh defaults LIB_BUILD_DIR to cpp/build.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:1; origin: agent
+  Evidence: source-fact=FACT-11; technical-issue=TECH-002; source-locator=build.sh:55-66; normalized-source-locator=build.sh:55; source-locator=build.sh:94-98; normalized-source-locator=build.sh:94; uncertainty=The build-directory value was not observed at runtime.; evaluate-document-quality F-2: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-11 (omitted): build.sh defaults LIB_BUILD_DIR to cpp/build.
+Qualification: The build-directory value was not observed at runtime.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-12 (conflicting): build.sh chooses INSTALL_PREFIX from INSTALL_PREFIX, then PREFIX, then CONDA_PREFIX; CONTRIBUTING.md:148-149 describes the default as CONDA_PREFIX and mentions only INSTALL_P...
+  [warning] FACT-12 at CONTRIBUTING.md:148: build.sh chooses INSTALL_PREFIX from INSTALL_PREFIX, then PREFIX, then CONDA_PREFIX; CONTRIBUTING.md:148-149 describes the default as CONDA_PREFIX and mentions only INSTALL_PREFIX as an override.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:2; origin: agent
+  Evidence: source-fact=FACT-12; technical-issue=TECH-002; source-locator=build.sh:55-66; normalized-source-locator=build.sh:55; source-locator=build.sh:94-98; normalized-source-locator=build.sh:94; uncertainty=Environment-dependent values and installation were not observed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-11 (omitted): build.sh defaults LIB_BUILD_DIR to cpp/build.
+Qualification: The build-directory value was not observed at runtime.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-12 (conflicting): build.sh chooses INSTALL_PREFIX from INSTALL_PREFIX, then PREFIX, then CONDA_PREFIX; CONTRIBUTING.md:148-149 describes the default as CONDA_PREFIX and mentions only INSTALL_P...
+  [warning] FACT-35 at CONTRIBUTING.md:148: Before processing build targets, build.sh determines CUDA_VERSION from RAPIDS_CUDA_VERSION or nvcc --version output; setting CUDACXX alone does not supply that value.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:3; origin: agent
+  Evidence: source-fact=FACT-35; technical-issue=TECH-002; source-locator=build.sh:68-72; normalized-source-locator=build.sh:68; uncertainty=Availability of nvcc and the failure path were not verified by execution.; evaluate-document-quality F-2: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-11 (omitted): build.sh defaults LIB_BUILD_DIR to cpp/build.
+Qualification: The build-directory value was not observed at runtime.
+
+Correct the documentation to this source-supported behavior and preserve its qualifications.
+Fact FACT-12 (conflicting): build.sh chooses INSTALL_PREFIX from INSTALL_PREFIX, then PREFIX, then CONDA_PREFIX; CONTRIBUTING.md:148-149 describes the default as CONDA_PREFIX and mentions only INSTALL_P...
+  [warning] FACT-10 at CONTRIBUTING.md:144: Without --allgpuarch, build.sh uses CUDF_CMAKE_CUDA_ARCHITECTURES when set and otherwise NATIVE; --allgpuarch selects RAPIDS.
+  Identity: finding:verify-technical-accuracy:TECH-004:4:fact:1; origin: agent
+  Evidence: source-fact=FACT-10; technical-issue=TECH-004; source-locator=build.sh:214-225; normalized-source-locator=build.sh:214; source-locator=build.sh:235-245; normalized-source-locator=build.sh:235; uncertainty=The resulting GPU architectures were not resolved by a build.; evaluate-document-quality F-2: evidence retained in the evaluation artifact; evaluate-document-quality F-4: evidence retained in the evaluation artifact
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-10 (omitted): Without --allgpuarch, build.sh uses CUDF_CMAKE_CUDA_ARCHITECTURES when set and otherwise NATIVE; --allgpuarch selects RAPIDS.
+Qualification: The resulting GPU architectures were not resolved by a build.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-11 (omitted): build.sh defaults LIB_BUILD_DIR to cpp/build.
+Qualification: The build-directory value was not observed at runt...
+  Findings shown: 5 of 30 (severity, then id); 25 more: docsfab runs show 4380f1ee-fce3-4747-9286-3ec640499096 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-fact-inventory-limitation:1:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: ["<unreadable-locator:15>"].:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:1:Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: ["<unreadable-locator:15>"].:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, builds, tests, package installs, network requests, or external service interactions were executed.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:2:No commands, builds, tests, package installs, network requests, or external service interactions were executed.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Repository discovery was reported incomplete; this bounded inspection does not establish that every relevant source fact was found.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:3:Repository discovery was reported incomplete; this bounded inspection does not establish that every relevant source fact was found.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-fact-inventory-limitation:4:The documentation candidate was not inspected in this inventory-only phase; no claim about its correctness or coverage is made.:retained=run-step:provisional-technical-verification:summary
+  Limitation: review-findings-fact-inventory-limitation:4:The documentation candidate was not inspected in this inventory-only phase; no claim about its correctness or coverage is made.:retained=run-step:verify-technical-accuracy:summary
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:no-template-signal:CONTRIBUTING.md
+  Limitation: review-finding-fact-source-partial: 98
+  Limitation: review-finding-location-partial: 15
+  Limitation: review-findings-duplicate: 28
+  Limitation: per-item codes counted above are listed by docsfab runs show 4380f1ee-fce3-4747-9286-3ec640499096 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Decision: fail
+  Confidence: 0
+  Score: unavailable (No unambiguous content-type rubric was selected from the retained evidence.)
+  Hard-gate failures: 1
+  Report: http://127.0.0.1:8787/reports/4380f1ee-fce3-4747-9286-3ec640499096/
+  Limitation: Repository discovery is incomplete (structure, text, navigation, metadata; 388 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.
+  Limitation: The host supplied or replaced 44 host-owned metadata fields and derived 9 rule-derived fields; counts only.
+  Limitation: The selected quality profile has pending human and agent outcome baselines.
+  Limitation: No representative human or agent understanding or task attempt ran; no outcome or longitudinal result is available.
+  Limitation: Builds, examples, rendered delivery, external links, and security, accessibility, and policy conditions were not independently validated.
+  Limitation: Host degradation: the destination-and-trust dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: ["<unreadable-locator:15>"].
+  Limitation: No commands, builds, tests, package installs, network requests, or external service interactions were executed.
+  Limitation: Repository discovery was reported incomplete; this bounded inspection does not establish that every relevant source fact was found.
+  Limitation: The documentation candidate was not inspected in this inventory-only phase; no claim about its correctness or coverage is made.
+  Limitation: This evaluation reviewed CONTRIBUTING.md, 1 of 347 tracked Markdown pages, not the whole documentation set; the earlier inventory-phase limitation describes that phase, while subsequent technical and editorial reviews did inspect the page.
+  Limitation: The fact inventory is bounded-not-proven; its six applicable dimensions do not establish exhaustive discovery of source behavior.
+  Limitation: No single versioned content-type rubric safely covers the mixed contribution, build, debugging, and resource page; a score is unavailable, not passed.
+  Limitation: No representative human or agent attempt ran; the audience protocol lacked a versioned scenario and oracle, participant and independence evidence, and run authority.
+  Limitation: No rendered delivery, external-link verification, qualified documentation check, or complete accessibility, security, legal, and localization assessment was supplied.
+  Limitation: No separately approved product release version or authoritative product reference-model revision was supplied beyond the frozen repository source.
+  Review findings: partial (30)
+  Review findings projector: docsfab-review-findings-v2
+  Review findings artifact: record:sha256:efda8c960e9b5c415e63d2c2c5a471257533f545b9f64b374494af956ddf005b
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: passed
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/4380f1ee-fce3-4747-9286-3ec640499096/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/4380f1ee-fce3-4747-9286-3ec640499096/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

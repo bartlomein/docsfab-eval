@@ -1,0 +1,1265 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/cache.rs:374",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/credentials.rs:33",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/lib.rs:1",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/middleware.rs:2538",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/pyx.rs:93",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-auth/src/store.rs:152",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-cli/src/lib.rs:6473",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-client/src/httpcache/mod.rs:1075",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/README.md:28",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/credential.rs:36",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/lib.rs:399",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/mock.rs:272",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/mock.rs:58",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/secret_service.rs:533",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/src/windows.rs:143",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/tests/basic.rs:119",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/tests/basic.rs:85",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv-keyring/tests/threading.rs:29",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/commands/auth/login.rs:28",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/commands/auth/login.rs:76",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/commands/publish.rs:39",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/commands/publish.rs:644",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/src/settings.rs:5081",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "crates/uv/tests/pip_install/pip_install.rs:3080",
+      "rule": "credential.github-token"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "scripts/registries-test.py:126",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test/packages/keyring_test_plugin/keyrings/test_keyring.py:29",
+      "rule": "credential.assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 450453,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/7cc8f815-1391-490e-b38e-34a5eec366d7.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "8afd62105cf46e7251f56645253e15cfcd1da678"
+    },
+    "runId": "7cc8f815-1391-490e-b38e-34a5eec366d7",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "7a05da206568e06b435803bfcaef3bf62c201c3d6dc4d9f02bdd11ea4672e54b",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/7cc8f815-1391-490e-b38e-34a5eec366d7/index.html",
+    "url": "http://127.0.0.1:8787/reports/7cc8f815-1391-490e-b38e-34a5eec366d7/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:17:01.037Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 28,
+            "started": 28
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 28,
+          "started": 28
+        },
+        "usage": {
+          "cacheRead": 183568,
+          "cacheWrite": 39966,
+          "input": 21,
+          "output": 2018,
+          "total": 225573,
+          "turns": 7
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:20:24.256Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 23,
+            "started": 23
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 23,
+          "started": 23
+        },
+        "usage": {
+          "cacheRead": 282274,
+          "cacheWrite": 69480,
+          "input": 21,
+          "output": 4117,
+          "total": 355892,
+          "turns": 7
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:21:27.431Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 18,
+            "started": 18
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 18,
+          "started": 18
+        },
+        "usage": {
+          "cacheRead": 153277,
+          "cacheWrite": 74473,
+          "input": 12,
+          "output": 3837,
+          "total": 231599,
+          "turns": 4
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:22:07.436Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 16,
+            "started": 16
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 16,
+          "started": 16
+        },
+        "usage": {
+          "cacheRead": 101659,
+          "cacheWrite": 81040,
+          "input": 9,
+          "output": 4268,
+          "total": 186976,
+          "turns": 3
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:22:39.719Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 11,
+            "started": 11
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 11,
+          "started": 11
+        },
+        "usage": {
+          "cacheRead": 95771,
+          "cacheWrite": 40498,
+          "input": 12,
+          "output": 1515,
+          "total": 137796,
+          "turns": 4
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:22:47.086Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 22697,
+          "input": 3,
+          "output": 326,
+          "total": 23026,
+          "turns": 1
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T22:23:40.238Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 6,
+            "started": 6
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 6,
+          "started": 6
+        },
+        "usage": {
+          "cacheRead": 49137,
+          "cacheWrite": 52524,
+          "input": 6,
+          "output": 7401,
+          "total": 109068,
+          "turns": 2
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal target from changelogs/0.4.x.md at line 364. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 7cc8f815-1391-490e-b38e-34a5eec366d7 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-metadata-omitted:FACT-13:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-metadata-omitted:FACT-13:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-metadata-omitted:FACT-16:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-finding-location-partial:TECH-010",
+      "review-finding-location-partial:TECH-011",
+      "review-finding-location-partial:TECH-012",
+      "review-finding-location-partial:TECH-013",
+      "review-finding-location-partial:TECH-014",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-013:13:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands or examples were executed, so filesystem, interpreter, Git, workspace, and build outcomes remain unobserved.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands or examples were executed, so filesystem, interpreter, Git, workspace, and build outcomes remain unobserved.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected or compared in this phase.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected or compared in this phase.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected initialization implementation at the frozen revision, not proof that every relevant source fact was found; repository discovery was reported incomplete.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected initialization implementation at the frozen revision, not proof that every relevant source fact was found; repository discovery was reported incomplete.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/concepts/projects/init.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "insufficient-evidence",
+    "hardGateFailures": [],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 130 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 47 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No human or agent attempt, representative audience profile, executed initialization example, rendered delivery check, or installed product-version comparison was supplied.",
+      "No commands or examples were executed, so filesystem, interpreter, Git, workspace, and build outcomes remain unobserved.",
+      "The documentation candidate was not inspected or compared in this phase.",
+      "This is a bounded inventory of the inspected initialization implementation at the frozen revision, not proof that every relevant source fact was found; repository discovery was reported incomplete.",
+      "This evaluation directly inspected the page and implementation for the identified bare-project contradiction, not every frozen-source behavior.",
+      "This run reviewed 1 of 197 tracked Markdown pages in the repository, not the whole documentation set.",
+      "Repository discovery has 130 recorded gaps; navigation-graph coverage was blocked.",
+      "No immutable rendered delivery, installed product version, approved product-model revision, representative audience profile, human attempt, or agent attempt was supplied.",
+      "Native documentation checks were unavailable; template conformance was unmapped, not passed.",
+      "The experimental profile is not eligible for release gating."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "7bad454b82b1e21ba5ad69b86874bbf48bc60e60bede0401093a48b896f6e362",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "8afd62105cf46e7251f56645253e15cfcd1da678",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "decisionPolicyField": "experimental_profile_maximum_decision",
+          "decisionPolicyValue": "insufficient-evidence",
+          "kind": "profile-decision-policy",
+          "profileId": "docsfab-documentation-quality",
+          "profileStatus": "experimental",
+          "profileVersion": "v0.1",
+          "releaseGateEligible": false
+        },
+        "limitation": "The selected quality profile caps decisions at insufficient-evidence while it remains experimental.",
+        "reason": "experimental-profile-ceiling"
+      },
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "confidence": 0.25,
+      "decision": "fail",
+      "id": "concept-guide-v0.1",
+      "interpretationBand": "Yellow",
+      "status": "available",
+      "threshold": 90,
+      "total": 63
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 130 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 47 host-owned metadata fields and derived 10 rule-derived fields; counts only.",
+      "No human or agent attempt, representative audience profile, executed initialization example, rendered delivery check, or installed product-version comparison was supplied.",
+      "No commands or examples were executed, so filesystem, interpreter, Git, workspace, and build outcomes remain unobserved.",
+      "The documentation candidate was not inspected or compared in this phase.",
+      "This is a bounded inventory of the inspected initialization implementation at the frozen revision, not proof that every relevant source fact was found; repository discovery was reported incomplete.",
+      "This evaluation directly inspected the page and implementation for the identified bare-project contradiction, not every frozen-source behavior.",
+      "This run reviewed 1 of 197 tracked Markdown pages in the repository, not the whole documentation set.",
+      "Repository discovery has 130 recorded gaps; navigation-graph coverage was blocked.",
+      "No immutable rendered delivery, installed product version, approved product-model revision, representative audience profile, human attempt, or agent attempt was supplied.",
+      "Native documentation checks were unavailable; template conformance was unmapped, not passed.",
+      "The experimental profile is not eligible for release gating."
+    ]
+  },
+  "resultSha256": "8aed55e7d7d997666a1d3f851c33272fbd1afa417123953325138eec24db194e",
+  "reviewFindings": [
+    {
+      "code": "F-3",
+      "evidence": "docs/concepts/projects/init.md:38-49,270-280: Generated-layout examples for FACT-13 through FACT-16, TECH-004 through TECH-006.; crates/uv/src/commands/project/init.rs:1039-1062: Source locator of admitted technical fact FACT-13, carried by the host from the admitted technical verification result.; crates/uv/src/commands/project/init.rs:1155-1169: Source locator of admitted technical fact FACT-13, carried by the host from the admitted technical verification result.; crates/uv/src/commands/project/init.rs...",
+      "id": "F-3",
+      "line": 38,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "State relevant generated-file conditions without presenting unexecuted filesystem results as observed.",
+      "severity": "info",
+      "summary": "FACT-13, TECH-004: A default packaged application generates src/<module>/__init__.py with main() if absent. Uncertainty: Source inspected; generated files not observed through execution. FACT-16, TECH-004: A library generates __init__.py and empty py.typed when each is absent. Uncertainty: Source inspected; generated files not observed through execution. FACT-14, TECH-005: A non-bare unpackaged application generates main.py only if absent. Uncertainty: Source inspected; filesystem operation not executed...."
+    },
+    {
+      "code": "F-8",
+      "evidence": "docs/concepts/projects/init.md:331-342; crates/uv/src/settings.rs:522-529; crates/uv/src/commands/project/init.rs:757-764,1268-1328: The page's unconditional authors statement conflicts with the conditional BareWithBuildSystem implementation; FACT-30 and FACT-31, TECH-012 and TECH-014.; crates/uv/src/commands/project/init.rs:1268-1328: Source locator of admitted technical fact FACT-30, carried by the host from the admitted technical verification result.; crates/uv/src/commands/project/init.rs:757-764: So...",
+      "id": "F-8",
+      "line": 331,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Correct line 331 to distinguish plain bare from bare with build system and qualify author generation on available Git author information.",
+      "severity": "info",
+      "summary": "FACT-30, TECH-012 and TECH-014: Default packaged-project author inference attempts Git configuration; authors depends on obtaining information, while unpackaged applications do not infer it by default. Uncertainty: crates/uv/src/commands/project/init.rs:757-764,1268-1328 were inspected; Git configuration was not observed. FACT-31, TECH-012 and TECH-014: --bare with --lib or a build backend selects BareWithBuildSystem, which attempts default Git author inference and can produce authors; the page instead s..."
+    },
+    {
+      "code": "DOC-001",
+      "evidence": "review-documentation/SKILL.md: .docsfab-governed-assets/skills/review-documentation/SKILL.md:84; evaluate-document-quality F-9: docs/concepts/projects/init.md:1-3; review-documentation DOC-001; .docsfab-governed-assets/skills/review-documentation/SKILL.md:84: Reviewed heading and introduction against the independent editorial rule.",
+      "id": "finding:review-documentation:DOC-001:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Include uv in the page title and end the first paragraph with the prescribed “For more information, refer to” link to docs/concepts/projects/index.md.",
+      "severity": "info",
+      "summary": "The title omits the product name, and the first paragraph does not end with a link to the parent Projects page. A reader arriving directly at this page lacks the required page identification and parent navigation. This editorial review covers 1 of 197 tracked Markdown pages, not the whole documentation set; code-versus-page accuracy was not assessed."
+    },
+    {
+      "code": "DOC-002",
+      "evidence": "review-documentation/SKILL.md: .docsfab-governed-assets/skills/review-documentation/SKILL.md:101; evaluate-document-quality F-10: docs/concepts/projects/init.md:94-100; review-documentation DOC-002; .docsfab-governed-assets/skills/review-documentation/SKILL.md:101: Reviewed command/output formatting against the independent editorial rule.",
+      "id": "finding:review-documentation:DOC-002:2",
+      "line": 94,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Present commands without shell prompt markers, put output in a separate appropriately tagged block, and introduce that block with “Expected output:”. Apply the same treatment to the other affected examples on this page.",
+      "severity": "info",
+      "summary": "The runnable example combines prompt-prefixed commands and their output in one block without an “Expected output:” introduction. Readers cannot copy the commands as shown without removing prompts or clearly distinguish commands from results. The same presentation recurs in the other command examples."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-001; source-locator=crates/uv-cli/src/lib.rs:3318-3322; normalized-source-locator=crates/uv-cli/src/lib.rs:3318; source-locator=crates/uv-configuration/src/project_build_backend.rs:1-34; normalized-source-locator=crates/uv-configuration/src/project_build_backend.rs:1; uncertainty=crates/uv-configuration/src/project_build_backend.rs:22-25 was inspected; CLI parsing was not executed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 154,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The CLI also accepts the Poetry build-backend variant, including its declared poetry-core aliases.\nQualification: crates/uv-configuration/src/project_build_backend.rs:22-25 was inspected; CLI parsing was not executed.",
+      "severity": "info",
+      "summary": "The CLI also accepts the Poetry build-backend variant, including its declared poetry-core aliases."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-002; source-locator=crates/uv-cli/src/lib.rs:3285-3301; normalized-source-locator=crates/uv-cli/src/lib.rs:3285; source-locator=crates/uv/src/commands/project/init.rs:67-95; normalized-source-locator=crates/uv/src/commands/project/init.rs:67; uncertainty=Source inspected; command not executed.; evaluate-document-quality F-1: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 5,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): --script selects script initialization and requires a positional file path.\nQualification: Source inspected; command not executed.",
+      "severity": "info",
+      "summary": "--script selects script initialization and requires a positional file path."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-003; source-locator=crates/uv/src/commands/project/init.rs:361-395; normalized-source-locator=crates/uv/src/commands/project/init.rs:361; source-locator=crates/uv/src/commands/project/init.rs:609-705; normalized-source-locator=crates/uv/src/commands/project/init.rs:609; uncertainty=Source inspected; interpreter and filesystem discovery were not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 54,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): For project Python selection, an explicit --python request precedes a discovered .python-version; absent either, an existing target .venv precedes a workspace requires-python requirement, which precedes default interpreter discovery.\nQualification: Source inspected; interpreter and filesystem discovery were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (om...",
+      "severity": "info",
+      "summary": "For project Python selection, an explicit --python request precedes a discovered .python-version; absent either, an existing target .venv precedes a workspace requires-python requirement, which precedes default interpreter discovery."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-003; source-locator=crates/uv/src/commands/project/init.rs:500-541; normalized-source-locator=crates/uv/src/commands/project/init.rs:500; uncertainty=Source inspected; request parsing and command were not executed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "line": 54,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): For project Python selection, an explicit --python request precedes a discovered .python-version; absent either, an existing target .venv precedes a workspace requires-python requirement, which precedes default interpreter discovery.\nQualification: Source inspected; interpreter and filesystem discovery were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (om...",
+      "severity": "info",
+      "summary": "An explicit major.minor or major.minor.patch Python request produces a corresponding greater-than-or-equal requires-python lower bound."
+    },
+    {
+      "code": "FACT-32",
+      "evidence": "source-fact=FACT-32; technical-issue=TECH-003; source-locator=crates/uv/src/commands/project/init.rs:673-705; normalized-source-locator=crates/uv/src/commands/project/init.rs:673; uncertainty=Source inspected; interpreter availability and any download were not observed.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "line": 54,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): For project Python selection, an explicit --python request precedes a discovered .python-version; absent either, an existing target .venv precedes a workspace requires-python requirement, which precedes default interpreter discovery.\nQualification: Source inspected; interpreter and filesystem discovery were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-8 (om...",
+      "severity": "info",
+      "summary": "Without a Python request, usable target virtual environment, or workspace Python requirement, project initialization finds or downloads an interpreter to establish requires-python."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-004; source-locator=crates/uv/src/commands/project/init.rs:1039-1062; normalized-source-locator=crates/uv/src/commands/project/init.rs:1039; source-locator=crates/uv/src/commands/project/init.rs:1155-1169; normalized-source-locator=crates/uv/src/commands/project/init.rs:1155; source-locator=crates/uv/src/commands/project/init.rs:786-799; normalized-source-locator=crates/uv/src/commands/project/init.rs:786",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 38,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): A default packaged application generates src/<module>/__init__.py containing main() when that file does not already exist.\nQualification: Source inspected; generated files not observed through execution.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): Library initialization generates src/<module>/__init__.py and an empty src/<module>/py.typed when each respect...",
+      "severity": "info",
+      "summary": "A default packaged application generates src/<module>/__init__.py containing main() when that file does not already exist."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-004; source-locator=crates/uv/src/commands/project/init.rs:1039-1062; normalized-source-locator=crates/uv/src/commands/project/init.rs:1039; source-locator=crates/uv/src/commands/project/init.rs:1155-1169; normalized-source-locator=crates/uv/src/commands/project/init.rs:1155; source-locator=crates/uv/src/commands/project/init.rs:818-825; normalized-source-locator=crates/uv/src/commands/project/init.rs:818",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 38,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): A default packaged application generates src/<module>/__init__.py containing main() when that file does not already exist.\nQualification: Source inspected; generated files not observed through execution.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): Library initialization generates src/<module>/__init__.py and an empty src/<module>/py.typed when each respect...",
+      "severity": "info",
+      "summary": "Library initialization generates src/<module>/__init__.py and an empty src/<module>/py.typed when each respective file does not already exist."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-005; source-locator=crates/uv/src/commands/project/init.rs:800-817; normalized-source-locator=crates/uv/src/commands/project/init.rs:800; uncertainty=Source inspected; filesystem operation not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 270,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): A non-bare, unpackaged application generates main.py only when that file does not already exist.\nQualification: Source inspected; filesystem operation not executed.",
+      "severity": "info",
+      "summary": "A non-bare, unpackaged application generates main.py only when that file does not already exist."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-006; source-locator=crates/uv/src/commands/project/init.rs:166-172; normalized-source-locator=crates/uv/src/commands/project/init.rs:166; source-locator=crates/uv/src/commands/project/init.rs:766-829; normalized-source-locator=crates/uv/src/commands/project/init.rs:766; uncertainty=Source inspected; filesystem operation not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 38,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): For a non-bare project, initialization creates an empty README.md only if --no-readme is absent and the file does not already exist.\nQualification: Source inspected; filesystem operation not executed.",
+      "severity": "info",
+      "summary": "For a non-bare project, initialization creates an empty README.md only if --no-readme is absent and the file does not already exist."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-007; source-locator=crates/uv-scripts/src/lib.rs:264-323; normalized-source-locator=crates/uv-scripts/src/lib.rs:264; source-locator=crates/uv/src/commands/project/init.rs:225-268; normalized-source-locator=crates/uv/src/commands/project/init.rs:225; uncertainty=Source inspected; script creation not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 20,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-18 (omitted): Script initialization adds inline metadata to an existing file without discarding its existing contents, or creates a new file containing metadata and, unless bare, a main() example.\nQualification: Source inspected; script creation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): Script initialization writes to the specified script path, creating ...",
+      "severity": "info",
+      "summary": "Script initialization adds inline metadata to an existing file without discarding its existing contents, or creates a new file containing metadata and, unless bare, a main() example."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-007; source-locator=crates/uv-scripts/src/lib.rs:264-323; normalized-source-locator=crates/uv-scripts/src/lib.rs:264; source-locator=crates/uv/src/commands/project/init.rs:264-268; normalized-source-locator=crates/uv/src/commands/project/init.rs:264; uncertainty=Source inspected; filesystem operation not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "line": 20,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-18 (omitted): Script initialization adds inline metadata to an existing file without discarding its existing contents, or creates a new file containing metadata and, unless bare, a main() example.\nQualification: Source inspected; script creation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): Script initialization writes to the specified script path, creating ...",
+      "severity": "info",
+      "summary": "Script initialization writes to the specified script path, creating its parent directories when necessary."
+    },
+    {
+      "code": "FACT-28",
+      "evidence": "source-fact=FACT-28; technical-issue=TECH-007; source-locator=crates/uv/src/commands/project/init.rs:225-248; normalized-source-locator=crates/uv/src/commands/project/init.rs:225; uncertainty=Source inspected; parser and command not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "line": 20,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-18 (omitted): Script initialization adds inline metadata to an existing file without discarding its existing contents, or creates a new file containing metadata and, unless bare, a main() example.\nQualification: Source inspected; script creation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): Script initialization writes to the specified script path, creating ...",
+      "severity": "info",
+      "summary": "Script initialization rejects an existing file that already has a parsed PEP 723 script tag."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-008; source-locator=crates/uv/src/commands/project/init.rs:411-448; normalized-source-locator=crates/uv/src/commands/project/init.rs:411; uncertainty=Source inspected; workspace discovery and mutation not executed.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "line": 20,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): When a parent workspace is discovered, initialization adds the project to its pyproject.toml members only if the project is neither excluded nor already included.\nQualification: Source inspected; workspace discovery and mutation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): Unless --no-workspace suppresses a discovered workspace, project initia...",
+      "severity": "info",
+      "summary": "When a parent workspace is discovered, initialization adds the project to its pyproject.toml members only if the project is neither excluded nor already included."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-008; source-locator=crates/uv/src/commands/project/init.rs:297-357; normalized-source-locator=crates/uv/src/commands/project/init.rs:297; source-locator=crates/uv/src/commands/project/init.rs:411-440; normalized-source-locator=crates/uv/src/commands/project/init.rs:411; uncertainty=Source inspected; whether a particular parent workspace exists is unknown.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "line": 20,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): When a parent workspace is discovered, initialization adds the project to its pyproject.toml members only if the project is neither excluded nor already included.\nQualification: Source inspected; workspace discovery and mutation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): Unless --no-workspace suppresses a discovered workspace, project initia...",
+      "severity": "info",
+      "summary": "Unless --no-workspace suppresses a discovered workspace, project initialization can write to the parent workspace's pyproject.toml as well as the target project."
+    },
+    {
+      "code": "FACT-25",
+      "evidence": "source-fact=FACT-25; technical-issue=TECH-008; source-locator=crates/uv/src/commands/project/init.rs:332-356; normalized-source-locator=crates/uv/src/commands/project/init.rs:332; uncertainty=Source inspected; no discovery error was exercised.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "line": 20,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): When a parent workspace is discovered, initialization adds the project to its pyproject.toml members only if the project is neither excluded nor already included.\nQualification: Source inspected; workspace discovery and mutation not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-23 (omitted): Unless --no-workspace suppresses a discovered workspace, project initia...",
+      "severity": "info",
+      "summary": "A workspace discovery error other than the handled missing-project or non-workspace cases propagates unless --no-workspace is set."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-009; source-locator=crates/uv-configuration/src/vcs.rs:33-75; normalized-source-locator=crates/uv-configuration/src/vcs.rs:33; source-locator=crates/uv/src/commands/project/init.rs:1234-1266; normalized-source-locator=crates/uv/src/commands/project/init.rs:1234; uncertainty=Source inspected; Git availability and actual command outcome were not observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "line": 42,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): When Git initialization is selected, initialization invokes git init in the target directory and creates .gitignore there if absent.\nQualification: Source inspected; Git availability and actual command outcome were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): Failure to find Git during implicit VCS initialization is tolerated, but an error fro...",
+      "severity": "info",
+      "summary": "When Git initialization is selected, initialization invokes git init in the target directory and creates .gitignore there if absent."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-009; source-locator=crates/uv-configuration/src/vcs.rs:33-75; normalized-source-locator=crates/uv-configuration/src/vcs.rs:33; source-locator=crates/uv/src/commands/project/init.rs:1234-1266; normalized-source-locator=crates/uv/src/commands/project/init.rs:1234; uncertainty=Source inspected; Git availability and failures were not exercised.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "line": 42,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): When Git initialization is selected, initialization invokes git init in the target directory and creates .gitignore there if absent.\nQualification: Source inspected; Git availability and actual command outcome were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): Failure to find Git during implicit VCS initialization is tolerated, but an error fro...",
+      "severity": "info",
+      "summary": "Failure to find Git during implicit VCS initialization is tolerated, but an error from explicitly requested Git initialization propagates."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-009; source-locator=crates/uv/src/commands/project/init.rs:1184-1231; normalized-source-locator=crates/uv/src/commands/project/init.rs:1184; source-locator=crates/uv/src/commands/project/init.rs:1234-1266; normalized-source-locator=crates/uv/src/commands/project/init.rs:1234; uncertainty=Source inspected; local Git state and availability were not observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:3",
+      "line": 42,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-24 (omitted): When Git initialization is selected, initialization invokes git init in the target directory and creates .gitignore there if absent.\nQualification: Source inspected; Git availability and actual command outcome were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): Failure to find Git during implicit VCS initialization is tolerated, but an error fro...",
+      "severity": "info",
+      "summary": "Implicit Git initialization depends on repository detection and Git availability: an existing work tree, unavailable Git, or an unrecognized detection result prevents the implicit git init attempt."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-010; source-locator=crates/uv/src/commands/project/init.rs:174-195; normalized-source-locator=crates/uv/src/commands/project/init.rs:174; source-locator=crates/uv/src/commands/project/init.rs:67-95; normalized-source-locator=crates/uv/src/commands/project/init.rs:67; uncertainty=Source inspected; exit status and output not observed through execution.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "line": 94,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): After successful initialization, the command returns ExitStatus::Success; its project and script branches emit different initialization messages.\nQualification: Source inspected; exit status and output not observed through execution.",
+      "severity": "info",
+      "summary": "After successful initialization, the command returns ExitStatus::Success; its project and script branches emit different initialization messages."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-011; source-locator=crates/uv/src/commands/project/init.rs:1088-1153; normalized-source-locator=crates/uv/src/commands/project/init.rs:1088; source-locator=crates/uv/src/commands/project/init.rs:983-1037; normalized-source-locator=crates/uv/src/commands/project/init.rs:983; uncertainty=Source inspected; backend tools, build success, and generated files were not observed.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "line": 198,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-29 (omitted): Choosing maturin or scikit for a non-bare packaged project triggers generation of backend-specific native build files and source files when they do not already exist.\nQualification: Source inspected; backend tools, build success, and generated files were not observed.",
+      "severity": "info",
+      "summary": "Choosing maturin or scikit for a non-bare packaged project triggers generation of backend-specific native build files and source files when they do not already exist."
+    },
+    {
+      "code": "FACT-30",
+      "evidence": "source-fact=FACT-30; technical-issue=TECH-012; source-locator=crates/uv/src/commands/project/init.rs:1268-1328; normalized-source-locator=crates/uv/src/commands/project/init.rs:1268; source-locator=crates/uv/src/commands/project/init.rs:757-764; normalized-source-locator=crates/uv/src/commands/project/init.rs:757; uncertainty=Source inspected; Git configuration and generated author values were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "line": 54,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): Default packaged-project author inference attempts Git configuration; an authors field depends on obtaining author information, while unpackaged applications do not infer it by default.\nQualification: Source inspected; Git configuration and generated author values were not observed.",
+      "severity": "info",
+      "summary": "Default packaged-project author inference attempts Git configuration; an authors field depends on obtaining author information, while unpackaged applications do not infer it by default."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-012; source-locator=crates/uv/src/commands/project/init.rs:1268-1328; normalized-source-locator=crates/uv/src/commands/project/init.rs:1268; source-locator=crates/uv/src/commands/project/init.rs:757-764; normalized-source-locator=crates/uv/src/commands/project/init.rs:757; uncertainty=crates/uv/src/settings.rs:522-529 and crates/uv/src/commands/project/init.rs:757-764,1268-1328 were inspected; Git configuration and generated output were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-012:12:fact:2",
+      "line": 54,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): Default packaged-project author inference attempts Git configuration; an authors field depends on obtaining author information, while unpackaged applications do not infer it by default.\nQualification: crates/uv/src/commands/project/init.rs:757-764,1268-1328 were inspected; Git configuration was not observed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FAC...",
+      "severity": "info",
+      "summary": "Bare initialization combined with --lib or a build backend selects BareWithBuildSystem, which attempts default Git author inference and can generate authors when Git author information is obtained; the page says bare initialization will not add authors."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-013; source-locator=crates/uv/src/commands/project/init.rs:449-483; normalized-source-locator=crates/uv/src/commands/project/init.rs:449; uncertainty=Source inspected; version-file discovery and writes not executed.; evaluate-document-quality F-7: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-013:13:fact:1",
+      "line": 314,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-19 (omitted): When Python pinning produces a pin, initialization conditionally writes .python-version according to the workspace or standalone project's discovered version-file state.\nQualification: Source inspected; version-file discovery and writes not executed.",
+      "severity": "info",
+      "summary": "When Python pinning produces a pin, initialization conditionally writes .python-version according to the workspace or standalone project's discovered version-file state."
+    },
+    {
+      "code": "FACT-30",
+      "evidence": "source-fact=FACT-30; technical-issue=TECH-014; source-locator=crates/uv/src/commands/project/init.rs:1268-1328; normalized-source-locator=crates/uv/src/commands/project/init.rs:1268; source-locator=crates/uv/src/commands/project/init.rs:757-764; normalized-source-locator=crates/uv/src/commands/project/init.rs:757; uncertainty=crates/uv/src/commands/project/init.rs:757-764,1268-1328 were inspected; Git configuration was not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-014:14:fact:1",
+      "line": 331,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): Default packaged-project author inference attempts Git configuration; an authors field depends on obtaining author information, while unpackaged applications do not infer it by default.\nQualification: crates/uv/src/commands/project/init.rs:757-764,1268-1328 were inspected; Git configuration was not observed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FAC...",
+      "severity": "info",
+      "summary": "Default packaged-project author inference attempts Git configuration; an authors field depends on obtaining author information, while unpackaged applications do not infer it by default."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-014; source-locator=crates/uv/src/commands/project/init.rs:1268-1328; normalized-source-locator=crates/uv/src/commands/project/init.rs:1268; source-locator=crates/uv/src/commands/project/init.rs:757-764; normalized-source-locator=crates/uv/src/commands/project/init.rs:757; uncertainty=crates/uv/src/settings.rs:522-529 and crates/uv/src/commands/project/init.rs:757-764,1268-1328 were inspected; Git configuration and generated output were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-014:14:fact:2",
+      "line": 331,
+      "origin": "agent",
+      "path": "docs/concepts/projects/init.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): Default packaged-project author inference attempts Git configuration; an authors field depends on obtaining author information, while unpackaged applications do not infer it by default.\nQualification: crates/uv/src/commands/project/init.rs:757-764,1268-1328 were inspected; Git configuration was not observed.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FAC...",
+      "severity": "info",
+      "summary": "Bare initialization combined with --lib or a build backend selects BareWithBuildSystem, which attempts default Git author inference and can generate authors when Git author information is obtained; the page says bare initialization will not add authors."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:1a871a59fbe9d7d07ad847862604f05d42d6fc59e9e865a6b220663146483762",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-13:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-metadata-omitted:FACT-13:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-metadata-omitted:FACT-16:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-metadata-omitted:FACT-16:uncertainty:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-13:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-13",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-finding-location-partial:TECH-010",
+      "review-finding-location-partial:TECH-011",
+      "review-finding-location-partial:TECH-012",
+      "review-finding-location-partial:TECH-013",
+      "review-finding-location-partial:TECH-014",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-013:13:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:No commands or examples were executed, so filesystem, interpreter, Git, workspace, and build outcomes remain unobserved.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:No commands or examples were executed, so filesystem, interpreter, Git, workspace, and build outcomes remain unobserved.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected or compared in this phase.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:The documentation candidate was not inspected or compared in this phase.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected initialization implementation at the frozen revision, not proof that every relevant source fact was found; repository discovery was reported incomplete.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:This is a bounded inventory of the inspected initialization implementation at the frozen revision, not proof that every relevant source fact was found; repository discovery was reported incomplete.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/concepts/projects/init.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

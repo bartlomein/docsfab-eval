@@ -1,0 +1,118 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 09213e5d-cde4-40d0-8d8c-dc8430c12b83: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: succeeded
+  run 09213e5d-cde4-40d0-8d8c-dc8430c12b83: succeeded
+
+VERDICT
+  review-documentation 09213e5d
+    execution succeeded
+    product inconclusive
+
+NEXT
+  docsfab runs show 09213e5d-cde4-40d0-8d8c-dc8430c12b83 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request.
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/09213e5d-cde4-40d0-8d8c-dc8430c12b83.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 09213e5d-cde4-40d0-8d8c-dc8430c12b83
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 9be0dc4cf2d00edade57f78468271b24f4b08137
+  Exit code: 0
+  Duration: 10m 18s
+
+PRODUCT
+  Product disposition: inconclusive
+  Product disposition meaning: Evidence was insufficient for a definitive product verdict.
+  Finding: audit-rubric-evidence-limited — Required audit rubric probes were not sufficiently assessed to confirm a product gap.
+  Product limitations: audit-rubric-evidence-limited
+  Product outcome evidence: step:evaluate-document-quality
+
+REVIEW FINDINGS
+  Availability: partial (5)
+  Projector: docsfab-review-findings-v2
+  Artifact: none; source: admitted run-step summaries
+  [warning] FACT-1 at docs/domain_modules/sparse.rst:1: The sparse module accepts integer parameters for dimensions, warp types for block types, and wp.DeviceLike for device specification.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-1; technical-issue=TECH-001; source-locator=warp/_src/sparse.py:355-382; normalized-source-locator=warp/_src/sparse.py:355; uncertainty=The source was inspected and the operation was observed in the source.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-1 (omitted): The sparse module accepts integer parameters for dimensions, warp types for block types, and wp.DeviceLike for device specification.
+Qualification: The source was inspected and the operation was observed in the source.
+  [warning] FACT-2 at docs/domain_modules/sparse.rst:1: The sparse module provides default values for certain parameters (such as device=None) that can be overridden by the caller.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:1; origin: agent
+  Evidence: source-fact=FACT-2; technical-issue=TECH-002; source-locator=warp/_src/sparse.py:410-422; normalized-source-locator=warp/_src/sparse.py:410; uncertainty=The source was inspected and the operation was observed in the source.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-2 (omitted): The sparse module provides default values for certain parameters (such as device=None) that can be overridden by the caller.
+Qualification: The source was inspected and the operation was observed in the source.
+  [warning] FACT-5 at docs/domain_modules/sparse.rst:1: The sparse module validates input parameters and raises appropriate exceptions (ValueError, TypeError) for invalid input, with no automatic retry.
+  Identity: finding:verify-technical-accuracy:TECH-003:3:fact:1; origin: agent
+  Evidence: source-fact=FACT-5; technical-issue=TECH-003; source-locator=warp/_src/sparse.py:507-530; normalized-source-locator=warp/_src/sparse.py:507; uncertainty=The source was inspected and the operation was observed in the source.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (omitted): The sparse module validates input parameters and raises appropriate exceptions (ValueError, TypeError) for invalid input, with no automatic retry.
+Qualification: The source was inspected and the operation was observed in the source.
+  [warning] FACT-6 at docs/domain_modules/sparse.rst:1: The sparse module requires the warp context to be initialized and a valid device (CPU or CUDA) to be set before calling its functions.
+  Identity: finding:verify-technical-accuracy:TECH-004:4:fact:1; origin: agent
+  Evidence: source-fact=FACT-6; technical-issue=TECH-004; source-locator=warp/_src/sparse.py:136-139; normalized-source-locator=warp/_src/sparse.py:136; uncertainty=The source was inspected and the operation was observed in the source.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-6 (omitted): The sparse module requires the warp context to be initialized and a valid device (CPU or CUDA) to be set before calling its functions.
+Qualification: The source was inspected and the operation was observed in the source.
+  [warning] FACT-4 at docs/domain_modules/sparse.rst:1: The sparse module writes results to user-provided mutable matrices (or returns new ones) and may require temporary work arrays for intermediate storage.
+  Identity: finding:verify-technical-accuracy:TECH-005:5:fact:1; origin: agent
+  Evidence: source-fact=FACT-4; technical-issue=TECH-005; source-locator=warp/_src/sparse.py:1556-1577; normalized-source-locator=warp/_src/sparse.py:1556; uncertainty=The source was inspected and the operation was observed in the source.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-4 (omitted): The sparse module writes results to user-provided mutable matrices (or returns new ones) and may require temporary work arrays for intermediate storage.
+Qualification: The source was inspected and the operation was observed in the source.
+  Limitation: review-findings-artifact-unavailable:evaluate-document-quality:no-binding
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:docs/domain_modules/sparse.rst
+  Limitation: review-finding-fact-source-partial: 9
+  Limitation: review-findings-duplicate: 4
+  Limitation: per-item codes counted above are listed by docsfab runs show 09213e5d-cde4-40d0-8d8c-dc8430c12b83 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Quality: unavailable/not projected
+  Report: http://127.0.0.1:8787/reports/09213e5d-cde4-40d0-8d8c-dc8430c12b83/
+  Rejected by dimension-evidence-class-missing at $.layers (1 quality validator issue).
+  Review findings: partial (5)
+  Review findings projector: docsfab-review-findings-v2
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: unavailable
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+  HTML path: /home/eval/.config/docsfab/.docsfab/runs/reports/09213e5d-cde4-40d0-8d8c-dc8430c12b83/index.html
+  Markdown path: /home/eval/.config/docsfab/.docsfab/runs/reports/09213e5d-cde4-40d0-8d8c-dc8430c12b83/quality-report.md
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+exit=0

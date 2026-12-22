@@ -1,0 +1,1476 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "deploy/aws/README.md:147",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "deploy/gcp/README.md:185",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "deploy/k8s-onprem/README.md:151",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "deploy/oci/README.md:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/customization_guide/build.md:231",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "python/openai/README.md:731",
+      "rule": "credential.assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 296449,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/123bfdfc-664b-47a5-b456-97382ba14f13.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "45ac51335c8a510d809c45b546af4055d064af57"
+    },
+    "runId": "123bfdfc-664b-47a5-b456-97382ba14f13",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "htmlReport": {
+    "digestSha256": "ac9a0e7a1d0c2dd630f01ddf4d7260dd876f2c639e6ff5b54abbdd9ca545286c",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/123bfdfc-664b-47a5-b456-97382ba14f13/index.html",
+    "url": "http://127.0.0.1:8787/reports/123bfdfc-664b-47a5-b456-97382ba14f13/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:12:22.428Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 2,
+            "settled": 25,
+            "started": 25
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 25,
+          "started": 25
+        },
+        "usage": {
+          "cacheRead": 172081,
+          "cacheWrite": 42424,
+          "input": 18,
+          "output": 2023,
+          "total": 216546,
+          "turns": 6
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:13:12.929Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 8,
+          "started": 8
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 37,
+            "started": 37
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 37,
+          "started": 37
+        },
+        "usage": {
+          "cacheRead": 387513,
+          "cacheWrite": 81844,
+          "input": 24,
+          "output": 5214,
+          "total": 474595,
+          "turns": 8
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:14:00.809Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 26,
+            "started": 26
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 26,
+          "started": 26
+        },
+        "usage": {
+          "cacheRead": 421065,
+          "cacheWrite": 89979,
+          "input": 21,
+          "output": 4462,
+          "total": 515527,
+          "turns": 7
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:14:39.792Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 24,
+            "started": 24
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 24,
+          "started": 24
+        },
+        "usage": {
+          "cacheRead": 321311,
+          "cacheWrite": 103600,
+          "input": 15,
+          "output": 4529,
+          "total": 429455,
+          "turns": 5
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:15:02.124Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 7,
+            "started": 7
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 7,
+          "started": 7
+        },
+        "usage": {
+          "cacheRead": 109311,
+          "cacheWrite": 41836,
+          "input": 12,
+          "output": 1642,
+          "total": 152801,
+          "turns": 4
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:15:11.770Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 25846,
+          "cacheWrite": 26459,
+          "input": 6,
+          "output": 405,
+          "total": 52716,
+          "turns": 2
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T20:16:49.317Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 4,
+            "started": 4
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 5,
+          "started": 5
+        },
+        "usage": {
+          "cacheRead": 118240,
+          "cacheWrite": 71196,
+          "input": 9,
+          "output": 16956,
+          "total": 206401,
+          "turns": 3
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "repository-inventory-invalid-text-input: 10 tracked files were left out of the repository text index because they are not UTF-8 text, for example \"qa/L0_model_config/autofill_noplatform/onnx/bad_input_dims/1/model.onnx\", \"qa/L0_model_config/autofill_noplatform/onnx/bad_max_batch_size/1/model.onnx\", \"qa/L0_model_config/autofill_noplatform/onnx/bad_output_dims/1/model.onnx\"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.",
+    "content-index-incomplete: Broken internal anchor from .github/PULL_REQUEST_TEMPLATE/pull_request_template_external_contrib.md at line 5. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.",
+    "context-local-packet-input-share-basis-points-bound: step \"audit-documentation\" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"derive-source-obligations\" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"lint-documentation\" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"provisional-technical-verification\" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"verify-technical-accuracy\" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"review-documentation\" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"test-audience-understanding\" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"evaluate-document-quality\" context packet measured 15266 estimated tokens before the trim, over the 12520-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window."
+  ],
+  "nextSteps": [
+    "docsfab runs show 123bfdfc-664b-47a5-b456-97382ba14f13 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-46:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-14",
+      "review-finding-location-partial:F-15",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-finding-location-partial:TECH-010",
+      "review-finding-location-partial:TECH-011",
+      "review-finding-location-partial:TECH-012",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:10",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:11",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:9",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: [\"<unreadable-locator:16>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: [\"<unreadable-locator:16>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No command execution was authorized or performed; generated scripts, builds, external repositories, container images, and deployment configuration remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No command execution was authorized or performed; generated scripts, builds, external repositories, container images, and deployment configuration remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The documentation target was not inspected or compared in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The documentation target was not inspected or compared in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:This is a bounded source inventory, not proof that every material build behavior was discovered; repository discovery was reported incomplete.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:This is a bounded source inventory, not proof that every material build behavior was discovered; repository discovery was reported incomplete.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/customization_guide/build.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": {
+    "confidence": 0,
+    "decision": "fail",
+    "hardGateFailures": [
+      "broken-required-example",
+      "material-omission"
+    ],
+    "kind": "docsfab-quality-report-projection",
+    "limitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 69 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 62 host-owned metadata fields and derived 11 rule-derived fields; counts only.",
+      "The selected quality profile has pending human and agent outcome baselines.",
+      "No verified human or agent attempt, declared audience/scenario corpus, product reference model, or test environment; mental-model transfer, task success, and calibrated confidence lack outcome evidence.",
+      "No executed build, rendered source/navigation/link checks, accessibility inspection, qualified security/legal review, or localization requirement.",
+      "Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: [\"<unreadable-locator:16>\"].",
+      "No command execution was authorized or performed; generated scripts, builds, external repositories, container images, and deployment configuration remain unverified.",
+      "The documentation target was not inspected or compared in this inventory-only phase.",
+      "This is a bounded source inventory, not proof that every material build behavior was discovered; repository discovery was reported incomplete.",
+      "This run reviewed 1 of 125 tracked Markdown pages in the repository, not the whole documentation set; 69 discovery gaps remain.",
+      "No separately declared audience, product version/reference model, outcome or environment acceptance criteria; target fields describe page-inferred intent only.",
+      "No authorized human or agent test attempt; the audience prerequisite check stopped before evaluation.",
+      "Native documentation checks unavailable and template audit unmapped; rendered navigation, links and delivery unverified.",
+      "No legal/security approval, localization requirements, accessibility assessment or qualified policy assessment; credential and TLS-fallback claims require authorized review."
+    ],
+    "patchSha256": null,
+    "reportLocator": {
+      "digestSha256": "e4230576e81ce7104d2087399b60c9f784d8b6b71ea49c532d3bd6510a725d9d",
+      "kind": "artifact-digest"
+    },
+    "repositoryRevision": "45ac51335c8a510d809c45b546af4055d064af57",
+    "retainedGapEvidence": [
+      {
+        "evidence": {
+          "artifactLocator": "profiles/docsfab-documentation-quality/profile.json",
+          "artifactSha256": "579023cebc031149d559c070e86dfc0c43f596c0dac8fa68eb2f8dd65ad555a1",
+          "kind": "audience-prerequisite-policy",
+          "prerequisites": [
+            {
+              "field": "calibration.human_outcome_baseline",
+              "value": "pending"
+            },
+            {
+              "field": "calibration.agent_outcome_baseline",
+              "value": "pending"
+            }
+          ],
+          "profileId": "docsfab-documentation-quality",
+          "profileVersion": "v0.1"
+        },
+        "limitation": "The selected quality profile has pending human and agent outcome baselines.",
+        "reason": "audience-prerequisites-missing"
+      }
+    ],
+    "rubric": {
+      "confidence": 0.25,
+      "decision": "fail",
+      "id": "task-guide-v0.1",
+      "interpretationBand": "Red",
+      "status": "available",
+      "threshold": 90,
+      "total": 38
+    },
+    "schemaVersion": 2,
+    "unclassifiedLimitations": [
+      "Repository discovery is incomplete (structure, text, navigation, metadata; 69 recorded gap(s)). The quality profile applies to recognized documentation; this does not establish exhaustive repository coverage. Inspect the requested targets directly and report any unverified scope. Do not infer that missing evidence passed.",
+      "The host supplied or replaced 62 host-owned metadata fields and derived 11 rule-derived fields; counts only.",
+      "No verified human or agent attempt, declared audience/scenario corpus, product reference model, or test environment; mental-model transfer, task success, and calibrated confidence lack outcome evidence.",
+      "No executed build, rendered source/navigation/link checks, accessibility inspection, qualified security/legal review, or localization requirement.",
+      "Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: [\"<unreadable-locator:16>\"].",
+      "No command execution was authorized or performed; generated scripts, builds, external repositories, container images, and deployment configuration remain unverified.",
+      "The documentation target was not inspected or compared in this inventory-only phase.",
+      "This is a bounded source inventory, not proof that every material build behavior was discovered; repository discovery was reported incomplete.",
+      "This run reviewed 1 of 125 tracked Markdown pages in the repository, not the whole documentation set; 69 discovery gaps remain.",
+      "No separately declared audience, product version/reference model, outcome or environment acceptance criteria; target fields describe page-inferred intent only.",
+      "No authorized human or agent test attempt; the audience prerequisite check stopped before evaluation.",
+      "Native documentation checks unavailable and template audit unmapped; rendered navigation, links and delivery unverified.",
+      "No legal/security approval, localization requirements, accessibility assessment or qualified policy assessment; credential and TLS-fallback claims require authorized review."
+    ]
+  },
+  "resultSha256": "bd35d8911d75705377c14ad6cde6338f4b089fb1b63f4959071a2987796dd6bc",
+  "reviewFindings": [
+    {
+      "code": "F-1",
+      "evidence": "docs/customization_guide/build.md:187-219; build.py:864-918; build.py:921-959; build.py:1767-1774; build.py:1900-1913: Source comparison: not all Docker secret forms are forwarded or guaranteed to mount.; build.py:2724-2743: Source locator of admitted technical fact FACT-4, carried by the host from the admitted technical verification result.; build.py:849-854: Source locator of admitted technical fact FACT-24, carried by the host from the admitted technical verification result.",
+      "id": "F-1",
+      "line": 187,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Verify and accurately bound secret filtering and apt mount behavior against source; obtain security review before asserting credential safety.",
+      "severity": "warning",
+      "summary": "TECH-001: FACT-4 conflicting: repeated --docker-build-secret specs are parsed into key=value fields and only id/src/source/env/type are forwarded; Docker's acceptance of any forwarded specification was not tested. FACT-24 conflicting: apt_sources prefixes matching apt-get update RUN instructions with an optional secret mount and specified or default target; Secret availability, Docker mount behavior, and package-mirror access were not verified."
+    },
+    {
+      "code": "F-3",
+      "evidence": "docs/customization_guide/build.md:358-364; build.py:2390-2395; build.py:3062-3065; build.py:3227-3241: Instruction/example mismatch and sourced dry-run branch.",
+      "id": "F-3",
+      "line": 358,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Align inspection command with --dryrun and distinguish actual build; verify generated files and behavior.",
+      "severity": "warning",
+      "summary": "TECH-003 FACT-16 conflicting: --dryrun creates build directory and generated scripts, but skips launching selected build script. Dry-run output and side effects were not observed. EDIT-002: adjacent non-Docker command omits --dryrun, contrary to prose."
+    },
+    {
+      "code": "EDIT-001",
+      "evidence": "review-documentation/SKILL.md: .docsfab-governed-assets/skills/review-documentation/SKILL.md:Review guide; evaluate-document-quality F-13: docs/customization_guide/build.md:31-37; review-documentation/SKILL.md:Review guide: Editorial review identified missing prescribed parent link; source contains links to related task pages.",
+      "id": "finding:review-documentation:EDIT-001:1",
+      "line": 31,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "End the first paragraph with the required 'For more information, refer to' sentence linking to the parent documentation overview at docs/README.md.",
+      "severity": "info",
+      "summary": "The opening paragraph does not end with the required link to its parent documentation page, so readers lack the prescribed route back to the guide. This run reviewed 1 of 125 tracked Markdown pages in the repository, not the whole documentation set."
+    },
+    {
+      "code": "EDIT-002",
+      "evidence": "docs/customization_guide/build.md: docs/customization_guide/build.md:358-364",
+      "id": "finding:review-documentation:EDIT-002:2",
+      "line": 358,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Make the example command match the stated dry-run dependency-inspection step; keep the later actual build command distinct.",
+      "severity": "warning",
+      "summary": "The non-Docker instructions tell readers to use `--dryrun` to inspect build dependencies, but the immediately following command omits that flag. Readers cannot tell which instruction to follow before installing dependencies."
+    },
+    {
+      "code": "EDIT-003",
+      "evidence": "docs/customization_guide/build.md: docs/customization_guide/build.md:154-156; evaluate-document-quality F-14: docs/customization_guide/build.md:154-156; docs/customization_guide/build.md:229-235; docs/customization_guide/build.md:500-512: Source blocks exhibit prompts and missing fence tags.",
+      "id": "finding:review-documentation:EDIT-003:3",
+      "line": 154,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Present commands without shell prompts and give the untagged development command blocks an accurate language tag, without changing command arguments or literal example content.",
+      "severity": "info",
+      "summary": "Command blocks include `$` shell prompts, including the multi-command authentication example at lines 229-235. A reader copying a block must first remove the prompts. The bound product style profile also requires accurate code-block language tags; the development command blocks at lines 500-512 have none."
+    },
+    {
+      "code": "EDIT-004",
+      "evidence": "profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:Avoid contractions in technical documentation; evaluate-document-quality F-15: docs/customization_guide/build.md:39-44; quality/profiles/nvidia-technical-documentation/style-guide.md:Avoid contractions in technical documentation: Prose uses don't; literal commands excluded.",
+      "id": "finding:review-documentation:EDIT-004:4",
+      "line": 39,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Expand contractions in the page's explanatory prose while preserving literal code and identifiers.",
+      "severity": "info",
+      "summary": "The prose uses contractions such as \"don't\" and \"doesn't,\" contrary to profile:nvidia-technical-documentation@2026-08-08.upstream-4f67851687853fed86fa8b4a329793279168ba68's rule against contractions in technical documentation. This affects prose, not literal commands or quoted output."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-001; source-locator=build.py:2724-2743; normalized-source-locator=build.py:2724; source-locator=build.py:864-918; normalized-source-locator=build.py:864; uncertainty=Docker's acceptance of any forwarded specification was not tested.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 187,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-4 (conflicting): Repeated --docker-build-secret specifications are parsed as comma-separated key=value fields; only id, src, source, env, and type fields are forwarded as docker build --secret arguments.\nQualification: Docker's acceptance of any forwarded specification was not tested.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-22 (conflicting)...",
+      "severity": "warning",
+      "summary": "Repeated --docker-build-secret specifications are parsed as comma-separated key=value fields; only id, src, source, env, and type fields are forwarded as docker build --secret arguments."
+    },
+    {
+      "code": "FACT-22",
+      "evidence": "source-fact=FACT-22; technical-issue=TECH-001; source-locator=build.py:1767-1774; normalized-source-locator=build.py:1767; source-locator=build.py:1900-1913; normalized-source-locator=build.py:1900; source-locator=build.py:849-854; normalized-source-locator=build.py:849; source-locator=build.py:921-959; normalized-source-locator=build.py:921; uncertainty=Secret availability, Docker mount behavior, and package-mirror access were not verified.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 187,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-4 (conflicting): Repeated --docker-build-secret specifications are parsed as comma-separated key=value fields; only id, src, source, env, and type fields are forwarded as docker build --secret arguments.\nQualification: Docker's acceptance of any forwarded specification was not tested.\n\nCorrect the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-22 (conflicting)...",
+      "severity": "warning",
+      "summary": "If an apt_sources secret is specified, generated apt-update steps receive a secret mount at its specified target or the script's default target; the generated base and final docker build commands forward filtered secret arguments."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-002; source-locator=build.py:2846-2861; normalized-source-locator=build.py:2846; source-locator=build.py:2871-2878; normalized-source-locator=build.py:2871; source-locator=build.py:3029-3043; normalized-source-locator=build.py:3029; uncertainty=Remote tags and build results were not verified.; evaluate-document-quality F-2: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 174,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-9 (conflicting): The default component tag is main when the Triton container version ends in dev and otherwise is that version prefixed with r; explicit component --repo-tag values replace their defaults.\nQualification: Remote tags and build results were not verified.",
+      "severity": "warning",
+      "summary": "The default component tag is main when the Triton container version ends in dev and otherwise is that version prefixed with r; explicit component --repo-tag values replace their defaults."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-003; source-locator=build.py:2390-2395; normalized-source-locator=build.py:2390; source-locator=build.py:3062-3065; normalized-source-locator=build.py:3062; source-locator=build.py:3227-3241; normalized-source-locator=build.py:3227; uncertainty=Dry-run output and side effects were not observed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 358,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-15 (conflicting): --dryrun still creates the build directory and generated scripts but skips launching the selected build script.\nQualification: Dry-run output and side effects were not observed.",
+      "severity": "warning",
+      "summary": "--dryrun still creates the build directory and generated scripts but skips launching the selected build script."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-004; source-locator=build.py:2634-2656; normalized-source-locator=build.py:2634; source-locator=build.py:2929-2988; normalized-source-locator=build.py:2929; uncertainty=Flag parsing and CMake configuration were not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-004; source-locator=build.py:2338-2368; normalized-source-locator=build.py:2338; source-locator=build.py:2788-2791; normalized-source-locator=build.py:2788; uncertainty=Option processing was not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:10",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "--enable-all preserves explicitly requested component names and adds a declared backend, repo-agent, cache, filesystem, or endpoint only when that name is not already requested."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-004; source-locator=build.py:2871-2878; normalized-source-locator=build.py:2871; source-locator=build.py:2889-2905; normalized-source-locator=build.py:2889; uncertainty=Duplicate-specification behavior was not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:11",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "Repeated specifications for the same backend, repo-agent, or cache name assign into a name-keyed map, so a later specification replaces the earlier map value."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-004; source-locator=build.py:2871-2878; normalized-source-locator=build.py:2871; source-locator=build.py:2889-2905; normalized-source-locator=build.py:2889; uncertainty=Duplicate-specification behavior was not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:12",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "Repeated specifications for the same backend, repo-agent, or cache name assign into a name-keyed map, so a later specification replaces the earlier map value."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-004; source-locator=build.py:2523-2528; normalized-source-locator=build.py:2523; source-locator=build.py:2907-2919; normalized-source-locator=build.py:2907; uncertainty=Image parsing was not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "Each --image value is split at a comma and must have exactly two parts, with an image name of base, gpu-base, pytorch, or inference."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-004; source-locator=build.py:2604-2626; normalized-source-locator=build.py:2604; source-locator=build.py:2871-2905; normalized-source-locator=build.py:2871; uncertainty=Parsing and component builds were not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "Repeated --backend, --repoagent, and --cache specifications accept a name with an optional colon-separated tag; an omitted tag is replaced with default_repo_tag before each component map is populated."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-004; source-locator=build.py:2586-2597; normalized-source-locator=build.py:2586; source-locator=build.py:488-503; normalized-source-locator=build.py:488; uncertainty=CMake configuration was not executed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "Repeated --endpoint and --filesystem values control the corresponding core CMake enable flags by membership in their respective lists."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-004; source-locator=build.py:2682-2722; normalized-source-locator=build.py:2682; source-locator=build.py:76-85; normalized-source-locator=build.py:76; uncertainty=Container images and version compatibility were not verified.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "The parser defaults the Triton container version to 27.01dev, upstream container version to 26.11, and CUDA-DL base version to 26.11-cuda13.5; each has its own override flag."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-004; source-locator=build.py:2814-2817; normalized-source-locator=build.py:2814; source-locator=build.py:76-85; normalized-source-locator=build.py:76; uncertainty=The version-selection path was not executed; matching values do not mean the file is read by this path.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "When --version is absent, this build.py uses DEFAULT_TRITON_VERSION_MAP release_version, 2.77.0dev; the repository's TRITON_VERSION file also contains 2.77.0dev."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-004; source-locator=build.py:111-153; normalized-source-locator=build.py:111; source-locator=build.py:2481-2489; normalized-source-locator=build.py:2481; source-locator=build.py:2835-2836; normalized-source-locator=build.py:2835; uncertainty=Host CPU affinity, available memory, and resulting job count were not observed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "When -j/--build-parallel is absent, the script chooses at least one usable CPU job and, when available RAM is detected, caps jobs at approximately one per 2 GiB."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-004; source-locator=build.py:347-374; normalized-source-locator=build.py:347; source-locator=build.py:453-465; normalized-source-locator=build.py:453; source-locator=build.py:508-510; normalized-source-locator=build.py:508; uncertainty=CMake's effective configuration was not observed.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:8",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "For core CMake arguments generated by build.py, an override value replaces the script's value for a named argument, while extra arguments are appended after the script-generated arguments."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-004; source-locator=build.py:2871-2887; normalized-source-locator=build.py:2871; uncertainty=Neither backend was built.; evaluate-document-quality F-4: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:9",
+      "line": 158,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): Core CMake extra and override flags accept name=value; backend extra and override flags accept backend:name=value and reject a backend not included in the build.\nQualification: Flag parsing and CMake configuration were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): Each --image value is split at a comma and must have exactly two parts, with an ima...",
+      "severity": "info",
+      "summary": "If vllm is selected without python, the script adds the python backend using the vllm tag."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-005; source-locator=build.py:2310-2368; normalized-source-locator=build.py:2310; source-locator=build.py:2752-2767; normalized-source-locator=build.py:2752; source-locator=build.py:2788-2791; normalized-source-locator=build.py:2788; uncertainty=The resulting build was not executed; this does not establish support for every selected component.; evaluate-document-quality F-5: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 150,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Correct the documentation to this source-supported behavior and preserve its qualifications.\nFact FACT-14 (conflicting): Without component or feature selections, the corresponding parsed lists are empty; --enable-all then adds its declared standard selections and turns on its declared feature flags.\nQualification: The resulting build was not executed; this does not establish support for every selected component.",
+      "severity": "info",
+      "summary": "Without component or feature selections, the corresponding parsed lists are empty; --enable-all then adds its declared standard selections and turns on its declared feature flags."
+    },
+    {
+      "code": "FACT-19",
+      "evidence": "source-fact=FACT-19; technical-issue=TECH-006; source-locator=build.py:2057-2091; normalized-source-locator=build.py:2057; source-locator=build.py:2492-2497; normalized-source-locator=build.py:2492; source-locator=build.py:317-344; normalized-source-locator=build.py:317; uncertainty=Remote repository contents, access, and clone results were not verified.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 86,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-19 (omitted): For a selected backend, the generated build script clones its repository from a selected organization and tag before configuring and building it.\nQualification: Remote repository contents, access, and clone results were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): If --use-user-docker-config names an existing path, the generated docker run mou...",
+      "severity": "info",
+      "summary": "For a selected backend, the generated build script clones its repository from a selected organization and tag before configuring and building it."
+    },
+    {
+      "code": "FACT-20",
+      "evidence": "source-fact=FACT-20; technical-issue=TECH-006; source-locator=build.py:1802-1810; normalized-source-locator=build.py:1802; source-locator=build.py:2402-2406; normalized-source-locator=build.py:2402; uncertainty=Path existence, credential handling, and container access were not verified.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "line": 86,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-19 (omitted): For a selected backend, the generated build script clones its repository from a selected organization and tag before configuring and building it.\nQualification: Remote repository contents, access, and clone results were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): If --use-user-docker-config names an existing path, the generated docker run mou...",
+      "severity": "info",
+      "summary": "If --use-user-docker-config names an existing path, the generated docker run mounts that path at /root/.docker/config.json in the builder container."
+    },
+    {
+      "code": "FACT-23",
+      "evidence": "source-fact=FACT-23; technical-issue=TECH-006; source-locator=CMakeLists.txt:113-137; normalized-source-locator=CMakeLists.txt:113; source-locator=CMakeLists.txt:74-80; normalized-source-locator=CMakeLists.txt:74; source-locator=build.py:453-464; normalized-source-locator=build.py:453; uncertainty=Remote contents, access, and fetched revisions were not verified.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "line": 86,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-19 (omitted): For a selected backend, the generated build script clones its repository from a selected organization and tag before configuring and building it.\nQualification: Remote repository contents, access, and clone results were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): If --use-user-docker-config names an existing path, the generated docker run mou...",
+      "severity": "info",
+      "summary": "The core CMake configuration passes repository organization and component tags to FetchContent declarations for external core and third_party repositories."
+    },
+    {
+      "code": "FACT-24",
+      "evidence": "source-fact=FACT-24; technical-issue=TECH-006; source-locator=build.py:1790-1810; normalized-source-locator=build.py:1790; source-locator=build.py:1871-1889; normalized-source-locator=build.py:1871; uncertainty=Docker-daemon access and artifact contents were not observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "line": 86,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-19 (omitted): For a selected backend, the generated build script clones its repository from a selected organization and tag before configuring and building it.\nQualification: Remote repository contents, access, and clone results were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): If --use-user-docker-config names an existing path, the generated docker run mou...",
+      "severity": "info",
+      "summary": "The generated container build mounts the host Docker socket into its builder container and copies install and CI artifacts from that container into the host build directory."
+    },
+    {
+      "code": "FACT-25",
+      "evidence": "source-fact=FACT-25; technical-issue=TECH-006; source-locator=build.py:1937-1951; normalized-source-locator=build.py:1937; source-locator=build.py:1964-1974; normalized-source-locator=build.py:1964; source-locator=build.py:1995-2007; normalized-source-locator=build.py:1995; uncertainty=Built artifacts and copy results were not observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "line": 86,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-19 (omitted): For a selected backend, the generated build script clones its repository from a selected organization and tag before configuring and building it.\nQualification: Remote repository contents, access, and clone results were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-20 (omitted): If --use-user-docker-config names an existing path, the generated docker run mou...",
+      "severity": "info",
+      "summary": "The generated core build installs into a build-tree staging directory and copies the server executable, shared library, headers, and specified repository files into its install directory."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-006; source-locator=build.py:1937-1951; normalized-source-locator=build.py:1937; source-locator=build.py:1964-1974; normalized-source-locator=build.py:1964; source-locator=build.py:1995-2007; normalized-source-locator=build.py:1995; uncertainty=Built artifacts and copy results were not observed.; evaluate-document-quality F-6: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:6",
+      "line": 86,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-21 (omitted): The selected non-vllm backend's generated clone uses its selected organization and tag.\nQualification: Remote repository contents, access, and clone results were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-22 (omitted): If --use-user-docker-config names an existing path, the generated docker run mounts that path at /root/.docker/config.json in the builder ...",
+      "severity": "info",
+      "summary": "The generated core build also copies headers and the specified repository files into its install directory."
+    },
+    {
+      "code": "FACT-26",
+      "evidence": "source-fact=FACT-26; technical-issue=TECH-007; source-locator=build.py:166-184; normalized-source-locator=build.py:166; source-locator=build.py:2420-2424; normalized-source-locator=build.py:2420; uncertainty=Windows detection and error output were not executed.; evaluate-document-quality F-7: docs/customization_guide/build.md:411-436; build.py:166-184; build.py:2420-2424; build.py:1665-1679; build.py:1708-1715: Unsupported-platform guidance and source failure/prerequisite paths.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 411,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): An explicit Windows target or an auto-detected Windows host reaches a failure path rather than a Windows build.\nQualification: Windows detection and error output were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): Container Dockerfile generation raises a KeyError for a RHEL target without an explicitly supplied base image.\nQualification: RHEL ge...",
+      "severity": "warning",
+      "summary": "An explicit Windows target or an auto-detected Windows host reaches a failure path rather than a Windows build."
+    },
+    {
+      "code": "FACT-27",
+      "evidence": "source-fact=FACT-27; technical-issue=TECH-007; source-locator=build.py:1665-1679; normalized-source-locator=build.py:1665; uncertainty=RHEL generation was not executed.; evaluate-document-quality F-7: docs/customization_guide/build.md:411-436; build.py:166-184; build.py:2420-2424; build.py:1665-1679; build.py:1708-1715: Unsupported-platform guidance and source failure/prerequisite paths.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "line": 411,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): An explicit Windows target or an auto-detected Windows host reaches a failure path rather than a Windows build.\nQualification: Windows detection and error output were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): Container Dockerfile generation raises a KeyError for a RHEL target without an explicitly supplied base image.\nQualification: RHEL ge...",
+      "severity": "warning",
+      "summary": "Container Dockerfile generation raises a KeyError for a RHEL target without an explicitly supplied base image."
+    },
+    {
+      "code": "FACT-34",
+      "evidence": "source-fact=FACT-34; technical-issue=TECH-007; source-locator=build.py:1665-1679; normalized-source-locator=build.py:1665; source-locator=build.py:1708-1715; normalized-source-locator=build.py:1708; uncertainty=No RHEL environment or base image was verified.; evaluate-document-quality F-7: docs/customization_guide/build.md:411-436; build.py:166-184; build.py:2420-2424; build.py:1665-1679; build.py:1708-1715: Unsupported-platform guidance and source failure/prerequisite paths.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "line": 411,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-26 (omitted): An explicit Windows target or an auto-detected Windows host reaches a failure path rather than a Windows build.\nQualification: Windows detection and error output were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-27 (omitted): Container Dockerfile generation raises a KeyError for a RHEL target without an explicitly supplied base image.\nQualification: RHEL ge...",
+      "severity": "warning",
+      "summary": "A container build targeting RHEL needs an explicit base image before the RHEL build-base Dockerfile can be generated."
+    },
+    {
+      "code": "FACT-28",
+      "evidence": "source-fact=FACT-28; technical-issue=TECH-008; source-locator=CMakeLists.txt:86-107; normalized-source-locator=CMakeLists.txt:86; uncertainty=These CMake configurations were not executed.; evaluate-document-quality F-8: docs/customization_guide/build.md:150-160; CMakeLists.txt:86-107: CMake conditional fatal-error clauses.",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "line": 150,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-28 (omitted): The CMake configuration declares fatal errors for metrics without stats, tracing without stats, CPU or GPU metrics without metrics, GPU metrics without GPU, and ASAN with GPU.\nQualification: These CMake configurations were not executed.",
+      "severity": "warning",
+      "summary": "The CMake configuration declares fatal errors for metrics without stats, tracing without stats, CPU or GPU metrics without metrics, GPU metrics without GPU, and ASAN with GPU."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-009; source-locator=build.py:2793-2812; normalized-source-locator=build.py:2793; source-locator=build.py:3047-3065; normalized-source-locator=build.py:3047; uncertainty=Filesystem state and generated scripts were not observed.; evaluate-document-quality F-9: docs/customization_guide/build.md:348-384; build.py:2793-2812; build.py:3047-3065; build.py:156-163: Mode-specific path assignment and error behavior.",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "line": 348,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): Container mode assigns the repository build directory and container-internal script directories; non-container mode retains the required caller build directory and fills missing install and CMake directories.\nQualification: Filesystem state and generated scripts were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): The script exits with an error i...",
+      "severity": "info",
+      "summary": "Container mode assigns the repository build directory and container-internal script directories; non-container mode retains the required caller build directory and fills missing install and CMake directories."
+    },
+    {
+      "code": "FACT-30",
+      "evidence": "source-fact=FACT-30; technical-issue=TECH-009; source-locator=build.py:156-163; normalized-source-locator=build.py:156; source-locator=build.py:2793-2812; normalized-source-locator=build.py:2793; uncertainty=Error paths were not executed.; evaluate-document-quality F-9: docs/customization_guide/build.md:348-384; build.py:2793-2812; build.py:3047-3065; build.py:156-163: Mode-specific path assignment and error behavior.",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "line": 348,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): Container mode assigns the repository build directory and container-internal script directories; non-container mode retains the required caller build directory and fills missing install and CMake directories.\nQualification: Filesystem state and generated scripts were not observed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-30 (omitted): The script exits with an error i...",
+      "severity": "info",
+      "summary": "The script exits with an error if non-container mode lacks --build-dir or container mode receives --build-dir, --install-dir, or --cmake-dir."
+    },
+    {
+      "code": "FACT-29",
+      "evidence": "source-fact=FACT-29; technical-issue=TECH-010; source-locator=build.py:1249-1258; normalized-source-locator=build.py:1249; source-locator=build.py:1297-1317; normalized-source-locator=build.py:1297; uncertainty=Dockerfile generation and image build were not executed.; evaluate-document-quality F-10: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "line": 93,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-29 (omitted): The generated runtime-image Dockerfile checks separately for tritonserver and tritonfrontend wheel files and exits its installation step with status 1 when either is missing.\nQualification: Dockerfile generation and image build were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): Unless --no-force-clone is set, the generated clone sequence remove...",
+      "severity": "info",
+      "summary": "The generated runtime-image Dockerfile checks separately for tritonserver and tritonfrontend wheel files and exits its installation step with status 1 when either is missing."
+    },
+    {
+      "code": "FACT-31",
+      "evidence": "source-fact=FACT-31; technical-issue=TECH-010; source-locator=build.py:2628-2632; normalized-source-locator=build.py:2628; source-locator=build.py:317-344; normalized-source-locator=build.py:317; uncertainty=Clone and recovery behavior were not executed; this does not establish a retry policy.; evaluate-document-quality F-10: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:2",
+      "line": 93,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-29 (omitted): The generated runtime-image Dockerfile checks separately for tritonserver and tritonfrontend wheel files and exits its installation step with status 1 when either is missing.\nQualification: Dockerfile generation and image build were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): Unless --no-force-clone is set, the generated clone sequence remove...",
+      "severity": "info",
+      "summary": "Unless --no-force-clone is set, the generated clone sequence removes an existing clone directory before attempting a clone; with that flag, it skips the removal and clones only if the directory does not exist."
+    },
+    {
+      "code": "FACT-32",
+      "evidence": "source-fact=FACT-32; technical-issue=TECH-010; source-locator=build.py:269-283; normalized-source-locator=build.py:269; source-locator=build.py:3235-3241; normalized-source-locator=build.py:3235; uncertainty=No build command or failure path was executed.; evaluate-document-quality F-10: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:3",
+      "line": 93,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-29 (omitted): The generated runtime-image Dockerfile checks separately for tritonserver and tritonfrontend wheel files and exits its installation step with status 1 when either is missing.\nQualification: Dockerfile generation and image build were not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-31 (omitted): Unless --no-force-clone is set, the generated clone sequence remove...",
+      "severity": "info",
+      "summary": "When a build is not a dry run, build.py waits for the generated script and exits with a build-failed error if its return code is nonzero."
+    },
+    {
+      "code": "FACT-37",
+      "evidence": "source-fact=FACT-37; technical-issue=TECH-011; source-locator=build.py:1767-1774; normalized-source-locator=build.py:1767; source-locator=build.py:849-854; normalized-source-locator=build.py:849; source-locator=build.py:921-959; normalized-source-locator=build.py:921; uncertainty=The secret source, mirror configuration, and package access were not inspected.; evaluate-document-quality F-11: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "line": 206,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-37 (omitted): If an apt_sources secret is selected for a package mirror, its source must be supplied to Docker and its mounted content must be suitable for the generated apt steps.\nQualification: The secret source, mirror configuration, and package access were not inspected.",
+      "severity": "warning",
+      "summary": "If an apt_sources secret is selected for a package mirror, its source must be supplied to Docker and its mounted content must be suitable for the generated apt steps."
+    },
+    {
+      "code": "FACT-44",
+      "evidence": "source-fact=FACT-44; technical-issue=TECH-011; source-locator=build.py:1767-1774; normalized-source-locator=build.py:1767; source-locator=build.py:849-854; normalized-source-locator=build.py:849; source-locator=build.py:921-959; normalized-source-locator=build.py:921; uncertainty=The mounted contents, mirror configuration, and package access were not inspected.; evaluate-document-quality F-11: evidence retained in the evaluation artifact",
+      "id": "finding:verify-technical-accuracy:TECH-011:11:fact:2",
+      "line": 206,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-43 (omitted): If an apt_sources secret is selected to use a package mirror, its source must be available to Docker; the generated mount is optional and does not guarantee that the secret is present.\nQualification: The secret source and Docker's access to it were not verified.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-44 (omitted): If an apt_sources secret is used for a package mirr...",
+      "severity": "warning",
+      "summary": "If an apt_sources secret is used for a package mirror, its mounted contents must be suitable for the generated apt steps to use that mirror."
+    },
+    {
+      "code": "FACT-38",
+      "evidence": "source-fact=FACT-38; technical-issue=TECH-012; source-locator=build.py:2371-2372; normalized-source-locator=build.py:2371; source-locator=build.py:28-42; normalized-source-locator=build.py:28; uncertainty=The interpreter environment and dependency installation were not checked.; evaluate-document-quality F-12: docs/customization_guide/build.md:86-96; build.py:28-42; build.py:2371-2372; CMakeLists.txt:27-34: Imported modules and root CMake toolchain requirements.",
+      "id": "finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "line": 86,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): Running build.py requires its imported Python modules distro and requests to be available to the interpreter.\nQualification: The interpreter environment and dependency installation were not checked.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-39 (omitted): The root CMake configuration declares CMake 3.31.8 as its minimum and C++20 as its minimum requested language stand...",
+      "severity": "info",
+      "summary": "Running build.py requires its imported Python modules distro and requests to be available to the interpreter."
+    },
+    {
+      "code": "FACT-39",
+      "evidence": "source-fact=FACT-39; technical-issue=TECH-012; source-locator=CMakeLists.txt:27-34; normalized-source-locator=CMakeLists.txt:27; uncertainty=Installed toolchain versions and successful compilation were not verified.; evaluate-document-quality F-12: docs/customization_guide/build.md:86-96; build.py:28-42; build.py:2371-2372; CMakeLists.txt:27-34: Imported modules and root CMake toolchain requirements.",
+      "id": "finding:verify-technical-accuracy:TECH-012:12:fact:2",
+      "line": 86,
+      "origin": "agent",
+      "path": "docs/customization_guide/build.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-38 (omitted): Running build.py requires its imported Python modules distro and requests to be available to the interpreter.\nQualification: The interpreter environment and dependency installation were not checked.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-39 (omitted): The root CMake configuration declares CMake 3.31.8 as its minimum and C++20 as its minimum requested language stand...",
+      "severity": "info",
+      "summary": "The root CMake configuration declares CMake 3.31.8 as its minimum and C++20 as its minimum requested language standard."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": "record:sha256:9f7c33beaf6e0f66b476b8ab6b1ae4cf7269454eededc7e48fba8c5d907412bf",
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-10:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-11:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-11",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-12:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-12",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-16:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-17:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-18:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-19:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-19",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-20:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-20:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-20",
+      "review-finding-fact-source-partial:FACT-21:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-21:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-21",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-22:4:retained=run-step:provisional-technical-verification:summary:fact:FACT-22",
+      "review-finding-fact-source-partial:FACT-23:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-23:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-23",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-24:4:retained=run-step:verify-technical-accuracy:summary:fact:FACT-24",
+      "review-finding-fact-source-partial:FACT-25:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-25:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-25",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-26:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-26",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-27:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-27",
+      "review-finding-fact-source-partial:FACT-28:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-28",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-29:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-29",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-30:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-30:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-30",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-31:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-31",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-32:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-32",
+      "review-finding-fact-source-partial:FACT-33:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-33",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-34:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-34",
+      "review-finding-fact-source-partial:FACT-35:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-35:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-35",
+      "review-finding-fact-source-partial:FACT-36:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-36:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-36",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-37:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-37",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-38:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-38",
+      "review-finding-fact-source-partial:FACT-39:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-39",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-40:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-40:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-40",
+      "review-finding-fact-source-partial:FACT-43:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-43:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-43",
+      "review-finding-fact-source-partial:FACT-44:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-44:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-44",
+      "review-finding-fact-source-partial:FACT-45:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-45:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-45",
+      "review-finding-fact-source-partial:FACT-46:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-46",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-4:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-7:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-finding-fact-source-partial:FACT-9:3:retained=run-step:verify-technical-accuracy:summary:fact:FACT-9",
+      "review-finding-location-partial:F-1",
+      "review-finding-location-partial:F-10",
+      "review-finding-location-partial:F-11",
+      "review-finding-location-partial:F-12",
+      "review-finding-location-partial:F-13",
+      "review-finding-location-partial:F-14",
+      "review-finding-location-partial:F-15",
+      "review-finding-location-partial:F-2",
+      "review-finding-location-partial:F-3",
+      "review-finding-location-partial:F-4",
+      "review-finding-location-partial:F-5",
+      "review-finding-location-partial:F-6",
+      "review-finding-location-partial:F-7",
+      "review-finding-location-partial:F-8",
+      "review-finding-location-partial:F-9",
+      "review-finding-location-partial:TECH-001",
+      "review-finding-location-partial:TECH-002",
+      "review-finding-location-partial:TECH-003",
+      "review-finding-location-partial:TECH-004",
+      "review-finding-location-partial:TECH-005",
+      "review-finding-location-partial:TECH-006",
+      "review-finding-location-partial:TECH-007",
+      "review-finding-location-partial:TECH-008",
+      "review-finding-location-partial:TECH-009",
+      "review-finding-location-partial:TECH-010",
+      "review-finding-location-partial:TECH-011",
+      "review-finding-location-partial:TECH-012",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:10",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:11",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:6",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:8",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:9",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:4",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-006:6:fact:5",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-007:7:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-009:9:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:2",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-010:10:fact:3",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-012:12:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: [\"<unreadable-locator:16>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host degradation: the defaults-and-overrides dimension cited 1 source locator(s) the host could not admit (1 were not repository locators), so they were removed and the rest of the dimension stands. Removed: [\"<unreadable-locator:16>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:No command execution was authorized or performed; generated scripts, builds, external repositories, container images, and deployment configuration remain unverified.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:No command execution was authorized or performed; generated scripts, builds, external repositories, container images, and deployment configuration remain unverified.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:The documentation target was not inspected or compared in this inventory-only phase.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:The documentation target was not inspected or compared in this inventory-only phase.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:This is a bounded source inventory, not proof that every material build behavior was discovered; repository discovery was reported incomplete.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:This is a bounded source inventory, not proof that every material build behavior was discovered; repository discovery was reported incomplete.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/customization_guide/build.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

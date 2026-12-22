@@ -1,0 +1,1609 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/components/auth/mcp-auth/mcp-auth-token-storage.md:125",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/components/auth/mcp-auth/mcp-service-account-auth.md:129",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/components/auth/mcp-auth/mcp-service-account-auth.md:209",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/extend/custom-components/custom-functions/per-user-functions.md:160",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/A2A/math_assistant_a2a/README.md:163",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/MCP/service_account_auth_mcp/README.md:86",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/MCP/simple_calculator_mcp/README.md:163",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/a365_example/scripts/get_a365_token.py:72",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/deploy/docker-compose.memmachine.yml:26",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/deploy/docker-compose.mysql.yml:25",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/finetuning/dpo_tic_tac_toe/README.md:122",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/auto_wrapper/langchain_deep_research/langgraph_deep_research.ipynb:122",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/haystack_deep_research_agent/README.md:50",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/nat_autogen_demo/README.md:92",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/nat_autogen_demo/src/nat_autogen_demo/configs/config.yml:45",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/strands_demo/bedrock_agentcore/README.md:577",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/front_ends/per_user_workflow/README.md:91",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/front_ends/simple_auth/tests/test_simple_auth.py:106",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/front_ends/simple_auth/tests/test_simple_auth.py:123",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/memory/memmachine/configuration.yml:53",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/memory/redis/tests/test_memory_redis.py:37",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/adding_tools_to_agents.ipynb:102",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/adding_tools_to_agents.ipynb:892",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/bringing_your_own_agent.ipynb:806",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/bringing_your_own_agent.ipynb:97",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/eval_atif_custom_evaluator.ipynb:65",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/eval_atif_standalone.ipynb:59",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/eval_harbor_atif_interop.ipynb:71",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/getting_started_with_nat.ipynb:99",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/hello_world.ipynb:71",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/mcp_setup_and_integration.ipynb:108",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/multi_agent_orchestration.ipynb:1153",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/multi_agent_orchestration.ipynb:122",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/observability_evaluation_and_profiling.ipynb:110",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/observability_evaluation_and_profiling.ipynb:1123",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/optimize_model_selection.ipynb:118",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/object_store/user_report/configs/config_mysql.yml:29",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a2a/tests/auth/test_credential_service.py:205",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a2a/tests/server/test_oauth_middleware.py:165",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a2a/tests/server/test_oauth_middleware.py:260",
+      "rule": "credential.jwt"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/front_end/register.py:54",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/front_end/worker.py:112",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/front_end/worker.py:184",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/tooling/register.py:327",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/tooling/service.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/tooling/tooling_config.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/front_end/test_integration.py:146",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/front_end/test_integration.py:633",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/front_end/test_registration.py:63",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/tooling/test_auth_integration.py:139",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/tooling/test_registration.py:108",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_adk/src/nat/plugins/adk/llm.py:257",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_adk/tests/test_adk_llm.py:37",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/src/nat/plugins/agno/tools/serp_api_tool.py:66",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/test_llm_agno.py:108",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/test_llm_agno.py:198",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/tools/test_serp_api_tool.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_autogen/tests/test_callback_handler_integration.py:393",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_autogen/tests/test_llm_autogen.py:1078",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_autogen/tests/test_llm_autogen.py:517",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/authentication/credential_validator/bearer_token_validator.py:77",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/authentication/http_basic_auth/http_basic_auth_provider.py:65",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/authentication/oauth2/oauth2_resource_server_config.py:128",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/data_models/authentication.py:64",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/data_models/user_info.py:174",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/websocket.py:105",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/retriever/nemo_retriever/retriever.py:64",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/runtime/user_manager.py:101",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/runtime/user_manager.py:123",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/authentication/test_oauth_resource_server_config.py:258",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/builder/test_component_utils.py:168",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/cli/cli_utils/test_config_override.py:138",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/data_models/test_common.py:473",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/auth_flow_handlers/mock_oauth2_server.py:129",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/auth_flow_handlers/test_oauth_security_tests.py:575",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/fastapi/test_streaming_session_context.py:73",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/test_message_validator.py:60",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/observability/processor/redaction/test_span_header_redaction_processor.py:401",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/runtime/test_user_manager.py:1468",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/runtime/test_user_manager.py:534",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/server/test_unified_api_server.py:577",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_crewai/src/nat/plugins/crewai/llm.py:85",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_data_flywheel/src/nat/plugins/data_flywheel/observability/register.py:53",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_fastmcp/src/nat/plugins/fastmcp/server/tool_converter.py:230",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_fastmcp/tests/server/test_per_user_workflow.py:482",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_fastmcp/tests/server/test_per_user_workflow.py:491",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_langchain/src/nat/plugins/langchain/tools/exa_internet_search.py:66",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_langchain/src/nat/plugins/langchain/tools/exa_internet_search.py:81",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/auth/auth_provider.py:451",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/auth/service_account/token_client.py:55",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/cli/commands.py:239",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/server/introspection_token_verifier.py:59",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/server/tool_converter.py:178",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_auth_flow_handler.py:32",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_auth_provider.py:57",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_service_account.py:40",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_token_storage.py:51",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/server/test_per_user_workflow.py:437",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/server/test_per_user_workflow.py:446",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/server/test_resource_bound_verifier.py:208",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:44",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/src/nat/plugins/opentelemetry/register.py:120",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/src/nat/plugins/opentelemetry/register.py:234",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/tests/observability/test_otlp_span_redaction_adapter_exporter.py:1252",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/tests/observability/test_otlp_span_redaction_adapter_exporter.py:1289",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_phoenix/src/nat/plugins/phoenix/register.py:39",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_rag/src/nat/plugins/rag/client.py:141",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_rag/tests/test_tools.py:160",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_semantic_kernel/src/nat/plugins/semantic_kernel/llm.py:149",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_strands/src/nat/plugins/strands/llm.py:184",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_strands/tests/test_strands_llm.py:200",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_test/src/nat/test/plugin.py:806",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test_data/docker-compose.services.yml:31",
+      "rule": "credential.metadata-assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 826422,
+    "exitCode": 1,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/db9b7ccb-1b9a-4f2a-b8b9-b7e329f3ccf8.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "0772a531b8d4b9b35f38bbc764d7a743fc46198a"
+    },
+    "runId": "db9b7ccb-1b9a-4f2a-b8b9-b7e329f3ccf8",
+    "status": "failed",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "run"
+    },
+    {
+      "attempt": 1,
+      "class": "unknown",
+      "code": "blank-response",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "step",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 1,
+      "class": "model-content",
+      "code": "dimension-evidence-class-missing",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "class": "model-content",
+      "code": "dimension-evidence-class-missing",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "class": "model-content",
+      "code": "technical-trace-missing-fact-id",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 4,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "htmlReport": null,
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:02:02.659Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 10,
+          "started": 10
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 9,
+            "started": 9
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 9,
+          "started": 9
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 221522,
+          "output": 5214,
+          "total": 226736,
+          "turns": 10
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:05:03.320Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 7,
+          "started": 7
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 6,
+            "started": 6
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 6,
+          "started": 6
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 205421,
+          "output": 10684,
+          "total": 216105,
+          "turns": 7
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:05:55.883Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 25187,
+          "output": 8020,
+          "total": 33207,
+          "turns": 1
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:07:27.450Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 23,
+          "started": 23
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 22,
+            "started": 22
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 22,
+          "started": 22
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 1032823,
+          "output": 14618,
+          "total": 1047441,
+          "turns": 23
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:08:28.001Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 4,
+            "settled": 5,
+            "started": 5
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 5,
+          "started": 5
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 164816,
+          "output": 12410,
+          "total": 177226,
+          "turns": 6
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:08:42.867Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 2,
+            "started": 2
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 2,
+          "started": 2
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 53850,
+          "output": 1261,
+          "total": 55111,
+          "turns": 3
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 4,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-21T21:14:59.593Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 81866,
+          "output": 18588,
+          "total": 100454,
+          "turns": 2
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from examples/frameworks/nat_autogen_demo/README.md at line 87. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show db9b7ccb-1b9a-4f2a-b8b9-b7e329f3ccf8 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "The bounded malformed-response correction policy ended. Inspect admitted attempt evidence and correct the stage producer or response contract before starting a new run."
+  ],
+  "product": {
+    "disposition": null,
+    "findings": [],
+    "limitations": [
+      "structured-product-outcome-unavailable",
+      "planner-diagnostic-unavailable",
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-4:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-metadata-omitted:FACT-4:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-metadata-omitted:FACT-4:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-metadata-omitted:FACT-4:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/source/build-workflows/object-store.md",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: 1 coverage entry carried a path, status, reason, evidence list, or key set the contract does not admit, and the host rewrote the offending member rather than refusing the answer. A path is rewritten when the entry named an approved target page in another form, such as a locator with line numbers or a leading \"./\".:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/source/build-workflows/object-store.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": null,
+  "resultSha256": "5864b853c9f14054ccec5dbdae864ab51bc74d63fb98372613e3afd4050ade96",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-blank-reply",
+      "outcome": "blank-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 23,
+        "physicalRequests": 23,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 7,
+        "physicalRequests": 7,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 7,
+        "physicalRequests": 7,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "dimension-evidence-class-missing",
+        "location": "$.layers"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 7,
+        "physicalRequests": 7,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "dimension-evidence-class-missing",
+        "location": "$.layers"
+      },
+      "retriesRemaining": 1,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "technical-trace-missing-fact-id",
+        "location": "$.findings"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 4,
+      "conditionRetryability": "eligible",
+      "decisionToken": "exhausted",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 27565,
+        "parseOffset": 25505,
+        "redactions": 0,
+        "replyChars": 29101,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\n  \"evaluation\": {\n    \"target\": {\n      \"documentation_families\": [\"procedural\"],\n      \"documentation_family_evidence\": [\n        {\n          \"family\": \"procedural\",\n          \"paths\": [\"docs/source/build-workflows/object-store.md\"],\n          \"method\": \"manual-reviewed\",\n          \"evidence_locator\": \"docs/source/build-workflows/object-store.md\",\n          \"rationale\": \"Document contains procedural sections showing how to use object stores in functions\"\n        }\n      ],\n      \"product_reference_model\""
+          },
+          {
+            "end": 25761,
+            "role": "parse-position",
+            "start": 25249,
+            "text": "\"examples\",\n        \"description\": \"The example configuration for S3-compatible storage is introduced by a fragment that does not form a complete sentence.\",\n        \"evidence\": [\n          {\n            \"evidence_class\": \"grounded-judgment\",\n            \"\n      {\n        \"severity\": \"minor\",\n        \"dimension_id\": \"examples\",\n        \"description\": \"The example configuration for S3-compatible storage is introduced by a fragment that does not form a complete sentence.\",\n        \"evidence\": [\n          {\n  "
+          },
+          {
+            "end": 29101,
+            "role": "tail",
+            "start": 28589,
+            "text": " \"Missing declared purpose/job\",\n      \"Missing declared outcomes prevents task-effectiveness assessment\",\n      \"Missing declared audience affects multiple experience dimensions\",\n      \"No evidence provided for accessibility and inclusion assessment\",\n      \"No evidence provided for globalization and localization readiness\",\n      \"No evidence provided for legal and policy support assessment\",\n      \"No evidence provided for human-agent representation parity assessment\"\n    ]\n  },\n  \"qualityScore\": null\n}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unescaped-control",
+          "offset": 25505,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 29101,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "quality-envelope-json",
+        "location": "$.evaluation"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "exhausted",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "DOC-001",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:1",
+      "id": "finding:review-documentation:DOC-001:1",
+      "line": 24,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Add a complete sentence before the list that introduces the features (e.g., 'The NeMo Agent Toolkit Object Store subsystem provides the following features:')",
+      "severity": "info",
+      "summary": "The list of features is not introduced by a complete sentence, making it harder for readers to understand the purpose of the list."
+    },
+    {
+      "code": "DOC-002",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:1",
+      "id": "finding:review-documentation:DOC-002:2",
+      "line": 68,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Add a complete sentence before the list that introduces the included object stores (e.g., 'The NeMo Agent Toolkit includes the following object store providers:')",
+      "severity": "info",
+      "summary": "The list of included object stores is not introduced by a complete sentence."
+    },
+    {
+      "code": "DOC-003",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:1",
+      "id": "finding:review-documentation:DOC-003:3",
+      "line": 201,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Add a complete sentence before the list that introduces the error handling exceptions (e.g., 'Object stores may raise the following specific exceptions:')",
+      "severity": "info",
+      "summary": "The list of error handling exceptions is not introduced by a complete sentence."
+    },
+    {
+      "code": "DOC-004",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:1",
+      "id": "finding:review-documentation:DOC-004:4",
+      "line": 81,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Change the introductory text to a complete sentence (e.g., 'Here is an example configuration for the in-memory object store:')",
+      "severity": "info",
+      "summary": "The example configuration for the in-memory object store is introduced by a fragment that does not form a complete sentence."
+    },
+    {
+      "code": "DOC-005",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:1",
+      "id": "finding:review-documentation:DOC-005:5",
+      "line": 89,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Change the introductory text to a complete sentence (e.g., 'Here is an example configuration for S3-compatible storage:')",
+      "severity": "info",
+      "summary": "The example configuration for S3-compatible storage is introduced by a fragment that does not form a complete sentence."
+    },
+    {
+      "code": "DOC-006",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:1",
+      "id": "finding:review-documentation:DOC-006:6",
+      "line": 101,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Change the introductory text to a complete sentence (e.g., 'Here is an example configuration for MySQL storage:')",
+      "severity": "info",
+      "summary": "The example configuration for MySQL storage is introduced by a fragment that does not form a complete sentence."
+    },
+    {
+      "code": "DOC-007",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:1",
+      "id": "finding:review-documentation:DOC-007:7",
+      "line": 113,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Change the introductory text to a complete sentence (e.g., 'Here is an example configuration for Redis storage:')",
+      "severity": "info",
+      "summary": "The example configuration for Redis storage is introduced by a fragment that does not form a complete sentence."
+    },
+    {
+      "code": "DOC-008",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:1",
+      "id": "finding:review-documentation:DOC-008:8",
+      "line": 207,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Replace 'see' with 'refer to'",
+      "severity": "info",
+      "summary": "The word 'see' is used instead of 'refer to' as per the style guide."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-001; source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:37; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:37; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): The content_type field, if present, must be a string.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The content_type field, if present, must be a string."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-001; source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:38; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:38; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The content_type field of ObjectStoreItem defaults to None.\nQualification: The source was inspected but the operation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): The metadata field of ObjectStoreItem defaults to None.\nQualification: The source was inspected but the operation was not executed.\n\nDocument this source-supported behavior and pre...",
+      "severity": "warning",
+      "summary": "The metadata field of ObjectStoreItem defaults to None."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-001; source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:42; normalized-source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:42; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:3",
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The content_type field of ObjectStoreItem defaults to None.\nQualification: The source was inspected but the operation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): The metadata field of ObjectStoreItem defaults to None.\nQualification: The source was inspected but the operation was not executed.\n\nDocument this source-supported behavior and pre...",
+      "severity": "warning",
+      "summary": "The MySQL object store stores data in a remote MySQL database (requiring network access and appropriate permissions)."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-001; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:45; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:45; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:4",
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The content_type field of ObjectStoreItem defaults to None.\nQualification: The source was inspected but the operation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): The metadata field of ObjectStoreItem defaults to None.\nQualification: The source was inspected but the operation was not executed.\n\nDocument this source-supported behavior and pre...",
+      "severity": "warning",
+      "summary": "The S3 object store stores data in a remote S3 service (requiring network access and appropriate permissions)."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-002; source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:36; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:36; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The data field of the item must be bytes.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The data field of the item must be bytes."
+    },
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-003; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:31; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:31; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:46; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:46; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:58",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The item parameter must be an ObjectStoreItem.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The item parameter must be an ObjectStoreItem."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-004; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:31; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:31; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:46; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:46; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:58",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The key parameter must be a string.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The key parameter must be a string."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-005; source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:38; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:38; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The metadata field, if present, must be a dict of string to string.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The metadata field, if present, must be a dict of string to string."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-006; source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:37; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:37; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-006:6:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The content_type field of ObjectStoreItem defaults to None.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The content_type field of ObjectStoreItem defaults to None."
+    },
+    {
+      "code": "FACT-7",
+      "evidence": "source-fact=FACT-7; technical-issue=TECH-007; source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:38; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/models.py:38; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-007:7:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-7 (omitted): The metadata field of ObjectStoreItem defaults to None.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The metadata field of ObjectStoreItem defaults to None."
+    },
+    {
+      "code": "FACT-8",
+      "evidence": "source-fact=FACT-8; technical-issue=TECH-008; source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:66-72; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:66; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-008:8:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-8 (omitted): The delete_object method mutates the state of the object store by removing an item.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The delete_object method mutates the state of the object store by removing an item."
+    },
+    {
+      "code": "FACT-9",
+      "evidence": "source-fact=FACT-9; technical-issue=TECH-009; source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:46-51; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:46; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-009:9:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-9 (omitted): The put_object method mutates the state of the object store by adding a new item.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The put_object method mutates the state of the object store by adding a new item."
+    },
+    {
+      "code": "FACT-10",
+      "evidence": "source-fact=FACT-10; technical-issue=TECH-010; source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:53-56; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:53; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-010:10:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-10 (omitted): The upsert_object method mutates the state of the object store by updating or inserting an item.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The upsert_object method mutates the state of the object store by updating or inserting an item."
+    },
+    {
+      "code": "FACT-11",
+      "evidence": "source-fact=FACT-11; technical-issue=TECH-011; source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:42; normalized-source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:42; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-011:11:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-11 (omitted): The MySQL object store stores data in a remote MySQL database (requiring network access and appropriate permissions).\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The MySQL object store stores data in a remote MySQL database (requiring network access and appropriate permissions)."
+    },
+    {
+      "code": "FACT-12",
+      "evidence": "source-fact=FACT-12; technical-issue=TECH-012; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:45; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:45; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-012:12:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-12 (omitted): The S3 object store stores data in a remote S3 service (requiring network access and appropriate permissions).\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The S3 object store stores data in a remote S3 service (requiring network access and appropriate permissions)."
+    },
+    {
+      "code": "FACT-13",
+      "evidence": "source-fact=FACT-13; technical-issue=TECH-013; source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:43; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:43; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-013:13:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-13 (omitted): The in-memory object store stores data in local process memory.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The in-memory object store stores data in local process memory."
+    },
+    {
+      "code": "FACT-14",
+      "evidence": "source-fact=FACT-14; technical-issue=TECH-014; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:69-70; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:69; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:82-83; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:82; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-014:14:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-14 (omitted): The get_object and delete_object methods raise NoSuchKeyError if the key does not exist.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The get_object and delete_object methods raise NoSuchKeyError if the key does not exist."
+    },
+    {
+      "code": "FACT-15",
+      "evidence": "source-fact=FACT-15; technical-issue=TECH-015; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:41-42; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:41; source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:69-70; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/interfaces.py:69; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-015:15:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-15 (omitted): The put_object method raises KeyAlreadyExistsError if the key already exists.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The put_object method raises KeyAlreadyExistsError if the key already exists."
+    },
+    {
+      "code": "FACT-16",
+      "evidence": "source-fact=FACT-16; technical-issue=TECH-016; source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36-48; normalized-source-locator=packages/nvidia_nat_mysql/src/nat/plugins/mysql/mysql_object_store.py:36; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-016:16:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-16 (omitted): The MySQL object store requires network access to a MySQL database and appropriate credentials.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The MySQL object store requires network access to a MySQL database and appropriate credentials."
+    },
+    {
+      "code": "FACT-17",
+      "evidence": "source-fact=FACT-17; technical-issue=TECH-017; source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35-58; normalized-source-locator=packages/nvidia_nat_s3/src/nat/plugins/s3/s3_object_store.py:35; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-017:17:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-17 (omitted): The S3 object store requires network access to an S3-compatible service and appropriate credentials.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The S3 object store requires network access to an S3-compatible service and appropriate credentials."
+    },
+    {
+      "code": "FACT-18",
+      "evidence": "source-fact=FACT-18; technical-issue=TECH-018; source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:41-44; normalized-source-locator=packages/nvidia_nat_core/src/nat/object_store/in_memory_object_store.py:41; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-018:18:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-18 (omitted): The in-memory object store has no external environment prerequisites.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The in-memory object store has no external environment prerequisites."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": null,
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-3:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-metadata-omitted:FACT-4:normalized-source-3:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-metadata-omitted:FACT-4:normalized-source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-metadata-omitted:FACT-4:source-4:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-metadata-omitted:FACT-4:uncertainty:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-10:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-10",
+      "review-finding-fact-source-partial:FACT-14:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-14:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-14",
+      "review-finding-fact-source-partial:FACT-15:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-15:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-15",
+      "review-finding-fact-source-partial:FACT-16:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-16",
+      "review-finding-fact-source-partial:FACT-17:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-17",
+      "review-finding-fact-source-partial:FACT-18:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-18",
+      "review-finding-fact-source-partial:FACT-8:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-8",
+      "review-finding-fact-source-partial:FACT-9:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-9",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/source/build-workflows/object-store.md",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: 1 coverage entry carried a path, status, reason, evidence list, or key set the contract does not admit, and the host rewrote the offending member rather than refusing the answer. A path is rewritten when the entry named an approved target page in another form, such as a locator with line numbers or a leading \"./\".:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/source/build-workflows/object-store.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

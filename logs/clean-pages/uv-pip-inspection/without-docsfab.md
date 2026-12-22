@@ -1,0 +1,1 @@
+I found no statements in `docs/pip/inspection.md` that the source code contradicts. The documented `list`, `list --format json`, `freeze`, `show`, and `check` commands and their described behavior match the CLI definitions and implementations.
