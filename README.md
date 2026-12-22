@@ -20,7 +20,7 @@ I also raised the limit on how much DocsFab can read at once. To make sure that 
 
 I also gave the same model my prompt without DocsFab, and it caught all 16. So the model can find these mistakes.[^14]
 
-I wanted to know why the normal review missed 11 pages, so I read the notes DocsFab saves as it works. On 9 of them, it never noticed the mistake. On the other 2, it found the right answer in the code but didn't say the page was wrong. For example, it wrote down Ubuntu 24.04, but the page still says 22.04 in most places. I think it's because the step that collects facts only looks at the code, not the page.[^15]
+I wanted to know why the normal review missed 11 pages, so I read the notes DocsFab saves as it works. On 9 of them, it never noticed the mistake. On the other 2, it found the right answer in the code but didn't say the page was wrong. For example, it wrote down Ubuntu 24.04, but the page still says 22.04 in most places. I think it's because the step that picks which facts to check never sees the page.[^15]
 
 I'd still use DocsFab. If it runs on every pull request, people need to trust it. DocsFab shows its proof, can't merge anything on its own, and saves a record of every run. It just needs to catch as much as the plain model does.
 
@@ -56,7 +56,7 @@ I'd work on these in this order. The eval harness comes first because it tells u
 
 ### 1. Build an eval harness
 
-What I did here is a small version of this. DocsFab already has a tool for comparing models with an AI judge, so I'd build on that. I'd take real doc fixes, run DocsFab on the pages from before the fix, and get a score every time we change something.
+What I did here is a small version of this. DocsFab already has a tool for comparing models with an AI judge, so I'd build on that. I'd take real doc fixes, run DocsFab on the pages from before the fix, and get a score every time we change something. If a change catches fewer mistakes or adds false alarms, it doesn't ship.
 
 - Adding a new test should be one command, something like `docsfab evals add <pull request link>`. It takes a pull request that fixed a mistake in the docs and turns it into a test. Writers don't do anything extra for this. They just fix the docs like they do now. The best ones are mistakes DocsFab missed.
 - Some of the pages have nothing wrong with them, so we know DocsFab leaves those alone.
@@ -78,7 +78,7 @@ A review takes 5 to 8 minutes per page. If that runs on every pull request, peop
 
 Each pull request would get a quick check for wrong facts, and the full review could run overnight.
 
-The same model checked a page for mistakes in about 45 seconds on average without DocsFab,[^10] so I think a quick check is possible. I'd track time in the eval harness too, so we notice if it gets slower.
+The same model checked a typical page for mistakes in about 45 seconds without DocsFab,[^10] so I think a quick check is possible. I'd track time in the eval harness too, so we notice if it gets slower.
 
 ### 4. Get Nemotron to finish
 
@@ -103,7 +103,7 @@ Recommendation: Verify a local-clone build against a file present at the
 selected revision.
 ```
 
-There's already a standard format for this called [SARIF](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning). GitHub reads it and shows each finding on the exact line in the pull request. The same mistake would be:
+There's already a standard format for this called [SARIF](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning). GitHub reads it and shows each finding on the exact line in the pull request. DocsFab's pilot is on GitLab, so I'd check what it needs. The same mistake would be:
 
 ```json
 {
