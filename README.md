@@ -105,7 +105,7 @@ Recommendation: Verify a local-clone build against a file present at the
 selected revision.
 ```
 
-There's already a standard format for this called [SARIF](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning). GitHub reads it and shows each finding on the exact line in the pull request. DocsFab's pilot is on GitLab, so I'd check what it needs. The same mistake would be:
+There's already a standard format for this called [SARIF](https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning). GitHub reads it and can show a finding on the exact line if the pull request changed it. DocsFab's pilot is on GitLab, so I'd check what it needs. The same mistake would be:
 
 ```json
 {
