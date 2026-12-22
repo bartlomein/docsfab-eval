@@ -62,6 +62,7 @@ What I did here is a small version of this. DocsFab already has a tool for compa
 - Some of the pages have nothing wrong with them, so we know DocsFab leaves those alone.
 - A script checks the easy things, like whether the wrong name is gone. An AI judge handles the rest, like whether the fix means the same thing as the real one.
 - The AI judge can be wrong too, so someone who writes the docs looks at a few of its answers and says if they agree. We save those answers. They show us where the judge gets it wrong so we can fix its prompt, and we can use them to test a new judge later.
+- Writers would help DocsFab get better as they use it. When they accept or reject something it found, we save that. If they keep rejecting the same kind of thing, we fix the prompt and run the evals again to make sure it still catches real mistakes.
 - I'd also test each step on its own, so we know which one missed the mistake.
 
 ### 2. Build my prompt into the normal review
