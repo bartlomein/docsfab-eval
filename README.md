@@ -18,7 +18,7 @@ It caught 12 of 16, at about 8 minutes per page. If you count the 4 pages that c
 
 I also raised the limit on how much DocsFab can read at once. To make sure that wasn't the reason, I raised only the limit on the 11 pages it missed, without my prompt. It missed all 11 again, so I think it was the prompt.[^4]
 
-I also gave the same model my prompt without DocsFab, and it caught all 16. So the model can find these mistakes.[^14]
+Then I gave the same model my prompt without DocsFab, and it caught all 16. So the model can find these mistakes.[^14]
 
 I wanted to know why the normal review missed 11 pages, so I read the notes DocsFab saves as it works. On 9 of them, it never noticed the mistake. On the other 2, it found the right answer in the code but didn't say the page was wrong. For example, it wrote down Ubuntu 24.04, but the page still says 22.04 in most places. I think it's because the step that picks which facts to check never sees the page.[^15]
 
@@ -26,7 +26,7 @@ I'd still use DocsFab. If it runs on every pull request, people need to trust it
 
 I also ran 5 pages I thought were fine, to check for false alarms. DocsFab's normal review could run on 4 of them. It listed 159 things, mostly missing details. It said the page was wrong 8 times, and 3 were real mistakes. The model without DocsFab had my prompt and ran on all 5. It said so 7 times, and 3 were real.[^1]
 
-I also had it update and write docs on a copy of my own project, [Oko](https://github.com/bartlomein/oko).[^5][^6]
+Last, I had it update and write docs on a copy of my own project, [Oko](https://github.com/bartlomein/oko).[^5][^6]
 
 ## What I liked
 
