@@ -43,6 +43,7 @@ I also had it update and write docs on a copy of my own project, [Oko](https://g
 - The findings are hard to read. There's an example in idea 5.
 - The page it wrote for Oko had no command to copy, even though the main facts I checked were right. It also asked for a file that was already in the repo.[^6]
 - It takes 5 to 8 minutes for one page.[^10]
+- OpenRouter worked, but DocsFab didn't recognize it, so it gave the model a lot less to read. The warning was easy to miss.[^2]
 - I tried it with Nemotron on 5 pages, and 4 of the runs failed at the last step. NVIDIA's docs already say it has trouble there. All 4 went past the limit on how long an answer can be.[^11] DocsFab said to raise it, so I did and ran those 4 again. One finished and three failed.[^16]
 - Some links on the docs site are broken.
   - On the [Runtime CLI page](https://docs.nvidia.com/docsfab/reference/status-and-configuration/runtime-cli-and-configuration), the "Runtime CLI usage" link goes to "Page not found."
