@@ -63,7 +63,7 @@ What I did here is a small version of this. DocsFab already has a tool for compa
 - The AI judge can be wrong too, so someone who writes the docs looks at a few of its answers and says if they agree. We save those answers. They show us where the judge gets it wrong so we can fix its prompt, and we can use them to test a new judge later.
 - I'd also test each step on its own, so we know which one missed the mistake.
 
-I'd start with one team. Their writers would add the mistakes DocsFab missed, and then I'd bring in more teams.
+I'd start with one team. When their writers find a mistake DocsFab missed, it becomes a new test. Then I'd bring in more teams.
 
 ### 2. Build my prompt into the normal review
 
