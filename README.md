@@ -83,9 +83,9 @@ The same model checked a page for mistakes in about 45 seconds on average withou
 
 ### 4. Get Nemotron to finish
 
-DocsFab ends by asking the model for one big report, and that's where most of the Nemotron runs failed. Raising the limit wasn't enough. Two of the three still got cut off at the old limit, probably by OpenRouter, and one came back in the wrong format.
+DocsFab ends by asking the model for one big report, and that's where most of the Nemotron runs failed. I raised the limit and ran the 4 failed pages a second time, but 3 failed again.[^16] Two still got cut off at the old limit, probably by OpenRouter, and one came back in the wrong format.
 
-I'd have it write the report in a few short parts, then run the same 5 pages again to see if more of them finish.
+The first thing I'd try is having it write the report in a few short parts. Then I'd run the same 5 pages again to see if more of them finish.
 
 Nemotron only caught 1 of the 5 mistakes [without DocsFab](logs/nemotron-without-docsfab) (2 of the 5 answers came back broken), so I'd expect this to fix the failed runs first. Catching more mistakes would take more work.
 
