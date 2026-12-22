@@ -75,7 +75,7 @@ The same model checked a page for mistakes in about 45 seconds on average withou
 
 ### 3. Get Nemotron to finish
 
-I'd split that last report into smaller pieces and run the same pages again.
+DocsFab ends by asking the model for one big report. That's where 4 of the 5 Nemotron runs failed. I'd have it write the report in a few short parts, then run the same 5 pages again to see if more of them finish.
 
 Nemotron only caught 1 of the 5 mistakes [without DocsFab](logs/nemotron-without-docsfab) (2 of the 5 answers came back broken), so I'd expect this to fix the failed runs first. Catching more mistakes would take more work.
 
