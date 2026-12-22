@@ -31,13 +31,13 @@ I also had it update and write docs on a copy of my own project, [Oko](https://g
 ## What I liked
 
 - I love the general idea. Code is changing so fast now that docs can't keep up, so I see this being incredibly important in CI.
-- I had it write a page for Oko. It flagged one line it couldn't prove and said which file it needed.[^6]
-- It gives me the file and line in the code for what it finds, so I can go check it.
-- I like the commands. I used `doctor` to see if I was set up right, `plan` to see the steps before spending money, and `why` when a run failed.
-- I renamed a setting in my copy of Oko and asked it to fix the docs. It found all 3 pages and only changed those lines.[^7]
-- I like that the style guide is its own piece, so DocsFab isn't tied to just one. I only ran it with NVIDIA's.
 - It saves notes from every step. That's how I found out why it missed 11 pages.
 - I could add my own prompt without changing its code. A bigger team could use that to check for the things that matter in their own docs.
+- It gives me the file and line in the code for what it finds, so I can go check it.
+- I like the commands. I used `doctor` to see if I was set up right, `plan` to see the steps before spending money, and `why` when a run failed.
+- I like that the style guide is its own piece, so DocsFab isn't tied to just one. I only ran it with NVIDIA's.
+- I renamed a setting in my copy of Oko and asked it to fix the docs. It found all 3 pages and only changed those lines.[^7]
+- I had it write a page for Oko. It flagged one line it couldn't prove and said which file it needed.[^6]
 
 ## What I didn't like
 
