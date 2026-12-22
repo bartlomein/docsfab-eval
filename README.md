@@ -66,11 +66,11 @@ What I did here is a small version of this. DocsFab already has a tool for compa
 - Writers would help DocsFab get better as they use it. When they accept or reject something it found, we save that. If they keep rejecting the same kind of thing, we fix the prompt and run the evals again to make sure it still catches real mistakes.
 - I'd also test each step on its own, so we know which one missed the mistake.
 
-### 2. Build my prompt into the normal review
+### 2. Find the best prompt for the normal review
 
-The normal review caught 5 of 16 mistakes. With my prompt, it caught 12. I'd build that prompt in, so nobody has to know to ask.
+The normal review caught 5 of 16 mistakes. With my prompt, it caught 12. That was the only prompt I tried, and it still missed 4, so there is room for improvement.
 
-I'd test it on new pages first, because I wrote the prompt after seeing what DocsFab missed on these. I'd also check that it doesn't add false alarms. If it holds up, I'd make it the default.
+I'd use the eval harness to try different versions and see which one catches the most without adding false alarms. I'd check it on new pages too, because I wrote mine after seeing what DocsFab missed on these. The best one would become the default, so nobody has to know what to ask.
 
 ### 3. Make it fast enough for CI
 
