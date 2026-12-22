@@ -37,7 +37,7 @@ I also had it update and write docs on a copy of my own project, [Oko](https://g
 - I renamed a setting in my copy of Oko and asked it to fix the docs. It found all 3 pages and only changed those lines.[^7]
 - I like that the style guide is its own piece, so DocsFab isn't tied to just one. I only ran it with NVIDIA's.
 - It saves notes from every step. That's how I found out why it missed 11 pages.
-- I could add my own prompt without changing its code. That made the second run easy to set up.
+- I could add my own prompt without changing its code. A bigger team could use that to check for the things that matter in their own docs.
 
 ## What I didn't like
 
