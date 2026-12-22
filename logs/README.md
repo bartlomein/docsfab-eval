@@ -4,6 +4,7 @@
 - `with-my-prompt`: the same review with my prompt added
 - `higher-limit-only`: the pages it missed, with only the reading limit raised
 - `without-docsfab`: the same model and prompt, with no DocsFab
+- `step-notes`: what each step wrote on the 11 pages it missed
 - `clean-pages`: 5 pages I thought had no mistakes
 - `nemotron`: DocsFab with Nemotron on 5 pages
 - `nemotron-without-docsfab`: Nemotron by itself on the same 5 pages

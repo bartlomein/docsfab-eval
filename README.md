@@ -18,11 +18,13 @@ It caught 12 of 16, at about 8 minutes per page. If you count the 4 pages that c
 
 I also raised the limit on how much DocsFab can read at once. To make sure that wasn't the reason, I raised only the limit on the 11 pages it missed, without my prompt. It missed all 11 again, so I think it was the prompt.[^4]
 
-I also gave the same model my prompt without DocsFab, and it caught all 16. So the model can find these mistakes, and I think some get lost in DocsFab's steps.[^14]
+I also gave the same model my prompt without DocsFab, and it caught all 16. So the model can find these mistakes.[^14]
+
+I wanted to know why DocsFab missed them, so I checked the notes from each step. On 9 of the 11 misses, no step noticed the mistake. On the other 2, DocsFab had the right facts but didn't call the page wrong. I think it's because the step that collects facts only looks at the code, not the page.[^15]
 
 I'd still use DocsFab. If it runs on every pull request, people need to trust it. DocsFab shows its proof, can't merge anything on its own, and saves a record of every run. It just needs to catch as much as the plain model does.
 
-I also ran 5 pages I thought were fine, to check for false alarms. DocsFab flagged 8 things and 3 were real mistakes. Without DocsFab, the model flagged 7 and 3 were real.[^1]
+I also ran 5 pages I thought were fine, to check for false alarms. DocsFab's normal review could run on 4 of them. It listed 159 things, mostly missing details. It said the page was wrong 8 times, and 3 were real mistakes. The model without DocsFab had my prompt and ran on all 5. It said so 7 times, and 3 were real.[^1]
 
 I also had it update and write docs on a copy of my own project, [Oko](https://github.com/bartlomein/oko).[^5][^6]
 
@@ -58,7 +60,7 @@ What I did here is a small version of this. DocsFab already has a tool for compa
 - Some of the pages have nothing wrong with them, so we know DocsFab leaves those alone.
 - A script checks the easy things, like whether the wrong name is gone. An AI judge handles the rest, like whether the fix means the same thing as the real one.
 - The AI judge can be wrong too, so someone who writes the docs looks at a few of its answers and says if they agree. We save those answers. They show us where the judge gets it wrong so we can fix its prompt, and we can use them to test a new judge later.
-- I'd also test each step on its own. If one step finds a mistake and it's missing from the final report, we know where it got lost.
+- I'd also test each step on its own, so we know which one missed the mistake.
 
 ### 2. Make it fast enough for CI
 
@@ -107,7 +109,7 @@ There's already a standard format for this called [SARIF](https://docs.github.co
 }
 ```
 
-Every finding would be marked wrong, missing or style, so the wrong ones can go first. I'd check each one with something like Zod, so a badly formed one never gets saved.
+DocsFab already tags facts as conflicting or omitted, but the tag is buried in the text. I'd make it its own field, so the wrong ones can go first.
 
 ### 5. Try a ranking model for finding outdated pages
 
@@ -135,3 +137,4 @@ I'd try a small ranking model that reads the change and scores every page. I bui
 [^12]: [What the command printed](https://github.com/bartlomein/docsfab-eval/blob/main/logs/freshness-check.txt)
 [^13]: [The full screen output](https://github.com/bartlomein/docsfab-eval/blob/main/logs/with-my-prompt/k8sdp-1714/screen-output.txt)
 [^14]: [The answers from the model without DocsFab](https://github.com/bartlomein/docsfab-eval/tree/main/logs/without-docsfab)
+[^15]: [What each step wrote](https://github.com/bartlomein/docsfab-eval/tree/main/logs/step-notes)
