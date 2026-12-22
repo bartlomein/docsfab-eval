@@ -1,0 +1,1140 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/components/auth/mcp-auth/mcp-auth-token-storage.md:125",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/components/auth/mcp-auth/mcp-service-account-auth.md:129",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/components/auth/mcp-auth/mcp-service-account-auth.md:209",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/source/extend/custom-components/custom-functions/per-user-functions.md:160",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/A2A/math_assistant_a2a/README.md:163",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/MCP/service_account_auth_mcp/README.md:86",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/MCP/simple_calculator_mcp/README.md:163",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/a365_example/scripts/get_a365_token.py:72",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/deploy/docker-compose.memmachine.yml:26",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/deploy/docker-compose.mysql.yml:25",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/finetuning/dpo_tic_tac_toe/README.md:122",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/auto_wrapper/langchain_deep_research/langgraph_deep_research.ipynb:122",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/haystack_deep_research_agent/README.md:50",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/nat_autogen_demo/README.md:92",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/nat_autogen_demo/src/nat_autogen_demo/configs/config.yml:45",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/frameworks/strands_demo/bedrock_agentcore/README.md:577",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/front_ends/per_user_workflow/README.md:91",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/front_ends/simple_auth/tests/test_simple_auth.py:106",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/front_ends/simple_auth/tests/test_simple_auth.py:123",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/memory/memmachine/configuration.yml:53",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/memory/redis/tests/test_memory_redis.py:37",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/adding_tools_to_agents.ipynb:102",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/adding_tools_to_agents.ipynb:892",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/bringing_your_own_agent.ipynb:806",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/bringing_your_own_agent.ipynb:97",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/eval_atif_custom_evaluator.ipynb:65",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/eval_atif_standalone.ipynb:59",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/eval_harbor_atif_interop.ipynb:71",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/getting_started_with_nat.ipynb:99",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/hello_world.ipynb:71",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/mcp_setup_and_integration.ipynb:108",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/multi_agent_orchestration.ipynb:1153",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/multi_agent_orchestration.ipynb:122",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/observability_evaluation_and_profiling.ipynb:110",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/observability_evaluation_and_profiling.ipynb:1123",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/optimize_model_selection.ipynb:118",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/object_store/user_report/configs/config_mysql.yml:29",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a2a/tests/auth/test_credential_service.py:205",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a2a/tests/server/test_oauth_middleware.py:165",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a2a/tests/server/test_oauth_middleware.py:260",
+      "rule": "credential.jwt"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/front_end/register.py:54",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/front_end/worker.py:112",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/front_end/worker.py:184",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/tooling/register.py:327",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/tooling/service.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/src/nat/plugins/a365/tooling/tooling_config.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/front_end/test_integration.py:146",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/front_end/test_integration.py:633",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/front_end/test_registration.py:63",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/tooling/test_auth_integration.py:139",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_a365/tests/tooling/test_registration.py:108",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_adk/src/nat/plugins/adk/llm.py:257",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_adk/tests/test_adk_llm.py:37",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/src/nat/plugins/agno/tools/serp_api_tool.py:66",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/test_llm_agno.py:108",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/test_llm_agno.py:198",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_agno/tests/tools/test_serp_api_tool.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_autogen/tests/test_callback_handler_integration.py:393",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_autogen/tests/test_llm_autogen.py:1078",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_autogen/tests/test_llm_autogen.py:517",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/authentication/credential_validator/bearer_token_validator.py:77",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/authentication/http_basic_auth/http_basic_auth_provider.py:65",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/authentication/oauth2/oauth2_resource_server_config.py:128",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/data_models/authentication.py:64",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/data_models/user_info.py:174",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/front_ends/fastapi/routes/websocket.py:105",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/retriever/nemo_retriever/retriever.py:64",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/runtime/user_manager.py:101",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/src/nat/runtime/user_manager.py:123",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/authentication/test_oauth_resource_server_config.py:258",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/builder/test_component_utils.py:168",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/cli/cli_utils/test_config_override.py:138",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/data_models/test_common.py:473",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/auth_flow_handlers/mock_oauth2_server.py:129",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/auth_flow_handlers/test_oauth_security_tests.py:575",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/fastapi/test_streaming_session_context.py:73",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/front_ends/test_message_validator.py:60",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/observability/processor/redaction/test_span_header_redaction_processor.py:401",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/runtime/test_user_manager.py:1468",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/runtime/test_user_manager.py:534",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_core/tests/nat/server/test_unified_api_server.py:577",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_crewai/src/nat/plugins/crewai/llm.py:85",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_data_flywheel/src/nat/plugins/data_flywheel/observability/register.py:53",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_fastmcp/src/nat/plugins/fastmcp/server/tool_converter.py:230",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_fastmcp/tests/server/test_per_user_workflow.py:482",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_fastmcp/tests/server/test_per_user_workflow.py:491",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_langchain/src/nat/plugins/langchain/tools/exa_internet_search.py:66",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_langchain/src/nat/plugins/langchain/tools/exa_internet_search.py:81",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/auth/auth_provider.py:451",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/auth/service_account/token_client.py:55",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/cli/commands.py:239",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/server/introspection_token_verifier.py:59",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/src/nat/plugins/mcp/server/tool_converter.py:178",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_auth_flow_handler.py:32",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_auth_provider.py:57",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_service_account.py:40",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/client/test_mcp_token_storage.py:51",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/server/test_per_user_workflow.py:437",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/server/test_per_user_workflow.py:446",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mcp/tests/server/test_resource_bound_verifier.py:208",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_mem0ai/src/nat/plugins/mem0ai/memory.py:44",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/src/nat/plugins/opentelemetry/register.py:120",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/src/nat/plugins/opentelemetry/register.py:234",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/tests/observability/test_otlp_span_redaction_adapter_exporter.py:1252",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_opentelemetry/tests/observability/test_otlp_span_redaction_adapter_exporter.py:1289",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_phoenix/src/nat/plugins/phoenix/register.py:39",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_rag/src/nat/plugins/rag/client.py:141",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_rag/tests/test_tools.py:160",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_semantic_kernel/src/nat/plugins/semantic_kernel/llm.py:149",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_strands/src/nat/plugins/strands/llm.py:184",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_strands/tests/test_strands_llm.py:200",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "packages/nvidia_nat_test/src/nat/test/plugin.py:806",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "test_data/docker-compose.services.yml:31",
+      "rule": "credential.metadata-assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 503336,
+    "exitCode": 1,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/13f3a2fb-bc8f-4db1-8db1-0ff8efa9c1e7.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "0772a531b8d4b9b35f38bbc764d7a743fc46198a"
+    },
+    "runId": "13f3a2fb-bc8f-4db1-8db1-0ff8efa9c1e7",
+    "status": "failed",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "run"
+    },
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "step",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 1,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "htmlReport": null,
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:16:16.682Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 14,
+          "started": 14
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 13,
+            "started": 13
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 13,
+          "started": 13
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 289920,
+          "output": 9045,
+          "total": 298965,
+          "turns": 14
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:17:11.496Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 17,
+          "started": 17
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 16,
+            "started": 16
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 16,
+          "started": 16
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 414817,
+          "output": 10307,
+          "total": 425124,
+          "turns": 17
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:19:02.995Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 5,
+          "started": 5
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 4,
+            "started": 4
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 4,
+          "started": 4
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 121302,
+          "output": 25890,
+          "total": 147192,
+          "turns": 5
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:19:22.335Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 12,
+          "started": 12
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 2,
+            "settled": 11,
+            "started": 11
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 11,
+          "started": 11
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 219558,
+          "output": 2092,
+          "total": 221650,
+          "turns": 12
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:23:39.976Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 85451,
+          "output": 25839,
+          "total": 111290,
+          "turns": 2
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from examples/frameworks/nat_autogen_demo/README.md at line 87. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 13f3a2fb-bc8f-4db1-8db1-0ff8efa9c1e7 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "The bounded malformed-response correction policy ended. Inspect admitted attempt evidence and correct the stage producer or response contract before starting a new run."
+  ],
+  "product": {
+    "disposition": null,
+    "findings": [],
+    "limitations": [
+      "structured-product-outcome-unavailable",
+      "planner-diagnostic-unavailable",
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/source/build-workflows/object-store.md",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: docs/source/build-workflows/object-store.md.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: docs/source/build-workflows/object-store.md.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:76>\",\"<unreadable-locator:76>\",\"<unreadable-locator:78>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:76>\",\"<unreadable-locator:76>\",\"<unreadable-locator:78>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:76>\",\"<unreadable-locator:76>\",\"<unreadable-locator:78>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:76>\",\"<unreadable-locator:76>\",\"<unreadable-locator:78>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/source/build-workflows/object-store.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": null,
+  "resultSha256": "f5ebd525f29235ce6aa439c5c8e18241fb4f118ce8ac2dafea0ec64680ddd450",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-cut-answer",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 4,
+        "physicalRequests": 4,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "text-truncated",
+        "location": "$response"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "eligible",
+      "decisionToken": "exhausted-cut-answer-budget",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 85298,
+        "parseOffset": 11232,
+        "redactions": 0,
+        "replyChars": 86834,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\n  \"evaluation\": {\n    \"target\": {\n      \"documentation_families\": [\"conceptual\", \"get-started\"],\n      \"documentation_family_evidence\": [\n        {\n          \"family\": \"conceptual\",\n          \"paths\": [\"docs/source/build-workflows/object-store.md\"],\n          \"method\": \"manual-reviewed\",\n          \"evidence_locator\": \"docs/source/build-workflows/object-store.md\",\n          \"rationale\": \"Document provides conceptual overview of object store subsystem.\"\n        },\n        {\n          \"family\": \"get-started\""
+          },
+          {
+            "end": 11488,
+            "role": "parse-position",
+            "start": 10976,
+            "text": " reduces directness.\"\n              },\n              {\n                \"evidence_class\": \"grounded-judgment\",\n                \"strength\": \"proxy\",\n                \"locator\": \"docs/source/build-workflows/object-store.md:203\",\n                \"description\": 'Error name \"KeyAlreadyExistsError\" incorrectly formatted in bold instead of code.'\n              },\n              {\n                \"evidence_class\": \"grounded-judgment\",\n                \"strength\": \"proxy\",\n                \"locator\": \"docs/source/build-w"
+          },
+          {
+            "end": 86834,
+            "role": "tail",
+            "start": 86322,
+            "text": "\n## Separate evidence views\n\n- Layered vector and cross-layer constraints: Trustworthy information shows partial metadata accuracy but lacks functional validation; transferable understanding has conceptual clarity but style and information architecture gaps; effective experience shows good findability but critical gaps in task effectiveness and prevention/recovery due to missing error handling examples.\n- Human outcomes: unavailable\n- Agent outcomes: unavailable\n- Assurance-system measures: not applicable\n}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-token",
+          "offset": 11232,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 86834,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "quality-envelope-json",
+        "location": "$.evaluation"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "exhausted",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "DOC-001",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:37",
+      "id": "finding:review-documentation:DOC-001:1",
+      "line": 24,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Add a complete sentence before the list that introduces the features, e.g., 'The NeMo Agent Toolkit Object Store subsystem provides the following features:'",
+      "severity": "warning",
+      "summary": "The list under the 'Features' heading is not introduced by a complete sentence, which violates the style guide's rule to introduce lists with a complete sentence."
+    },
+    {
+      "code": "DOC-002",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:11-12",
+      "id": "finding:review-documentation:DOC-002:2",
+      "line": 80,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Rewrite the sentence in active voice, e.g., 'Users configure object stores similarly to other NeMo Agent Toolkit components.'",
+      "severity": "warning",
+      "summary": "The sentence uses passive voice ('are configured'), which reduces clarity and directness. The style guide prefers active voice whenever possible."
+    },
+    {
+      "code": "DOC-003",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:37",
+      "id": "finding:review-documentation:DOC-003:3",
+      "line": 82,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Replace the phrase with a complete sentence, e.g., 'Here is an example configuration for the in-memory object store:'",
+      "severity": "warning",
+      "summary": "The phrase 'Example configuration for the in-memory object store:' is not a complete sentence, which violates the style guide's rule to introduce code examples with a complete sentence."
+    },
+    {
+      "code": "DOC-004",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:35",
+      "id": "finding:review-documentation:DOC-004:4",
+      "line": 203,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Format the error name as code, e.g., change '- **KeyAlreadyExistsError**:' to '- \\`KeyAlreadyExistsError\\`:'.",
+      "severity": "info",
+      "summary": "The error name 'KeyAlreadyExistsError' is an API identifier and should be formatted as code according to the style guide, but it is currently in bold."
+    },
+    {
+      "code": "DOC-005",
+      "evidence": "quality/profiles/nvidia-technical-documentation/style-guide.md: quality/profiles/nvidia-technical-documentation/style-guide.md:21-22",
+      "id": "finding:review-documentation:DOC-005:5",
+      "line": 90,
+      "origin": "agent",
+      "path": "docs/source/build-workflows/object-store.md",
+      "recommendation": "Replace 'like MinIO' with 'for example, MinIO'.",
+      "severity": "info",
+      "summary": "The phrase 'like MinIO' uses 'like', which should be replaced with 'for example' according to the style guide."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": null,
+    "availability": "partial",
+    "limitations": [
+      "review-findings-coverage-unverified:verify-technical-accuracy:docs/source/build-workflows/object-store.md",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: docs/source/build-workflows/object-store.md.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: docs/source/build-workflows/object-store.md.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:76>\",\"<unreadable-locator:76>\",\"<unreadable-locator:78>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:76>\",\"<unreadable-locator:76>\",\"<unreadable-locator:78>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 2 source locator(s) the host could not admit (2 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:74>\",\"<unreadable-locator:74>\",\"<unreadable-locator:77>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 3 source locator(s) the host could not admit (3 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:76>\",\"<unreadable-locator:76>\",\"<unreadable-locator:78>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:76>\",\"<unreadable-locator:76>\",\"<unreadable-locator:78>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\",\"<unreadable-locator:76>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 7 source locator(s) the host could not admit (7 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\",\"<unreadable-locator:79>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:no-template-signal:docs/source/build-workflows/object-store.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

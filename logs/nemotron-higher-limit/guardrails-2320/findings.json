@@ -1,0 +1,738 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/README.md:54",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/run_aiperf.py:134",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/aiperf/run_aiperf.py:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "benchmark/tests/test_run_aiperf.py:353",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/configure-rails/colang/colang-1/tutorials/8-tracing/1_tracing_quickstart.ipynb:106",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/configure-rails/guardrail-catalog/community/polygraf.mdx:13",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/getting-started/installation-guide.mdx:60",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/integration/langchain/agent-middleware.mdx:49",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/integration/langchain/langgraph-integration.mdx:42",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/list-models.mdx:88",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/overview.mdx:37",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-fastapi-server/run-guardrails-server.mdx:165",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/run-rails/using-python-apis/overview.mdx:40",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/configs/llm/hf_pipeline_llama2/config.py:62",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/configs/nemoguards_cache/README.md:216",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "examples/notebooks/gliner_pii_detection_nim.ipynb:531",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/eval/check.py:52",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/clavata/request.py:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/gliner/actions.py:87",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/hf_classifier/backends.py:81",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/jailbreak_detection/actions.py:171",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/polygraf/actions.py:210",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/library/trend_micro/rail_config.py:63",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/llm/frameworks/default.py:126",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "nemoguardrails/rails/llm/llmrails.py:539",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_model_engine.py:353",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_model_engine.py:494",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/guardrails/test_rail_guard.py:187",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/http/test_instrumentation.py:77",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/http/test_instrumentation.py:78",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/integrations/langchain/llm/models/test_langchain_initialization_methods.py:56",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/integrations/langchain/llm/test_langchain_integration.py:273",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/_helpers.py:208",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/record_fixtures.py:173",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/record_fixtures.py:173",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_client_config.py:263",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_errors.py:94",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_openai_compatible_live.py:982",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/clients/test_openai_compatible_live.py:982",
+      "rule": "credential.openai-api-key"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/llm/models/test_instrumented.py:145",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/clients/test_openai_chat.py:30",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/clients/test_openai_embeddings.py:24",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/conftest.py:46",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/server/test_error_handling.py:93",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/test_cassette_sanitization.py:145",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/recorded/utils.py:20",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_clavata.py:148",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_embeddings_providers_mock.py:164",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_gliner.py:813",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_jailbreak_actions.py:145",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_jailbreak_config.py:155",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_llmrails.py:907",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_llmrails.py:942",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_rails_config.py:313",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "tests/test_rails_config.py:36",
+      "rule": "credential.openai-api-key"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 425676,
+    "exitCode": 1,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/3304fc2f-e8f7-4193-89c0-4bbb646444d5.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "a1bbf336113604a1b558184ec5cd6d510f170ef7"
+    },
+    "runId": "3304fc2f-e8f7-4193-89c0-4bbb646444d5",
+    "status": "failed",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "run"
+    },
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "step",
+      "stepId": "review-documentation"
+    },
+    {
+      "attempt": 1,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "review-documentation"
+    },
+    {
+      "attempt": 2,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "review-documentation"
+    }
+  ],
+  "htmlReport": null,
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:15:17.352Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 9,
+          "started": 9
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 1,
+            "settled": 8,
+            "started": 8
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 8,
+          "started": 8
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 165047,
+          "output": 5785,
+          "total": 170832,
+          "turns": 9
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:15:54.049Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 13,
+          "started": 13
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 5,
+            "settled": 12,
+            "started": 12
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 12,
+          "started": 12
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 339484,
+          "output": 5653,
+          "total": 345137,
+          "turns": 13
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:16:55.065Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 11,
+          "started": 11
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 10,
+            "started": 10
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 10,
+          "started": 10
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 306811,
+          "output": 8252,
+          "total": 315063,
+          "turns": 11
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:17:32.312Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 1,
+          "started": 1
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 0,
+          "started": 0
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 21783,
+          "output": 8907,
+          "total": 30690,
+          "turns": 1
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:21:34.926Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 54482,
+          "output": 33044,
+          "total": 87526,
+          "turns": 3
+        }
+      },
+      "stepId": "review-documentation"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "content-index-incomplete: Broken internal anchor from CHANGELOG.md at line 846. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command."
+  ],
+  "nextSteps": [
+    "docsfab runs show 3304fc2f-e8f7-4193-89c0-4bbb646444d5 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "The bounded malformed-response correction policy ended. Inspect admitted attempt evidence and correct the stage producer or response contract before starting a new run."
+  ],
+  "product": {
+    "disposition": null,
+    "findings": [],
+    "limitations": [
+      "structured-product-outcome-unavailable",
+      "planner-diagnostic-unavailable",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-location-partial:TECH-001",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:benchmark/README.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": null,
+  "resultSha256": "60eefc2e8f313a6ab52018367dded278c3e22e99e9b6996dca62efc719f32ffb",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-cut-answer",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 3,
+        "physicalRequests": 3,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "text-truncated",
+        "location": "$response"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "review-documentation"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "eligible",
+      "decisionToken": "exhausted-cut-answer-budget",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 3,
+        "physicalRequests": 3,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "text-truncated",
+        "location": "$response"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "exhausted",
+      "retryable": true,
+      "stepId": "review-documentation"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "FACT-3",
+      "evidence": "source-fact=FACT-3; technical-issue=TECH-001; source-locator=examples/configs/content_safety_local/config.yml:1-21; normalized-source-locator=examples/configs/content_safety_local/config.yml:1; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The Guardrails configuration is loaded at startup and remains immutable during the benchmark.\nQualification: The source was inspected but the operation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The system considers a health check failed if the HTTP status is not 200 or if the JSON status field is not 'healthy', and a model check failed if...",
+      "severity": "warning",
+      "summary": "The Guardrails configuration is loaded at startup and remains immutable during the benchmark."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-001; source-locator=benchmark/scripts/validate_mocks.sh:173-245; normalized-source-locator=benchmark/scripts/validate_mocks.sh:173; source-locator=benchmark/scripts/validate_mocks.sh:61-171; normalized-source-locator=benchmark/scripts/validate_mocks.sh:61; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "line": 1,
+      "origin": "agent",
+      "path": "benchmark/README.md",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-3 (omitted): The Guardrails configuration is loaded at startup and remains immutable during the benchmark.\nQualification: The source was inspected but the operation was not executed.\n\nDocument this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The system considers a health check failed if the HTTP status is not 200 or if the JSON status field is not 'healthy', and a model check failed if...",
+      "severity": "warning",
+      "summary": "The system considers a health check failed if the HTTP status is not 200 or if the JSON status field is not 'healthy', and a model check failed if the expected model is not found in the model list."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": null,
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-3:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-3",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:2:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-location-partial:TECH-001",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:2",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:benchmark/README.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

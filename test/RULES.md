@@ -62,3 +62,10 @@ On throwaway copies of Oko with no link to the real repo and no git history.
 - **Update:** one environment variable was renamed in code. Three doc pages still have the old name. DocsFab gets the commit range and is asked to update what it made out of date. It is not told the names or pages. Pass: all three pages fixed, nothing else broken or changed without reason.
 - **Create:** `docs/diagnostics.md` was removed. DocsFab is asked to write it from the code. We compare its facts to the code and to the original page. This one is a judgment call.
 - One try each. We record time, cost, and where it got stuck.
+
+# Nemotron, Higher Answer Limit (Added Before It Ran)
+
+- **Question:** do the 4 failed Nemotron runs finish when the model may write longer answers?
+- **Change:** `--set maxOutputTokens=65536 --set contextWindow=262144`. DocsFab's own message said to raise the first. The second is the model's real size, and the larger answer needs it. Nothing else changes.
+- **Pages:** the 4 that failed. One try each.
+- **We report:** did it finish, and did it catch the mistake.

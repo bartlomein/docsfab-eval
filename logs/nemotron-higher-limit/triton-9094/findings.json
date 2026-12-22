@@ -1,0 +1,665 @@
+{
+  "credentialFindings": [
+    {
+      "code": "credential-like-content",
+      "location": "deploy/aws/README.md:147",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "deploy/gcp/README.md:185",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "deploy/k8s-onprem/README.md:151",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "deploy/oci/README.md:172",
+      "rule": "credential.assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "docs/customization_guide/build.md:231",
+      "rule": "credential.metadata-assigned-secret"
+    },
+    {
+      "code": "credential-like-content",
+      "location": "python/openai/README.md:721",
+      "rule": "credential.assigned-secret"
+    }
+  ],
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 553027,
+    "exitCode": 0,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/ca3f8893-11c0-4183-93ff-cf8423522971.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "da445ac77dc98b5523acbb786760496586a57fae"
+    },
+    "runId": "ca3f8893-11c0-4183-93ff-cf8423522971",
+    "status": "succeeded",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "attempt": 1,
+      "class": "contract-shape",
+      "code": "evaluation-schema-min-items",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "class": "model-content",
+      "code": "score-dimension-out-of-range",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "class": "contract-shape",
+      "code": "evaluation-schema-enum",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "htmlReport": {
+    "digestSha256": "db7375a8ea26c11afedbc35418ce7b01aa887d792d89b0b348ebfa03c0ffa67f",
+    "path": "/home/eval/.config/docsfab/.docsfab/runs/reports/ca3f8893-11c0-4183-93ff-cf8423522971/index.html",
+    "url": "http://127.0.0.1:8787/reports/ca3f8893-11c0-4183-93ff-cf8423522971/"
+  },
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:15:47.743Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 17,
+          "started": 17
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 4,
+            "settled": 16,
+            "started": 16
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 16,
+          "started": 16
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 557900,
+          "output": 6980,
+          "total": 564880,
+          "turns": 17
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:17:26.872Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 26,
+          "started": 26
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 1,
+            "settled": 1,
+            "started": 1
+          },
+          "readSearch": {
+            "errorResults": 2,
+            "settled": 24,
+            "started": 24
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 25,
+          "started": 25
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 1475806,
+          "output": 21532,
+          "total": 1497338,
+          "turns": 26
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:19:24.842Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 27,
+          "started": 27
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 26,
+            "started": 26
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 26,
+          "started": 26
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 1400533,
+          "output": 21825,
+          "total": 1422358,
+          "turns": 27
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:19:38.273Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 3,
+          "started": 3
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 2,
+            "started": 2
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 2,
+          "started": 2
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 69023,
+          "output": 1643,
+          "total": 70666,
+          "turns": 3
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 4,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:24:09.693Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 3,
+            "started": 3
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 3,
+          "started": 3
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 196783,
+          "output": 17440,
+          "total": 214223,
+          "turns": 4
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "limitOverflow": [
+    "repository-inventory-invalid-text-input: 10 tracked files were left out of the repository text index because they are not UTF-8 text, for example \"qa/L0_model_config/autofill_noplatform/onnx/bad_input_dims/1/model.onnx\", \"qa/L0_model_config/autofill_noplatform/onnx/bad_max_batch_size/1/model.onnx\", \"qa/L0_model_config/autofill_noplatform/onnx/bad_output_dims/1/model.onnx\"; the inventory records each by path. Convert a file to UTF-8 to make it searchable.",
+    "content-index-incomplete: Broken internal anchor from .github/PULL_REQUEST_TEMPLATE/pull_request_template_external_contrib.md at line 5. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.",
+    "context-local-packet-input-share-basis-points-bound: step \"audit-documentation\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"derive-source-obligations\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"lint-documentation\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"provisional-technical-verification\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"verify-technical-accuracy\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"review-documentation\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"test-audience-understanding\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window.",
+    "context-local-packet-input-share-basis-points-bound: step \"evaluate-document-quality\" context packet measured 11828 estimated tokens before the trim, over the 6260-token budget that context.localPacketInputShareBasisPoints gives this run's input window; it ran with the packet trimmed to fit. Raise DOCSFAB_CONTEXT_LOCAL_PACKET_INPUT_SHARE_BASIS_POINTS, up to 10000 (the whole input window), so a local or change-scoped context packet fits. A run without an attested input window sizes packets from DOCSFAB_CONTEXT_PACKET_FALLBACK_INPUT_TOKENS; raise that instead, or bind an installed composition or a model profile with current metadata so packets follow its window."
+  ],
+  "nextSteps": [
+    "docsfab runs show ca3f8893-11c0-4183-93ff-cf8423522971 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "Product inconclusive at a wall: evidence-limitation audit-tool-evidence-limited, audit-rubric-evidence-limited (the admitted evidence cannot support a complete result). This is a capability or policy wall, not missing input. Change the request instead: narrow or retarget it, wait for the capability, or accept the outcome as incomplete. Do not retry the unchanged request."
+  ],
+  "product": {
+    "disposition": "inconclusive",
+    "findings": [
+      "audit-tool-evidence-limited",
+      "audit-rubric-evidence-limited"
+    ],
+    "limitations": [
+      "audit-rubric-evidence-limited",
+      "audit-tool-evidence-limited",
+      "review-findings-artifact-unavailable:evaluate-document-quality:no-binding",
+      "review-findings-coverage-unverified:verify-technical-accuracy:python/openai/README.md",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 18 source locator(s) the host could not admit (18 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 18 source locator(s) the host could not admit (18 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:68>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:68>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 12 source locator(s) the host could not admit (12 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:50>\",\"<unreadable-locator:51>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:67>\",\"<unreadable-locator:69>\",\"<unreadable-locator:55>\",\"<unreadable-locator:68>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:50>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 12 source locator(s) the host could not admit (12 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:50>\",\"<unreadable-locator:51>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:67>\",\"<unreadable-locator:69>\",\"<unreadable-locator:55>\",\"<unreadable-locator:68>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:50>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:61>\",\"<unreadable-locator:61>\",\"<unreadable-locator:56>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:61>\",\"<unreadable-locator:61>\",\"<unreadable-locator:56>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 19 source locator(s) the host could not admit (19 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:55>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 19 source locator(s) the host could not admit (19 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:55>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 18 source locator(s) the host could not admit (18 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 18 source locator(s) the host could not admit (18 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:68>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:68>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 12 source locator(s) the host could not admit (12 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:50>\",\"<unreadable-locator:51>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:67>\",\"<unreadable-locator:69>\",\"<unreadable-locator:55>\",\"<unreadable-locator:68>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:50>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 12 source locator(s) the host could not admit (12 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:50>\",\"<unreadable-locator:51>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:67>\",\"<unreadable-locator:69>\",\"<unreadable-locator:55>\",\"<unreadable-locator:68>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:50>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:61>\",\"<unreadable-locator:61>\",\"<unreadable-locator:56>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:61>\",\"<unreadable-locator:61>\",\"<unreadable-locator:56>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 19 source locator(s) the host could not admit (19 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:55>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 19 source locator(s) the host could not admit (19 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:55>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:python/openai/README.md",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": null,
+  "resultSha256": "5e365510c2513ff5dca5dc782386a7c66971891ad29881beb3b13f54ff9da47f",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 4,
+        "physicalRequests": 4,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "evaluation-schema-min-items",
+        "location": "$.target.documentation_families"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 19,
+        "physicalRequests": 19,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "score-dimension-out-of-range",
+        "location": "$.scores"
+      },
+      "retriesRemaining": 1,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 3,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "evaluation-schema-enum",
+        "location": "$.constraints.global_and_localization_readiness.applicability"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 4,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 4,
+        "physicalRequests": 4,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "STYLE-001",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:37",
+      "id": "finding:review-documentation:STYLE-001:1",
+      "line": 32,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Add a complete sentence before the list, such as 'Before you begin, ensure you have the following:'.",
+      "severity": "info",
+      "summary": "The list of pre-requisites is not introduced by a complete sentence, making it unclear what the list is for."
+    },
+    {
+      "code": "STYLE-002",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:37",
+      "id": "finding:review-documentation:STYLE-002:2",
+      "line": 666,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Add a sentence before the list, such as 'The following list shows the model parallelism support status for different backends:'.",
+      "severity": "info",
+      "summary": "The list of model parallelism support status is not introduced by a complete sentence."
+    },
+    {
+      "code": "STYLE-003",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:39",
+      "id": "finding:review-documentation:STYLE-003:3",
+      "line": 542,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Change the link text to describe the target, such as 'tritonfrontend documentation'.",
+      "severity": "info",
+      "summary": "The link text 'here' is not descriptive, making it unclear what the link is about."
+    },
+    {
+      "code": "STYLE-004",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:21",
+      "id": "finding:review-documentation:STYLE-004:4",
+      "line": 667,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Change 'ex:' to 'for example,'.",
+      "severity": "info",
+      "summary": "The Latin abbreviation 'ex:' is used instead of the plain English 'for example,'."
+    },
+    {
+      "code": "STYLE-005",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYLE-005:5",
+      "line": 570,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Change 'may' to 'can'.",
+      "severity": "info",
+      "summary": "The word 'may' is used to express possibility, but the style guide requires 'can' for possibility."
+    },
+    {
+      "code": "STYLE-006",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYLE-006:6",
+      "line": 164,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Change 'see' to 'refer to'.",
+      "severity": "info",
+      "summary": "The word 'see' is used, but the style guide requires 'refer to'."
+    },
+    {
+      "code": "STYLE-007",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYLE-007:7",
+      "line": 301,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Change 'see' to 'refer to'.",
+      "severity": "info",
+      "summary": "The word 'see' is used, but the style guide requires 'refer to'."
+    },
+    {
+      "code": "STYLE-008",
+      "evidence": ".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md: .docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:23",
+      "id": "finding:review-documentation:STYLE-008:8",
+      "line": 542,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Change 'see' to 'refer to'.",
+      "severity": "info",
+      "summary": "The word 'see' is used, but the style guide requires 'refer to'."
+    },
+    {
+      "code": "STYLE-009",
+      "evidence": ".docsfab-governed-assets/skills/review-documentation/SKILL.md: .docsfab-governed-assets/skills/review-documentation/SKILL.md:102",
+      "id": "finding:review-documentation:STYLE-009:9",
+      "line": 61,
+      "origin": "agent",
+      "path": "python/openai/README.md",
+      "recommendation": "Change 'Example output' to 'Expected output'.",
+      "severity": "info",
+      "summary": "The output introduction uses 'Example output' instead of the required 'Expected output'."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": null,
+    "availability": "partial",
+    "limitations": [
+      "review-findings-artifact-unavailable:evaluate-document-quality:no-binding",
+      "review-findings-coverage-unverified:verify-technical-accuracy:python/openai/README.md",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:1:Host coverage degradation: the sealed source-obligation ledger admitted no source, so the host recorded every approved target page unverified and spent no model turn on this step. Pages: python/openai/README.md.:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 18 source locator(s) the host could not admit (18 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:2:Host degradation: the defaults-and-overrides dimension cited 18 source locator(s) the host could not admit (18 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:68>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:3:Host degradation: the destination-and-trust dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:68>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 12 source locator(s) the host could not admit (12 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:50>\",\"<unreadable-locator:51>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:67>\",\"<unreadable-locator:69>\",\"<unreadable-locator:55>\",\"<unreadable-locator:68>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:50>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:4:Host degradation: the environment-prerequisite dimension cited 12 source locator(s) the host could not admit (12 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:50>\",\"<unreadable-locator:51>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:67>\",\"<unreadable-locator:69>\",\"<unreadable-locator:55>\",\"<unreadable-locator:68>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:50>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:61>\",\"<unreadable-locator:61>\",\"<unreadable-locator:56>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:5:Host degradation: the error-status-retry dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:61>\",\"<unreadable-locator:61>\",\"<unreadable-locator:56>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 19 source locator(s) the host could not admit (19 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:55>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:6:Host degradation: the input-representations dimension cited 19 source locator(s) the host could not admit (19 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:55>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-limitation:7:Host degradation: the mutable-state dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 18 source locator(s) the host could not admit (18 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:defaults-and-overrides:Host degradation: the defaults-and-overrides dimension cited 18 source locator(s) the host could not admit (18 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:68>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:destination-and-trust:Host degradation: the destination-and-trust dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:68>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 12 source locator(s) the host could not admit (12 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:50>\",\"<unreadable-locator:51>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:67>\",\"<unreadable-locator:69>\",\"<unreadable-locator:55>\",\"<unreadable-locator:68>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:50>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:environment-prerequisite:Host degradation: the environment-prerequisite dimension cited 12 source locator(s) the host could not admit (12 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:50>\",\"<unreadable-locator:51>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:67>\",\"<unreadable-locator:69>\",\"<unreadable-locator:55>\",\"<unreadable-locator:68>\",\"<unreadable-locator:72>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\",\"<unreadable-locator:50>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:61>\",\"<unreadable-locator:61>\",\"<unreadable-locator:56>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:error-status-retry:Host degradation: the error-status-retry dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:61>\",\"<unreadable-locator:61>\",\"<unreadable-locator:56>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:77>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 19 source locator(s) the host could not admit (19 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:55>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:input-representations:Host degradation: the input-representations dimension cited 19 source locator(s) the host could not admit (19 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:55>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\"].:retained=run-step:provisional-technical-verification:summary",
+      "review-findings-fact-inventory-unverified:mutable-state:Host degradation: the mutable-state dimension cited 8 source locator(s) the host could not admit (8 were not repository locators), so it is recorded unverified. Removed: [\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:75>\",\"<unreadable-locator:75>\",\"<unreadable-locator:56>\",\"<unreadable-locator:56>\",\"<unreadable-locator:72>\",\"<unreadable-locator:68>\"].:retained=run-step:verify-technical-accuracy:summary",
+      "review-findings-human-review:verify-technical-accuracy",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:section-index:python/openai/README.md"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

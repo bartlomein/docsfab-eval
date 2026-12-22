@@ -7,6 +7,7 @@
 - `step-notes`: what each step wrote on the 11 pages it missed
 - `clean-pages`: 5 pages I thought had no mistakes
 - `nemotron`: DocsFab with Nemotron on 5 pages
+- `nemotron-higher-limit`: the 4 failed pages again, with longer answers allowed
 - `nemotron-without-docsfab`: Nemotron by itself on the same 5 pages
 - `oko-review`: the review of one page of Oko's docs
 - `oko-update` and `oko-create`: DocsFab fixing old docs and writing a page

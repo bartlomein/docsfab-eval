@@ -1,0 +1,959 @@
+{
+  "editorial": {
+    "candidateReference": null,
+    "decision": null,
+    "evidenceRefs": [],
+    "limitations": [
+      "editorial-evidence-unavailable"
+    ],
+    "outcome": "unavailable",
+    "state": "unavailable",
+    "validatedReference": null
+  },
+  "execution": {
+    "docChangeDelta": null,
+    "durationMs": 778949,
+    "exitCode": 1,
+    "patchPath": null,
+    "patchSha256": null,
+    "recordPath": "/home/eval/.config/docsfab/.docsfab/runs/a5468e33-c8bc-40b2-9cd3-d5315afca9a9.json",
+    "repository": {
+      "path": "/work/repo",
+      "revision": "3b471a9a2136447a4d1dd19fd4c4b6aafddba445"
+    },
+    "runId": "a5468e33-c8bc-40b2-9cd3-d5315afca9a9",
+    "status": "failed",
+    "workflow": "review-documentation"
+  },
+  "failures": [
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "run"
+    },
+    {
+      "attempt": 1,
+      "class": "contract-shape",
+      "code": "malformed-json",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "attempt": 1,
+      "class": "contract-shape",
+      "code": "invalid-json",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "review-documentation"
+    },
+    {
+      "attempt": 2,
+      "class": "contract-shape",
+      "code": "invalid-json",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "review-documentation"
+    },
+    {
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "step",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 1,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "class": "bound",
+      "code": "output-limit-reached",
+      "layer": "inference",
+      "scope": "attempt",
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "htmlReport": null,
+  "inferenceProgress": [
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:15:20.902Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 52,
+          "started": 52
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 2,
+            "settled": 51,
+            "started": 51
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 51,
+          "started": 51
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 978362,
+          "output": 14466,
+          "total": 992828,
+          "turns": 52
+        }
+      },
+      "stepId": "audit-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:18:12.701Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 12,
+          "started": 12
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 11,
+            "started": 11
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 11,
+          "started": 11
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 240520,
+          "output": 8810,
+          "total": 249330,
+          "turns": 12
+        }
+      },
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:18:51.364Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 6,
+          "started": 6
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 5,
+            "started": 5
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 5,
+          "started": 5
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 104523,
+          "output": 8948,
+          "total": 113471,
+          "turns": 6
+        }
+      },
+      "stepId": "provisional-technical-verification"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:19:19.297Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 4,
+          "started": 4
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 3,
+            "started": 3
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 3,
+          "started": 3
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 78072,
+          "output": 5986,
+          "total": 84058,
+          "turns": 4
+        }
+      },
+      "stepId": "verify-technical-accuracy"
+    },
+    {
+      "observation": {
+        "attempt": 3,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:22:15.562Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 2,
+          "started": 2
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 1,
+            "started": 1
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 1,
+          "started": 1
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 20348,
+          "output": 15667,
+          "total": 36015,
+          "turns": 2
+        }
+      },
+      "stepId": "review-documentation"
+    },
+    {
+      "observation": {
+        "attempt": 1,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:22:31.016Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 11,
+          "started": 11
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 6,
+            "settled": 10,
+            "started": 10
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 10,
+          "started": 10
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 81605,
+          "output": 2136,
+          "total": 83741,
+          "turns": 11
+        }
+      },
+      "stepId": "test-audience-understanding"
+    },
+    {
+      "observation": {
+        "attempt": 2,
+        "event": "provider-turn-settled",
+        "kind": "docsfab-inference-progress-observation",
+        "observedAt": "2026-12-22T01:25:42.675Z",
+        "phase": "provider-turn-settled",
+        "providerTurns": {
+          "settled": 10,
+          "started": 10
+        },
+        "schemaVersion": 1,
+        "toolActivity": {
+          "answerRecord": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "candidateValidation": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "other": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          },
+          "readSearch": {
+            "errorResults": 0,
+            "settled": 8,
+            "started": 8
+          },
+          "reportSubmission": {
+            "errorResults": 0,
+            "settled": 0,
+            "started": 0
+          }
+        },
+        "toolExecutions": {
+          "settled": 8,
+          "started": 8
+        },
+        "usage": {
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "input": 352683,
+          "output": 35924,
+          "total": 388607,
+          "turns": 10
+        }
+      },
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "kind": "docsfab-run-result",
+  "nextSteps": [
+    "docsfab runs show a5468e33-c8bc-40b2-9cd3-d5315afca9a9 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json",
+    "The bounded malformed-response correction policy ended. Inspect admitted attempt evidence and correct the stage producer or response contract before starting a new run."
+  ],
+  "product": {
+    "disposition": null,
+    "findings": [],
+    "limitations": [
+      "structured-product-outcome-unavailable",
+      "planner-diagnostic-unavailable",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/user_guide/debugging.rst",
+      "review-method-not-established",
+      "package-command-checks-not-established",
+      "human-audience-evidence-unavailable",
+      "agent-audience-evidence-unavailable"
+    ],
+    "openDecisions": []
+  },
+  "quality": null,
+  "resultSha256": "23d9daa4b8bf73b3ffb3df347067998c62ce40d0844c3dc3d07c16bffb468cc8",
+  "retryDispositions": [
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 17,
+        "physicalRequests": 17,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 2106,
+        "parseOffset": 3110,
+        "redactions": 0,
+        "replyChars": 3130,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\"completeness\":\"bounded-not-proven\",\"dimensions\":[{\"dimension\":\"input-representations\",\"status\":\"applicable\",\"reason\":\"The frozen public operation accepts input in this dimension.\",\"sourceLocators\":[],\"obligations\":[{\"dimension\":\"input-representations\",\"sourceLocators\":[\"warp/native/warp.cu:3078-3084\"],\"statement\":\"The function reads the environment variable \\\"WARP_DEBUG\\\" to determine whether to print debug information.\",\"evidenceClass\":\"source-observation\",\"uncertainty\":\"The source was inspected but the "
+          },
+          {
+            "end": 3130,
+            "role": "tail",
+            "start": 2618,
+            "text": "operation requires the NVRTC library and CUDA toolkit.\",\"sourceLocators\":[],\"obligations\":[{\"dimension\":\"environment-prerequisite\",\"sourceLocators\":[\"warp/native/warp.cu:29\",\"warp/native/warp.cu:3086\"],\"statement\":\"The code requires the NVRTC library and CUDA toolkit to be present in the environment, as evidenced by the inclusion of <nvrtc.h> and the use of NVRTC functions.\",\"evidenceClass\":\"source-observation\",\"uncertainty\":\"The source was inspected but the operation was not executed.\"}}],\"limitations\":[]}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-token",
+          "offset": 3110,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 3130,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "malformed-json",
+        "location": "$response"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 12,
+        "physicalRequests": 12,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "derive-source-obligations"
+    },
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 4,
+        "physicalRequests": 4,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 7742,
+        "parseOffset": 211,
+        "redactions": 0,
+        "replyChars": 8766,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\n  \"verdict\": \"needs-revision\",\n  \"issues\": [\n    {\n      \"id\": \"DOC-001\",\n      \"severity\": \"major\",\n      \"category\": \"style_compliance\",\n      \"location\": \"docs/user_guide/debugging.rst:1\",\n      \"finding\": The page title \\\"Debugging\\\" does not include the product name \\\"Warp\\\", making it unclear which product the page is about.\",\n      \"evidence\": {\n        \"source_id\": \".docsfab-governed-assets/skills/review-documentation/SKILL.md\",\n        \"locator\": \".docsfab-governed-assets/skills/review-documentat"
+          },
+          {
+            "end": 8766,
+            "role": "tail",
+            "start": 8254,
+            "text": "tegory\": \"style_compliance\",\n      \"location\": \"docs/user_guide/debugging.rst:108\",\n      \"finding\": The code block showing console output does not have a language tag, making it unclear that it is console output.\",\n      \"evidence\": {\n        \"source_id\": \".docsfab-governed-assets/skills/review-documentation/SKILL.md\",\n        \"locator\": \".docsfab-governed-assets/skills/review-documentation/SKILL.md:103\"\n      },\n      \"required_change\": \"Change the code block to use `.. code-block:: console`.\"\n    }\n  ]\n}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-token",
+          "offset": 211,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 8766,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "invalid-json",
+        "location": "$"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "review-documentation"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-contract-correction",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 4,
+        "physicalRequests": 4,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 8768,
+        "parseOffset": 214,
+        "redactions": 0,
+        "replyChars": 9792,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\n  \"verdict\": \"needs-revision\",\n  \"issues\": [\n    {\n      \"id\": \"DEBUG-001\",\n      \"severity\": \"minor\",\n      \"category\": \"style_compliance\",\n      \"location\": \"docs/user_guide/debugging.rst:70\",\n      \"finding\": The reader cannot understand the purpose of the code block because the introduction is incomplete, violating the style guide requirement to introduce code examples with a complete sentence.\",\n      \"evidence\": {\n        \"source_id\": \"profile:nvidia-technical-documentation@2026-08-08.upstream-4f678"
+          },
+          {
+            "end": 9792,
+            "role": "tail",
+            "start": 9280,
+            "text": "3279168ba68\",\n        \"locator\": \".docsfab-governed-assets/quality/profiles/nvidia-technical-documentation/style-guide.md:37\"\n      },\n      \"required_change\": Complete the sentence and use active voice, e.g., change \\\"...can also be used to detect subtle memory-access issues in Warp applications, e.g.\\\" to \\\"You can use Compute Sanitizer tools like initcheck and memcheck to detect subtle memory-access issues in Warp applications. For example, to run initcheck:\\\" and then provide the code block.\n    }\n  ]\n}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-token",
+          "offset": 214,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 9792,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "invalid-json",
+        "location": "$"
+      },
+      "retriesRemaining": 1,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "review-documentation"
+    },
+    {
+      "attempt": 3,
+      "conditionRetryability": "not-applicable",
+      "decisionToken": "not-applicable",
+      "outcome": "succeeded",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "retriesRemaining": 1,
+      "retryDecision": "not-applicable",
+      "retryable": false,
+      "stepId": "review-documentation"
+    },
+    {
+      "attempt": 1,
+      "conditionRetryability": "eligible",
+      "decisionToken": "retried-cut-answer",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 2,
+        "physicalRequests": 2,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejectedReplyExcerpt": {
+        "bound": 512,
+        "limit": "inference.rejectedReplyExcerptChars",
+        "omittedChars": 46161,
+        "parseOffset": 8437,
+        "redactions": 0,
+        "replyChars": 47697,
+        "schemaVersion": 1,
+        "segments": [
+          {
+            "end": 512,
+            "role": "head",
+            "start": 0,
+            "text": "{\n  \"evaluation\": {\n    \"target\": {\n      \"documentation_families\": [\n        \"procedural\"\n      ],\n      \"documentation_family_evidence\": [\n        {\n          \"family\": \"procedural\",\n          \"paths\": [\n            \"docs/user_guide/debugging.rst\"\n          ],\n          \"method\": \"path-convention\",\n          \"evidence_locator\": \"docs/user_guide/debugging.rst\",\n          \"rationale\": \"The file is located in the user_guide directory and the index.rst toctree places it under the User Guide caption, suggestin"
+          },
+          {
+            "end": 8693,
+            "role": "parse-position",
+            "start": 8181,
+            "text": "sessed\",\n            \"confidence\": 0.0,\n            \"evidence\": [],\n            \"measures\": [],\n            \"rationale\": \"No evidence was found regarding delivery integrity (e.g., build, formatting). The lint-documentation step was unavailable.\"\n          ]\n        ],\n        \"hard_gate_failures\": [\n          \"material-omission\"\n        ],\n        \"limitations\": [\n          \"No evidence for scoped-sufficiency, currency-version-fidelity, consistency, boundary-clarity, grounding-authority, or delivery-integri"
+          },
+          {
+            "end": 47697,
+            "role": "tail",
+            "start": 47185,
+            "text": " feedback on safety/security/privacy was provided.\",\n      \"No evidence was found regarding legal, policy, or support compliance (e.g., licensing, warranties, support entitlements, regulatory notices). No specific feedback on legal/policy/support was provided.\",\n      \"No evidence was found regarding human-agent representation parity (e.g., consistency between human and agent outcomes, representation gaps). No specific feedback on human-agent representation was provided.\"\n    ]\n  },\n  \"qualityScore\": null\n}"
+          }
+        ]
+      },
+      "rejectedReplyShape": {
+        "parse": {
+          "code": "malformed-json",
+          "detail": "unexpected-token",
+          "offset": 8437,
+          "status": "failed"
+        },
+        "paths": [],
+        "replyChars": 47697,
+        "schemaVersion": 1,
+        "undeclaredKeys": 0
+      },
+      "rejection": {
+        "code": "quality-envelope-json",
+        "location": "$.evaluation"
+      },
+      "retriesRemaining": 2,
+      "retryDecision": "retried",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    },
+    {
+      "attempt": 2,
+      "conditionRetryability": "eligible",
+      "decisionToken": "exhausted-cut-answer-budget",
+      "outcome": "malformed-response",
+      "physicalAttempts": {
+        "blankRequests": 0,
+        "coverage": "complete",
+        "governorStoppedTurns": 0,
+        "logicalTurns": 10,
+        "physicalRequests": 10,
+        "replayedRequests": 0,
+        "requestPolicyRefusedTurns": 0,
+        "unaccountedTurns": 0
+      },
+      "rejection": {
+        "code": "text-truncated",
+        "location": "$response"
+      },
+      "retriesRemaining": 0,
+      "retryDecision": "exhausted",
+      "retryable": true,
+      "stepId": "evaluate-document-quality"
+    }
+  ],
+  "reviewFindings": [
+    {
+      "code": "DOC-001",
+      "evidence": "docs/user_guide/debugging.rst: docs/user_guide/debugging.rst:1",
+      "id": "finding:review-documentation:DOC-001:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Change the title to include the product name, e.g., 'Debugging in Warp' or 'Warp Debugging'.",
+      "severity": "warning",
+      "summary": "The page title 'Debugging' does not include the product name 'Warp', making it unclear which product the documentation refers to and violating the style guide requirement that each page title includes the product name."
+    },
+    {
+      "code": "DOC-002",
+      "evidence": "docs/user_guide/debugging.rst: docs/user_guide/debugging.rst:6",
+      "id": "finding:review-documentation:DOC-002:2",
+      "line": 6,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Add an introductory paragraph after the title that states the product name (e.g., 'This page describes debugging features in Warp.') and ends with a link to the parent documentation page, such as 'For more information, refer to [User Guide](index.rst).'",
+      "severity": "warning",
+      "summary": "The page lacks an introductory paragraph that names the product and ends with a link to the parent page, as required by the style guide. The first content after the title is a Sphinx directive, leaving readers without context."
+    },
+    {
+      "code": "DOC-003",
+      "evidence": "docs/user_guide/debugging.rst: docs/user_guide/debugging.rst:128",
+      "id": "finding:review-documentation:DOC-003:3",
+      "line": 128,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Split the sentence into two or more shorter sentences, e.g., 'Breakpoints can be inserted into Warp kernels running on GPU devices on Linux systems. Use the :func:`wp.breakpoint() <breakpoint>` function with `CUDA-GDB` or the `NVIDIA Nsight Visual Studio Code Edition (VSCE)` extension.'",
+      "severity": "info",
+      "summary": "The sentence 'Breakpoints can also be inserted into Warp kernels running on GPU devices on Linux systems by using the :func:`wp.breakpoint() <breakpoint>` function and `CUDA-GDB` or the `NVIDIA Nsight Visual Studio Code Edition (VSCE)` extension.' exceeds 30 words (32 words), reducing readability contrary to the style guide preference for concise sentences."
+    },
+    {
+      "code": "DOC-004",
+      "evidence": "docs/user_guide/debugging.rst: docs/user_guide/debugging.rst:168",
+      "id": "finding:review-documentation:DOC-004:4",
+      "line": 168,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Split the sentence, for example: 'The name of each folder ends with a hexadecimal hash constructed from the module contents. This avoids potential conflicts when using multiple processes and supports caching of runtime-defined kernels.'",
+      "severity": "info",
+      "summary": "The sentence 'The name of each folder ends with a hexadecimal hash constructed from the module contents to avoid potential conflicts when using multiple processes and to support the caching of runtime-defined kernels.' contains 31 words, exceeding the recommended limit of 30 words, which impedes readability."
+    },
+    {
+      "code": "DOC-005",
+      "evidence": "docs/user_guide/debugging.rst: docs/user_guide/debugging.rst:10",
+      "id": "finding:review-documentation:DOC-005:5",
+      "line": 10,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Replace 'e.g.,' with 'for example,'.",
+      "severity": "info",
+      "summary": "The Latin abbreviation 'e.g.' appears in the text ('...using the :func:`print() <warp._src.lang.print>` function, e.g.,'). The style guide requires replacing Latinisms with plain English (e.g., 'for example,')."
+    },
+    {
+      "code": "DOC-006",
+      "evidence": "docs/user_guide/debugging.rst: docs/user_guide/debugging.rst:9",
+      "id": "finding:review-documentation:DOC-006:6",
+      "line": 9,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Rewrite the sentence to address the reader directly, e.g., 'You can often debug by printing values from kernels.'",
+      "severity": "info",
+      "summary": "The sentence 'Often one of the best debugging methods is to simply print values from kernels.' uses impersonal language and does not address the reader in the second person as required by the style guide."
+    },
+    {
+      "code": "FACT-1",
+      "evidence": "source-fact=FACT-1; technical-issue=TECH-001; source-locator=warp/config.py:64-73; normalized-source-locator=warp/config.py:64; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-1 (omitted): The configuration setting `mode` accepts string values 'debug' or 'release' to control compilation mode.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The configuration setting `mode` accepts string values 'debug' or 'release' to control compilation mode."
+    },
+    {
+      "code": "FACT-2",
+      "evidence": "source-fact=FACT-2; technical-issue=TECH-002; source-locator=warp/config.py:64-73; normalized-source-locator=warp/config.py:64; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "line": 56,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-2 (omitted): The configuration setting `mode` defaults to 'release' and can be overridden at the module level.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The configuration setting `mode` defaults to 'release' and can be overridden at the module level."
+    },
+    {
+      "code": "FACT-4",
+      "evidence": "source-fact=FACT-4; technical-issue=TECH-003; source-locator=warp/_src/context.py:7582-7591; normalized-source-locator=warp/_src/context.py:7582; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-4 (omitted): The function `capture_debug_dot_print` writes a DOT file to the specified path for graph visualization.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The function `capture_debug_dot_print` writes a DOT file to the specified path for graph visualization."
+    },
+    {
+      "code": "FACT-5",
+      "evidence": "source-fact=FACT-5; technical-issue=TECH-004; source-locator=warp/_src/context.py:7590-7591; normalized-source-locator=warp/_src/context.py:7590; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-5 (omitted): The function `capture_debug_dot_print` raises a RuntimeError if the underlying CUDA graph debug dot print operation fails.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The function `capture_debug_dot_print` raises a RuntimeError if the underlying CUDA graph debug dot print operation fails."
+    },
+    {
+      "code": "FACT-6",
+      "evidence": "source-fact=FACT-6; technical-issue=TECH-005; source-locator=warp/native/warp.cu:3078-3079; normalized-source-locator=warp/native/warp.cu:3078; uncertainty=The source was inspected but the operation was not executed.",
+      "id": "finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "line": 1,
+      "origin": "agent",
+      "path": "docs/user_guide/debugging.rst",
+      "recommendation": "Document this source-supported behavior and preserve its qualifications.\nFact FACT-6 (omitted): The environment variable `WARP_DEBUG` is checked to enable debug printing in the CUDA compilation process.\nQualification: The source was inspected but the operation was not executed.",
+      "severity": "warning",
+      "summary": "The environment variable `WARP_DEBUG` is checked to enable debug printing in the CUDA compilation process."
+    }
+  ],
+  "reviewFindingsProjection": {
+    "artifactLocator": null,
+    "availability": "partial",
+    "limitations": [
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-1:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-1",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-2:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-2",
+      "review-finding-fact-source-partial:FACT-4:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-4",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-5:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-5",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:provisional-technical-verification:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-6:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-6",
+      "review-finding-fact-source-partial:FACT-7:1:retained=run-step:verify-technical-accuracy:summary:fact:FACT-7",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-001:1:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-002:2:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-003:3:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-004:4:fact:1",
+      "review-findings-duplicate:finding:verify-technical-accuracy:TECH-005:5:fact:1",
+      "review-findings-fact-inventory-bounded-not-proven",
+      "review-findings-unparsed:lint-documentation",
+      "template-conformance-unmapped:unsupported-format:docs/user_guide/debugging.rst"
+    ],
+    "projector": "docsfab-review-findings-v2"
+  },
+  "schemaVersion": 1
+}

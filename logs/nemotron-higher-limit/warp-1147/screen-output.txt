@@ -1,0 +1,140 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run a5468e33-c8bc-40b2-9cd3-d5315afca9a9: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: succeeded
+  step test-audience-understanding: running
+  step test-audience-understanding: succeeded
+  step evaluate-document-quality: running
+  step evaluate-document-quality: failed
+  run a5468e33-c8bc-40b2-9cd3-d5315afca9a9: failed
+
+VERDICT
+  review-documentation a5468e33
+    execution failed
+
+NEXT
+  docsfab runs show a5468e33-c8bc-40b2-9cd3-d5315afca9a9 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: The bounded malformed-response correction policy ended. Inspect admitted attempt evidence and correct the stage producer or response contract before starting a new run.
+  Why: docsfab why a5468e33-c8bc-40b2-9cd3-d5315afca9a9 --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/a5468e33-c8bc-40b2-9cd3-d5315afca9a9.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: a5468e33-c8bc-40b2-9cd3-d5315afca9a9
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: 3b471a9a2136447a4d1dd19fd4c4b6aafddba445
+  Exit code: 1
+  Duration: 12m 58s
+
+PRODUCT
+  Product disposition: unavailable
+  Product limitation: structured-product-outcome-unavailable
+  Product limitation: planner-diagnostic-unavailable
+  Planner diagnostic: unavailable
+
+REVIEW FINDINGS
+  Availability: partial (11)
+  Projector: docsfab-review-findings-v2
+  Artifact: none; source: admitted run-step summaries
+  [warning] DOC-001 at docs/user_guide/debugging.rst:1: The page title 'Debugging' does not include the product name 'Warp', making it unclear which product the documentation refers to and violating the style guide requirement that each page title includes the product name.
+  Identity: finding:review-documentation:DOC-001:1; origin: agent
+  Evidence: docs/user_guide/debugging.rst: docs/user_guide/debugging.rst:1
+  Recommendation: Change the title to include the product name, e.g., 'Debugging in Warp' or 'Warp Debugging'.
+  [warning] DOC-002 at docs/user_guide/debugging.rst:6: The page lacks an introductory paragraph that names the product and ends with a link to the parent page, as required by the style guide. The first content after the title is a Sphinx directive, leaving readers without context.
+  Identity: finding:review-documentation:DOC-002:2; origin: agent
+  Evidence: docs/user_guide/debugging.rst: docs/user_guide/debugging.rst:6
+  Recommendation: Add an introductory paragraph after the title that states the product name (e.g., 'This page describes debugging features in Warp.') and ends with a link to the parent documentation page, such as 'For more information, refer to [User Guide](index.rst).'
+  [warning] FACT-1 at docs/user_guide/debugging.rst:56: The configuration setting `mode` accepts string values 'debug' or 'release' to control compilation mode.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-1; technical-issue=TECH-001; source-locator=warp/config.py:64-73; normalized-source-locator=warp/config.py:64; uncertainty=The source was inspected but the operation was not executed.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-1 (omitted): The configuration setting `mode` accepts string values 'debug' or 'release' to control compilation mode.
+Qualification: The source was inspected but the operation was not executed.
+  [warning] FACT-2 at docs/user_guide/debugging.rst:56: The configuration setting `mode` defaults to 'release' and can be overridden at the module level.
+  Identity: finding:verify-technical-accuracy:TECH-002:2:fact:1; origin: agent
+  Evidence: source-fact=FACT-2; technical-issue=TECH-002; source-locator=warp/config.py:64-73; normalized-source-locator=warp/config.py:64; uncertainty=The source was inspected but the operation was not executed.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-2 (omitted): The configuration setting `mode` defaults to 'release' and can be overridden at the module level.
+Qualification: The source was inspected but the operation was not executed.
+  [warning] FACT-4 at docs/user_guide/debugging.rst:1: The function `capture_debug_dot_print` writes a DOT file to the specified path for graph visualization.
+  Identity: finding:verify-technical-accuracy:TECH-003:3:fact:1; origin: agent
+  Evidence: source-fact=FACT-4; technical-issue=TECH-003; source-locator=warp/_src/context.py:7582-7591; normalized-source-locator=warp/_src/context.py:7582; uncertainty=The source was inspected but the operation was not executed.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-4 (omitted): The function `capture_debug_dot_print` writes a DOT file to the specified path for graph visualization.
+Qualification: The source was inspected but the operation was not executed.
+  Findings shown: 5 of 11 (severity, then id); 6 more: docsfab runs show a5468e33-c8bc-40b2-9cd3-d5315afca9a9 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:unsupported-format:docs/user_guide/debugging.rst
+  Limitation: review-finding-fact-source-partial: 10
+  Limitation: review-findings-duplicate: 5
+  Limitation: per-item codes counted above are listed by docsfab runs show a5468e33-c8bc-40b2-9cd3-d5315afca9a9 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Quality: unavailable/not projected
+  Report: no retained evaluator report
+  Rejected by text-truncated at $response.
+  Review findings: partial (11)
+  Review findings projector: docsfab-review-findings-v2
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: unavailable
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+
+SCAN
+  Repository scan: 0 finding(s); effective advisory.
+
+FAILURE
+  Run a5468e33-c8bc-40b2-9cd3-d5315afca9a9 failed at step evaluate-document-quality.
+  Failure class: bound (layer inference, code output-limit-reached).
+  Rejected by text-truncated at $response.
+  Output allowance 65536; observed output tokens 35924; finish reason length.
+  Model telemetry: finish reason length; output 16384 of 65536 allowed tokens; provider latency 103435 ms.
+  Step evaluate-document-quality condition eligible, retryable true, retry decision exhausted-cut-answer-budget on attempt 2 (the step's cut-answer retries were already spent); retries remaining 0; physical 10 across 10 governed turns.
+  Model request failed [malformed-response; retryable=true]: Provider turn failed: provider-failed: text-truncated: step evaluate-document-quality answer cut at the 65,536-token output limit (finish_reason=length) after 8,481 characters, last turn consumed 16,384 output tokens; partial text retained, not accepted as complete. Shorten the answer or raise maxOutputTokens.. The answer was cut at the output limit and completed by a continuation before the host refused it.
+
+DIAGNOSIS
+  Run a5468e33-c8bc-40b2-9cd3-d5315afca9a9 failed at step evaluate-document-quality: output limit (output-allowance-reached).
+  Model: operator-configured-openai-compatible nvidia/nemotron-3-super-120b-a12b; workflow review-documentation; created 2026-12-22T01:12:41.645Z.
+  What: Step evaluate-document-quality attempt 2 of 2: malformed-response, rejected by text-truncated at $response (answer path text-final, not-recorded).
+  Why: The reply stopped at the output allowance: finish reason length, 16384 of 65536 output tokens; rejected by text-truncated at $response.
+  Owner: output limit. The reply reached the output allowance the request was sent with.
+  Next: Raise the output allowance (maxOutputTokens) of this model's profile, or use a model whose answer to this step fits it. A rerun with the same allowance stops at the same limit.
+    Command: docsfab profile inspect
+  Evidence: outcome=malformed-response rejectionCode=text-truncated rejectedReplyParseCode=unavailable finishReason=length outputTokens=16384 outputAllowance=65536 providerErrorClass=unavailable httpStatus=unavailable retryDecision=exhausted rejectionLocation=$response attemptOutputTokens=35924 continuations=1
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where runId=a5468e33-c8bc-40b2-9cd3-d5315afca9a9 --where stepId=evaluate-document-quality --group-by attempt,outcome,rejectionCode,rejectedReplyParseCode,finishReason,outputTokens,outputAllowance,providerErrorClass,httpStatus,answerRecordAdmittedRowCount,answerRecordReleasedRowCount,answerRecordRemainingKeyCount,answerRecordRefusalEventCount,answerRecordComplete,answerRecordCheckpointSequence,answerRecordLogicalRunId,answerRecordSourceRunId,answerRecordSourceAttemptHighWater
+  Recurrence: 3 of the 6 most recent runs of operator-configured-openai-compatible nvidia/nemotron-3-super-120b-a12b had this signature at evaluate-document-quality; first seen 2026-12-21T20:28:41.794Z in run e1bcd7c5-d4ec-4901-bd73-6bd9dae99565, DocsFab revision 7c7c950a370e7f3dc718cf36aa6b0cc30c6d0aa0.
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where provider=operator-configured-openai-compatible --where model=nvidia/nemotron-3-super-120b-a12b --where stepId=evaluate-document-quality --where outcome=malformed-response --where finishReason=length --where rejectionCode=text-truncated --group-by runId
+    Of: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where provider=operator-configured-openai-compatible --where model=nvidia/nemotron-3-super-120b-a12b
+  Also: step derive-source-obligations attempt 1: contract shape (reply-not-json); the step later succeeded. The reply was not JSON where JSON was required: its text did not start or continue as JSON, as when prose or reasoning text precedes the JSON. Rejected by malformed-json at $response; last turn 6504 of 65536 output tokens, finish reason stop.
+  Also: step review-documentation attempts 1, 2: contract shape (reply-not-json); the step later succeeded. The reply was not JSON where JSON was required: its text did not start or continue as JSON, as when prose or reasoning text precedes the JSON. Rejected by invalid-json at $; last turn 5703 of 65536 output tokens, finish reason stop.
+  Also: step evaluate-document-quality attempt 1: contract shape (reply-not-json); the step did not recover from it. The reply was not JSON where JSON was required: its text did not start or continue as JSON, as when prose or reasoning text precedes the JSON. Rejected by quality-envelope-json at $.evaluation; last turn 6823 of 65536 output tokens, finish reason stop.
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where runId=a5468e33-c8bc-40b2-9cd3-d5315afca9a9 --group-by stepId,attempt,outcome,rejectionCode,rejectedReplyParseCode,finishReason,outputTokens,outputAllowance,providerErrorClass,httpStatus
+  Source: this run's saved record, projected the way the run index stores it.
+  Full answer: docsfab why a5468e33-c8bc-40b2-9cd3-d5315afca9a9 --state-dir /home/eval/.config/docsfab/.docsfab/runs (add --json for the docsfab-why envelope)
+exit=1

@@ -1,0 +1,129 @@
+PREFLIGHT
+  checking project configuration
+  running review-documentation
+DocsFab is not applying a host context ceiling: this YAML/config does not uniquely match an installed composition, so the provider enforces the window.
+NEXT docsfab profile probe
+
+PROGRESS
+  run 3304fc2f-e8f7-4193-89c0-4bbb646444d5: running
+  step audit-documentation: running
+  step audit-documentation: succeeded
+  step derive-source-obligations: running
+  step derive-source-obligations: succeeded
+  step lint-documentation: running
+  step lint-documentation: succeeded
+  step provisional-technical-verification: running
+  step provisional-technical-verification: succeeded
+  step verify-technical-accuracy: running
+  step verify-technical-accuracy: succeeded
+  step review-documentation: running
+  step review-documentation: failed
+  run 3304fc2f-e8f7-4193-89c0-4bbb646444d5: failed
+
+VERDICT
+  review-documentation 3304fc2f
+    execution failed
+
+NEXT
+  docsfab runs show 3304fc2f-e8f7-4193-89c0-4bbb646444d5 --state-dir /home/eval/.config/docsfab/.docsfab/runs --json
+  Reason: The bounded malformed-response correction policy ended. Inspect admitted attempt evidence and correct the stage producer or response contract before starting a new run.
+  Why: docsfab why 3304fc2f-e8f7-4193-89c0-4bbb646444d5 --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+RECORD
+  /home/eval/.config/docsfab/.docsfab/runs/3304fc2f-e8f7-4193-89c0-4bbb646444d5.json
+
+INTENT
+  Admission: not-applicable (instruction-absent)
+  Model calls: 0
+  Model tokens: 0 input, 0 output (not in the run's usage)
+  Clipped titles: 0
+
+EXECUTION
+  Run: 3304fc2f-e8f7-4193-89c0-4bbb646444d5
+  Workflow: review-documentation
+  Repository: /work/repo
+  Revision: a1bbf336113604a1b558184ec5cd6d510f170ef7
+  Exit code: 1
+  Duration: 7m 5s
+
+PRODUCT
+  Product disposition: unavailable
+  Product limitation: structured-product-outcome-unavailable
+  Product limitation: planner-diagnostic-unavailable
+  Planner diagnostic: unavailable
+
+LIMITATIONS
+  content-index-incomplete: Broken internal anchor from CHANGELOG.md at line 846. Governed search continues without the content index, and the probes that need it report local-index-incomplete. Fix what the sentence names, then rerun the same command.
+  credential-like-content: 48 repository files hold text that looks like a credential. DocsFab used it and continued; only its own configured credentials stop a run. The maintainers decide whether it is a real credential. `docsfab runs show 3304fc2f-e8f7-4193-89c0-4bbb646444d5` lists each path, line, and rule.
+
+REVIEW FINDINGS
+  Availability: partial (2)
+  Projector: docsfab-review-findings-v2
+  Artifact: none; source: admitted run-step summaries
+  [warning] FACT-3 at benchmark/README.md:1: The Guardrails configuration is loaded at startup and remains immutable during the benchmark.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:1; origin: agent
+  Evidence: source-fact=FACT-3; technical-issue=TECH-001; source-locator=examples/configs/content_safety_local/config.yml:1-21; normalized-source-locator=examples/configs/content_safety_local/config.yml:1; uncertainty=The source was inspected but the operation was not executed.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-3 (omitted): The Guardrails configuration is loaded at startup and remains immutable during the benchmark.
+Qualification: The source was inspected but the operation was not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (omitted): The system considers a health check failed if the HTTP status is not 200 or if the JSON status field is not 'healthy', and a model check failed if...
+  [warning] FACT-5 at benchmark/README.md:1: The system considers a health check failed if the HTTP status is not 200 or if the JSON status field is not 'healthy', and a model check failed if the expected model is not found in the model list.
+  Identity: finding:verify-technical-accuracy:TECH-001:1:fact:2; origin: agent
+  Evidence: source-fact=FACT-5; technical-issue=TECH-001; source-locator=benchmark/scripts/validate_mocks.sh:173-245; normalized-source-locator=benchmark/scripts/validate_mocks.sh:173; source-locator=benchmark/scripts/validate_mocks.sh:61-171; normalized-source-locator=benchmark/scripts/validate_mocks.sh:61; uncertainty=The source was inspected but the operation was not executed.
+  Recommendation: Document this source-supported behavior and preserve its qualifications.
+Fact FACT-3 (omitted): The Guardrails configuration is loaded at startup and remains immutable during the benchmark.
+Qualification: The source was inspected but the operation was not executed.
+
+Document this source-supported behavior and preserve its qualifications.
+Fact FACT-5 (omitted): The system considers a health check failed if the HTTP status is not 200 or if the JSON status field is not 'healthy', and a model check failed if...
+  Limitation: review-findings-fact-inventory-bounded-not-proven
+  Limitation: review-findings-unparsed:lint-documentation
+  Limitation: template-conformance-unmapped:section-index:benchmark/README.md
+  Limitation: review-finding-fact-source-partial: 6
+  Limitation: review-finding-location-partial: 1
+  Limitation: review-findings-duplicate: 2
+  Limitation: per-item codes counted above are listed by docsfab runs show 3304fc2f-e8f7-4193-89c0-4bbb646444d5 --json --state-dir /home/eval/.config/docsfab/.docsfab/runs
+
+QUALITY
+  Quality: unavailable/not projected
+  Report: no retained evaluator report
+  Review findings: partial (2)
+  Review findings projector: docsfab-review-findings-v2
+  Review method: not-established
+  Package command checks: not-established
+  Artifact validators: unavailable
+  Human audience evidence: unavailable
+  Agent audience evidence: unavailable
+
+SCAN
+  Repository scan: 55 finding(s); effective advisory.
+
+FAILURE
+  Run 3304fc2f-e8f7-4193-89c0-4bbb646444d5 failed at step review-documentation.
+  Failure class: bound (layer inference, code output-limit-reached).
+  Rejected by text-truncated at $response.
+  Output allowance 65536; observed output tokens 33044; finish reason length.
+  Model telemetry: finish reason length; output 16384 of 65536 allowed tokens; provider latency 118841 ms.
+  Step review-documentation condition eligible, retryable true, retry decision exhausted-cut-answer-budget on attempt 2 (the step's cut-answer retries were already spent); retries remaining 0; physical 3 across 3 governed turns.
+  Model request failed [malformed-response; retryable=true]: Provider turn failed: provider-failed: text-truncated: step review-documentation answer cut at the 65,536-token output limit (finish_reason=length) after 67,631 characters, last turn consumed 16,384 output tokens; partial text retained, not accepted as complete. Shorten the answer or raise maxOutputTokens.. The answer was cut at the output limit and completed by a continuation before the host refused it.
+
+DIAGNOSIS
+  Run 3304fc2f-e8f7-4193-89c0-4bbb646444d5 failed at step review-documentation: output limit (output-allowance-reached).
+  Model: operator-configured-openai-compatible nvidia/nemotron-3-super-120b-a12b; workflow review-documentation; created 2026-12-22T01:14:20.252Z.
+  What: Step review-documentation attempt 2 of 2: malformed-response, rejected by text-truncated at $response.
+  Why: The reply stopped at the output allowance: finish reason length, 16384 of 65536 output tokens; rejected by text-truncated at $response.
+  Owner: output limit. The reply reached the output allowance the request was sent with.
+  Next: Raise the output allowance (maxOutputTokens) of this model's profile, or use a model whose answer to this step fits it. A rerun with the same allowance stops at the same limit.
+    Command: docsfab profile inspect
+  Evidence: outcome=malformed-response rejectionCode=text-truncated rejectedReplyParseCode=unavailable finishReason=length outputTokens=16384 outputAllowance=65536 providerErrorClass=unavailable httpStatus=unavailable retryDecision=exhausted rejectionLocation=$response attemptOutputTokens=33044 continuations=1
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where runId=3304fc2f-e8f7-4193-89c0-4bbb646444d5 --where stepId=review-documentation --group-by attempt,outcome,rejectionCode,rejectedReplyParseCode,finishReason,outputTokens,outputAllowance,providerErrorClass,httpStatus,answerRecordAdmittedRowCount,answerRecordReleasedRowCount,answerRecordRemainingKeyCount,answerRecordRefusalEventCount,answerRecordComplete,answerRecordCheckpointSequence,answerRecordLogicalRunId,answerRecordSourceRunId,answerRecordSourceAttemptHighWater
+  Recurrence: 1 of the 1 most recent run of operator-configured-openai-compatible nvidia/nemotron-3-super-120b-a12b had this signature at review-documentation; first seen 2026-12-22T01:14:20.252Z in run 3304fc2f-e8f7-4193-89c0-4bbb646444d5, DocsFab revision unavailable.
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where provider=operator-configured-openai-compatible --where model=nvidia/nemotron-3-super-120b-a12b --where stepId=review-documentation --where outcome=malformed-response --where finishReason=length --where rejectionCode=text-truncated --group-by runId
+    Of: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where provider=operator-configured-openai-compatible --where model=nvidia/nemotron-3-super-120b-a12b
+  Also: step review-documentation attempt 1: output limit (output-allowance-reached); the step did not recover from it.
+    Query: docsfab runs query --state-dir /home/eval/.config/docsfab/.docsfab/runs --where runId=3304fc2f-e8f7-4193-89c0-4bbb646444d5 --group-by stepId,attempt,outcome,rejectionCode,rejectedReplyParseCode,finishReason,outputTokens,outputAllowance,providerErrorClass,httpStatus
+  Source: this run's saved record, projected the way the run index stores it.
+  Full answer: docsfab why 3304fc2f-e8f7-4193-89c0-4bbb646444d5 --state-dir /home/eval/.config/docsfab/.docsfab/runs (add --json for the docsfab-why envelope)
+exit=1
