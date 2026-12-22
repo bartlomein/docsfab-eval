@@ -4,7 +4,7 @@
 
 I found 20 pull requests where someone fixed a mistake in the docs. I went back to right before each fix and ran DocsFab on the page to see if it would catch the same mistake.[^1]
 
-It could run on 16 of them. I used GPT-6 Sol through OpenRouter, with NVIDIA's style guide, which is the default. I ran each page once.
+It could run on 16 of them. I used GPT-6 Sol through OpenRouter and ran each page once.
 
 **First run.** I used the normal review with DocsFab's built-in instructions. I didn't add anything.
 
