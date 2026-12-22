@@ -57,7 +57,7 @@ I'd work on these in this order. The eval harness comes first because it tells u
 
 What I did here is a small version of this. DocsFab already has a tool for comparing models with an AI judge, so I'd build on that. I'd take real doc fixes, run DocsFab on the pages from before the fix, and get a score every time we change something.
 
-- Adding a new test should be one command, something like `docsfab evals add <pull request link>`. It takes a pull request that fixed a mistake in the docs and turns it into a test. Writers don't have to do anything extra. They fix the docs like they do now, and we turn those fixes into tests. The best ones are mistakes DocsFab missed.
+- Adding a new test should be one command, something like `docsfab evals add <pull request link>`. It takes a pull request that fixed a mistake in the docs and turns it into a test. Writers don't do anything extra for this. They just fix the docs like they do now. The best ones are mistakes DocsFab missed.
 - Some of the pages have nothing wrong with them, so we know DocsFab leaves those alone.
 - A script checks the easy things, like whether the wrong name is gone. An AI judge handles the rest, like whether the fix means the same thing as the real one.
 - The AI judge can be wrong too, so someone who writes the docs looks at a few of its answers and says if they agree. We save those answers. They show us where the judge gets it wrong so we can fix its prompt, and we can use them to test a new judge later.
