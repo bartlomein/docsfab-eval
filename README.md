@@ -20,7 +20,7 @@ I also raised the limit on how much DocsFab can read at once. To make sure that 
 
 I also gave the same model my prompt without DocsFab, and it caught all 16. So the model can find these mistakes.[^14]
 
-I wanted to know why DocsFab missed them, so I checked the notes from each step. On 9 of the 11 misses, no step noticed the mistake. On the other 2, DocsFab had the right facts but didn't call the page wrong. I think it's because the step that collects facts only looks at the code, not the page.[^15]
+I wanted to know why the normal review missed 11 pages, so I read the notes DocsFab saves as it works. On 9 of them, it never noticed the mistake. On the other 2, it found the right answer in the code but didn't say the page was wrong. For example, it wrote down Ubuntu 24.04, but the page says 22.04. I think it's because the step that collects facts only looks at the code, not the page.[^15]
 
 I'd still use DocsFab. If it runs on every pull request, people need to trust it. DocsFab shows its proof, can't merge anything on its own, and saves a record of every run. It just needs to catch as much as the plain model does.
 
